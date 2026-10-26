@@ -1,0 +1,4 @@
+_fasl/
+_test-tmp/
+_test-state/
+*.fasl

@@ -3,18 +3,143 @@
 BibTeX/BibLaTeX bibliography manager for [eikonal](../eikonal/), inspired by
 Emacs ebib.
 
-Status: **design only** — decisions are locked in [docs/design.md](docs/design.md);
-implementation has not started, so no system is loadable yet.
+Status: **Phase 1–3 implemented** — the core parser/database/citation protocol
+and the editor UI are loadable and tested.  Reference formatting (BibTeX styles,
+`.bbl` generation) is deliberately out of scope; `eikonal.latex` owns it.
 
-Planned shape:
+## Systems
 
-- package name: `ebib`
-- core system: `eikonal.ebib` — parser, database, entries, citation protocol
-- UI system: `eikonal.ebib.ui` — database/entry buffers, modes, commands
-- LaTeX integration: `eikonal.latex` consumes the core, not the UI
-- manage `.bib` files; insert citation keys; no BibTeX style processing
-- no `bibtex` / `biber` execution in ebib; the LaTeX exporter writes `.bbl`
-- no CSL / citation style engine
+| System | Purpose |
+| --- | --- |
+| `eikonal.ebib` | pure data layer: `.bib` parser/writer, files, entries, crossref, key generation, citation backends |
+| `eikonal.ebib.ui` | `ebib-mode` database list, `ebib-entry-mode` editor, `bibtex-mode`, commands |
 
-It is a normal eikonal package: it will ship with an `eikonal-package.sexp` and
-be installable from a local archive.
+Dependency direction:
+
+```text
+eikonal.latex ──→ eikonal.ebib          (core only)
+eikonal.ebib.ui ──→ eikonal.ebib + eikonal.api
+```
+
+The core has no editor/CLIM dependency and runs in a plain SBCL image.
+
+## Loading
+
+```lisp
+(asdf:load-system "eikonal.ebib")      ; headless
+(asdf:load-system "eikonal.ebib.ui")   ; inside eikonal
+```
+
+The package manifest is [`eikonal-package.sexp`](eikonal-package.sexp); the UI is
+the entry system, so loading the `ebib` package also brings in the core.
+
+## Commands and keys
+
+| Context | Key | Action |
+| --- | --- | --- |
+| anywhere | `M-x ebib` | open `*Ebib*` (asks for a `.bib` file if none is loaded) |
+| anywhere | `M-x ebib-open` | load another `.bib` file |
+| anywhere | `M-x ebib-insert-citation` | open `*Ebib*` with the current buffer as insertion target |
+| list | `RET` | edit the entry under point |
+| list | `c` | insert a citation for the entry under point |
+| list | `a` | add an entry |
+| list | `d` | delete the entry (asks `yes`) |
+| list | `s` / `S` | save current file / all files |
+| list | `g` | reload from disk |
+| list | `/` | filter (case-insensitive query) |
+| list | `o` | sort by `file`, `key`, `type`, `year`, `author`, `title` |
+| list | `n` / `p` | next / previous entry |
+| list | `q` | close the list |
+| entry editor | `C-c C-c` | commit changes |
+| entry editor | `C-c C-k` | cancel |
+
+`bibtex-mode` is the ordinary text view for `.bib` files; the entry list is a
+database view, not a replacement for editing the source.
+
+## Core API
+
+```lisp
+(defvar *db* (ebib:load-database '("refs.bib")))
+
+(ebib:find-entry *db* "knuth1984")
+(ebib:entry-field entry "title")                  ; crossref-aware
+(ebib:set-entry-field entry "year" "1984")
+(ebib:add-entry *db* file :type "article"
+                :fields '(("author" . "Doe, Jane")))
+(ebib:generate-key entry :database *db*)
+(ebib:save-file *db* file)
+```
+
+Notable guarantees:
+
+- loading and saving an unedited file is byte-identical;
+- untouched entries keep their raw source; only dirty entries are rebuilt by the
+  canonical writer;
+- `@string`, `@preamble`, `@comment`, text between entries and unknown fields are
+  preserved;
+- duplicate keys across files are kept (first in load order wins for lookup) and
+  reported as `:duplicate-key`;
+- malformed input yields diagnostics and recovers what it can;
+- `crossref` is inherited for missing fields and cycle-checked;
+- `entry-field` uses the last local field with that name (BibTeX's rule).
+
+### Citation backends
+
+The core knows nothing about LaTeX:
+
+```lisp
+(ebib:register-citation-backend
+ :latex
+ :commands '(("cite" . "\\cite")
+             ("citep" . "\\citep")
+             ("autocite" . "\\autocite"))
+ :default-command "cite")
+
+(ebib:citation-string
+ (ebib:make-citation-request :keys '("knuth1984") :command "citep"
+                             :pre "see" :post "p.~1")
+ :backend :latex)
+;; => "\\citep[see][p.~1]{knuth1984}"
+```
+
+`:plain` is registered by default and inserts `key1,key2`.  `eikonal.latex` is
+expected to register `:latex`; the core never depends on it.
+
+## Tests
+
+Core tests use only SBCL/UIOP:
+
+```sh
+sbcl --non-interactive --load tests/run-tests.lisp
+```
+
+or through ASDF:
+
+```lisp
+(asdf:test-system "eikonal.ebib")
+```
+
+Fixtures cover simple files, `@string`/`@preamble`, comments, crossref and
+cycles, biblatex fields, duplicates, malformed input and empty files.  The suite
+asserts byte-exact round trips, editing only the target entry, key generation,
+citation formatting and diagnostics.
+
+An optional offscreen UI check (requires the sibling `../eikonal` checkout and
+SDL2) lives in [`tests/check-ebib-ui.lisp`](tests/check-ebib-ui.lisp):
+
+```sh
+SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
+  sbcl --non-interactive --load tests/check-ebib-ui.lisp
+```
+
+## Scope
+
+Implemented: `.bib` parsing/writing, multi-file database, queries, editing,
+crossref, automatic keys, citation backend protocol, database list and entry
+editor, `bibtex-mode`, citation insertion.
+
+Explicitly not implemented: `bibtex`/`biber` execution, `.bbl` generation,
+BibTeX style processing, CSL/Zotero/DOI, network access, full BibLaTeX data
+model, or reference-list formatting.  `.bbl` belongs to `eikonal.latex`.
+
+See [docs/design.md](docs/design.md) for the contract and implementation notes.

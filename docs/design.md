@@ -1,6 +1,6 @@
 # eikonal.ebib — 基本框架
 
-> 状态：design；实现前先定契约。
+> 状态：implemented（2026-10-26）；Phase 1–3 已落地，Phase 4 由 eikonal.latex 承担。
 > 目标包：`ebib`。
 > 核心系统：`eikonal.ebib`；UI 系统：`eikonal.ebib.ui`。
 
@@ -487,7 +487,7 @@ empty.bib
 - `.eik` citation 对象 `make-load-form` 可读回。
 
 ```sh
-sbcl --non-interactive --load tests/check-ebib.lisp
+sbcl --non-interactive --load tests/run-tests.lisp
 ```
 
 如果进主仓，再接到 `dev/check-all.sh`。
@@ -566,5 +566,150 @@ sbcl --non-interactive --load tests/check-ebib.lisp
 ### 14.1 当前状态
 
 - Phase 0（设计）完成；
-- Phase 1（核心解析/写回）**未开始**；
-- 不改代码、不建 ASDF/清单，等明确启动。
+- Phase 1（核心解析/写回）完成；
+- Phase 2（条目编辑 UI）完成；
+- Phase 3（citation backend / 插入引用）完成；
+- Phase 4（LaTeX 集成）属于 `eikonal.latex`，本包只提供核心 API 与 UI 命令。
+
+实现细节与设计契约的差异记录在 §15。
+
+
+## 15. 实现记录（2026-10-26）
+
+### 15.1 系统与包
+
+```text
+eikonal.ebib.asd
+eikonal.ebib.ui.asd
+packages.lisp
+bib-ast.lisp
+bib-reader.lisp
+bib-writer.lisp
+bib-key.lisp
+bib-entry.lisp
+bib-database.lisp
+citation.lisp
+ui/
+  packages.lisp
+  ebib-mode.lisp
+  entry-mode.lisp
+  commands.lisp
+  bibtex-mode.lisp
+tests/
+  fixtures/
+  check-ebib.lisp
+  run-tests.lisp
+  check-ebib-ui.lisp
+  run-tests.lisp
+  check-ebib-ui.lisp
+eikonal-package.sexp
+README.md
+```
+
+- 核心系统不依赖编辑器；UI 系统依赖 `eikonal.ebib` + `eikonal.api`。
+- `eikonal-package.sexp` 已按 §2.1 写入；`entry-system` 是 `eikonal.ebib.ui`。
+
+### 15.2 源码保留
+
+实现用「顶层 item + 源区间」保留全文：`bib-source-item` 覆盖文本、`@comment`、
+`@preamble`、`@string`、条目；未编辑 item 直接写 `raw`，条目只在 dirty 时走
+canonical writer。这样：
+
+- `simple.bib` / `strings.bib` / `crossref.bib` / `comments.bib` /
+  `biblatex.bib` / `empty.bib` 均通过逐字节往返；
+- 编辑一个字段只重建该条目，其它条目和注释原样；
+- 新增条目追加到文件末尾，删除条目跳过对应 item、保留周围注释；
+- 保存后重新解析写入的文本并把新 raw/offset 收回原对象，因此连续保存不会重复追加。
+
+### 15.3 数据模型的实际字段
+
+`bib-file` 额外有 `items`（按文件顺序的 `bib-source-item` 列表）和 `database`
+反指；`bib-entry` 额外有 `file` 与 `deleted-p`；`bib-field`/`bib-string` 额外保留
+解析期的 `terms`，用于 `@string` 展开，展开完成后清空。
+
+`bib-file-comments` 是文本与 `@comment` item 的列表；`bib-file-preamble` 是
+`@preamble` 原文串列表。它们主要用于查询/诊断，写回始终走 `items`。
+
+### 15.4 API 增补
+
+设计 §5 的 API 已实现，另加：
+
+- `parse-bib-text` / `read-bib-file` / `bib-file-text` / `write-bib-file`
+- `set-entry-fields`（按给定顺序整体替换字段，供 entry UI 使用）
+- `remove-entry-field` / `set-entry-type` / `rename-entry-key`
+- `entry-fields` / `entry-has-field-p` / `entry-field-object`
+- `entry-authors` / `entry-author` / `entry-year` / `entry-title`
+- `entry-crossref` / `entry-crossref-key`
+- `unique-key` / `*bib-key-template*`
+- `list-citation-backends` / `remove-citation-backend` /
+  `make-command-citation-formatter`
+- `current-database` / `ensure-database` / `close-database`
+- `database-dirty-p` / `database-diagnostics`
+
+`entry-field` 默认 `:inherit t`，第二个返回值为实际提供值的 `bib-field`；
+`set-entry-field` 接受 `:database` 参数只是为了与前者对称，实际从 entry 反查。
+
+### 15.5 UI 的实际键位
+
+列表：
+
+```text
+RET    编辑        c  插入引用     a  新建        d  删除
+s      保存当前    S  保存全部    g  重读        /  过滤
+o      排序        n/p 下一条/上一条            q  关闭
+```
+
+设计 §7.1 里 `s` 同时表示保存和排序；实现把排序放在 `o`，保存保留在 `s`。
+条目编辑：
+
+```text
+C-c C-c  提交      C-c C-k  取消
+```
+
+字段编辑格式是 `name: value` 一行一个；续行以空白开头，会拼回上一个字段的值。
+保留字段顺序；新字段按用户输入的位置重建，因而能插入到已有字段之间。
+`M-x ebib-insert-citation` 会记住发起命令的缓冲区，列表里按 `c` 后插入到该缓冲区
+的 point；`:plain` 是默认 backend，`:latex` 由 LaTeX 包注册。
+
+`.bib` 文件本身仍由 `bibtex-mode` 打开（基础文本视图），条目列表不替代源文件编辑。
+
+### 15.6 测试
+
+```sh
+sbcl --non-interactive --load tests/run-tests.lisp
+# 或
+(asdf:test-system "eikonal.ebib")
+```
+
+覆盖：解析/字段值、`@string` 展开与未定义宏、crossref 继承/缺失/循环、重复 key、
+malformed 恢复、逐字节保存、单字段编辑、增删条目、连续保存、key 生成/冲突后缀、
+citation backend、诊断行列。
+
+UI 另有可选离屏检查（不属于核心测试）：
+
+```sh
+SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
+  sbcl --non-interactive --load tests/check-ebib-ui.lisp
+```
+
+### 15.7 明确未做
+
+- `bibtex` / `biber` 执行与 `.bst`；
+- `.bbl` / 参考文献表排版（`eikonal.latex`）；
+- 标记批量操作、多选引用；
+- CSL / Zotero / DOI / 网络；
+- 完整 BibLaTeX 数据模型（`@xdata` / `@set` 按普通条目保留）。
+
+### 15.8 UI 与编辑器 API 的边界
+
+`eikonal.ebib.ui` 的 ASDF 依赖是 `eikonal.ebib` + `eikonal.api`；但要做「列表/编辑
+缓冲区 + 切换」还需要 API v3 尚未导出的几个入口（展示/关闭缓冲区、设置模式、唯一
+缓冲区名、清空缓冲区正文）。当前实现从 `eikonal.editor.base` 直接调用这些内部符号：
+
+- `show-buffer` / `close-buffer`
+- `set-buffer-mode`
+- `unique-buffer-name`
+- `erase-buffer-document`
+
+它们应当在 API v4 里补成公开入口；补上之后 UI 侧只需替换这几个调用，不改变 ebib
+核心或数据模型。这个依赖是 UI 系统独有的，核心仍然完全 headless。

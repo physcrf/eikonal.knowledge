@@ -1,0 +1,28 @@
+@inproceedings{child2020,
+  author = {Doe, Jane},
+  title = {A Child Paper},
+  crossref = {parent2020},
+  pages = {1--10}
+}
+
+@proceedings{parent2020,
+  title = {Proceedings of the Conference},
+  year = {2020},
+  publisher = {Example Press},
+  address = {Berlin}
+}
+
+@article{cycle-a,
+  title = {Cycle A},
+  crossref = {cycle-b}
+}
+
+@article{cycle-b,
+  title = {Cycle B},
+  crossref = {cycle-a}
+}
+
+@article{orphan,
+  title = {Orphan},
+  crossref = {does-not-exist}
+}

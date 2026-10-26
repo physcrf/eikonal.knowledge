@@ -1,0 +1,15 @@
+% A comment before the first declaration.
+@string{acm = "Association for Computing Machinery"}
+@string{cacm = "Communications of the " # acm}
+
+@preamble{"\newcommand{\noop}[1]{}"}
+
+@article{string-example,
+  author = {Doe, Jane},
+  title = {On Macros},
+  journal = cacm,
+  year = 2024,
+  note = "Published by " # acm
+}
+
+@comment{This is an @comment block with an @ sign.}
