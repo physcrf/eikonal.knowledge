@@ -99,7 +99,7 @@ eikonal.ebib/
 
 ```lisp
 (:name "ebib"
- :version "0.1.0"
+ :version "0.1.9"
  :api-version 3
  :kind :runtime
  :description "BibTeX/BibLaTeX database manager for eikonal"
