@@ -6,7 +6,12 @@
   :license "BSD"
   :description "Ebib UI (database list, entry editor, citation insertion)"
   :version "0.2.0"
-  :depends-on ("eikonal.ebib" "eikonal.api")
+  :depends-on ("eikonal.ebib"
+               "eikonal.api"
+               ;; UI 直接使用 base/CLIM/editor 包。
+               "eikonal.base"
+               "eikonal.clim"
+               "eikonal.editor")
   :serial t
   :components ((:file "ui/packages")
                (:file "ui/ebib-mode")
