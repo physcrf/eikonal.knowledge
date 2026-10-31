@@ -5,7 +5,7 @@
 (defsystem "eikonal.ebib.ui"
   :license "BSD"
   :description "Ebib UI (database list, entry editor, citation insertion)"
-  :version "0.1.9"
+  :version "0.2.0"
   :depends-on ("eikonal.ebib" "eikonal.api")
   :serial t
   :components ((:file "ui/packages")
