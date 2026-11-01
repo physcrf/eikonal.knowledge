@@ -1,5 +1,5 @@
 (:name "ebib"
- :version "0.2.0"
+ :version "0.2.1"
  :api-version 3
  :kind :runtime
  :description "BibTeX/BibLaTeX database manager for eikonal"

@@ -5,7 +5,7 @@
 (defsystem "eikonal.ebib"
   :license "BSD"
   :description "BibTeX/BibLaTeX database manager for eikonal (core)"
-  :version "0.2.0"
+  :version "0.2.1"
   :depends-on ("uiop")
   :serial t
   :components ((:file "packages")
