@@ -26,7 +26,7 @@
 (defparameter *frame* nil)
 (eikonal.clim.sys:make-process
  (lambda ()
-   (setf *frame* (eikonal.clim:make-application-frame 'eikonal.editor.base::eikonal))
+   (setf *frame* (eikonal.api:make-editor-frame))
    (eikonal.clim:run-frame-top-level *frame*))
  :name "ebib-ui-check")
 
