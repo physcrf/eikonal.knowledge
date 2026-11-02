@@ -61,8 +61,8 @@
     (check "ebib buffer" (not (null buffer)))
     (check "list text" (and buffer
                             (search "knuth1984" (eikonal.api:buffer-text buffer))))
-    (check "list read-only" (eikonal.base:buffer-read-only-p buffer))
-    (check "list mode" (eq (eikonal.base:buffer-mode buffer)
+    (check "list read-only" (eikonal.api:buffer-read-only-p buffer))
+    (check "list mode" (eq (eikonal.api:buffer-mode buffer)
                            eikonal.ebib.ui:ebib-mode))
     (check "current entry"
            (eq (eikonal.ebib.ui:current-ebib-entry buffer)
@@ -74,7 +74,7 @@
     (eikonal.ebib.ui:refresh-ebib-buffer buffer)
     (let* ((entry (eikonal.ebib.ui:current-ebib-entry buffer))
            (edit (eikonal.ebib.ui::open-entry-buffer entry :list-buffer buffer)))
-      (check "entry mode" (eq (eikonal.base:buffer-mode edit)
+      (check "entry mode" (eq (eikonal.api:buffer-mode edit)
                               eikonal.ebib.ui:ebib-entry-mode))
       (check "entry text" (search "Key: knuth1984"
                                   (eikonal.api:buffer-text edit)))
