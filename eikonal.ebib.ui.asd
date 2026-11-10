@@ -5,7 +5,7 @@
 (defsystem "eikonal.ebib.ui"
   :license "BSD"
   :description "Ebib UI (database list, entry editor, citation insertion)"
-  :version "0.3.0"
+  :version "0.4.0"
   :depends-on ("eikonal.ebib"
                "eikonal.api"
                ;; UI 直接使用 CLIM/editor 包；eikonal.base 由 eikonal.api
