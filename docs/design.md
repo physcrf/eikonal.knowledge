@@ -12,7 +12,7 @@
 `\cite` / `\bibliography` 语法由 `eikonal.latex` 解析，条目数据来自 `eikonal.ebib`。
 
 这与 Emacs ebib 的分工一致：ebib 管理 BibTeX 数据库，参考文献表由排版侧生成。
-`eikonal.ebib` 不运行 `bibtex` / `biber`，也不写 `.bbl`；`.eik → LaTeX` 的
+`eikonal.ebib` 不运行 `bibtex` / `biber`，也不写 `.bbl`；`.eikon → LaTeX` 的
 `<jobname>.bbl` 由 `eikonal.latex` 从 ebib 条目直接生成（见 latex 包设计 §14.4）。
 
 ## 1. 范围
@@ -404,7 +404,7 @@ M-x ebib-insert-citation
 - `\bibliographystyle{...}`；
 - `thebibliography` / `\bibitem{key}`。
 
-这些在 `.eik` 中变成 latex 侧对象：
+这些在 `.eikon` 中变成 latex 侧对象：
 
 ```lisp
 (latex:make-latex-citation
@@ -421,13 +421,13 @@ M-x ebib-insert-citation
 
 - 对象归 `eikonal.latex` 管，因为 `\cite` 是 LaTeX 语法，不是 ebib 的数据库格式；
 - ebib 只提供条目查询/backend；
-- `.eik` 文件头需要加载 `eikonal.latex`（它再依赖 ebib 核心）。
+- `.eikon` 文件头需要加载 `eikonal.latex`（它再依赖 ebib 核心）。
 
 ### 9.3 显示与诊断
 
 - 有 ebib 数据库时，citation 可显示 `Author Year` 或 key；
 - 找不到 key → 诊断 `:missing-citation-key`，但仍保留 raw；
-- `.eik` 里不复制完整条目，只存 key/命令/raw，避免文献数据过期；
+- `.eikon` 里不复制完整条目，只存 key/命令/raw，避免文献数据过期；
 - 导出时未编辑的 citation 直接写 raw；编辑过的用 canonical backend。
 
 ### 9.4 不做
@@ -436,7 +436,7 @@ M-x ebib-insert-citation
 - 不解析 `.bst`；
 - 不执行 `bibtex` / `biber`；
 - 不负责参考文献表排版；
-- 不把 bibliography 样式嵌入 `.eik`。
+- 不把 bibliography 样式嵌入 `.eikon`。
 
 ## 10. `.bib` 写回与往返
 
@@ -484,7 +484,7 @@ empty.bib
 - 自动 key 与冲突后缀；
 - citation backend 输出 `\cite{...}` / `\citep[pre][post]{...}`；
 - latex AST 能识别 cite/bibliography 命令；
-- `.eik` citation 对象 `make-load-form` 可读回。
+- `.eikon` citation 对象 `make-load-form` 可读回。
 
 ```sh
 sbcl --non-interactive --load tests/run-tests.lisp
@@ -522,7 +522,7 @@ sbcl --non-interactive --load tests/run-tests.lisp
 ### Phase 4：LaTeX 集成
 
 - latex 解析 cite/bibliography；
-- `.eik` citation/bibliography 对象；
+- `.eikon` citation/bibliography 对象；
 - 缺 key 诊断；
 - 可选：从 latex 缓冲区打开对应 `.bib`。
 
