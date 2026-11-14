@@ -702,14 +702,12 @@ SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
 
 ### 15.8 UI 与编辑器 API 的边界
 
-`eikonal.ebib.ui` 的 ASDF 依赖是 `eikonal.ebib` + `eikonal.api`；但要做「列表/编辑
-缓冲区 + 切换」还需要 API v3 尚未导出的几个入口（展示/关闭缓冲区、设置模式、唯一
-缓冲区名、清空缓冲区正文）。当前实现从 `eikonal.editor.base` 直接调用这些内部符号：
+`eikonal.ebib.ui` 的 ASDF 依赖是 `eikonal.ebib` + `eikonal.api`；「列表/编辑缓冲区
++ 切换」需要展示/关闭缓冲区、设置模式、唯一缓冲区名、清空缓冲区正文。
 
-- `show-buffer` / `close-buffer`
-- `set-buffer-mode`
-- `unique-buffer-name`
-- `erase-buffer-document`
-
-它们应当在 API v4 里补成公开入口；补上之后 UI 侧只需替换这几个调用，不改变 ebib
-核心或数据模型。这个依赖是 UI 系统独有的，核心仍然完全 headless。
+- **2026-11-14 核对（当前 API 15）**：`show-buffer` / `close-buffer` /
+  `set-buffer-mode` / `unique-buffer-name` 已从 `eikonal.api` 导出，UI 仍用
+  `editor::` 旧别名调用；
+- `erase-buffer-document` 仍只在 `eikonal.editor.base`，这是已知边界；
+- 这是 UI 系统独有的依赖，核心仍然完全 headless。原设计写的是“API v3 尚未导出、
+  计划在 v4 补”，现按当前 API 面改写。
