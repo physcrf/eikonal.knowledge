@@ -64,6 +64,9 @@
     (check "list read-only" (eikonal.api:buffer-read-only-p buffer))
     (check "list mode" (eq (eikonal.api:buffer-mode buffer)
                            eikonal.ebib.ui:ebib-mode))
+    ;; EBIB 刚打开时点可能在 0 行（缓冲区还没被 show/refresh 定到第一条）；
+    ;; 先按当前排序刷新一次，再读当前条目。
+    (eikonal.ebib.ui:refresh-ebib-buffer buffer)
     (check "current entry"
            (eq (eikonal.ebib.ui:current-ebib-entry buffer)
                (ebib:find-entry ebib:*default-database* "knuth1984")))
