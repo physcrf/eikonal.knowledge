@@ -3,7 +3,7 @@
 ;;;; The UI is deliberately a separate system from EIKONAL.EBIB: the LaTeX
 ;;;; package depends on the core only, never on buffers, modes or commands.
 (cl:defpackage #:eikonal.ebib.ui
-  (:use #:common-lisp #:eikonal.api)
+  (:use #:common-lisp #:eikonal.editor.api)
   (:local-nicknames
    (#:core #:ebib)
    (#:clim #:eikonal.clim)

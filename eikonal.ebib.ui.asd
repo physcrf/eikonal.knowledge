@@ -8,6 +8,7 @@
   :version "0.8.0"
   :depends-on ("eikonal.ebib"
                "eikonal.api"
+               "eikonal.editor.api"
                ;; UI 直接使用 CLIM/editor 包；eikonal.base 由 eikonal.api
                ;; 的传递依赖带出（EC1 §2.3）。
                "eikonal.clim"

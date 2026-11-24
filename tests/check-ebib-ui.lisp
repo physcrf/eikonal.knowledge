@@ -26,7 +26,7 @@
 (defparameter *frame* nil)
 (eikonal.clim.sys:make-process
  (lambda ()
-   (setf *frame* (eikonal.api:make-editor-frame))
+   (setf *frame* (eikonal.editor.api:make-editor-frame))
    (eikonal.clim:run-frame-top-level *frame*))
  :name "ebib-ui-check")
 
@@ -60,9 +60,9 @@
   (let ((buffer (eikonal.ebib.ui:ebib)))
     (check "ebib buffer" (not (null buffer)))
     (check "list text" (and buffer
-                            (search "knuth1984" (eikonal.api:buffer-text buffer))))
-    (check "list read-only" (eikonal.api:buffer-read-only-p buffer))
-    (check "list mode" (eq (eikonal.api:buffer-mode buffer)
+                            (search "knuth1984" (eikonal.editor.api:buffer-text buffer))))
+    (check "list read-only" (eikonal.editor.api:buffer-read-only-p buffer))
+    (check "list mode" (eq (eikonal.editor.api:buffer-mode buffer)
                            eikonal.ebib.ui:ebib-mode))
     ;; EBIB 刚打开时点可能在 0 行（缓冲区还没被 show/refresh 定到第一条）；
     ;; 先按当前排序刷新一次，再读当前条目。
@@ -70,22 +70,22 @@
     (check "current entry"
            (eq (eikonal.ebib.ui:current-ebib-entry buffer)
                (ebib:find-entry ebib:*default-database* "knuth1984")))
-    (setf (eikonal.api:buffer-local-value buffer :ebib-sort) :year)
+    (setf (eikonal.editor.api:buffer-local-value buffer :ebib-sort) :year)
     (eikonal.ebib.ui:refresh-ebib-buffer buffer)
-    (check "sort refresh" (search "knuth1984" (eikonal.api:buffer-text buffer)))
-    (setf (eikonal.api:buffer-local-value buffer :ebib-sort) :file)
+    (check "sort refresh" (search "knuth1984" (eikonal.editor.api:buffer-text buffer)))
+    (setf (eikonal.editor.api:buffer-local-value buffer :ebib-sort) :file)
     (eikonal.ebib.ui:refresh-ebib-buffer buffer)
     (let* ((entry (eikonal.ebib.ui:current-ebib-entry buffer))
            (edit (eikonal.ebib.ui::open-entry-buffer entry :list-buffer buffer)))
-      (check "entry mode" (eq (eikonal.api:buffer-mode edit)
+      (check "entry mode" (eq (eikonal.editor.api:buffer-mode edit)
                               eikonal.ebib.ui:ebib-entry-mode))
       (check "entry text" (search "Key: knuth1984"
-                                  (eikonal.api:buffer-text edit)))
+                                  (eikonal.editor.api:buffer-text edit)))
       (eikonal.ebib.ui::set-buffer-text
        edit
        (cl-ppcre:regex-replace
         "title: Literate Programming"
-        (eikonal.api:buffer-text edit)
+        (eikonal.editor.api:buffer-text edit)
         "title: Literate Programming (edited)")
        :line 3)
       (eikonal.ebib.ui::commit-entry-buffer edit)
