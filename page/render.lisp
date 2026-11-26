@@ -9,22 +9,27 @@
 ;;; 解析：key → 条目 → author-year
 ;;; ---------------------------------------------------------------------------
 
-(defun citation-key-entry (key)
-  "KEY 在当前 ebib 会话里的条目；没有数据库/没有 key 时 NIL。"
-  (let ((database core:*default-database*))
+(defvar *citation-database* nil
+  "显示/解析时绑定的书级数据库；NIL 时用 ebib 的 *DEFAULT-DATABASE*。")
+
+(defun citation-key-entry (key &optional database)
+  "KEY 的条目；DATABASE 优先，其次 *CITATION-DATABASE*，再退会话默认库。"
+  (let ((database (or database *citation-database* core:*default-database*)))
     (and database (core:find-entry database key))))
 
-(defun citation-entry-label (key)
+(defun citation-entry-label (key &optional database)
   "KEY 的 author-year 标签（`Knuth 1984` / `Knuth et al. 1984`）；缺库/缺 key 时 NIL。
 
 复用 ebib 核心公开的 ENTRY-SUMMARY：它是唯一的 author-year 规则来源，页面层不再
 另写一份 family-name 启发式，免得显示与 ebib 列表/导出各说一套。"
-  (let ((entry (citation-key-entry key)))
+  (let ((entry (citation-key-entry key database)))
     (and entry (core:entry-summary entry))))
 
 (defun citation-missing-keys (object)
-  "OBJECT 里在当前数据库查不到的 key（有序）；数据库为空时是所有 key。"
-  (remove-if #'citation-key-entry (citation-keys object)))
+  "OBJECT 里在它的数据库（或会话默认库）查不到的 key（有序）。"
+  (let ((database (citation-database object)))
+    (remove-if (lambda (key) (citation-key-entry key database))
+               (citation-keys object))))
 
 (defun citation-resolved-p (object)
   "OBJECT 的每个 key 都能解析吗？"
@@ -42,9 +47,9 @@
         (values (subseq summary 0 space)
                 (subseq summary (1+ space)))))))
 
-(defun %citation-key-label (key form)
+(defun %citation-key-label (key form database)
   "一个 key 在 FORM 下的显示文字；缺 key 时 `[key?]`。"
-  (let ((label (citation-entry-label key)))
+  (let ((label (citation-entry-label key database)))
     (cond
       ((null label) (format nil "[~a?]" key))
       ((eq form :textual)
@@ -64,7 +69,8 @@
 `[key?]`——这是明确的降级标记，不是一条能解析的引用。"
   (let* ((form (citation-form object))
          (keys (citation-keys object))
-         (labels (mapcar (lambda (key) (%citation-key-label key form)) keys))
+         (database (citation-database object))
+         (labels (mapcar (lambda (key) (%citation-key-label key form database)) keys))
          (body (format nil "~{~a~^; ~}" labels))
          (pre (citation-pre object))
          (post (citation-post object))

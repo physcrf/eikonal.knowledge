@@ -73,6 +73,9 @@
 ;;; 对象
 ;;; ---------------------------------------------------------------------------
 
+(defvar *citation-database-provider* nil
+  "可选：造新 citation 时给数据库的函数（书级作用域由 eikonal.eikon 安装）。")
+
 (defclass citation-object ()
   ((keys :initarg :keys :reader citation-keys
          :documentation "一个或多个 citation key（有序、无重复）。")
@@ -81,24 +84,35 @@
    (post :initarg :post :initform nil :reader citation-post
          :documentation "括号内/后的文字；NIL 表示没有。")
    (form :initarg :form :initform :parenthetical :reader citation-form
-         :documentation ":PARENTHETICAL `(Knuth 1984)` 或 :TEXTUAL `Knuth (1984)`。"))
+         :documentation ":PARENTHETICAL `(Knuth 1984)` 或 :TEXTUAL `Knuth (1984)`。")
+   (database :initarg :database :initform nil :accessor citation-database
+             :documentation "可选的书级数据库；NIL 时查 ebib 会话默认库。"))
   (:documentation
    "A citation as a document object: keys plus pre/post/form, nothing resolved.
 
 It is deliberately not a link: the visible label is derived at draw time from the
 ebib database, and the stored shape is independent of the bibliography files."))
 
-(defun make-citation (&key keys pre post (form :parenthetical))
+(defun make-citation (&key keys pre post (form :parenthetical) database)
   "造一个引用对象：KEYS 是一个或多个 key，PRE/POST 是可选文字。
 
-只保存 key / pre / post / form；author-year 在显示时查 ebib。"
+只保存 key / pre / post / form；author-year 在显示时查 ebib。DATABASE 未给时
+问 *CITATION-DATABASE-PROVIDER*（书级作用域），再退回会话默认库。"
   (let* ((keys (%normalize-keys keys))
-         (clean-keys (remove-duplicates keys :test #'string= :from-end t)))
+         (clean-keys (remove-duplicates keys :test #'string= :from-end t))
+         (database (or database
+                       (and *citation-database-provider*
+                            (ignore-errors (funcall *citation-database-provider*))))))
     (make-instance 'citation-object
                    :keys clean-keys
                    :pre (%clean-text pre)
                    :post (%clean-text post)
-                   :form (%normalize-form form))))
+                   :form (%normalize-form form)
+                   :database database)))
+
+(defun citation-set-database (object database)
+  "把 OBJECT 的数据库设成 DATABASE（书级作用域用）。"
+  (setf (citation-database object) database))
 
 (defun citation-object-p (object)
   "OBJECT 是引用对象吗？"

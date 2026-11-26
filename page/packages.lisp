@@ -20,6 +20,9 @@
    #:citation-pre
    #:citation-post
    #:citation-form
+   #:citation-database
+   #:citation-set-database
+   #:*citation-database-provider*
    #:citation-object-node
    ;; 显示/解析
    #:citation-display-text
