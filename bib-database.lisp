@@ -21,6 +21,34 @@
 ;;; Database lifecycle
 ;;; ---------------------------------------------------------------------------
 
+(defparameter *default-bib-file* nil
+  "还没有数据库时 EBIB 默认打开的文件；NIL 表示没有默认，打开时问路径。
+
+可以给路径或字符串，`~/` 会展开。不想改 Lisp 也可以设环境变量
+EIKONAL_BIB_FILE，读的时候先看这个变量、再看本变量。文件不存在的当作没设，
+调用方于是退回问路径，而不是报错。")
+
+(defun default-bib-file-pathname ()
+  "把默认 bib 文件（EIKONAL_BIB_FILE 或 *DEFAULT-BIB-FILE*）解析成绝对路径。
+
+`~/` 展开成家目录；没设、或者设了但文件不在，都给 NIL —— 调用方据此退回问路径。"
+  (let* ((env (uiop:getenv "EIKONAL_BIB_FILE"))
+         ;; 空的环境变量等于没设，否则 DSH/run.sh 里留个空串就把 *DEFAULT-BIB-FILE* 屏蔽了。
+         (value (if (and env (plusp (length (string-trim '(#\Space #\Tab) env))))
+                    env
+                    *default-bib-file*))
+         (string (and value (etypecase value
+                              (pathname (namestring value))
+                              (string value)))))
+    (when (and string (plusp (length string)))
+      (let* ((expanded (if (and (>= (length string) 2) (string= "~/" string :end2 2))
+                           (namestring (merge-pathnames (subseq string 2)
+                                                        (user-homedir-pathname)))
+                           string))
+             (pathname (uiop:ensure-absolute-pathname
+                        (uiop:parse-native-namestring expanded) (uiop:getcwd))))
+        (probe-file pathname)))))
+
 (defun current-database ()
   "The default database, creating an empty one when necessary."
   (or *default-database*

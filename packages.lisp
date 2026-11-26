@@ -120,6 +120,8 @@
    #:bib-database
    #:make-bib-database
    #:*default-database*
+   #:*default-bib-file*
+   #:default-bib-file-pathname
    #:current-database
    #:ensure-database
    #:database-files
