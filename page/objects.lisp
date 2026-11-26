@@ -86,7 +86,9 @@
    (form :initarg :form :initform :parenthetical :reader citation-form
          :documentation ":PARENTHETICAL `(Knuth 1984)` 或 :TEXTUAL `Knuth (1984)`。")
    (database :initarg :database :initform nil :accessor citation-database
-             :documentation "可选的书级数据库；NIL 时查 ebib 会话默认库。"))
+             :documentation "可选的书级数据库；NIL 时查 ebib 会话默认库。")
+   (%display-body :initform nil :accessor citation-display-body
+                  :documentation "最近一次由文档 style 算出的显示正文（numeric/author-year）；绘制复用。"))
   (:documentation
    "A citation as a document object: keys plus pre/post/form, nothing resolved.
 

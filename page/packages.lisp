@@ -26,6 +26,8 @@
    #:citation-object-node
    ;; 显示/解析
    #:citation-display-text
+   #:citation-display-body
+   #:*citation-text-provider*
    #:citation-plain-text
    #:citation-entry-label
    #:citation-missing-keys

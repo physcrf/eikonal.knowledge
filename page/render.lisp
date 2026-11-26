@@ -9,6 +9,13 @@
 ;;; 解析：key → 条目 → author-year
 ;;; ---------------------------------------------------------------------------
 
+(defvar *citation-text-provider* nil
+  "Optional (OBJECT DOCUMENT) -> string/NIL installed by eikon (XR1 X4).
+
+The provider returns the citation *body* (numeric `[1, 3]` or author-year); NIL
+means fall back to the ebib author-year labels.  ebib stays independent of
+eikon: only this hook is shared.")
+
 (defvar *citation-database* nil
   "显示/解析时绑定的书级数据库；NIL 时用 ebib 的 *DEFAULT-DATABASE*。")
 
@@ -71,7 +78,8 @@
          (keys (citation-keys object))
          (database (citation-database object))
          (labels (mapcar (lambda (key) (%citation-key-label key form database)) keys))
-         (body (format nil "~{~a~^; ~}" labels))
+         (body (or (citation-display-body object)
+                   (format nil "~{~a~^; ~}" labels)))
          (pre (citation-pre object))
          (post (citation-post object))
          (all-missing (= (length labels)
@@ -130,6 +138,34 @@ page 层不依赖 ui，所以这里只放钩子：有 UI 时打开条目编辑�
           (clim:make-rgb-color 0.20 0.35 0.75))
       (or (ignore-errors (api:theme-face-ink :warning :foreground nil))
           (clim:make-rgb-color 0.75 0.45 0.10))))
+
+(defmethod api:inline-object-typeset-box ((object citation-object)
+                                          &key stream width document numbering
+                                            metrics)
+  "The citation body for the current document (numeric/author-year), measured.
+
+DOCUMENT is the typeset context's document; the eikon provider decides the body
+from the style index.  The cached body is what DRAW-INLINE-OBJECT uses, so the
+box and the painted text agree even when no document is available at draw time."
+  (declare (ignore width numbering))
+  (when (and *citation-text-provider* document)
+    (let ((body (ignore-errors (funcall *citation-text-provider* object document))))
+      (when body (setf (citation-display-body object) body))))
+  (let* ((text (citation-display-text object))
+         (size (or (ignore-errors
+                     (clim:text-style-size (clim:medium-text-style stream)))
+                   10)))
+    (multiple-value-bind (text-width ascent descent)
+        (if metrics
+            (eikonal.typesetting:measure-run metrics nil text)
+            (values (or (ignore-errors (clim:stream-string-width stream text))
+                        (* size (length text) 0.5))
+                    (* size 0.75)
+                    (* size 0.25)))
+      (eikonal.typesetting:make-hbox
+       :width (max 0.0 text-width)
+       :height ascent
+       :depth descent))))
 
 (defmethod api:draw-inline-object ((object citation-object) stream x y ascent)
   (declare (ignore ascent))
