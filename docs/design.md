@@ -48,21 +48,26 @@
 ```text
 发行名：ebib
 核心：eikonal.ebib        ; 纯数据层，不依赖编辑器/CLIM
-UI：  eikonal.ebib.ui     ; 依赖 eikonal.api
+页面：eikonal.ebib.page   ; citation 作为 `.eikon` 行内对象（CB1）
+UI：  eikonal.ebib.ui     ; 依赖 eikonal.api + page
 ```
 
-为什么拆两个系统：
+为什么拆三个系统：
 
 - `eikonal.latex` 只需要解析 `.bib`、查条目、生成引用键，不应该被迫加载 UI；
 - 核心解析器可以在 headless 测试里单独运行；
-- UI 命令、缓冲区、renderer 需要 `eikonal.api`，但不属于数据层。
+- UI 命令、缓冲区、renderer 需要 `eikonal.api`，但不属于数据层；
+- `eikonal.ebib.page` 只做「citation 对象 + 页面构造器 + 显示」，让
+  `eikonal.eikon` 在不依赖 ebib 的前提下认识引用对象；UI 反过来依赖 page，
+  page 不依赖 UI（打开条目走 `*CITATION-OPENER*` 钩子）。
 
 依赖方向：
 
 ```text
-eikonal.latex ──→ eikonal.ebib
-eikonal.ebib.ui ──→ eikonal.ebib + eikonal.api
-eikonal.ebib       不依赖 latex，也不依赖 UI
+eikonal.latex    ──→ eikonal.ebib
+eikonal.ebib.page ──→ eikonal.ebib + eikonal.api + editor runtime
+eikonal.ebib.ui  ──→ eikonal.ebib.page + eikonal.ebib + eikonal.api
+eikonal.ebib       不依赖 latex，也不依赖 UI/page
 ```
 
 `eikonal.latex` **不依赖** `eikonal.ebib.ui`。LaTeX 命令可以调用核心 API；
@@ -73,6 +78,7 @@ eikonal.ebib       不依赖 latex，也不依赖 UI
 ```text
 eikonal.ebib/
   eikonal.ebib.asd          ; 核心系统
+  eikonal.ebib.page.asd     ; citation 页面对象系统
   eikonal.ebib.ui.asd       ; UI 系统
   packages.lisp
   bib-ast.lisp              ; 数据结构、字段、诊断
@@ -82,6 +88,10 @@ eikonal.ebib/
   bib-entry.lisp            ; 字段访问、crossref、校验
   bib-key.lisp              ; citation key 生成
   citation.lisp             ; 引用请求与 backend 协议
+  page/
+    objects.lisp            ; citation 数据 + page operator + kind
+    render.lisp             ; author-year 显示、度量/绘制、插入
+    commands.lisp           ; citation-insert / citation-edit / 扫描
   ui/
     ebib-mode.lisp          ; 条目列表
     entry-mode.lisp         ; 条目编辑
@@ -91,6 +101,8 @@ eikonal.ebib/
   tests/
     fixtures/
     check-ebib.lisp
+    check-ebib-page.lisp    ; 页面对象/往返（headless，需 ../eikonal）
+    check-ebib-ui.lisp      ; 离屏 frame 检查
   README.md
   docs/design.md
 ```
@@ -99,11 +111,11 @@ eikonal.ebib/
 
 ```lisp
 (:name "ebib"
- :version "0.1.9"
- :api-version 3
+ :version "0.8.0"
+ :api-version 13
  :kind :runtime
  :description "BibTeX/BibLaTeX database manager for eikonal"
- :systems ("eikonal.ebib" "eikonal.ebib.ui")
+ :systems ("eikonal.ebib" "eikonal.ebib.page" "eikonal.ebib.ui")
  :entry-system "eikonal.ebib.ui"
  :requires ()
  :provides (:modes ("ebib-mode" "ebib-entry-mode" "bibtex-mode")

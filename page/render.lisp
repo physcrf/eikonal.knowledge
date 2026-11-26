@@ -1,0 +1,177 @@
+;;; 引用的显示：author-year 解析、度量、绘制、打开与插入。
+;;;
+;;; 对象数据在 OBJECTS.LISP；这里只回答「显示成什么、占多大、怎么落地」。
+;;; 解析只查当前 ebib 会话的 `*default-database*`（CB1 §4 的 v1 决策）；文档
+;;; 不自动读 `.bib`，`bibliography-load` 才把文件装进会话。
+(cl:in-package #:eikonal.ebib.page)
+
+;;; ---------------------------------------------------------------------------
+;;; 解析：key → 条目 → author-year
+;;; ---------------------------------------------------------------------------
+
+(defun citation-key-entry (key)
+  "KEY 在当前 ebib 会话里的条目；没有数据库/没有 key 时 NIL。"
+  (let ((database core:*default-database*))
+    (and database (core:find-entry database key))))
+
+(defun citation-entry-label (key)
+  "KEY 的 author-year 标签（`Knuth 1984` / `Knuth et al. 1984`）；缺库/缺 key 时 NIL。
+
+复用 ebib 核心公开的 ENTRY-SUMMARY：它是唯一的 author-year 规则来源，页面层不再
+另写一份 family-name 启发式，免得显示与 ebib 列表/导出各说一套。"
+  (let ((entry (citation-key-entry key)))
+    (and entry (core:entry-summary entry))))
+
+(defun citation-missing-keys (object)
+  "OBJECT 里在当前数据库查不到的 key（有序）；数据库为空时是所有 key。"
+  (remove-if #'citation-key-entry (citation-keys object)))
+
+(defun citation-resolved-p (object)
+  "OBJECT 的每个 key 都能解析吗？"
+  (null (citation-missing-keys object)))
+
+(defun %summary-author-year (summary)
+  "把 `Knuth 1984` / `Knuth et al. 1984` 拆成 author 与 4 位年份。
+
+拆不出来时返回 NIL，调用方原样用 SUMMARY（例如只有 author 或只有 year 的条目）。"
+  (when summary
+    (let ((space (position #\Space summary :from-end t)))
+      (when (and space
+                 (= 4 (- (length summary) (1+ space)))
+                 (every #'digit-char-p (subseq summary (1+ space))))
+        (values (subseq summary 0 space)
+                (subseq summary (1+ space)))))))
+
+(defun %citation-key-label (key form)
+  "一个 key 在 FORM 下的显示文字；缺 key 时 `[key?]`。"
+  (let ((label (citation-entry-label key)))
+    (cond
+      ((null label) (format nil "[~a?]" key))
+      ((eq form :textual)
+       (multiple-value-bind (author year) (%summary-author-year label)
+         (if (and author year)
+             (format nil "~a (~a)" author year)
+             label)))
+      (t label))))
+
+(defun citation-display-text (object)
+  "OBJECT 的可读文字：author-year，单/多 key、pre/post、括号/叙述式。
+
+规则固定在这里（实现与测试共用）：
+  括号式 `(see Knuth 1984, p. 3)`
+  叙述式 `see Knuth (1984), p. 3`
+多个 key 用 `; ` 分隔；缺 key 显示 `[key?]`。所有 key 都缺时不再套括号，整段就是
+`[key?]`——这是明确的降级标记，不是一条能解析的引用。"
+  (let* ((form (citation-form object))
+         (keys (citation-keys object))
+         (labels (mapcar (lambda (key) (%citation-key-label key form)) keys))
+         (body (format nil "~{~a~^; ~}" labels))
+         (pre (citation-pre object))
+         (post (citation-post object))
+         (all-missing (= (length labels)
+                         (length (citation-missing-keys object)))))
+    (cond
+      (all-missing body)
+      ((eq form :parenthetical)
+       (format nil "(~@[~a ~]~a~@[, ~a~])" pre body post))
+      (t
+       (format nil "~@[~a ~]~a~@[, ~a~]" pre body post)))))
+
+(defun citation-plain-text (object)
+  "纯文本投影：与显示文字一致（复制/搜索/聊天可见）。"
+  (citation-display-text object))
+
+;;; ---------------------------------------------------------------------------
+;;; 打开
+;;; ---------------------------------------------------------------------------
+
+(defvar *citation-opener* nil
+  "把引用对象变成「打开条目」的函数；由 eikonal.ebib.ui 安装。
+
+page 层不依赖 ui，所以这里只放钩子：有 UI 时打开条目编辑器/列表，没有就给一条
+明确消息，而不是把 key 当 URL 复制到 kill ring。")
+
+(defun open-citation (object)
+  "打开 OBJECT 指向的文献条目；返回打开动作的结果。"
+  (if (functionp *citation-opener*)
+      (funcall *citation-opener* object)
+      (progn
+        (api:display-message
+         "引用 ~a：打开条目需要 ebib 列表 UI（M-x ebib）。"
+         (citation-display-text object))
+        nil)))
+
+(defmethod api:open-link ((object citation-object))
+  "C-c C-o / 只读页面点击：引用不是 URL，交给 ebib 的打开动作。"
+  (open-citation object))
+
+;;; ---------------------------------------------------------------------------
+;;; 排版
+;;; ---------------------------------------------------------------------------
+
+(defmethod api:inline-object-p ((object citation-object))
+  t)
+
+(defmethod api:inline-object-metrics ((object citation-object) stream)
+  (api:text-render-metrics (citation-display-text object)
+                           stream
+                           (clim:medium-text-style stream)))
+
+(defun %citation-ink (object)
+  "解析成功用 link face，缺 key 用 warning face（明确降级，不删对象）。"
+  (if (citation-resolved-p object)
+      (or (ignore-errors (api:theme-face-ink :link :foreground nil))
+          (clim:make-rgb-color 0.20 0.35 0.75))
+      (or (ignore-errors (api:theme-face-ink :warning :foreground nil))
+          (clim:make-rgb-color 0.75 0.45 0.10))))
+
+(defmethod api:draw-inline-object ((object citation-object) stream x y ascent)
+  (declare (ignore ascent))
+  (let* ((text (citation-display-text object))
+         (style (clim:medium-text-style stream))
+         (ink (%citation-ink object))
+         (width (clim:stream-string-width stream text :text-style style)))
+    (clim:draw-text* stream text x y :ink ink :text-style style)
+    ;; 解析成功才画下划线：缺 key 的警示文字不该看起来像可点的正常引用。
+    (when (citation-resolved-p object)
+      (clim:draw-line* stream x (+ y 3) (+ x width) (+ y 3) :ink ink))
+    object))
+
+(defmethod api:inline-object-click ((object citation-object) pane line column x y)
+  "只读视图点击打开条目；可编辑视图只提示 C-c C-o（保留放光标语义）。"
+  (declare (ignore pane line column x y))
+  (let ((session (api:current-document-session)))
+    (if (and session (api:session-read-only-p session))
+        (progn (open-citation object) t)
+        (progn
+          (api:display-message
+           "引用：~a（C-c C-o 打开）" (citation-display-text object))
+          nil))))
+
+(defmethod api:inline-object-presentation-type ((object citation-object))
+  (clim:presentation-type-of object))
+
+;;; ---------------------------------------------------------------------------
+;;; 插入
+;;; ---------------------------------------------------------------------------
+
+(defun insert-citation-into-session (session object)
+  "把 OBJECT 作为行内对象插到 SESSION 的光标处（替换选区）；返回 OBJECT。
+
+tree document 的结构入口：走 `SESSION-EDIT :INSERT-OBJECT`，由 mode/节点能力
+检查（:inline.object）并进事务，undo/redo 与 dirty 照常。"
+  (let* ((caret (api:view-state-caret (api:session-view-state session)))
+         (range (api:make-document-range caret caret)))
+    (api:session-edit session :insert-object
+                      :range range
+                      :nodes (list (citation-object-node object)))
+    object))
+
+(defun insert-citation-into-buffer (buffer cursor object)
+  "把 OBJECT 作为行内对象插到 BUFFER 的 CURSOR 处；返回 OBJECT。
+
+保留给「目标仍是 buffer」的调用方（.eikon 走 SESSION 版）；纯文本缓冲不经过这里，
+仍按 citation backend 插字面字符串。"
+  (api:insert-nodes-at-cursor buffer cursor
+                              (list (citation-object-node object)))
+  object)

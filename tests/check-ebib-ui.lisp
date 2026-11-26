@@ -21,6 +21,7 @@
       (namestring (merge-pathnames "_test-state/" *ebib-root*)))
 (handler-bind ((warning #'muffle-warning))
   (ql:quickload "eikonal.editor" :silent t)
+  (ql:quickload "eikonal.eikon" :silent t)
   (ql:quickload "eikonal.ebib.ui" :silent t))
 
 (defparameter *frame* nil)
@@ -55,6 +56,17 @@
 (setf ebib:*default-database*
       (ebib:load-database
        (list (merge-pathnames "tests/fixtures/simple.bib" *ebib-root*))))
+
+;; M-x 只列 :USER 命令（DEFINE-COMMAND 默认 :INTERNAL）；入口命令必须显式登记，
+;; 否则包加载了、函数也在，M-x 里却找不到 ebib。
+(check "commands visible in M-x"
+       (let ((names (eikonal.editor.api:command-line-names-of-table
+                     (eikonal.clim:find-command-table
+                      'eikonal.editor.base::global-table))))
+         (and (eikonal.editor.base:command-visible-p 'eikonal.ebib.ui:ebib)
+              (eikonal.editor.base:command-visible-p 'eikonal.ebib.ui:ebib-open)
+              (member "ebib" names :test #'string=)
+              (member "ebib-insert-citation" names :test #'string=))))
 
 (let ((eikonal.clim:*application-frame* *frame*))
   (let ((buffer (eikonal.ebib.ui:ebib)))
@@ -94,6 +106,106 @@
                       (ebib:entry-field
                        (ebib:find-entry ebib:*default-database* "knuth1984")
                        "title"))))))
+;;; ---------------------------------------------------------------------------
+;;; CB1：真实 frame 里的引用对象（插入 → 保存 → 重开 → 打开条目）
+;;; ---------------------------------------------------------------------------
+
+(defun write-test-page (path &optional (body "Hello "))
+  (with-open-file (out path :direction :output :if-exists :supersede
+                            :if-does-not-exist :create)
+    (format out ";;; eikonal-version: 1~%;;; eikonal-requires: ~
+                 ~%(eikonal.base:document ~s)~%" body))
+  path)
+
+(defun frame-page-session (path)
+  "Open PATH in the running frame; return its session once it is current."
+  (eikonal.editor.api:open-path (namestring path))
+  (wait-until (lambda ()
+                (let ((session (ignore-errors
+                                 (eikonal.editor.api:current-document-session))))
+                  (and session
+                       (typep (eikonal.editor.api:session-document session)
+                              'eikonal.eikon:eikon-document)
+                       (let ((document (eikonal.editor.api:session-document session)))
+                         (equal (namestring (eikonal.base:tree-document-path
+                                             document))
+                                (namestring path))))))
+              :seconds 15)
+  (eikonal.editor.api:current-document-session))
+
+(let ((eikonal.clim:*application-frame* *frame*))
+  (let* ((path (merge-pathnames "_test-state/citation-roundtrip.eikon" *ebib-root*))
+         (session (frame-page-session (write-test-page path)))
+         (document (eikonal.editor.api:session-document session))
+         (state (eikonal.editor.api:session-view-state session)))
+    (check "citation: page opens as eikon document" (not (null document)))
+    ;; 光标放到末尾，引用应该插在正文之后。
+    (setf (eikonal.editor.api:view-state-caret state)
+          (eikonal.editor.api:make-document-position
+           (eikonal.editor.api:document-node-count document) 0))
+    (let ((object (eikonal.ebib.page:make-citation
+                   :keys '("knuth1984") :pre "see")))
+      (eikonal.ebib.page:insert-citation-into-session session object)
+      (check "citation: object inserted at caret"
+             (let* ((citations (eikonal.ebib.page:citations-in-document document)))
+               (and (= (length citations) 1)
+                    (equal (getf (first citations) :keys) '("knuth1984")))))
+      (check "citation: document becomes modified"
+             (eikonal.base:tree-document-modified-p document))
+      (check "citation: display text resolves against the ebib session"
+             (string= (eikonal.ebib.page:citation-display-text object)
+                      "(see Knuth 1984)"))
+      (eikonal.editor.api:session-undo session)
+      (check "citation: undo removes the object"
+             (null (eikonal.ebib.page:citations-in-document document)))
+      (eikonal.editor.api:session-redo session)
+      (check "citation: redo brings it back"
+             (= (length (eikonal.ebib.page:citations-in-document document)) 1))
+      (eikonal.eikon:eikon-document-save document path)
+      (check "citation: save writes the constructor and requires"
+             (with-open-file (in path)
+               (let ((text (make-string (file-length in))))
+                 (read-sequence text in)
+                 (and (search "eikonal.ebib.page:make-citation" text)
+                      (search "eikonal.ebib.page" text)))))
+      (let* ((reopened (eikonal.eikon:eikon-document-load path))
+             (citations (eikonal.ebib.page:citations-in-document reopened)))
+        (check "citation: reopen keeps keys/pre"
+               (and (= (length citations) 1)
+                    (equal (getf (first citations) :keys) '("knuth1984"))
+                    (equal (eikonal.ebib.page:citation-pre
+                            (getf (first citations) :object))
+                           "see"))))
+      ;; C-c C-o 走 OPEN-CITATION：打开 *Ebib* 并定位到条目。
+      (eikonal.ebib.page:open-citation object)
+      (check "citation: open shows the ebib list"
+             (not (null (eikonal.ebib.ui::find-ebib-buffer))))
+      (check "citation: open positions the first key's entry"
+             (eq (eikonal.ebib.ui:current-ebib-entry
+                  (eikonal.ebib.ui::find-ebib-buffer))
+                 (ebib:find-entry ebib:*default-database* "knuth1984"))))))
+
+;;; ebib 列表按 c：目标是 tree document 时插结构化引用并回到页面。
+(let ((eikonal.clim:*application-frame* *frame*))
+  (let* ((path (merge-pathnames "_test-state/citation-list-insert.eikon" *ebib-root*))
+         (session (frame-page-session (write-test-page path "List insert "))))
+    (eikonal.ebib.ui::ebib-insert-citation)
+    (let ((buffer (eikonal.ebib.ui::find-ebib-buffer)))
+      (check "citation-list: insertion target is the page session"
+             (eq (eikonal.editor.api:buffer-local-value
+                  buffer :ebib-return-session)
+                 session)))
+    (eikonal.ebib.ui:refresh-ebib-buffer)
+    (eikonal.ebib.ui::ebib-insert-citation-for-entry
+     (eikonal.ebib.ui:current-ebib-entry (eikonal.ebib.ui::find-ebib-buffer)))
+    (let ((citations (eikonal.ebib.page:citations-in-document
+                      (eikonal.editor.api:session-document session))))
+      (check "citation-list: c inserts a structured citation"
+             (and (= (length citations) 1)
+                  (equal (getf (first citations) :keys) '("knuth1984")))))
+    (check "citation-list: c returns to the page"
+           (eq (eikonal.editor.api:current-document-session) session))))
+
 (format t "~&~d checks, ~d failures~%" *checks* *failures*)
 (finish-output)
 (sb-ext:exit :code (if (zerop *failures*) 0 1) :abort t)

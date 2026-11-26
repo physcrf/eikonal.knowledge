@@ -98,7 +98,7 @@
         (unless (zerop (length line))
           (uiop:parse-native-namestring line))))))
 
-(defun ebib-open (path)
+(defun ebib-load-file (path)
   "Load PATH into the default ebib database.  Returns the database or NIL."
   (let ((database (or core:*default-database* (core:make-bib-database))))
     (handler-case
@@ -112,22 +112,29 @@
         nil))))
 
 (defun ensure-ebib-database ()
+  "确保有个能用的数据库：默认 bib 文件（CORE:DEFAULT-BIB-FILE-PATHNAME）优先，
+没有默认或默认文件不在时再问路径。"
   (let ((database core:*default-database*))
     (unless (and database (core:database-files database))
-      (let ((path (ebib-read-path "BibTeX 文件：")))
+      (let ((path (or (core:default-bib-file-pathname)
+                      (ebib-read-path "BibTeX 文件："))))
         (when path
-          (setf database (ebib-open path)))))
+          (setf database (ebib-load-file path)))))
     database))
 
-(defun ebib (&key for-insertion)
+(defun ebib-show-list (&key for-insertion)
   "Open the *Ebib* database list (M-x ebib).
 
-FOR-INSERTION remembers the current buffer as the citation insertion target.
-Returns the list buffer, or NIL when no database could be opened."
+FOR-INSERTION remembers the current editor target as the citation insertion
+target.  A text buffer is the old behaviour; a `.eikon` page has no buffer, so
+its document session is remembered instead (CB1).  Returns the list buffer, or
+NIL when no database could be opened."
   (let ((database (ensure-ebib-database)))
     (unless database
-      (return-from ebib nil))
+      (return-from ebib-show-list nil))
     (let* ((current (ignore-errors (current-buffer)))
+           (session (and (null current)
+                         (ignore-errors (current-document-session))))
            (buffer (or (find-ebib-buffer)
                        (let ((buffer (make-empty-standard-buffer)))
                          (setf (utils:name buffer) "*Ebib*")
@@ -136,7 +143,12 @@ Returns the list buffer, or NIL when no database could be opened."
                          (setf (buffer-local-value buffer :ebib-sort) :file)
                          buffer))))
       (when (and current (not (eq current buffer)))
-        (setf (buffer-local-value buffer :ebib-return-buffer) current))
+        (setf (buffer-local-value buffer :ebib-return-buffer) current)
+        (setf (buffer-local-value buffer :ebib-return-session) nil))
+      (when (and session
+                 (not (eq session (buffer-local-value buffer :ebib-return-session))))
+        (setf (buffer-local-value buffer :ebib-return-session) session)
+        (setf (buffer-local-value buffer :ebib-return-buffer) nil))
       (setf (buffer-local-value buffer :ebib-for-insertion) for-insertion)
       (refresh-ebib-buffer buffer)
       (editor::show-buffer buffer)

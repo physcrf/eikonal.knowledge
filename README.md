@@ -12,13 +12,16 @@ and the editor UI are loadable and tested.  Reference formatting (BibTeX styles,
 | System | Purpose |
 | --- | --- |
 | `eikonal.ebib` | pure data layer: `.bib` parser/writer, files, entries, crossref, key generation, citation backends |
+| `eikonal.ebib.page` | citations as `.eikon` inline objects: data, author-year display, page constructor, document commands |
 | `eikonal.ebib.ui` | `ebib-mode` database list, `ebib-entry-mode` editor, `bibtex-mode`, commands |
 
 Dependency direction:
 
 ```text
-eikonal.latex ──→ eikonal.ebib          (core only)
-eikonal.ebib.ui ──→ eikonal.ebib + eikonal.api
+eikonal.latex    ──→ eikonal.ebib                 (core only)
+eikonal.eikon    ──→ (page operator, no ebib dependency)
+eikonal.ebib.page ──→ eikonal.ebib + eikonal.api + editor runtime
+eikonal.ebib.ui  ──→ eikonal.ebib.page + eikonal.ebib + eikonal.api
 ```
 
 The core has no editor/CLIM dependency and runs in a plain SBCL image.
@@ -39,7 +42,10 @@ the entry system, so loading the `ebib` package also brings in the core.
 | --- | --- | --- |
 | anywhere | `M-x ebib` | open `*Ebib*` (asks for a `.bib` file if none is loaded) |
 | anywhere | `M-x ebib-open` | load another `.bib` file |
-| anywhere | `M-x ebib-insert-citation` | open `*Ebib*` with the current buffer as insertion target |
+| anywhere | `M-x ebib-insert-citation` | open `*Ebib*` with the current buffer/`.eikon` page as insertion target |
+| `.eikon` page | `M-x citation-insert` | insert a structured citation at point (key completion from the session database) |
+| `.eikon` page | `M-x citation-edit` | edit keys/pre/post/form of the citation under point (one undo step) |
+| `.eikon` page | `C-c C-o` | open the cited entry in `*Ebib*` |
 | list | `RET` | edit the entry under point |
 | list | `c` | insert a citation for the entry under point |
 | list | `a` | add an entry |
@@ -132,11 +138,20 @@ SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
   sbcl --non-interactive --load tests/check-ebib-ui.lisp
 ```
 
+Citation objects (CB1) have a headless page check that covers data, author-year
+rendering, `.eikon` round trips and placeholder degradation:
+
+```sh
+SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
+  sbcl --non-interactive --load tests/check-ebib-page.lisp
+```
+
 ## Scope
 
 Implemented: `.bib` parsing/writing, multi-file database, queries, editing,
 crossref, automatic keys, citation backend protocol, database list and entry
-editor, `bibtex-mode`, citation insertion.
+editor, `bibtex-mode`, citation insertion (text backends for buffers, structured
+citation objects for `.eikon` tree documents).
 
 Explicitly not implemented: `bibtex`/`biber` execution, `.bbl` generation,
 BibTeX style processing, CSL/Zotero/DOI, network access, full BibLaTeX data

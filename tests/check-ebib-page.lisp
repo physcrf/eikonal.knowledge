@@ -1,0 +1,275 @@
+;;;; CB1 — citation objects: data, display, page round-trip, placeholders.
+;;;;
+;;;; Needs the sibling ../eikonal checkout and SDL2 (CLIM is loaded for the
+;;;; inline-object protocol); headless otherwise:
+;;;;   SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
+;;;;     sbcl --non-interactive --load tests/check-ebib-page.lisp
+(cl:in-package #:cl-user)
+
+(defparameter *tmp-directory*
+  (uiop:pathname-directory-pathname *load-truename*))
+(defparameter *root*
+  (uiop:pathname-parent-directory-pathname *tmp-directory*))
+(defparameter *eikonal-root*
+  (or (let ((from-env (uiop:getenv "EIKONAL_CHECKOUT")))
+        (and from-env (uiop:ensure-directory-pathname from-env)))
+      (merge-pathnames "../eikonal/" *root*)))
+
+(unless (probe-file (merge-pathnames "dev/bootstrap.lisp" *eikonal-root*))
+  (format t "~&skip: no eikonal checkout at ~a~%" *eikonal-root*)
+  (uiop:quit 0))
+
+(load (merge-pathnames "dev/bootstrap.lisp" *eikonal-root*))
+(asdf:load-asd (merge-pathnames "eikonal.ebib.asd" *root*))
+(asdf:load-asd (merge-pathnames "eikonal.ebib.page.asd" *root*))
+(handler-bind ((warning #'muffle-warning))
+  (ql:quickload "eikonal.editor" :silent t)
+  (asdf:load-system "eikonal.ebib.page")
+  (asdf:load-system "eikonal.eikon"))
+
+(load (merge-pathnames "dev/audits/audit-support.lisp" *eikonal-root*))
+
+(defun fixture (name)
+  (merge-pathnames (format nil "tests/fixtures/~a" name) *root*))
+
+;;; ---------------------------------------------------------------------------
+;;; 环境：一个固定的小数据库
+;;; ---------------------------------------------------------------------------
+
+(setf ebib:*default-database*
+      (ebib:load-database (list (fixture "simple.bib"))))
+
+;;; ---------------------------------------------------------------------------
+;;; 1. 对象数据
+;;; ---------------------------------------------------------------------------
+
+(let ((object (eikonal.ebib.page:make-citation :keys "knuth1984, lamport1994")))
+  (check "逗号串 key 拆成有序表"
+         (equal (eikonal.ebib.page:citation-keys object)
+                '("knuth1984" "lamport1994")))
+  (check "默认 form 是 :parenthetical"
+         (eq (eikonal.ebib.page:citation-form object) :parenthetical))
+  (check "默认没有 pre/post"
+         (and (null (eikonal.ebib.page:citation-pre object))
+              (null (eikonal.ebib.page:citation-post object)))))
+
+(let ((object (eikonal.ebib.page:make-citation
+               :keys '("knuth1984" "knuth1984" "lamport1994"))))
+  (check "重复 key 只留一个"
+         (equal (eikonal.ebib.page:citation-keys object)
+                '("knuth1984" "lamport1994"))))
+
+(let ((object (eikonal.ebib.page:make-citation
+               :keys '("knuth1984") :pre "  " :post "" :form :textual)))
+  (check "空 pre/post 规范成 NIL"
+         (and (null (eikonal.ebib.page:citation-pre object))
+              (null (eikonal.ebib.page:citation-post object))))
+  (check "form 可以是字符串" (eq (eikonal.ebib.page:citation-form object) :textual)))
+
+(handler-case
+    (progn (eikonal.ebib.page:make-citation :keys '("k") :form :numeric)
+           (check "未知 form 报错" nil))
+  (error () (check "未知 form 报错" t)))
+
+(handler-case
+    (progn (eikonal.ebib.page:make-citation :keys " , ") (check "空 key 表报错" nil))
+  (error () (check "空 key 表报错" t)))
+
+;;; ---------------------------------------------------------------------------
+;;; 2. author-year 显示
+;;; ---------------------------------------------------------------------------
+
+(defun cite (keys &key pre post (form :parenthetical))
+  (eikonal.ebib.page:make-citation :keys keys :pre pre :post post :form form))
+
+(check "单 key 括号式"
+       (string= (eikonal.ebib.page:citation-display-text (cite '("knuth1984")))
+                "(Knuth 1984)"))
+
+(check "pre/post 放进括号内"
+       (string= (eikonal.ebib.page:citation-display-text
+                 (cite '("knuth1984") :pre "see" :post "p. 3"))
+                "(see Knuth 1984, p. 3)"))
+
+(check "叙述式 author (year)"
+       (string= (eikonal.ebib.page:citation-display-text
+                 (cite '("knuth1984") :form :textual))
+                "Knuth (1984)"))
+
+(check "叙述式 pre/post 放括号外"
+       (string= (eikonal.ebib.page:citation-display-text
+                 (cite '("knuth1984") :form :textual :pre "see" :post "p. 3"))
+                "see Knuth (1984), p. 3"))
+
+(check "多 key 用分号分隔"
+       (string= (eikonal.ebib.page:citation-display-text
+                 (cite '("knuth1984" "lamport1994")))
+                "(Knuth 1984; Lamport 1994)"))
+
+(check "缺 key 显示 [key?]"
+       (string= (eikonal.ebib.page:citation-display-text (cite '("nosuch")))
+                "[nosuch?]"))
+
+(check "混合缺失保留已解析 key"
+       (string= (eikonal.ebib.page:citation-display-text
+                 (cite '("knuth1984" "nosuch")))
+                "(Knuth 1984; [nosuch?])"))
+
+(check "missing-keys 列出缺失 key"
+       (equal (eikonal.ebib.page:citation-missing-keys
+               (cite '("knuth1984" "nosuch")))
+              '("nosuch")))
+
+(check "resolved-p 区分缺/不缺"
+       (and (eikonal.ebib.page:citation-resolved-p (cite '("knuth1984")))
+            (not (eikonal.ebib.page:citation-resolved-p (cite '("nosuch"))))))
+
+(check "plain text 与显示文字一致"
+       (string= (eikonal.ebib.page:citation-plain-text
+                 (cite '("knuth1984") :pre "see"))
+                (eikonal.ebib.page:citation-display-text
+                 (cite '("knuth1984") :pre "see"))))
+
+(check "对象 kind 是 :citation"
+       (eq (eikonal.editor.api:document-object-kind (cite '("knuth1984")))
+           :citation))
+
+(check "link-target 是第一个 key（hit-test 认它）"
+       (string= (eikonal.editor.api:document-object-link-target
+                 (cite '("knuth1984" "lamport1994")))
+                "knuth1984"))
+
+;;; ---------------------------------------------------------------------------
+;;; 3. make-load-form 与页面写读往返
+;;; ---------------------------------------------------------------------------
+
+(let* ((object (cite '("knuth1984" "lamport1994") :pre "see" :post "p. 3"
+                      :form :textual))
+       (form (make-load-form object))
+       (plist (rest form)))
+  (check "load form 用真正的构造名"
+         (eq (first form) 'eikonal.ebib.page:make-citation))
+  (check "load form 的 keys 是 LIST 形式"
+         (let ((keys-form (getf plist :keys)))
+           (and (eq (first keys-form) 'list)
+                (equal (rest keys-form) '("knuth1984" "lamport1994")))))
+  (check "load form 带 pre/post/form"
+         (and (equal (getf plist :pre) "see")
+              (equal (getf plist :post) "p. 3")
+              (eq (getf plist :form) :textual))))
+
+(defun write-document-text (document)
+  (with-output-to-string (out)
+    (eikonal.eikon:write-eikon-document-to-stream document out)))
+
+(defun read-document-text (text)
+  (with-input-from-string (in text)
+    (eikonal.eikon:eikon-document-from-page
+     (eikonal.base:load-document-from-stream in))))
+
+(defun document-of (&rest nodes)
+  (eikonal.eikon:make-eikon-document :nodes nodes))
+
+(let* ((document (document-of
+                  (eikonal.editor.api:make-inline-object
+                   (cite '("knuth1984") :pre "see"))
+                  (eikonal.editor.api:make-text-run " and ")
+                  (eikonal.editor.api:make-inline-object
+                   (cite '("lamport1994" "knuth1984") :form :textual))))
+       (text (write-document-text document))
+       (loaded (read-document-text text))
+       (citations (eikonal.ebib.page:citations-in-document loaded)))
+  (check "写出的头部声明 eikonal.ebib.page"
+         (and (search ";;; eikonal-requires:" text)
+              (search "eikonal.ebib.page" text)))
+  (check "正文写出 make-citation 构造名"
+         (search "eikonal.ebib.page:make-citation" text))
+  (check "重开后引用数量不变" (= (length citations) 2))
+  (check "重开后 key 不变"
+         (equal (getf (first citations) :keys) '("knuth1984"))
+         (getf (first citations) :keys))
+  (check "重开后第二个引用 keys 不变"
+         (equal (getf (second citations) :keys)
+                '("lamport1994" "knuth1984"))
+         (getf (second citations) :keys))
+  (check "重开后 pre/form 不变"
+         (let ((objects (mapcar (lambda (entry) (getf entry :object)) citations)))
+           (and (equal (eikonal.ebib.page:citation-pre (first objects)) "see")
+                (eq (eikonal.ebib.page:citation-form (first objects))
+                    :parenthetical)
+                (eq (eikonal.ebib.page:citation-form (second objects))
+                    :textual)))))
+
+;;; 块内引用：扫描要能找到（TOC/引用汇总不只看顶层节点）。
+(let* ((document (document-of
+                  (eikonal.editor.api:make-block
+                   :paragraph
+                   (list (eikonal.editor.api:make-text-run "See ")
+                         (eikonal.editor.api:make-inline-object
+                          (cite '("lamport1994")))))))
+       (loaded (read-document-text (write-document-text document)))
+       (citations (eikonal.ebib.page:citations-in-document loaded)))
+  (check "块内引用被 citations-in-document 找到" (= (length citations) 1))
+  (check "块内引用带节点路径"
+         (equal (getf (first citations) :path) '(0 1))))
+
+;;; 缺 provider 的页面：登记过但头部没声明 -> placeholder，保存逐字保留。
+(let* ((text (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~
+                          ~%(eikonal.base:document ~
+                          (eikonal.ebib.page:make-citation ~
+                          :keys (list \"knuth1984\")))~%"))
+       (loaded (read-document-text text))
+       (node (eikonal.editor.api:document-node-at loaded 0))
+       (object (eikonal.editor.api:node-object node))
+       (saved (write-document-text loaded)))
+  (check "未声明 provider 时引用是占位对象"
+         (typep object 'eikonal.document:placeholder-object)
+         object)
+  (check "占位保留原始 source"
+         (and (eikonal.document:placeholder-object-source object)
+              (search "eikonal.ebib.page:make-citation"
+                      (eikonal.document:placeholder-object-source object))))
+  (check "保存逐字保留构造名（对象没有变成正文）"
+         (search "eikonal.ebib.page:make-citation" saved))
+  (check "占位 provider 写回 requires"
+         (search "eikonal.ebib.page" saved)))
+
+;;; ---------------------------------------------------------------------------
+;;; 4. 插入与撤销（headless，用 document session）
+;;; ---------------------------------------------------------------------------
+
+(let* ((document (document-of (eikonal.editor.api:make-text-run "before ")))
+       (session (eikonal.editor.api:make-document-session
+                 document :backend :tree
+                 :mode (eikonal.editor.api:find-mode 'eikonal.eikon:eikon-mode)))
+       (object (cite '("knuth1984")))
+       (count-before (eikonal.editor.api:document-node-count document)))
+  (eikonal.ebib.page:insert-citation-into-session session object)
+  (check "insert 增加一个节点"
+         (= (eikonal.editor.api:document-node-count document)
+            (1+ count-before)))
+  (check "insert 把引用放在光标处（第 0 个节点）"
+         (let ((node (eikonal.editor.api:document-node-at document 0)))
+           (and (eq (eikonal.editor.api:node-kind node) :inline-object)
+                (eq (eikonal.editor.api:node-object node) object))))
+  (let ((before (eikonal.editor.api:document-node-count document)))
+    (eikonal.editor.api:session-undo session)
+    (check "undo 去掉刚插入的引用"
+           (= (eikonal.editor.api:document-node-count document) (1- before)))
+    (eikonal.editor.api:session-redo session)
+    (check "redo 放回来"
+           (= (eikonal.editor.api:document-node-count document) before))))
+
+;;; 只读页面：插入被拒绝（能力检查在事务前）。
+(let* ((document (document-of (eikonal.editor.api:make-text-run "read only")))
+       (session (eikonal.editor.api:make-document-session
+                 document :backend :tree :read-only t
+                 :mode (eikonal.editor.api:find-mode 'eikonal.eikon:eikon-mode))))
+  (handler-case
+      (progn (eikonal.ebib.page:insert-citation-into-session
+              session (cite '("knuth1984")))
+             (check "只读页面拒绝插入" nil))
+    (error () (check "只读页面拒绝插入" t))))
+
+(unless (report-audit :label "页面检查")
+  (uiop:quit 1))
