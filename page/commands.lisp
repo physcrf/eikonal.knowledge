@@ -16,6 +16,17 @@
       (sort (mapcar #'core:bib-entry-key (core:all-entries database))
             #'string-lessp))))
 
+(defun %refresh-eikon-generated-blocks (session)
+  "Best-effort: refresh eikon's derived TOC/bibliography after a citation edit.
+
+The page layer stays independent of eikonal: when the .eikon mode is not
+loaded the lookup is simply NIL."
+  (let* ((package (find-package "EIKONAL.EIKON"))
+         (symbol (and package
+                      (find-symbol "EIKON-UPDATE-GENERATED-BLOCKS" package))))
+    (when (and symbol (fboundp symbol))
+      (ignore-errors (funcall symbol (api:session-document session))))))
+
 (defun %citation-session ()
   "当前 document session；不是 tree document 时报一条用户能懂的错误。"
   (let ((session (api:current-document-session)))
@@ -74,6 +85,7 @@ tree document 才是结构化对象；纯文本缓冲仍请用 ebib 的文本 ci
           (return-from citation-insert nil))
         (let ((object (make-citation :keys keys)))
           (insert-citation-into-session session object)
+          (%refresh-eikon-generated-blocks session)
           (api:refresh-current-pane clim:*application-frame*)
           (api:display-message "已插入引用：~a" (citation-display-text object))
           object))
@@ -132,21 +144,22 @@ tree document 才是结构化对象；纯文本缓冲仍请用 ebib 的文本 ci
                                (edit-citation-object
                                 object
                                 :keys (first values)
-                                :pre (second values) :pre-p t
-                                :post (third values) :post-p t
-                                :form (fourth values) :form-p t)))
+                                :pre (second values)
+                                :post (third values)
+                                :form (fourth values))))
                       (install after)
                       (api:note-document-object-edit
                        (api:session-document session)
                        (lambda () (install before))
                        (lambda () (install after))))
+                    (%refresh-eikon-generated-blocks session)
                     (api:refresh-current-pane clim:*application-frame*)
                     (api:display-message "已改引用：~a"
                                          (citation-display-text object))
-                    object))))))))
+                    object)))))))
     (error (condition)
       (api:display-message "引用没有改：~a" condition)
-      nil))
+      nil)))
 
 ;;; ---------------------------------------------------------------------------
 ;;; 文档内引用扫描（P3 的基础查询）

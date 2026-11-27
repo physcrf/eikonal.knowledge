@@ -80,16 +80,27 @@ eikon: only this hook is shared.")
          (labels (mapcar (lambda (key) (%citation-key-label key form database)) keys))
          (body (or (citation-display-body object)
                    (format nil "~{~a~^; ~}" labels)))
+         (numeric (citation-display-numeric-p object))
          (pre (citation-pre object))
          (post (citation-post object))
          (all-missing (= (length labels)
                          (length (citation-missing-keys object)))))
     (cond
+      ;; Numeric bodies already carry their own square brackets ([1, 3] /
+      ;; [key?]); wrapping them in the author-year parentheses produced ([1]).
+      (numeric
+       (format nil "~@[~a ~]~a~@[, ~a~]" pre body post))
       (all-missing body)
       ((eq form :parenthetical)
        (format nil "(~@[~a ~]~a~@[, ~a~])" pre body post))
       (t
        (format nil "~@[~a ~]~a~@[, ~a~]" pre body post)))))
+
+(defun citation-reset-display-body (object)
+  "Drop the cached derived body (e.g. after a style switch)."
+  (setf (citation-display-body object) nil
+        (citation-display-numeric-p object) nil)
+  object)
 
 (defun citation-plain-text (object)
   "纯文本投影：与显示文字一致（复制/搜索/聊天可见）。"
@@ -150,7 +161,9 @@ box and the painted text agree even when no document is available at draw time."
   (declare (ignore width numbering))
   (when (and *citation-text-provider* document)
     (let ((body (ignore-errors (funcall *citation-text-provider* object document))))
-      (when body (setf (citation-display-body object) body))))
+      ;; Set NIL too: switching numeric -> author-year must drop the old [1].
+      (setf (citation-display-body object) body
+            (citation-display-numeric-p object) (not (null body)))))
   (let* ((text (citation-display-text object))
          (size (or (ignore-errors
                      (clim:text-style-size (clim:medium-text-style stream)))

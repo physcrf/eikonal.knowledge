@@ -27,6 +27,8 @@
    ;; 显示/解析
    #:citation-display-text
    #:citation-display-body
+   #:citation-display-numeric-p
+   #:citation-reset-display-body
    #:*citation-text-provider*
    #:citation-plain-text
    #:citation-entry-label

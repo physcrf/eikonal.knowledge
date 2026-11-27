@@ -88,7 +88,9 @@
    (database :initarg :database :initform nil :accessor citation-database
              :documentation "可选的书级数据库；NIL 时查 ebib 会话默认库。")
    (%display-body :initform nil :accessor citation-display-body
-                  :documentation "最近一次由文档 style 算出的显示正文（numeric/author-year）；绘制复用。"))
+                  :documentation "最近一次由文档 style 算出的显示正文（numeric/author-year）；绘制复用。")
+   (%display-numeric-p :initform nil :accessor citation-display-numeric-p
+                       :documentation "DISPLAY-BODY 是否是 numeric 投影；numeric 不再套圆括号。"))
   (:documentation
    "A citation as a document object: keys plus pre/post/form, nothing resolved.
 
