@@ -111,7 +111,7 @@ eikonal.ebib/
 
 ```lisp
 (:name "ebib"
- :version "0.8.0"
+ :version "1.0.0"
  :api-version 13
  :kind :runtime
  :description "BibTeX/BibLaTeX database manager for eikonal"
