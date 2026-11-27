@@ -146,6 +146,11 @@ SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
   sbcl --non-interactive --load tests/check-ebib-page.lisp
 ```
 
+Numeric citation bodies are a derived projection installed by eikon through
+`*CITATION-TEXT-PROVIDER*`; page keeps only the cached body plus a numeric flag
+and must clear both when the provider answers NIL (style switch). Missing keys
+keep `[key?]` and are not numbered.
+
 ## Scope
 
 Implemented: `.bib` parsing/writing, multi-file database, queries, editing,
