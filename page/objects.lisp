@@ -187,7 +187,7 @@ ebib database, and the stored shape is independent of the bibliography files."))
         :citation-missing-keys (citation-missing-keys object)))
 
 (api:register-document-object-kind
- :citation "eikonal.ebib.page"
+ :citation :package "eikonal.ebib.page"
  :capability :inline.object
  :documentation "文献引用：只存 key/pre/post/form，显示时查 ebib。")
 
