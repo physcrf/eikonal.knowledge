@@ -176,6 +176,21 @@ cd ../eikonal.wiki && make dedupe      # 10 related groups
 cd ../eikonal.wiki && make rag-index   # 11,634 chunks
 ```
 
+## 6. 阻塞（2026-12-03）
+
+离线软件与测试已完成；剩余两项依赖本会话拿不到的外部资源：
+
+1. **P2 覆盖率 OCR / 文本层比对**：两个 OCR 目录下没有配套 PDF
+   （`find .../OCR -name '*.pdf'` 为空），无法做页级第二来源比对。
+   需要先把 PDF 放到可访问路径，或提供 PDF 路径清单。
+2. **P4/P5 真实模型验收**：`~/.local-models/serve/` 有 bge-m3、Qwen3-Reranker、
+   27B 生成栈的启动脚本与权重，但本会话沙箱看不到 NVIDIA 驱动
+   （`nvidia-smi` 失败，`/dev/nvidia*` 不存在）。TEI 客户端与 mock 测试已完成，
+   真实 embedding/rerank/概念蒸馏必须在宿主机跑。
+
+解除方式：提供 PDF 路径；或在宿主机启动 `serve/embed.sh`、`serve/rerank.sh`、
+`serve/chat.sh` 后重跑对应的 make 目标。
+
 ## 5. 已知边界
 
 - README 收录 408 本，但两棵树的 `.md` 总数是 441；差额是关联组/重复/README 自身，
