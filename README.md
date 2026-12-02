@@ -17,6 +17,8 @@ full-text inverted index has 419,617 chunks.  The roadmap and numbers are in
 | --- | --- |
 | `eikonal.wiki` | headless corpus: page identity, anchors, links, backlinks, OCR catalog parser, Markdown → `.eikon` converter, navigation generator |
 | `eikonal.wiki/tests` | headless tests; no editor/CLIM dependency |
+| `eikonal.wiki/rag` | optional bridge to `eikonal.rag` chunks and snapshots |
+| `eikonal.wiki/ui` | optional editor command `M-x rag-ask-page`; opens a read-only virtual answer page |
 
 The core depends only on UIOP, so it can be loaded in a plain SBCL image and run
 over the OCR corpus without starting the editor.
@@ -73,6 +75,7 @@ EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"
 make quality     # P2 structural report
 make dedupe      # P3 related-group map
 make rag-index   # P4 flat index (nav + truncated sources)
+M-x rag-ask-page # inside eikonal: retrieve and open a read-only answer page
 ```
 
 The OCR roots default to `~/Nutstore/Math/OCR/README.md` and

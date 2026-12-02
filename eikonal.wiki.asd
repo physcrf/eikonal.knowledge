@@ -41,3 +41,10 @@
   :description "Bridge from wiki pages to eikonal.rag chunks (optional)"
   :depends-on ("eikonal.wiki" "eikonal.rag")
   :components ((:file "rag-bridge")))
+
+(defsystem "eikonal.wiki/ui"
+  :description "Editor commands for the wiki/RAG corpus (optional)"
+  :depends-on ("eikonal.wiki" "eikonal.wiki/rag"
+               "eikonal.api" "eikonal.editor.api" "eikonal.eikon"
+               "eikonal.clim")
+  :components ((:file "ui")))
