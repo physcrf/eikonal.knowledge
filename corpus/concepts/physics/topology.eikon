@@ -6,7 +6,7 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "topology") :attributes (list :heading-level 1 :id "topology"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Topological quantum numbers"
+  "Topological quantum numbers"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"

@@ -6,7 +6,7 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "qft") :attributes (list :heading-level 1 :id "qft"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Quantum field theory, critical phenomena"
+  "Quantum field theory, critical phenomena"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"

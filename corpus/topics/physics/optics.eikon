@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "optics") :attributes (list :heading-level 1 :id "optics"))
-  ": Quantum optics, atom-photon interactions"
+  "Quantum optics, atom-photon interactions"
   :line
   "[[concepts/physics/optics|Concept page]]"
   :line

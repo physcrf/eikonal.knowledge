@@ -6,10 +6,14 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Computational physics, LAMMPS, molecular simulation"
+  "Computational physics, LAMMPS, molecular simulation"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglb…"
+  :line
+  "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+  "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglb…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/computation|Topic page]]"

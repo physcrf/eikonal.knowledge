@@ -6,10 +6,14 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
+  "Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "Many-Body Theory of Quantum Systems A Modern Introduction <｜end▁of▁sentence｜> <--- Page Split ---> QUANTUM SYSTEMS The Green’s function method is one of the most powerful and versatile formalisms in p…"
+  :line
+  "→ ∑(i∈n, k) Michele Fabrizio in Quantum Many-Body Theory From Conventional Fermi Liquids to Strongly Correlated Systems<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+  "Tensor Network Methods Numerical Simulations of Low-Dimensional Many-Body Quantum Systems<｜end▁of▁sentence｜> <--- Page Split ---> Introduction to Tensor Network Methods<｜end▁of▁sentence｜> <--- Page Sp…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/many-body|Topic page]]"

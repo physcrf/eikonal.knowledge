@@ -9,7 +9,7 @@
   "Group Theory in a Nutshell for Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "§ 2 曲线积分 //32 § 3 反常积分与依赖于参变量的积分 //62 § 4 关于重积分理论的补充知识 //93 第 4 章 向量分析及场论 //112 第 5 章 微分几何基础 //156 第 6 章 傅里叶级数 //195 § 1 调和分析 //195 § 2 傅里叶级数理论中的补充知识 //222 § 3 傅里叶积分及重傅里叶级数 //253 附录 俄国大众数学传统——过去和现在 //…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/调和分析|Topic page]]"

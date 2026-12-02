@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "path integral") :attributes (list :heading-level 1 :id "path-integral"))
-  ": Path integrals, Feynman integrals, quantum mechanics"
+  "Path integrals, Feynman integrals, quantum mechanics"
   :line
   "[[concepts/physics/path-integral|Concept page]]"
   :line

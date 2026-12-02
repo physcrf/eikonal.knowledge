@@ -6,7 +6,7 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "landau-lifshitz") :attributes (list :heading-level 1 :id "landau-lifshitz"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Landau-Lifshitz Course of Theoretical Physics (English + Chinese)"
+  "Landau-Lifshitz Course of Theoretical Physics (English + Chinese)"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"

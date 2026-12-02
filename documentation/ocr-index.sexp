@@ -1,5 +1,5 @@
-(:format 1 :generated 4005214712 :libraries
- ((:format 1 :generated 4005214712 :format-kind :math :readme
+(:format 1 :generated 4005216129 :libraries
+ ((:format 1 :generated 4005216129 :format-kind :math :readme
    "/home/crf/Nutstore/Math/OCR/README.md" :root "/home/crf/Nutstore/Math/OCR/"
    :metadata nil :books
    ((:id "the-numerical-solution-of-volterra-equations-brunner" :title
@@ -777,29 +777,32 @@
      :preview
      "§ 1 柯西中值定理与洛必达法则 ..... (3) § 2 泰勒(Taylor)公式 ..... (17) § 3 函数的凹凸与拐点 ..... (40) § 4 不等式的证明 ..... (49) § 5 函数的作图 ..... (56) § 6 方程的近似求解 ..... (65) 第九章 定积分的进一步讨论 ..... (74) § 1 定积分存在的一般条件 ..... (74) § 2 可积函数类 ..... (81) § 3 定积分看作积分上限的函数,牛顿-莱布尼兹公式的再讨论 ..... (87)..."
      :publisher nil :metadata nil :kind :math)
-    (:id "calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben"
+    (:id
+     "calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce"
      :title "数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）" :path
-     "calculus/数分教材推荐/数学分析新讲/数学分析新讲 张筑生 重排本123册/数学分析新讲 重排本 第一册（GPAI BEN" :topic
-     "卓里奇/" :pages 293 :size 457728 :language "CN" :level "入门" :lines 10258
-     :toc
+     "calculus/数分教材推荐/数学分析新讲/数学分析新讲 张筑生 重排本123册/数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）.md"
+     :topic "卓里奇/" :pages 293 :size 457728 :language "CN" :level "入门" :lines
+     10258 :toc
      "## 预篇 准备知识 | §1 集合与逻辑记号 ..... (3) | §2 函数与映射 ..... (6) | §3 连加符号与连乘符号 ..... (8) | §4 面积、路程与功的计算 ..... (11) | §5 切线、速度与变化率 ..... (15) | ## 第一篇 分析基础 | 第一章 实数 ..... (21) | §1 实数的无尽小数表示与顺序 ..... (21) | §2 实数系的连续性 ..... (23) | §3 实数的四则运算 ..... (28) | §4 实数系的基本性质综述 ..... (34) | §5 不等式 ..... (36)"
      :preview
      "§2 函数与映射 ..... (6) §3 连加符号与连乘符号 ..... (8) §4 面积、路程与功的计算 ..... (11) §5 切线、速度与变化率 ..... (15) ## 第一篇 分析基础 第一章 实数 ..... (21) §1 实数的无尽小数表示与顺序 ..... (21) §2 实数系的连续性 ..... (23) §3 实数的四则运算 ..... (28) §4 实数系的基本性质综述 ..... (34)..."
      :publisher nil :metadata nil :kind :math)
-    (:id "calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben"
+    (:id
+     "calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版"
      :title "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" :path
-     "calculus/数分教材推荐/数学分析新讲/数学分析新讲 张筑生 重排本123册/数学分析新讲 重排本 第三册（GPAI BEN" :topic
-     "卓里奇/" :pages 370 :size 572416 :language "CN" :level "入门" :lines 12730
-     :toc
+     "calculus/数分教材推荐/数学分析新讲/数学分析新讲 张筑生 重排本123册/数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）.md"
+     :topic "卓里奇/" :pages 370 :size 572416 :language "CN" :level "入门" :lines
+     12730 :toc
      "## 第五篇 曲线、曲面与微积分 | 第十四章 微分学的几何应用 ..... (3) | § 1 曲线的切线与曲面的切平面 ..... (4) | § 2 曲线的曲率与挠率, 弗莱纳公式 ..... (10) | § 3 曲面的第一与第二基本形式 ..... (22) | 第十五章 第一型曲线积分与第一型曲面积分 ..... (27) | § 1 第一型曲线积分 ..... (27) | § 2 曲面面积与第一型曲面积分 ..... (33) | 第十六章 第二型曲线积分与第二型曲面积分 ..... (46) | § 1 第二型曲线积分 ..... (46) | § 2 曲面的定向与第二型曲面积分 ..... (54) | § 3 格林公式、高斯公式与斯托克斯公式 ..... (70) | § 4 微分形式 ..... (84) | § 5 布劳威尔不动点定理 ..... (92) | §..."
      :preview
      "§ 1 曲线的切线与曲面的切平面 ..... (4) § 2 曲线的曲率与挠率, 弗莱纳公式 ..... (10) § 3 曲面的第一与第二基本形式 ..... (22) 第十五章 第一型曲线积分与第一型曲面积分 ..... (27) § 1 第一型曲线积分 ..... (27) § 2 曲面面积与第一型曲面积分 ..... (33) 第十六章 第二型曲线积分与第二型曲面积分 ..... (46) § 1 第二型曲线积分 ..... (46) § 2 曲面的定向与第二型曲面积分 ..... (54) § 3 格林公式、高斯公式与斯托克斯公式 ..... (70)..."
      :publisher nil :metadata nil :kind :math)
-    (:id "calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第二册-gpai-ben"
+    (:id
+     "calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第二册-gpai-ben-di-er-ce-第1版"
      :title "数学分析新讲 重排本 第二册（GPAI BEN) (DI-ER CE)，第1版）" :path
-     "calculus/数分教材推荐/数学分析新讲/数学分析新讲 张筑生 重排本123册/数学分析新讲 重排本 第二册（GPAI BEN" :topic
-     "卓里奇/" :pages 353 :size 549786 :language "CN" :level "入门" :lines 12807
-     :toc
+     "calculus/数分教材推荐/数学分析新讲/数学分析新讲 张筑生 重排本123册/数学分析新讲 重排本 第二册（GPAI BEN) (DI-ER CE)，第1版）.md"
+     :topic "卓里奇/" :pages 353 :size 549786 :language "CN" :level "入门" :lines
+     12807 :toc
      "## 第三篇 一元微积分的进一步讨论 | 第八章 利用导数研究函数 ..... (3) | § 1 柯西中值定理与洛必达法则 ..... (3) | § 2 泰勒(Taylor)公式 ..... (16) | § 3 函数的凹凸与拐点 ..... (36) | § 4 不等式的证明 ..... (44) | § 5 函数的作图 ..... (50) | § 6 方程的近似求解 ..... (59) | 第九章 定积分的进一步讨论 ..... (67) | § 1 定积分存在的一般条件 ..... (67) | § 2 可积函数类 ..... (73) | § 3 定积分看作积分上限的函数,牛顿-莱布尼茨公式的再讨论 ..... (79) | § 4 积分中值定理的再讨论 ..... (83) | § 5 定积分的近似计算 ..... (90) | § 6 沃利斯公式与斯特林公式 ........"
      :preview
      "§ 1 柯西中值定理与洛必达法则 ..... (3) § 2 泰勒(Taylor)公式 ..... (16) § 3 函数的凹凸与拐点 ..... (36) § 4 不等式的证明 ..... (44) § 5 函数的作图 ..... (50) § 6 方程的近似求解 ..... (59) 第九章 定积分的进一步讨论 ..... (67) § 1 定积分存在的一般条件 ..... (67) § 2 可积函数类 ..... (73) § 3 定积分看作积分上限的函数,牛顿-莱布尼茨公式的再讨论 ..... (79)..."
@@ -2642,7 +2645,7 @@
     (:name "陶哲轩实分析（terence tao）" :paths
      ("图灵数学·统计学丛书/26-陶哲轩实分析.md" "图灵数学·统计学丛书/陶哲轩实分析（第3版）.md"
       "图灵数学·统计学丛书/陶哲轩实分析 英文版（Terence Tao）.md"))))
-  (:format 1 :generated 4005214712 :format-kind :physics :readme
+  (:format 1 :generated 4005216129 :format-kind :physics :readme
    "/home/crf/Nutstore/Physics/OCR/README.md" :root
    "/home/crf/Nutstore/Physics/OCR/" :metadata
    ((:total-files . 142) (:total-pages . 66710)
@@ -4093,40 +4096,40 @@
      :kind :physics))
    :authors nil :topics
    ((:name "computation" :count 2752 :description
-     ": Computational physics, LAMMPS, molecular simulation")
+     "Computational physics, LAMMPS, molecular simulation")
     (:name "disordered-systems" :count 1486 :description
-     ": Disordered systems theory, localization")
+     "Disordered systems theory, localization")
     (:name "dynamics" :count 124842 :description
-     ": Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics")
+     "Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics")
     (:name "landau-lifshitz" :count 2314436 :description
-     ": Landau-Lifshitz Course of Theoretical Physics (English + Chinese)")
+     "Landau-Lifshitz Course of Theoretical Physics (English + Chinese)")
     (:name "many-body" :count 3515917 :description
-     ": Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions")
+     "Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions")
     (:name "mathematical-methods" :count 2735 :description
-     ": Mathematical methods: spectral analysis, tensor analysis")
+     "Mathematical methods: spectral analysis, tensor analysis")
     (:name "mechanics" :count 11091 :description
-     ": Classical mechanics problem collections")
+     "Classical mechanics problem collections")
     (:name "monte carlo" :count 51671 :description
-     ": Monte Carlo methods, percolation theory")
+     "Monte Carlo methods, percolation theory")
     (:name "open system" :count 104353 :description
-     ": Open quantum systems, decoherence, quantum noise, dissipative systems")
+     "Open quantum systems, decoherence, quantum noise, dissipative systems")
     (:name "optics" :count 21167 :description
-     ": Quantum optics, atom-photon interactions")
+     "Quantum optics, atom-photon interactions")
     (:name "path integral" :count 135560 :description
-     ": Path integrals, Feynman integrals, quantum mechanics")
+     "Path integrals, Feynman integrals, quantum mechanics")
     (:name "qft" :count 21823 :description
-     ": Quantum field theory, critical phenomena")
+     "Quantum field theory, critical phenomena")
     (:name "quantum information" :count 31436 :description
-     ": Quantum information, quantum computation, quantum chaos")
+     "Quantum information, quantum computation, quantum chaos")
     (:name "quantum-mechanics" :count 53213 :description
-     ": Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)")
+     "Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)")
     (:name "renormalization" :count 123435 :description
-     ": Renormalization group, phase transitions, tensor networks")
+     "Renormalization group, phase transitions, tensor networks")
     (:name "semiconductor" :count 3869 :description
-     ": Semiconductor physics, quantum processes")
+     "Semiconductor physics, quantum processes")
     (:name "spin" :count 52804 :description
-     ": Spin physics, NMR, Ising model, angular momentum")
+     "Spin physics, NMR, Ising model, angular momentum")
     (:name "statistical-physics" :count 52045 :description
-     ": Statistical mechanics, exactly solved models")
-    (:name "topology" :count 175 :description ": Topological quantum numbers"))
+     "Statistical mechanics, exactly solved models")
+    (:name "topology" :count 175 :description "Topological quantum numbers"))
    :groups nil)))

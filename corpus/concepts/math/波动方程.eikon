@@ -9,7 +9,7 @@
   "Methods of Modern Mathematical Phys; Handbook of Mathematical Functions（"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "§1 波动方程 //1 163. 弦的振动方程 //1 164. 达朗贝尔解 //4 165. 特殊情形 //7 166. 有界弦 //10 167. 傅里叶法 //14 168. 调和素与驻波 //16 169. 强迫振动 //18 170. 集中的力 //20 171. 泊松公式 //24..."
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/波动方程|Topic page]]"

@@ -6,7 +6,7 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)"
+  "Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"

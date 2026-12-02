@@ -9,7 +9,7 @@
   "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "1.1 多元统计分析 …… 1 1.2 多元正态分布 …… 2 第2章 多元正态分布 …… 5 2.1 引言 …… 5 2.2 多元分布的概念 …… 5 2.3 多元正态分布 …… 10 2.4 正态分布变量线性组合的分布，变量的独立性，边缘分布 …… 17 2.5 条件分布和多重相关系数 …… 24 2.6 特征函数和矩 …… 29 2.7 椭球等高分布 …… 33..."
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/多元分布|Topic page]]"

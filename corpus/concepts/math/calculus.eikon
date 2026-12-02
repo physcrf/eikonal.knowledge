@@ -6,10 +6,12 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  "（待补充）"
+  "2. One-variable Differential Calculus ..... 546 3. Integration. Introduction to Several Variables ..... 547 4. Differential Calculus of Several Variables ..... 549<｜end▁of▁sentence｜> Examination Topics ..... 551 1. First Semester ..... 551 1.1. Introduction and One-var"
+  :line
+  "摘录自 [[books/math/calculus/mathematical-analysis-i-zorich|Mathematical Analysis I（Zorich）]]"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "2. One-variable Differential Calculus ..... 546 3. Integration. Introduction to Several Variables ..... 547 4. Differential Calculus of Several Variables ..... 549<｜end▁of▁sentence｜> Examination Topic…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/calculus|Topic page]]"

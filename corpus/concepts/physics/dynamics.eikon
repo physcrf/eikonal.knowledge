@@ -6,10 +6,14 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "dynamics") :attributes (list :heading-level 1 :id "dynamics"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics"
+  "Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "new mathematical monographs: 18 Tomasz Downarowicz CAMBRIDGE more information - www.cambridge.org/9780521888851<｜end▁of▁sentence｜> <--- Page Split ---> This comprehensive text on entropy covers three …"
+  :line
+  "Volkhard May and Oliver Kühn Charge and Energy Transfer Dynamics in Molecular Systems<｜end▁of▁sentence｜> <--- Page Split ---> Demtröder, W. Molecular Physics Theoretical Principles and Experimental Me…"
+  :line
+  "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/dynamics|Topic page]]"

@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "landau-lifshitz") :attributes (list :heading-level 1 :id "landau-lifshitz"))
-  ": Landau-Lifshitz Course of Theoretical Physics (English + Chinese)"
+  "Landau-Lifshitz Course of Theoretical Physics (English + Chinese)"
   :line
   "[[concepts/physics/landau-lifshitz|Concept page]]"
   :line

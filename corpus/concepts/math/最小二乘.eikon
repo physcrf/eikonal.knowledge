@@ -9,7 +9,7 @@
   "Chebyshev Polynomials（Theodore J. R; 07-数值线性代数（第1版）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "第Ⅰ部分 基础 | 第1讲 矩阵-向量乘法……3 | 第2讲 正交向量和矩阵……10 | 第3讲 范数……15 | 第4讲 奇异值分解……22 | 第5讲 SVD 的进一步讨论……28 | 第Ⅱ部分 QR 因子分解和最小二乘 | 第6讲 投影算子……35 | 第7讲 QR 因子分解……41 | 第8讲 格拉姆-施密特正交化……48 | 第9讲 MATLAB……53 | 第10讲 豪斯霍尔德三角形化…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/最小二乘|Topic page]]"

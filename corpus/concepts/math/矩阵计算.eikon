@@ -9,7 +9,7 @@
   "52-矩阵计算 中文版（Golub，第3版）.md; 52-矩阵计算 英文版（Golub，第3版）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "1.1 基本算法与记号 ..... 2 1.2 利用结构 ..... 13 1.3 分块矩阵和算法 ..... 21 1.4 向量化与数据重复使用 ..... 30 第2章 矩阵分析 ..... 41 2.1 线性代数初步 ..... 41 2.2 向量范数 ..... 44 2.3 矩阵范数 ..... 47 2.4 有限精度矩阵计算 ..... 51 2.5 正交化与SVD ..... 59.…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/矩阵计算|Topic page]]"

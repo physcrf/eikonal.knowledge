@@ -230,6 +230,21 @@
                 paths))))
     (nreverse paths)))
 
+(defun %topic-excerpt (topic books &key (limit 240))
+  "Find a short excerpt mentioning TOPIC in a book's TOC/preview.
+
+Returns (values TEXT BOOK) or (values NIL NIL).  This keeps the P5 seed
+grounded in the evidence layer instead of inventing prose."
+  (let ((needle (string-downcase (ocr-topic-name topic))))
+    (loop for book in books
+          for text = (or (ocr-book-preview book) (ocr-book-toc book))
+          for found = (and text (search needle (string-downcase text)))
+          when found
+            return (values (subseq text
+                                   (max 0 (- found 80))
+                                   (min (length text) (+ found limit)))
+                           book))))
+
 (defun %write-concept-pages (output-root library topics books)
   "P5 seed pages: definition/properties/related/sources, deterministic placeholders.
 
@@ -246,11 +261,29 @@ page and a citation skeleton, which a local model and the author can fill in.
         (labels ((add (string) (push (%text string) elements))
                  (line () (push ":line" elements)))
           (push (%heading "定义" 2 "definition") elements)
-          (add (or (ocr-topic-description topic) "（待补充）"))
-          (line)
+          (multiple-value-bind (excerpt source-book)
+              (%topic-excerpt topic topic-books)
+            (add (or (ocr-topic-description topic) excerpt "（待补充）"))
+            (line)
+            (when (and excerpt (null (ocr-topic-description topic)) source-book)
+              (add (format nil "摘录自 [[books/~a/~a|~a]]"
+                           library (ocr-book-id source-book)
+                           (ocr-book-title source-book)))
+              (line)))
           (push (%heading "性质" 2 "properties") elements)
-          (add "（待补充）")
-          (line)
+          (let ((used 0))
+            (dolist (book topic-books)
+              (when (< used 3)
+                (let ((text (or (ocr-book-preview book) (ocr-book-toc book))))
+                  (when (and text
+                             (search (string-downcase (ocr-topic-name topic))
+                                     (string-downcase text)))
+                    (add (%truncate text 200))
+                    (line)
+                    (incf used)))))
+            (when (zerop used)
+              (add "（待补充）")
+              (line)))
           (push (%heading "相关" 2 "related") elements)
           (add (format nil "[[topics/~a/~a|Topic page]]" library slug))
           (line)

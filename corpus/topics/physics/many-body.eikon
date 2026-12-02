@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
-  ": Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
+  "Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
   :line
   "[[concepts/physics/many-body|Concept page]]"
   :line

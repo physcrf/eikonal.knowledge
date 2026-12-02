@@ -9,7 +9,9 @@
   "Applied Mathematics Data Compressio; Algebra A Text-Book of Determinants"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "§1 行列式及其性质 // 1 §2 方程组的解法 // 24 第二章 线性变换和二次型 // 59 第三章 群论基础和群的线性表示 // 155 附录 俄国大众数学传统——过去和现在 // 266 编辑手记 // 274..."
+  :line
+  "1.1 证明方法 ..... 2 1.2 记法 ..... 3 第2章 向量空间与矩阵 ..... 5 2.1 向量与矩阵 ..... 5 2.2 矩阵的秩 ..... 9 2.3 线性方程组 ..... 12 2.4 内积和范数 ..... 14 习题 ..... 16 第3章 变换 ..... 18 3.1 线性变换 ..... 18..."
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/线性变换|Topic page]]"

@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "disordered-systems") :attributes (list :heading-level 1 :id "disordered-systems"))
-  ": Disordered systems theory, localization"
+  "Disordered systems theory, localization"
   :line
   "[[concepts/physics/disordered-systems|Concept page]]"
   :line

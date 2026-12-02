@@ -9,7 +9,7 @@
   "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）.md; Methods of Modern Mathematical Phys"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "本书强调严格性和基础性，书中的材料从源头——数系的结构及集合论开始，然后引向分析的基础(极限、级数、连续、微分、Riemann积分等)，再进入幂级数、多元微分学以及Fourier分析，最后到达Lebesgue积分，这些材料几乎完全是以具体的实直线和欧几里得空间为背景的。书中还包括关于数理逻辑和十进制系统的两个附录。课程的材料与习题紧密结合，目的是使学生能动地学习课程的材料，并且进行严格的思考和严密…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/lebesgue积分|Topic page]]"

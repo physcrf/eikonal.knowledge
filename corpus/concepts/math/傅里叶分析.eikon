@@ -9,7 +9,7 @@
   "Floquet Theory for Partial Differen; Methods of Modern Mathematical Phys"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "第2章 一维抛物型方程 5 2.4 模型问题的显式格式 7 2.5 差分格式和截断误差 10 2.6 显式格式的收敛性 12 2.7 误差的傅里叶分析 15 2.8 隐式方法 17 2.9 Thomas 算法 18 2.10 加权平均和θ-方法 20 2.11 最大值原理和μ(1-θ)≤ \\( \\frac{1}{2} \\) 时的收敛性 25 2.12 三时间层格式 30..."
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/傅里叶分析|Topic page]]"

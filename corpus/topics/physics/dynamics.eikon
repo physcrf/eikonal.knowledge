@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "dynamics") :attributes (list :heading-level 1 :id "dynamics"))
-  ": Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics"
+  "Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics"
   :line
   "[[concepts/physics/dynamics|Concept page]]"
   :line

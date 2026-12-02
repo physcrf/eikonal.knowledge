@@ -9,7 +9,9 @@
   "The Theory of Matrices, Vol. 2（F. R; Online Convex Optimization（CNPq）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "间都具有相同的维数。这个命题的证明引出了若当标准形的概念。 欧几里得结构第一次出现是在第7章。第8章中我用它推导出自伴随矩阵的谱理论。书中给出了两种证明：一种基于普通矩阵的谱理论，另一种利用了本征向量和本征值的特征。费希尔（Fischer）的最小最大原理也在这一章中介绍。 第9章介绍了单变元向量值、矩阵值函数的微积分，这是在本科生教材中不常见到的一个重要内容。这一章最重要的结果是非退化可微矩阵函数…"
+  :line
+  "线性空间和同构 \\( ^{①} \\) ……1 线性空间的对偶……11 第3章 线性空间……17 域空间与目标空间……17 线性方程亚定组……19 线性映射的代数……21 零空间与值域的维数……24 第5章 行列式和迹……38 第6章 谱理论……50 线性映射的迭代……50..."
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/谱理论|Topic page]]"

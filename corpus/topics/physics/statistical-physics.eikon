@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "statistical-physics") :attributes (list :heading-level 1 :id "statistical-physics"))
-  ": Statistical mechanics, exactly solved models"
+  "Statistical mechanics, exactly solved models"
   :line
   "[[concepts/physics/statistical-physics|Concept page]]"
   :line

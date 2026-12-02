@@ -6,10 +6,12 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Monte Carlo methods, percolation theory"
+  "Monte Carlo methods, percolation theory"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "David P. Landau & Kurt Binder <｜end▁of▁sentence｜> <--- Page Split ---> This page intentionally left blank<｜end▁of▁sentence｜> <--- Page Split ---> Third Edition Dealing with all aspects of Monte Carlo …"
+  :line
+  "Featuring detailed explanations of the major algorithms used in quantum Monte Carlo simulations, this is the first textbook of its kind to provide a pedagogical overview of the field and its applicati…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/monte-carlo|Topic page]]"

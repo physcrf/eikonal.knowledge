@@ -6,10 +6,14 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "semiconductor") :attributes (list :heading-level 1 :id "semiconductor"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Semiconductor physics, quantum processes"
+  "Semiconductor physics, quantum processes"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "Edited by Peter Fulde<｜end▁of▁sentence｜> <--- Page Split ---> Editors: M. Cardona P. Fulde K. von Klitzing H.-J. Queisser Volumes 1–39 are listed on the back inside cover 40 Semiconductor Physics An I…"
+  :line
+  "Prof. Dr. Ansgar Jüngel Institut für Mathematik Johannes Gutenberg-Universität Mainz Winter 2004 Preliminary Lectures Notes (Feb. 2005) 1 Introduction 3 2 Basic Semiconductor Physics 8 2.1 Semiconduct…"
+  :line
+  "Isaak M. Tsidilkovski of Gapless Semiconductors<｜end▁of▁sentence｜> <--- Page Split ---> Springer Berlin Heidelberg New York Barcelona Budapest Hong Kong"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/semiconductor|Topic page]]"

@@ -6,10 +6,12 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Quantum information, quantum computation, quantum chaos"
+  "Quantum information, quantum computation, quantum chaos"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "Thermodynamics An introduction to the thermodynamics of quantum information Sebastian Deffner Steve Campbell<｜end▁of▁sentence｜> <--- Page Split ---> An introduction to the thermodynamics of quantum in…"
+  :line
+  "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/quantum-information|Topic page]]"

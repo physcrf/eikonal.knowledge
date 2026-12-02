@@ -9,7 +9,7 @@
   "Matrix Analysis（Rajendra Bhatia, 2n; 无误差多项式矩阵计算（蒋昌俊, 阎春纲）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "§1 群、环、整区和域 ..... 1 §2 幂级数与多项式 ..... 14 §3 中国剩余定理和插值 ..... 31 §4 多元多项式 ..... 39 练习一 ..... 47 第二章 多项式矩阵的计值、插值和求逆 ..... 49 §1 矩阵理论概述 ..... 50 §2 矩阵方法——一元多项式的计值和插值 ..... 60 §3 张量积方法——多元多项式的计值和插值 ..... 67…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/张量|Topic page]]"

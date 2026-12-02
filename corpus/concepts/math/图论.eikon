@@ -9,7 +9,7 @@
   "Mathematical Analysis I（Zorich）.md; 泛函分析（Haim Brezis）.md"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "第1章 图论入门……3 1.3 边计数……19 1.4 可平面图……25 1.5 小结及参考文献……35 第2章 覆盖回路和图着色……40 2.1 欧拉圈……40 2.2 哈密顿回路……46 2.3 图着色……55 2.4 着色定理……62 2.5 小结及参考文献……69..."
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/图论|Topic page]]"

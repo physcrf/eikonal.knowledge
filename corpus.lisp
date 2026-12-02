@@ -359,7 +359,9 @@
       (make-ocr-topic
        :name (string-trim "/" (subseq text (1+ open) close))
        :description (and open-paren
-                         (%trim (subseq text (1+ close) open-paren)))
+                         (string-left-trim '(#\: #\Space #\Tab)
+                                           (%trim (subseq text (1+ close)
+                                                          open-paren))))
        :count (and open-paren (%parse-integer-prefix (subseq text open-paren)))))))
 
 (defun %parse-physics-readme (lines readme root)

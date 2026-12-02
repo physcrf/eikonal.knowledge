@@ -6,7 +6,7 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "open system") :attributes (list :heading-level 1 :id "open-system"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  ": Open quantum systems, decoherence, quantum noise, dissipative systems"
+  "Open quantum systems, decoherence, quantum noise, dissipative systems"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"

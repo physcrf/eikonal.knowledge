@@ -6,10 +6,12 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "functional") :attributes (list :heading-level 1 :id "functional"))
   (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
-  "（待补充）"
+  "ordering this title, use ISBN 0-07-100944-2 Printed in Singapore In addition to Functional Analysis, Second Edition, Walter Rudin is the author of two other books: Principles of Mathematical Analysis and Real and Complex Analysis, whose widespread use is illustrated b..."
+  :line
+  "摘录自 [[books/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed|Functional Analysis（Walter Rudin，2nd ed）]]"
   :line
   (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
-  "（待补充）"
+  "QA320.R83 1991 515'.7-dc20 When ordering this title, use ISBN 0-07-100944-2 Printed in Singapore In addition to Functional Analysis, Second Edition, Walter Rudin is the author of two other books: Prin…"
   :line
   (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/functional|Topic page]]"
