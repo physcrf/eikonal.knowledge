@@ -40,6 +40,19 @@
    #:rag-hit-title
    #:rag-hit-snippet
 
+   #:rag-inverted-index
+   #:make-rag-inverted-index
+   #:rag-inverted-index-p
+   #:rag-index-count
+   #:rag-inverted-index-chunks
+   #:rag-inverted-index-postings
+   #:rag-inverted-index-lengths
+   #:rag-inverted-index-avgdl
+   #:rag-inverted-index-total
+   #:rag-inverted-index-vectors
+   #:rag-build-inverted-index
+   #:rag-search-inverted
+
    ;; --- tokenizing and chunking -------------------------------------------
    #:rag-tokenize
    #:rag-chunk-document

@@ -227,6 +227,9 @@ Each list is a ranked list of RAG-HITs.  A chunk's fused score is the sum of
 
 BM25 is always used.  With EMBEDDER and stored vectors, vector hits are fused
 with BM25 via RRF; without them the BM25 ranking is returned unchanged."
+  (when (rag-inverted-index-p index)
+    (return-from rag-search
+      (rag-search-inverted index query :limit limit)))
   (let* ((bm25 (rag-search-bm25 index query :limit limit))
          (vector (and embedder (rag-search-vector index embedder query
                                                    :limit limit))))

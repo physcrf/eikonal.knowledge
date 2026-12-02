@@ -5,8 +5,8 @@ sources, chunks them with citations, ranks chunks with BM25 (and optionally
 vectors), and assembles a bounded context block.  It does **not** own the
 corpus model; the wiki can be one source, but any `.eikon` directory works.
 
-Status: **headless core implemented** (tokenizer, chunker, BM25, optional
-vectors + RRF, snapshots, context).  See
+Status: **headless core implemented** (tokenizer, chunker, flat and inverted
+BM25, optional vectors + RRF, snapshots, context, `rag-ask`).  See
 [`../eikonal.wiki/docs/knowledge-base-roadmap.md`](../eikonal.wiki/docs/knowledge-base-roadmap.md)
 for the corpus-side phases.
 
@@ -46,6 +46,13 @@ Optional vectors:
 
 BM25 and vector rankings are fused with reciprocal rank fusion; scores are never
 added across the two spaces.
+
+## Inverted index
+
+The flat index stores a TF table per chunk and is convenient for small corpora.
+`rag-build-inverted-index` stores one postings list per token and is the path for
+the full 408-book corpus (419,617 chunks in the current run).  `rag-search`
+dispatches on the index type, so callers do not need two query APIs.
 
 ## Tokenizer
 
