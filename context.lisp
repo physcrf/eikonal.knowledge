@@ -12,10 +12,12 @@ Keys: :index (1-based), :source, :anchor, :title, :score.  The index matches the
 `[n]` marker in `rag-context`."
   (loop for hit in hits
         for index from 1
+        for chunk = (rag-hit-chunk hit)
         collect (list :index index
                       :source (rag-hit-source hit)
                       :anchor (rag-hit-anchor hit)
                       :title (rag-hit-title hit)
+                      :path (getf (rag-chunk-metadata chunk) :path)
                       :score (rag-hit-score hit))))
 
 (defun %citation-line (hit index)
@@ -56,3 +58,28 @@ model and render the citations as links."
           :hits hits
           :context (rag-context hits :max-chars max-chars)
           :citations (rag-citations hits))))
+
+
+(defun rag-answer-set-metrics (answers)
+  "Aggregate P6 metrics over a list of `rag-ask` results.
+
+Coverage here means the fraction of answers with at least one citation, and
+UNIQUE-SOURCES is the number of distinct source ids across the set."
+  (let ((total (length answers))
+        (with-citations 0)
+        (sources (make-hash-table :test #'equal))
+        (hits 0)
+        (context-chars 0))
+    (dolist (answer answers)
+      (let ((citations (getf answer :citations)))
+        (when citations (incf with-citations))
+        (dolist (citation citations)
+          (setf (gethash (getf citation :source) sources) t))
+        (incf hits (length (getf answer :hits)))
+        (incf context-chars (length (or (getf answer :context) "")))))
+    (list :answers total
+          :with-citations with-citations
+          :citation-coverage (if (zerop total) 0.0 (/ (float with-citations) total))
+          :unique-sources (hash-table-count sources)
+          :hits hits
+          :context-chars context-chars)))

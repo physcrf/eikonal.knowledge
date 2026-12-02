@@ -79,4 +79,5 @@
    ;; --- context ------------------------------------------------------------
    #:rag-context
    #:rag-citations
-   #:rag-ask))
+   #:rag-ask
+   #:rag-answer-set-metrics))

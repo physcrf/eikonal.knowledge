@@ -139,7 +139,11 @@
          (answer (rag-ask index "alpha" :limit 2)))
     (check-equal "alpha" (getf answer :query))
     (check-true (search "[1]" (getf answer :context)) "context marker")
-    (check-true (plusp (length (getf answer :citations))) "citations")))
+    (check-true (plusp (length (getf answer :citations))) "citations")
+    (let ((metrics (rag-answer-set-metrics (list answer))))
+      (check-equal 1 (getf metrics :answers))
+      (check-equal 1 (getf metrics :with-citations))
+      (check-true (plusp (getf metrics :unique-sources)) "sources counted"))))
 
 (defun run-tests ()
   (format t "~&eikonal.rag: ~d checks" *checks*)
