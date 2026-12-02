@@ -110,7 +110,8 @@
 - **已完成（2026-12-02）**：
   - 小索引：`make rag-index` → 11,979 chunks / 18MB，正文按导航需要截到 20k。
   - **全量索引**：`EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1
-    EIKONAL_RAG_INVERTED=1 make rag-index` → **419,617 chunks**，覆盖 408 本
+    EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"`
+    → **419,617 chunks**，覆盖 408 本
     全文；`algebra` / `integral` / `量子力学` 都能回到 `source#p-N`。
   - 倒排索引按 token postings 存储，查询只扫 query term 的 postings。
 - 待做：倒排索引快照（当前全量索引在内存中）、bge-m3 / bge-reranker

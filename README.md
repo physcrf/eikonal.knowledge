@@ -68,7 +68,8 @@ make ocr-index   # parse both OCR READMEs → documentation/ocr-index.sexp
 make wiki        # generate corpus/ navigation
 EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki   # also convert every book
 # Full-text inverted index (419,617 chunks, in memory):
-EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1 EIKONAL_RAG_INVERTED=1 make rag-index
+EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1 \
+EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"
 make quality     # P2 structural report
 make dedupe      # P3 related-group map
 make rag-index   # P4 flat index (nav + truncated sources)
