@@ -12,3 +12,7 @@ test:
 
 clean:
 	rm -rf _fasl _test-tmp
+
+tei-test:
+	$(SBCL) --no-userinit --non-interactive --disable-debugger \
+	  --load tests/run-tei-tests.lisp

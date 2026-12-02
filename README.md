@@ -67,10 +67,23 @@ dispatches on the index type, so callers do not need two query APIs.
 page anchors; `eikonal.wiki/tools/build-rag-index.lisp` builds the first index.
 The bridge is optional: the RAG core does not depend on the wiki.
 
+## TEI / local model stack
+
+`eikonal.rag/tei` is an optional system for the local model stack:
+
+- `make-tei-embedder` wraps `/v1/embeddings`;
+- `tei-rerank` / `make-tei-reranker` wrap `/rerank`;
+- `rag-rerank-hits` re-orders BM25 hits with a reranker.
+
+The transport is injectable and the JSON reader is self-contained, so
+`make tei-test` runs without a GPU or network.  Actual bge-m3/reranker runs need
+the host GPU stack (`~/.local-models/serve/embed.sh`, `rerank.sh`).
+
 ## Commands
 
 ```sh
-make test
+make test       # 35 checks
+make tei-test   # 5 mock-transport checks
 ```
 
 ## Boundaries
