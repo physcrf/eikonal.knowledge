@@ -9,7 +9,10 @@
    #:wiki-page-sections
    #:wiki-page->rag-chunks
    #:wiki-corpus->rag-index
-   #:build-rag-index-from-directory))
+   #:build-rag-index-from-directory
+   #:rag-answer-elements
+   #:rag-answer-eikon-string
+   #:rag-answer-metrics))
 
 (cl:in-package #:eikonal.wiki.rag)
 
@@ -64,18 +67,99 @@ anchor title can be located sequentially in the text without extra offsets."
         (push chunk chunks)))
     (nreverse chunks)))
 
-(defun wiki-corpus->rag-index (corpus &key (max-chars 1200) embedder)
-  "Build a RAG-INDEX over every page in CORPUS."
+(defun wiki-corpus->rag-chunks (corpus &key (max-chars 1200))
+  "All RAG chunks for CORPUS, in page order."
   (let ((chunks '()))
     (dolist (page (wiki-corpus-pages corpus))
       (setf chunks (nconc chunks (wiki-page->rag-chunks
                                   page :max-chars max-chars))))
-    (rag-build-index chunks :embedder embedder)))
+    chunks))
+
+(defun wiki-corpus->rag-index (corpus &key (max-chars 1200) embedder)
+  "Build a flat RAG-INDEX over every page in CORPUS."
+  (rag-build-index (wiki-corpus->rag-chunks corpus :max-chars max-chars)
+                   :embedder embedder))
+
+(defun wiki-corpus->rag-inverted-index (corpus &key (max-chars 1200) embedder)
+  "Build a postings-based RAG-INVERTED-INDEX over every page in CORPUS."
+  (rag-build-inverted-index (wiki-corpus->rag-chunks corpus
+                                                    :max-chars max-chars)
+                            :embedder embedder))
 
 (defun build-rag-index-from-directory (directory &key (max-chars 1200)
                                                   (formats '("eikon"))
+                                                  (full-text nil)
+                                                  (kind :flat)
                                                   embedder)
-  "Scan DIRECTORY as a wiki corpus and build its RAG index."
-  (wiki-corpus->rag-index (scan-corpus directory :formats formats)
-                          :max-chars max-chars
-                          :embedder embedder))
+  "Scan DIRECTORY as a wiki corpus and build its RAG index.
+
+FULL-TEXT disables the navigation text limit; KIND is :flat or :inverted."
+  (let* ((corpus (scan-corpus directory :formats formats
+                                         :full-text full-text))
+         (chunks (wiki-corpus->rag-chunks corpus :max-chars max-chars)))
+    (if (eq kind :inverted)
+        (rag-build-inverted-index chunks :embedder embedder)
+        (rag-build-index chunks :embedder embedder))))
+
+
+;;; ---------------------------------------------------------------------------
+;;; P6: virtual answer pages and metrics
+;;; ---------------------------------------------------------------------------
+
+(defun %form (object)
+  (with-output-to-string (out) (prin1 object out)))
+
+(defun %answer-heading (title level id)
+  (format nil "(eikonal.base:make-block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
+          title level id))
+
+(defun rag-answer-elements (answer)
+  "Build `.eikon` page elements for ANSWER (a `rag-ask` plist).
+
+The result is a read-only virtual page: query, hits with snippets, and a
+`source#anchor` link per citation.  It contains no generated prose, so it can be
+shown before/without a model answer."
+  (let ((elements (list (%answer-heading "RAG answer" 1 "answer")
+                        (%form (format nil "Query: ~a" (getf answer :query)))
+                        :line)))
+    (dolist (citation (getf answer :citations))
+      (let* ((index (getf citation :index))
+             (title (or (getf citation :title) (getf citation :source)))
+             (source (getf citation :source))
+             (anchor (or (getf citation :anchor) "body")))
+        (push (%answer-heading (format nil "[~d] ~a" index title)
+                               2 (format nil "hit-~d" index))
+              elements)
+        (push (%form (format nil "~a#~a" source anchor)) elements)
+        (push (%form (format nil "[[~a#~a|Source]]" source anchor))
+              elements)
+        (push :line elements)))
+    (nreverse elements)))
+
+(defun rag-answer-eikon-string (answer)
+  "Render ANSWER as a complete v1 `.eikon` page string."
+  (with-output-to-string (out)
+    (format out ";;; eikonal-version: 1~%")
+    (format out ";;; eikonal-requires: ~%")
+    (format out ";;; eikonal-title: RAG: ~a~%" (getf answer :query))
+    (format out ";;; eikonal-style: generic~%")
+    (format out ";;; eikonal-read-only: t~%")
+    (format out "(eikonal.base:document~%")
+    (dolist (element (rag-answer-elements answer))
+      (format out "  ~a~%" element))
+    (format out ")~%")))
+
+(defun rag-answer-metrics (answer)
+  "Small P6 metrics plist for one answer."
+  (let* ((hits (getf answer :hits))
+         (citations (getf answer :citations))
+         (sources (remove-duplicates
+                   (mapcar (lambda (citation) (getf citation :source))
+                           citations)
+                   :test #'equal)))
+    (list :query (getf answer :query)
+          :hits (length hits)
+          :citations (length citations)
+          :sources (length sources)
+          :context-chars (length (or (getf answer :context) ""))
+          :has-context-p (plusp (length (or (getf answer :context) ""))))))

@@ -84,7 +84,8 @@
   8 suspect / 0 broken**（LaTeX/括号不平衡只记诊断，不单独降级——OCR 几乎每本
   都有断公式，布尔值会把全库打成 suspect）。
 - 待做：覆盖率 OCR（Tesseract）、文本层比对、本地 14B 分诊；`verified` 需要
-  第二个独立来源，当前没有。
+  第二个独立来源，当前没有。**环境限制**：OCR 目录里没有配套 PDF，覆盖率 OCR/
+  文本层比对无法在当前离线语料上跑；需要先补齐 PDF 路径。
 
 **验收：** 每本有 trust 分级；`suspect/broken` 可列；原文 PDF 页可回指。
 
@@ -101,17 +102,19 @@
 
 **验收：** 关联组内的书只保留一个主版本；重复检索结果合并。
 
-### P4 RAG 索引 — 🟡 首批索引已建，向量/全量正文待做
+### P4 RAG 索引 — 🟡 全量 BM25 已建，向量/重排待做
 
-- 核心：Latin/CJK tokenizer、heading-aware chunker、BM25、可选向量 + RRF、
-  快照、context/citations；`eikonal.rag` 测试 23 项。
-- 桥：`eikonal.wiki/rag` 把页面按 `#p-N` 切成 section，chunk 带 page/anchor；
-  `make rag-index` 已建 **11,979 chunks / 18MB** 的 BM25 索引，查询
-  `algebra` / `integral` / `量子力学` 都能回到源页/主题页。
-- 当前限制：wiki 页面正文按导航需要截到 20k 字符，所以索引用的是截断文本；
-  全量正文索引需要绕过 `*wiki-page-text-limit*`（或直接从 `.eikon` 流式切块）。
-- 待做：全量正文 chunk、bge-m3 / bge-reranker（TEI 可选系统）、引用校验、
-  `suspect` 降权。
+- 核心：Latin/CJK tokenizer、heading-aware chunker、BM25（flat + inverted）、
+  可选向量 + RRF、快照、context/citations；`eikonal.rag` 测试 32 项。
+- 桥：`eikonal.wiki/rag` 把页面按 `#p-N` 切成 section，chunk 带 page/anchor。
+- **已完成（2026-12-02）**：
+  - 小索引：`make rag-index` → 11,979 chunks / 18MB，正文按导航需要截到 20k。
+  - **全量索引**：`EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1
+    EIKONAL_RAG_INVERTED=1 make rag-index` → **419,617 chunks**，覆盖 408 本
+    全文；`algebra` / `integral` / `量子力学` 都能回到 `source#p-N`。
+  - 倒排索引按 token postings 存储，查询只扫 query term 的 postings。
+- 待做：倒排索引快照（当前全量索引在内存中）、bge-m3 / bge-reranker
+  （TEI 可选系统）、引用校验、`suspect` 降权。
 
 **验收：** 10 个真实问题能回到原书页；引用有效率 ≥ 90%；BM25 查询 p95 ≤ 50ms
 （热索引，按当前语料规模）。
@@ -126,13 +129,16 @@
 
 **验收：** 主题页有概念页入口；引用块能回指书页/PDF 页。
 
-### P6 问答与度量 — 🟡 headless `rag-ask` 已完成，虚拟页/度量待做
+### P6 问答与度量 — 🟡 虚拟页/度量已实现，编辑器打开待接
 
 - **已完成（2026-12-02）**：`eikonal.rag:rag-ask` 返回
   `(:query :hits :context :citations)`；`rag-context` 带 `[n]` 标记，
   `rag-citations` 给 `source#anchor`，可直接装配给模型或 UI。
-- 待做：结果写成虚拟页（`make-eikon-document`，`:path` NIL、只读），
-  引用可点回源；度量：覆盖率、引用有效率、孤儿概念、无引用回答率。
+- **虚拟页（2026-12-02）**：`eikonal.wiki.rag:rag-answer-eikon-string` 把
+  `rag-ask` 结果渲染成只读 v1 `.eikon` 页（query、`[n]`、`source#anchor`），
+  `rag-answer-metrics` 给出 hits/citations/sources/context 大小。
+- 待做：在编辑器里用 `make-eikon-document` 打开这张虚拟页（`:path` NIL、
+  只读），引用做成可点链接；度量：覆盖率、引用有效率、孤儿概念、无引用回答率。
 - 远端只做最终答案；批量/敏感走本地。
 
 **验收：** 问答页在缓冲区里可读、引用可点；无引用回答被标记。
@@ -140,10 +146,10 @@
 ## 4. 当前验证
 
 ```sh
-cd ../eikonal.wiki && make test        # 87 checks
-cd ../eikonal.rag  && make test        # 23 checks
+cd ../eikonal.wiki && make test        # 123 checks
+cd ../eikonal.rag  && make test        # 32 checks
 cd ../eikonal.wiki && make ocr-index   # 408 books
-cd ../eikonal.wiki && make wiki        # 748 navigation pages
+cd ../eikonal.wiki && make wiki        # 900 navigation pages
 cd ../eikonal.wiki && make quality     # 400 single-source / 8 suspect
 cd ../eikonal.wiki && make dedupe      # 10 related groups
 cd ../eikonal.wiki && make rag-index   # 11,979 chunks

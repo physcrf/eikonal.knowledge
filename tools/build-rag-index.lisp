@@ -43,13 +43,19 @@
          (output (merge-pathnames (env-path "EIKONAL_RAG_INDEX"
                                             "corpus/rag-index.sexp")
                                   wiki-root))
+         (kind (if (env-flag "EIKONAL_RAG_INVERTED" nil) :inverted :flat))
          (index (call "EIKONAL.WIKI.RAG" "BUILD-RAG-INDEX-FROM-DIRECTORY"
-                      corpus-root :max-chars 1200)))
-    (call "EIKONAL.RAG" "RAG-SAVE-INDEX" index output)
-    (format t "~&corpus ~a~%chunks ~d -> ~a~%"
+                      corpus-root
+                      :max-chars 1200
+                      :full-text (env-flag "EIKONAL_RAG_FULL" nil)
+                      :kind kind)))
+    (if (eq kind :flat)
+        (call "EIKONAL.RAG" "RAG-SAVE-INDEX" index output)
+        (format t "~&inverted index is in-memory only for now~%"))
+    (format t "~&corpus ~a~%chunks ~d~@[ -> ~a~]~%"
             corpus-root
-            (call "EIKONAL.RAG" "RAG-INDEX-TOTAL" index)
-            output)
+            (call "EIKONAL.RAG" "RAG-INDEX-COUNT" index)
+            (if (eq kind :flat) output nil))
     (dolist (query '("algebra" "integral" "量子力学"))
       (let ((hits (call "EIKONAL.RAG" "RAG-SEARCH" index query :limit 3)))
         (format t "~&query ~a: ~d hits~%" query (length hits))

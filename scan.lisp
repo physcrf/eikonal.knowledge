@@ -26,13 +26,15 @@
         (setf files (nconc files (%walk-page-files subdirectory formats)))))
     files))
 
-(defun scan-corpus (root &key (formats '("eikon" "md" "markdown")))
+(defun scan-corpus (root &key (formats '("eikon" "md" "markdown")) (full-text nil))
   "Scan ROOT for pages with the given extensions and build a WIKI-CORPUS.
 
 Files are visited in sorted order so repeated scans produce the same ids.
 Malformed pages are reported with a warning and skipped; navigation should not
 fail because one page in a large corpus is broken."
-  (let* ((root (uiop:ensure-directory-pathname
+  (let* ((*wiki-page-text-limit*
+           (if full-text nil *wiki-page-text-limit*))
+         (root (uiop:ensure-directory-pathname
                 (truename (if (pathnamep root)
                               root
                               (uiop:parse-native-namestring root)))))

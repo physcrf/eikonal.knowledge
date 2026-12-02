@@ -5,10 +5,10 @@ identity, the link graph, OCR catalog parsing, and the generated navigation
 pages.  It does **not** introduce a new document format: pages are `.eikon`
 files, and git is the version history.
 
-Status: **core + P0 navigation + P1 converter + P2 structural checks + P3
-dedupe map + P5 concept seeds**.  The current corpus scan is 1,311 pages
-(408 book cards, 900 navigation pages, 408 source pages, 152 concept seeds)
-with 0 broken links.  The roadmap and numbers are in
+Status: **core + P0–P3 + P4 full-text BM25 + P5 concept seeds + P6 virtual
+answer pages**.  The current corpus scan is 1,311 pages (408 book cards, 900
+navigation pages, 408 source pages, 152 concept seeds) with 0 broken links; the
+full-text inverted index has 419,617 chunks.  The roadmap and numbers are in
 [`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
 
 ## Systems
@@ -67,9 +67,11 @@ make test        # headless tests
 make ocr-index   # parse both OCR READMEs → documentation/ocr-index.sexp
 make wiki        # generate corpus/ navigation
 EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki   # also convert every book
+# Full-text inverted index (419,617 chunks, in memory):
+EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1 EIKONAL_RAG_INVERTED=1 make rag-index
 make quality     # P2 structural report
 make dedupe      # P3 related-group map
-make rag-index   # P4 first RAG index (nav + sources)
+make rag-index   # P4 flat index (nav + truncated sources)
 ```
 
 The OCR roots default to `~/Nutstore/Math/OCR/README.md` and
