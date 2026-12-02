@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Polarons in Advanced Materials（Alexandrov）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Polarons in Advanced Materials（Alexandrov）") :attributes (list :heading-level 1 :id "polarons-in-advanced-materials-alexandrov"))
+  "Topic: many-body"
+  "Pages: 678"
+  "Size: 1762701 bytes"
+  :line
+  "Source"
+  "[[sources/physics/many-body/polarons-in-advanced-materials-alexandrov#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/many-body"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "SPRINGER SERIES IN MATERIALS SCIENCE 103 Advanced Materials<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> MATERIALS SCIENCE Editors: R. Hull R. M. Osgood, Jr. J. Parisi H. Warlimont The Springer Series in Materials Science covers the complete spectrum of materials"
+  :line
+)

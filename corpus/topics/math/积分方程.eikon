@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 积分方程
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
+  "非线性泛函分析及其应用 第1卷 不动点定理（宰德勒，Vol. 1）.m; The Numerical Solution of Volterra"
+  :line
+  "Books: 2"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/physics/奇异积分方程-穆斯海里什维里-第1版|奇异积分方程（穆斯海里什维里，第1版）]]"
+  :line
+)

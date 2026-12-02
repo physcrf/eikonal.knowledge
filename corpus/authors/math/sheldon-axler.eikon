@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Sheldon Axler
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Sheldon Axler") :attributes (list :heading-level 1 :id "sheldon-axler"))
+  "Books: 4"
+  :line
+  "[[books/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler|Linear Algebra Done Right - Solutions Manual（Sheldon Axler）]]"
+  :line
+  "[[books/math/algebra/linear/linear-algebra-done-right-sheldon-axler-2nd-ed|Linear Algebra Done Right（Sheldon Axler, 2nd ed）]]"
+  :line
+  "[[books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版|线性代数应该这样学（Sheldon Axler，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler|34-线性代数应该这样学 课后答案（Sheldon Axler）]]"
+  :line
+)

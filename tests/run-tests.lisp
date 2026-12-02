@@ -6,8 +6,9 @@
 
 (require :asdf)
 
-(let* ((root (merge-pathnames "../"
-                              (or *load-truename* *default-pathname-defaults*)))
+(let* ((root (uiop:pathname-directory-pathname
+              (merge-pathnames "../"
+                               (or *load-truename* *default-pathname-defaults*))))
        (fasl (merge-pathnames "_fasl/" root)))
   (ensure-directories-exist fasl)
   (asdf:initialize-output-translations

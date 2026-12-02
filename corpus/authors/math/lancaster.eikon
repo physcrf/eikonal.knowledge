@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Lancaster
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Lancaster") :attributes (list :heading-level 1 :id "lancaster"))
+  "Books: 2"
+  :line
+  "[[books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster|Matrices and Indefinite Scalar Products（Gohberg, Lancaster）]]"
+  :line
+  "[[books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman|Matrix Polynomials（Gohberg, Lancaster, Rodman）]]"
+  :line
+)

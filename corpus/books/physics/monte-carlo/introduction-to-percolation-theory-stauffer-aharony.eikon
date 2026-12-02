@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Introduction to Percolation Theory（Stauffer, Aharony）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Introduction to Percolation Theory（Stauffer, Aharony）") :attributes (list :heading-level 1 :id "introduction-to-percolation-theory-stauffer-aharony"))
+  "Topic: monte carlo"
+  "Pages: 179"
+  "Size: 459230 bytes"
+  :line
+  "Source"
+  "[[sources/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/monte-carlo"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "PERCOLATION THEORY 2nd Revised Edition Dietrich Stauffer Amnon Aharony Taylor & Francis 2003<｜end▁of▁sentence｜> <--- Page Split ---> 1st edition copyright © Dietrich Stauffer 1985"
+  :line
+)

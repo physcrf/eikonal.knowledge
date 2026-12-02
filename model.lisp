@@ -95,11 +95,22 @@ ROOT.  The result never starts with a slash."
                            (uiop:native-namestring enough))))
     text))
 
+(defparameter *wiki-page-extensions*
+  '("md" "markdown" "eikon" "eik")
+  "Extensions the wiki strips when deriving page ids.
+
+A bare dot is not enough: OCR titles often contain `Vol. 1`, and stripping at
+that dot silently truncates the id (`...-vol` instead of `...-vol-1`).")
+
 (defun wiki-strip-extension (path)
-  "Strip the final extension from the relative PATH string."
-  (let ((dot (position #\. path :from-end t))
-        (slash (position #\/ path :from-end t)))
-    (if (and dot (or (null slash) (> dot slash)))
+  "Strip a known page extension from the relative PATH string."
+  (let* ((dot (position #\. path :from-end t))
+         (slash (position #\/ path :from-end t))
+         (extension (and dot (subseq path (1+ dot)))))
+    (if (and dot
+             (or (null slash) (> dot slash))
+             (member (string-downcase extension) *wiki-page-extensions*
+                     :test #'string=))
         (subseq path 0 dot)
         path)))
 

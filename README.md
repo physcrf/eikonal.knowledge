@@ -1,0 +1,81 @@
+# eikonal.wiki
+
+Wiki corpus and navigation layer for [eikonal](../eikonal/).  It owns page
+identity, the link graph, OCR catalog parsing, and the generated navigation
+pages.  It does **not** introduce a new document format: pages are `.eikon`
+files, and git is the version history.
+
+Status: **core + P0 navigation + P1 converter + P2 structural checks + P3 dedupe map**.  The
+current corpus scan is 1,159 pages (408 book cards, 748 navigation pages, 408
+source pages) with 0 broken links.  The roadmap and numbers are in
+[`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
+
+## Systems
+
+| System | Purpose |
+| --- | --- |
+| `eikonal.wiki` | headless corpus: page identity, anchors, links, backlinks, OCR catalog parser, Markdown → `.eikon` converter, navigation generator |
+| `eikonal.wiki/tests` | headless tests; no editor/CLIM dependency |
+
+The core depends only on UIOP, so it can be loaded in a plain SBCL image and run
+over the OCR corpus without starting the editor.
+
+## Core API
+
+```lisp
+(asdf:load-system "eikonal.wiki")
+
+;; Scan a page tree and build the link graph.
+(let* ((corpus (eikonal.wiki:scan-corpus "corpus/"))
+       (index  (eikonal.wiki:wiki-corpus-index corpus)))
+  (eikonal.wiki:wiki-index-page index "topics/math/algebra")
+  (eikonal.wiki:wiki-backlinks index page)
+  (eikonal.wiki:wiki-broken-links index)
+  (eikonal.wiki:wiki-search-pages index "integral"))
+
+;; Parse an OCR README and build navigation pages.
+(let ((library (eikonal.wiki:parse-ocr-readme
+                "~/Nutstore/Math/OCR/README.md")))
+  (eikonal.wiki:generate-navigation (list library) "corpus/")
+  (eikonal.wiki:convert-ocr-index library "corpus/sources/"))
+```
+
+Links are written as `wiki:Page#anchor` or `[[Page#anchor|label]]`.  The scanner
+extracts both forms; `eikon-mode` owns rendering, and a scheme handler is the
+UI seam.
+
+## Corpus layout
+
+```
+corpus/
+  index.eikon                 generated entry page
+  books/<library>/<id>.eikon  one card per book
+  books/<library>/index.eikon all books
+  topics/<library>/*.eikon    topic pages
+  authors/<library>/*.eikon   author pages
+  sources/<library>/...       P1 evidence pages (Markdown → .eikon)
+```
+
+`corpus/sources/` is generated data and is gitignored; the navigation pages are
+small enough to keep in the repository.
+
+## Commands
+
+```sh
+make test        # headless tests
+make ocr-index   # parse both OCR READMEs → documentation/ocr-index.sexp
+make wiki        # generate corpus/ navigation
+EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki   # also convert every book
+```
+
+The OCR roots default to `~/Nutstore/Math/OCR/README.md` and
+`~/Nutstore/Physics/OCR/README.md`; override them with
+`EIKONAL_OCR_MATH_README` / `EIKONAL_OCR_PHYSICS_README`.
+
+## Boundaries
+
+- No new page format, no second ASDF tree, no vector store.
+- The OCR Markdown remains the evidence; `.eikon` pages are a projection.
+- Formulas are kept as LaTeX text in the evidence layer; concept pages can use
+  real formula objects later.
+- UI commands and link rendering belong to a later `eikonal.wiki.ui` system.

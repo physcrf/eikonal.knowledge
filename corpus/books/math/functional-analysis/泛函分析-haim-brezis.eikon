@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 泛函分析（Haim Brezis）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "泛函分析（Haim Brezis）") :attributes (list :heading-level 1 :id "泛函分析-haim-brezis"))
+  "Topic: functional"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 25208"
+  "Pages: 614"
+  "Size: 1407488 bytes"
+  "Publisher: Brezis"
+  :line
+  "Source"
+  "[[sources/math/functional-analysis/泛函分析-haim-brezis#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/haim-brezis|Haim Brezis]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/functional"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Markov链
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Markov链") :attributes (list :heading-level 1 :id "markov链"))
+  "随机过程高级教程（Karlin & Taylor）.md; 52-伊藤清概率论（伊藤清）.md"
+  :line
+  "Books: 0"
+  :line
+)

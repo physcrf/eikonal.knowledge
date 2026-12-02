@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: E.V. Krishnamurthy
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "E.V. Krishnamurthy") :attributes (list :heading-level 1 :id "e-v-krishnamurthy"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/polynomial/error-free-polynomial-matrix-computations-e-v-krishnamurthy|Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）]]"
+  :line
+)

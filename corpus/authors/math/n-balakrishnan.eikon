@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: N. Balakrishnan
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "N. Balakrishnan") :attributes (list :heading-level 1 :id "n-balakrishnan"))
+  "Books: 0"
+  :line
+)

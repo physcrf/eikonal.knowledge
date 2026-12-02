@@ -1,0 +1,31 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）") :attributes (list :heading-level 1 :id "handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun"))
+  "Topic: handbook"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 29856"
+  "Pages: 470"
+  "Size: 1576755 bytes"
+  :line
+  "Source"
+  "[[sources/math/handbook/handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/abramowitz|Abramowitz]]"
+  "[[authors/math/stegun|Stegun]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/handbook"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "Preface ..... III | Foreword ..... V | Introduction ..... IX | 1. Mathematical Constants ..... 1 | David S. Liepman | 2. Physical Constants and Conversion Factors ..... 5 | A. G. McNish | 3. Elementary Analytical Methods ..... 9 | Milton Abramowitz | 4. Elementary Transcendental Functions ..... 65 | Logarithmic, Exponential, Circular and Hyperbolic Functions | Ruth Zucker | 5. Exponential Integral..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "David S. Liepman 2. Physical Constants and Conversion Factors ..... 5 A. G. McNish 3. Elementary Analytical Methods ..... 9 Milton Abramowitz 4. Elementary Transcendental Functions ..... 65 Logarithmic, Exponential, Circular and Hyperbolic Functions Ruth Zucker 5. Exponential Integral and Related Fu..."
+  :line
+)

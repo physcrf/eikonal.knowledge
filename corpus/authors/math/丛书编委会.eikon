@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 丛书编委会
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "丛书编委会") :attributes (list :heading-level 1 :id "丛书编委会"))
+  "Books: 2"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会|一元函数微分学（丛书编委会）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会|一元函数积分学（丛书编委会）]]"
+  :line
+)

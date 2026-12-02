@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 统计力学（黄克孙）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "统计力学（黄克孙）") :attributes (list :heading-level 1 :id "统计力学-黄克孙"))
+  "Topic: statistical-physics"
+  "Pages: 500"
+  "Size: 1093951 bytes"
+  :line
+  "Source"
+  "[[sources/physics/statistical-physics/统计力学-黄克孙#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/statistical-physics"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "(第2版) [美] 黄克孙 著 <｜end▁of▁sentence｜> <--- Page Split ---> ● 世界图书出版有限公司北京分公司购权英文图书仅限在中国大陆销售，不得以任何方式销往中国大陆以外地区，一旦发现违规者，我公司将追究其法律责任，追偿其违规行为给本公司及合作方造成的经济损失。 ● Copies of this book sold without a Wiley sticker on the cover are unauthorized and illegal."
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Walter Rudin
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Walter Rudin") :attributes (list :heading-level 1 :id "walter-rudin"))
+  "Books: 1"
+  :line
+  "[[books/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed|Functional Analysis（Walter Rudin，2nd ed）]]"
+  :line
+)

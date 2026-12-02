@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Jean Walrand
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Jean Walrand") :attributes (list :heading-level 1 :id "jean-walrand"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/eecs应用概率论-jean-walrand-第1版|EECS应用概率论（Jean Walrand，第1版）]]"
+  :line
+)

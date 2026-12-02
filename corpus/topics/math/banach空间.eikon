@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Banach空间
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Banach空间") :attributes (list :heading-level 1 :id "banach空间"))
+  "Applied Functional Analysis（Eberhar; 泛函分析（Haim Brezis）.md"
+  :line
+  "Books: 0"
+  :line
+)

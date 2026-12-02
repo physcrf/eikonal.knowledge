@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Hamiltonian系统
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Hamiltonian系统") :attributes (list :heading-level 1 :id "hamiltonian系统"))
+  "Methods of Modern Mathematical Phys; Group Theory in a Nutshell for Phys"
+  :line
+  "Books: 0"
+  :line
+)

@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Introduction to Renormalization Group（Creswick, Farach, Poole）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Introduction to Renormalization Group（Creswick, Farach, Poole）") :attributes (list :heading-level 1 :id "introduction-to-renormalization-group-creswick-farach-poole"))
+  "Topic: renormalization"
+  "Pages: 267"
+  "Size: 669410 bytes"
+  :line
+  "Source"
+  "[[sources/physics/renormalization/introduction-to-renormalization-group-creswick-farach-poole#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/renormalization"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Roland Bauerschmidt, David C. Brydges, and Gordon Slade renormalisation group method <｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> This book provides an introduction to a mathematically rigorous renormalisation group method which is"
+  :line
+)

@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 数学分析 第一卷（第7版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "数学分析 第一卷（第7版）") :attributes (list :heading-level 1 :id "数学分析-第一卷-第7版"))
+  "Topic: 卓里奇/"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 21557"
+  "Pages: 551"
+  "Size: 1358336 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/数分教材推荐/卓里奇/数学分析-第一卷-第7版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/卓里奇"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "《俄罗斯数学教材选译》序 ..... i | 中文版序言 ..... iii | 第 7 版和第 6 版序言 ..... iv | 第 5 版和第 3 版序言 ..... vi | 第 2 版序言 ..... vii | 第 1 版序言摘录 ..... ix | 第一章 一些通用的数学概念与记号 ..... 1 | §1. 逻辑符号 ..... 1 | 1. 联词与括号 (1) 2. 关于证明的附注 (2) 3. 某些专门记号 (3) 4. 最后的附注 (3) 习题 (3) | §2. 集合及其基本运算 ..... 4 | 1. 集合 (集) 的概念 (4) 2. 包含关系 (5) 3. 最简单的集合运算 (7) 习题 (9) | §3. 函数 ..... 10 | 1. 函数 (映射) 的概念 (10) 2. 映射的简单分类 (13) 3. 函数的复合与互逆映射 (14) 4. 作为关系..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§1. 逻辑符号 ..... 1 1. 联词与括号 (1) 2. 关于证明的附注 (2) 3. 某些专门记号 (3) 4. 最后的附注 (3) 习题 (3) §2. 集合及其基本运算 ..... 4 1. 集合 (集) 的概念 (4) 2. 包含关系 (5) 3. 最简单的集合运算 (7) 习题 (9) §3. 函数 ..... 10 1. 函数 (映射) 的概念 (10) 2. 映射的简单分类 (13) 3. 函数的复合与互逆映射 (14) 4. 作为关系的函数. 函数的图像 (15) 习题 (18)<｜end▁of▁sentence｜>..."
+  :line
+)

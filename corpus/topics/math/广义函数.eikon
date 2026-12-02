@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 广义函数
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "广义函数") :attributes (list :heading-level 1 :id "广义函数"))
+  "偏微分方程讲义（奥列尼克，第3版）.md; Methods of Modern Mathematical Phys"
+  :line
+  "Books: 1"
+  :line
+  "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
+  :line
+)

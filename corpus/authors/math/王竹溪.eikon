@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 王竹溪
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "王竹溪") :attributes (list :heading-level 1 :id "王竹溪"))
+  "Books: 2"
+  :line
+  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+  "[[books/math/physics/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+)

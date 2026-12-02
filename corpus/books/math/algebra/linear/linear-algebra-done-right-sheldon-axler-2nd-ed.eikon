@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Linear Algebra Done Right（Sheldon Axler, 2nd ed）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Linear Algebra Done Right（Sheldon Axler, 2nd ed）") :attributes (list :heading-level 1 :id "linear-algebra-done-right-sheldon-axler-2nd-ed"))
+  "Topic: linear/"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 7384"
+  "Pages: 261"
+  "Size: 520806 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/linear/linear-algebra-done-right-sheldon-axler-2nd-ed#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/sheldon-axler|Sheldon Axler]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/linear"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "Preface to the Instructor ix | Preface to the Student xiii | Acknowledgments xv | CHAPTER 1 | Vector Spaces 1 | Complex Numbers 2 | Definition of Vector Space 4 | Properties of Vector Spaces 11 | Subspaces 13 | Sums and Direct Sums 14 | Exercises 19 | CHAPTER 2 | Finite-Dimensional Vector Spaces 21 | Span and Linear Independence 22 | Bases 27"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "QA184.A96 1997 512'.5—dc20 © 1997, 1996 Springer-Verlag New York, Inc. All rights reserved. This work may not be translated or copied in whole or in part without the written permission of the publisher (Springer-Verlag New York, Inc., 175 Fifth Avenue, New York, NY 10010, USA), except for brief exce..."
+  :line
+)

@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Introduction to Algebra（A.I. Kostrikin）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Introduction to Algebra（A.I. Kostrikin）") :attributes (list :heading-level 1 :id "introduction-to-algebra-a-i-kostrikin"))
+  "Topic: algebra"
+  "Language: EN"
+  "Level: 入门"
+  "Lines: 12966"
+  "Pages: 600"
+  "Size: 1366221 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/introduction-to-algebra-a-i-kostrikin#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/algebra"
+  :line
+)

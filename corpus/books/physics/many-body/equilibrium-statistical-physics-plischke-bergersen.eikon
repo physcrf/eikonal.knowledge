@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Equilibrium Statistical Physics（Plischke, Bergersen）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Equilibrium Statistical Physics（Plischke, Bergersen）") :attributes (list :heading-level 1 :id "equilibrium-statistical-physics-plischke-bergersen"))
+  "Topic: many-body"
+  "Pages: 639"
+  "Size: 1277553 bytes"
+  :line
+  "Source"
+  "[[sources/physics/many-body/equilibrium-statistical-physics-plischke-bergersen#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/many-body"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "EQUILIBRIUM STATISTICAL PHYSICS 3rd Edition Michael Pilschke Birger Bergersen World Scientific<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

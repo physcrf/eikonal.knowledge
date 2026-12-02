@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: A. I. Kostrikin
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "A. I. Kostrikin") :attributes (list :heading-level 1 :id "a-i-kostrikin"))
+  "Books: 0"
+  :line
+)

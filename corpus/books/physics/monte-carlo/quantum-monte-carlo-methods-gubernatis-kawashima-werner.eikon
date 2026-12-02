@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）") :attributes (list :heading-level 1 :id "quantum-monte-carlo-methods-gubernatis-kawashima-werner"))
+  "Topic: monte carlo"
+  "Pages: 502"
+  "Size: 1220450 bytes"
+  :line
+  "Source"
+  "[[sources/physics/monte-carlo/quantum-monte-carlo-methods-gubernatis-kawashima-werner#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/monte-carlo"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Featuring detailed explanations of the major algorithms used in quantum Monte Carlo simulations, this is the first textbook of its kind to provide a pedagogical overview of the field and its applications. The book provides a comprehensive introduction to the Monte Carlo method, its use, and its foun"
+  :line
+)

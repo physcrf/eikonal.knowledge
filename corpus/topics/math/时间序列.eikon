@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 时间序列
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "时间序列") :attributes (list :heading-level 1 :id "时间序列"))
+  "33-金融时间序列分析（Tsay，第2版）.md"
+  :line
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版|33-金融时间序列分析（Tsay，第2版）]]"
+  :line
+)

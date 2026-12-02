@@ -1,0 +1,28 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Methods of Mathematical Physics（Vol. 1）（Courant & Hilbert）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Methods of Mathematical Physics（Vol. 1）（Courant & Hilbert）") :attributes (list :heading-level 1 :id "methods-of-mathematical-physics-vol-1-courant-hilbert"))
+  "Topic: physics"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 16732"
+  "Pages: 578"
+  "Size: 1246720 bytes"
+  "Publisher: Die Deutsche B"
+  :line
+  "Source"
+  "[[sources/math/physics/methods-of-mathematical-physics-vol-1-courant-hilbert#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/physics"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "I. The Algebra of Linear Transformations and Quadratic Forms ..... 1 | §1. Linear equations and linear transformations ..... 1 | 1. Vectors ..... 1 | 2. Orthogonal systems of vectors. Completeness ..... 3 | 3. Linear transformations. Matrices ..... 5 | 4. Bilinear, quadratic, and Hermitian forms ..... 11 | 5. Orthogonal and unitary transformations ..... 14 | §2. Linear transformations with a linea..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1. Vectors ..... 1 2. Orthogonal systems of vectors. Completeness ..... 3 3. Linear transformations. Matrices ..... 5 4. Bilinear, quadratic, and Hermitian forms ..... 11 5. Orthogonal and unitary transformations ..... 14 §2. Linear transformations with a linear parameter ..... 17 §3. Transformation..."
+  :line
+)

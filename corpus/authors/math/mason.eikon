@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Mason
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Mason") :attributes (list :heading-level 1 :id "mason"))
+  "Books: 1"
+  :line
+  "[[books/math/physics/chebyshev-polynomials-mason-handscomb|Chebyshev Polynomials（Mason & Handscomb）]]"
+  :line
+)

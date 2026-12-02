@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: determinant/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "determinant/") :attributes (list :heading-level 1 :id "determinant"))
+  "Books: 4"
+  :line
+  "[[books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir|A Treatise on the Theory of Determinants（Thomas Muir）]]"
+  :line
+  "[[books/math/algebra/determinant/advanced-combinatorics-the-art-of-finite-and-infinite-expansions-louis-comtet|Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）]]"
+  :line
+  "[[books/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar|Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）]]"
+  :line
+  "[[books/math/algebra/determinant/permanents-henryk-minc|Permanents（Henryk Minc）]]"
+  :line
+)

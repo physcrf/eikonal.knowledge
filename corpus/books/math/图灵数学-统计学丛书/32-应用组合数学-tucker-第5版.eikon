@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 32-应用组合数学（Tucker，第5版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "32-应用组合数学（Tucker，第5版）") :attributes (list :heading-level 1 :id "32-应用组合数学-tucker-第5版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 12262"
+  "Pages: 363"
+  "Size: 981094 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/tucker|Tucker]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## 第一部分 图论 | 第1章 图论入门……3 | 1.1 图模型……3 | 1.2 同构……11 | 1.3 边计数……19 | 1.4 可平面图……25 | 1.5 小结及参考文献……35 | 第2章 覆盖回路和图着色……40 | 2.1 欧拉圈……40 | 2.2 哈密顿回路……46 | 2.3 图着色……55 | 2.4 着色定理……62 | 2.5 小结及参考文献……69"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "第1章 图论入门……3 1.3 边计数……19 1.4 可平面图……25 1.5 小结及参考文献……35 第2章 覆盖回路和图着色……40 2.1 欧拉圈……40 2.2 哈密顿回路……46 2.3 图着色……55 2.4 着色定理……62 2.5 小结及参考文献……69..."
+  :line
+)

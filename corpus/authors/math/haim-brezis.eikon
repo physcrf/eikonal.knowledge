@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Haim Brezis
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Haim Brezis") :attributes (list :heading-level 1 :id "haim-brezis"))
+  "Books: 1"
+  :line
+  "[[books/math/functional-analysis/泛函分析-haim-brezis|泛函分析（Haim Brezis）]]"
+  :line
+)

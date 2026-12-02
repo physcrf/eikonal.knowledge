@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: NIL
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "NIL") :attributes (list :heading-level 1 :id "nil"))
+  "Books: 1"
+  :line
+  "[[books/math/the-numerical-solution-of-volterra-equations-brunner|The Numerical Solution of Volterra Equations（Brunner）]]"
+  :line
+)

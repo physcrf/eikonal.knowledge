@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Volume 3（Harry Bateman Late Professor of Mathematics）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Volume 3（Harry Bateman Late Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-3-harry-bateman-late-professor-of-mathematics"))
+  "Topic: handbook"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 10337"
+  "Pages: 308"
+  "Size: 625971 bytes"
+  "Publisher: Harry Bateman"
+  :line
+  "Source"
+  "[[sources/math/handbook/volume-3-harry-bateman-late-professor-of-mathematics#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/harry-bateman|Harry Bateman]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/handbook"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Terence Tao
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Terence Tao") :attributes (list :heading-level 1 :id "terence-tao"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
+  :line
+)

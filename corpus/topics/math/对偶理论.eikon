@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 对偶理论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "对偶理论") :attributes (list :heading-level 1 :id "对偶理论"))
+  "Applied Functional Analysis（Eberhar; Online Convex Optimization（CNPq）.md"
+  :line
+  "Books: 0"
+  :line
+)

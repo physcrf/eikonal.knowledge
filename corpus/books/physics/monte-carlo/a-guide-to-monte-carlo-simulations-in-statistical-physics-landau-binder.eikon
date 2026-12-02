@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）") :attributes (list :heading-level 1 :id "a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder"))
+  "Topic: monte carlo"
+  "Pages: 489"
+  "Size: 1259853 bytes"
+  :line
+  "Source"
+  "[[sources/physics/monte-carlo/a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/monte-carlo"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "David P. Landau & Kurt Binder <｜end▁of▁sentence｜> <--- Page Split ---> This page intentionally left blank<｜end▁of▁sentence｜> <--- Page Split ---> Third Edition Dealing with all aspects of Monte Carlo simulation of complex physical systems encountered in condensed-matter physics and statistical mecha"
+  :line
+)

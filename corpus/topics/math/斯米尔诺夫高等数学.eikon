@@ -1,0 +1,32 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 斯米尔诺夫高等数学/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "斯米尔诺夫高等数学/") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学"))
+  "Books: 11"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第一卷-b-и-смирнов|斯米尔诺夫高等数学 第一卷（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第三分册-b-h-смирнов|斯米尔诺夫高等数学 第三卷 第三分册（B. H. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）]]"
+  :line
+)

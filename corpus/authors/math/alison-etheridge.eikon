@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Alison Etheridge
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Alison Etheridge") :attributes (list :heading-level 1 :id "alison-etheridge"))
+  "Books: 2"
+  :line
+  "[[books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge|06-金融数学教程 英文版（Alison Etheridge）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版|06-金融数学教程（Alison Etheridge，第1版）]]"
+  :line
+)

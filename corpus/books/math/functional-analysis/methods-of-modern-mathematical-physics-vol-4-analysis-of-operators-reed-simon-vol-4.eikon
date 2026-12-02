@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4"))
+  "Topic: functional"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 11191"
+  "Pages: 404"
+  "Size: 1091686 bytes"
+  "Publisher: Mathematics"
+  :line
+  "Source"
+  "[[sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/reed|Reed]]"
+  "[[authors/math/simon|Simon]]"
+  "[[authors/math/ode|ODE]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/functional"
+  :line
+)

@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 概率 第2卷（施利亚耶夫，第3版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "概率 第2卷（施利亚耶夫，第3版）") :attributes (list :heading-level 1 :id "概率-第2卷-施利亚耶夫-第3版"))
+  "Topic: stochastic"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 15816"
+  "Pages: 381"
+  "Size: 928461 bytes"
+  :line
+  "Source"
+  "[[sources/math/stochastic/概率-第2卷-施利亚耶夫-第3版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/施利亚耶夫|施利亚耶夫]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/stochastic"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1. 强平稳随机变量序列 (34) 2. 保测变换 (34) 3. 关于保测变换的庞加莱定理 (36) 4. 练习题 (36) §2. 遍历性与混合性 (37) 1. 保测变换的遍历性 (37) 2. 变换的混合性及其与遍历性的关系 (39) 3. 练习题 (39) §3. 遍历性定理 (40) 1. 毕达哥拉斯 — 辛钦定理 (40)..."
+  :line
+)

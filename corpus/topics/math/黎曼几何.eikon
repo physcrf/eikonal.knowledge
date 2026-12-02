@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 黎曼几何
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "黎曼几何") :attributes (list :heading-level 1 :id "黎曼几何"))
+  "Volume 3（Harry Bateman Late Profess; Modern Geometry Methods and Applica"
+  :line
+  "Books: 0"
+  :line
+)

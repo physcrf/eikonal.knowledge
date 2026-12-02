@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Convex Optimization/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Convex Optimization/") :attributes (list :heading-level 1 :id "convex-optimization"))
+  "Books: 3"
+  :line
+  "[[books/math/optimazition/convex-optimization/convex-optimization-slides-boyd-vandenberghe|Convex Optimization - Slides（Boyd & Vandenberghe）]]"
+  :line
+  "[[books/math/optimazition/convex-optimization/convex-optimization-solutions-boyd-vandenberghe|Convex Optimization - Solutions（Boyd & Vandenberghe）]]"
+  :line
+  "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
+  :line
+)

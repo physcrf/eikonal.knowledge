@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 代数学引论（第3卷）（柯斯特利金）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "代数学引论（第3卷）（柯斯特利金）") :attributes (list :heading-level 1 :id "代数学引论-第3卷-柯斯特利金"))
+  "Topic: algebra"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 8550"
+  "Pages: 250"
+  "Size: 642355 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/代数学引论-第3卷-柯斯特利金#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/algebra"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## 《俄罗斯数学教材选译》序 | ## 前言 | 第 1 章 群论的构造 ..... 1 | §1 小维数的典型群 ..... 1 | 1. 一般概念 ..... 1 | 2. 群 SU(2), SO(3) 的参数化 ..... 2 | 3. 满同态 SU(2) → SO(3) ..... 4 | 4. 群 SO(3) 的几何表示 ..... 6 | 5. 四元数 ..... 6 | 习题 ..... 9 | §2 子群的陪集 ..... 10 | 1. 初等性质 ..... 10 | 2. 循环群的结构 ..... 12 | 习题 ..... 13 | §3 群在集合上的作用 ..... 14"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1. 一般概念 ..... 1 2. 群 SU(2), SO(3) 的参数化 ..... 2 3. 满同态 SU(2) → SO(3) ..... 4 4. 群 SO(3) 的几何表示 ..... 6 5. 四元数 ..... 6 §2 子群的陪集 ..... 10 1. 初等性质 ..... 10 2. 循环群的结构 ..... 12 习题 ..... 13 §3 群在集合上的作用 ..... 14..."
+  :line
+)

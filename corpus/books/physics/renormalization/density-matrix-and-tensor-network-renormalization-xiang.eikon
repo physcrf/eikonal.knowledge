@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Density Matrix and Tensor Network Renormalization（Xiang）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Density Matrix and Tensor Network Renormalization（Xiang）") :attributes (list :heading-level 1 :id "density-matrix-and-tensor-network-renormalization-xiang"))
+  "Topic: renormalization"
+  "Pages: 454"
+  "Size: 1710723 bytes"
+  :line
+  "Source"
+  "[[sources/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/renormalization"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "TAO XIANG TENSOR NETWORK RENORMALIZATION<｜end▁of▁sentence｜> <--- Page Split ---> RENORMALIZATION Renormalization group theory of tensor network states provides a powerful tool for studying quantum many-body problems and a new paradigm for understanding entangled structures of complex systems. In rec"
+  :line
+)

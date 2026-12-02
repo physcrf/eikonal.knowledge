@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 数论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "数论") :attributes (list :heading-level 1 :id "数论"))
+  "Volume 3（Harry Bateman Late Profess; 数学物理方法（梁昆淼，第1版）.md"
+  :line
+  "Books: 7"
+  :line
+  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版|复变函数论基础（沈燮昌，第1版）]]"
+  :line
+  "[[books/math/functional-analysis/函数论与泛函分析初步-柯尔莫戈洛夫-第7版|函数论与泛函分析初步（柯尔莫戈洛夫，第7版）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版|线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）]]"
+  :line
+  "[[books/math/physics/数学物理方法-梁昆淼-第1版|数学物理方法（梁昆淼，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版|23-数论导引（Hardy，第5版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/46-哈代数论-hardy-第6版|46-哈代数论（Hardy，第6版）]]"
+  :line
+)

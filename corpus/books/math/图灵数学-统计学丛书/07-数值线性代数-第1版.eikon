@@ -1,0 +1,24 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 07-数值线性代数（第1版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "07-数值线性代数（第1版）") :attributes (list :heading-level 1 :id "07-数值线性代数-第1版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 9586"
+  "Pages: 325"
+  "Size: 829030 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/07-数值线性代数-第1版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第Ⅰ部分 基础 | 第1讲 矩阵-向量乘法……3 | 第2讲 正交向量和矩阵……10 | 第3讲 范数……15 | 第4讲 奇异值分解……22 | 第5讲 SVD 的进一步讨论……28 | 第Ⅱ部分 QR 因子分解和最小二乘 | 第6讲 投影算子……35 | 第7讲 QR 因子分解……41 | 第8讲 格拉姆-施密特正交化……48 | 第9讲 MATLAB……53 | 第10讲 豪斯霍尔德三角形化……58 | 第11讲 最小二乘问题……66 | 第Ⅲ部分 条件和稳定性 | 第12讲 条件和条件数……77"
+  :line
+)

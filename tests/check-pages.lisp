@@ -1,0 +1,38 @@
+;;;; eikonal.wiki — generated navigation tests.
+(cl:in-package #:eikonal.wiki.tests)
+
+(let* ((directory (temporary-directory))
+       (math (parse-ocr-readme (write-math-readme directory)))
+       (physics (parse-ocr-readme (write-physics-readme directory)))
+       (output (merge-pathnames "corpus/" directory))
+       (paths (generate-navigation (list math physics) output)))
+  (with-test ("navigation writes index, book cards, and topic pages")
+    (check-true (plusp (length paths)) "some pages generated")
+    (check-true (probe-file (merge-pathnames "index.eikon" output))
+                "top index exists")
+    (check-true (probe-file (merge-pathnames "books/math/index.eikon" output))
+                "book index exists")
+    (check-true (probe-file (merge-pathnames "topics/math/algebra.eikon" output))
+                "topic page exists")
+    (check-true (probe-file (merge-pathnames "authors/math/alice.eikon" output))
+                "author page exists"))
+
+  (with-test ("navigation pages form a link graph")
+    (let* ((corpus (scan-corpus output))
+           (index (wiki-corpus-index corpus))
+           (topic-page (wiki-index-page index "topics/math/algebra")))
+      (check-true (not (null topic-page)) "topic page is indexed")
+      (check-true (search "books/math/dir/a"
+                          (wiki-page-text topic-page))
+                  "topic page links to the book card")
+      (check-true (member "books/math/dir/a"
+                          (mapcar (lambda (link)
+                                    (wiki-link-target link))
+                                  (wiki-page-links topic-page))
+                          :test #'string=)
+                  "link target is extracted")
+      (let ((book-page (wiki-index-page index "books/math/dir/a")))
+        (check-true (not (null book-page)) "book card is indexed")
+        (check-true (search "sources/math/dir/a#p-1"
+                            (wiki-page-text book-page))
+                    "book card points at the evidence page")))))

@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Quantum Computation and Quantum Information（Nielsen, Chuang）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Quantum Computation and Quantum Information（Nielsen, Chuang）") :attributes (list :heading-level 1 :id "quantum-computation-and-quantum-information-nielsen-chuang"))
+  "Topic: quantum information"
+  "Pages: 710"
+  "Size: 2189042 bytes"
+  :line
+  "Source"
+  "[[sources/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/quantum-information"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

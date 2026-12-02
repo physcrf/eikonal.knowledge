@@ -1,0 +1,36 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 连续性
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
+  "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 04-实用非参数统计（第3版）.md"
+  :line
+  "Books: 12"
+  :line
+  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版|高等数学习题全解指南 上册（同济七版，第7版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰|第一卷 第一分册（R.柯朗 F.约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰|第二卷 第一分册（R. 柯朗 F. 约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第一册-原版|数学分析新讲 第一册（原版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce|数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第一卷-第8版|微积分学教程 第一卷（第8版）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版|线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版|03-流形上的微积分（双语版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong|43-基础拓扑学（Armstrong）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗|图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）]]"
+  :line
+)

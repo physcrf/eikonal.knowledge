@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 函数论与泛函分析初步（柯尔莫戈洛夫，第7版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "函数论与泛函分析初步（柯尔莫戈洛夫，第7版）") :attributes (list :heading-level 1 :id "函数论与泛函分析初步-柯尔莫戈洛夫-第7版"))
+  "Topic: functional"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 18224"
+  "Pages: 471"
+  "Size: 1115546 bytes"
+  :line
+  "Source"
+  "[[sources/math/functional-analysis/函数论与泛函分析初步-柯尔莫戈洛夫-第7版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/柯尔莫戈洛夫|柯尔莫戈洛夫]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/functional"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第一章 集论初步 ..... 1 | § 1. 集的概念. 集上的运算 ..... 1 | 1. 基本定义(1) 2. 集上的运算(1) | § 2. 映射. 分类 ..... 3 | 1. 集的映射. 函数的一般概念(3) 2. 分类. 等价关系(5) | § 3. 集的对等性. 集的势的概念 ..... 7 | 1. 有限集与无限集(7) 2. 可数集(8) 3. 集的对等性(9) 4. 实数集的不可数性(11) 5. 康托尔-伯恩斯坦(Cantor-Bernstein)定理(12) 6. 集的势的概念(12) | § 4. 有序集. 超限数 ..... 14 | 1. 偏序集(14) 2. 保序映射(15) 3. 序型. 有序集(15) 4. 有序集的有序和(16) 5. 良序集. 超限数(16) 6. 序数的比较(17) 7. 选择公理. 策梅洛定理及与其等价的其他命题(19) 8..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§ 1. 集的概念. 集上的运算 ..... 1 1. 基本定义(1) 2. 集上的运算(1) § 2. 映射. 分类 ..... 3 1. 集的映射. 函数的一般概念(3) 2. 分类. 等价关系(5) § 3. 集的对等性. 集的势的概念 ..... 7 1. 有限集与无限集(7) 2. 可数集(8) 3. 集的对等性(9) 4. 实数集的不可数性(11) 5. 康托尔-伯恩斯坦(Cantor-Bernstein)定理(12) 6. 集的势的概念(12) § 4. 有序集. 超限数 ..... 14 1. 偏序集(14) 2. 保序映射(15) 3. 序型. 有序集(15) 4. 有序集的..."
+  :line
+)

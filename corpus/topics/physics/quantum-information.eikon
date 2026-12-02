@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: quantum information
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
+  ": Quantum information, quantum computation, quantum chaos"
+  :line
+  "Books: 3"
+  :line
+  "[[books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al|An Introduction to the Thermodynamics of Quantum Information（Goold et al.）]]"
+  :line
+  "[[books/physics/quantum-information/quantum-signatures-of-chaos-haake|Quantum Signatures of Chaos（Haake）]]"
+  :line
+  "[[books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang|Quantum Computation and Quantum Information（Nielsen, Chuang）]]"
+  :line
+)

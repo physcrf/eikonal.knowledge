@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Volume 1（Harry Bateman Lale Professor of Mathematics）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Volume 1（Harry Bateman Lale Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-1-harry-bateman-lale-professor-of-mathematics"))
+  "Topic: handbook"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 10676"
+  "Pages: 314"
+  "Size: 619930 bytes"
+  "Publisher: Harry Bateman"
+  :line
+  "Source"
+  "[[sources/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/harry-bateman|Harry Bateman]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/handbook"
+  :line
+)

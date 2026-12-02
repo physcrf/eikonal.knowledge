@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: V. A. Yakubovich
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "V. A. Yakubovich") :attributes (list :heading-level 1 :id "v-a-yakubovich"))
+  "Books: 0"
+  :line
+)

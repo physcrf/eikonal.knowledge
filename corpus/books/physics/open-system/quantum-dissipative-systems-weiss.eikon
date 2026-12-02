@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Quantum Dissipative Systems（Weiss）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Quantum Dissipative Systems（Weiss）") :attributes (list :heading-level 1 :id "quantum-dissipative-systems-weiss"))
+  "Topic: open system"
+  "Pages: 462"
+  "Size: 1402372 bytes"
+  :line
+  "Source"
+  "[[sources/physics/open-system/quantum-dissipative-systems-weiss#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/open-system"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Vol. 10 SYSTEMS Second Edition Ulrich Weiss Institute for Theoretical Physics University of Stuttgart<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

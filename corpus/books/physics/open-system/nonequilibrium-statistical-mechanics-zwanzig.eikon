@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Nonequilibrium Statistical Mechanics（Zwanzig）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Nonequilibrium Statistical Mechanics（Zwanzig）") :attributes (list :heading-level 1 :id "nonequilibrium-statistical-mechanics-zwanzig"))
+  "Topic: open system"
+  "Pages: 230"
+  "Size: 461433 bytes"
+  :line
+  "Source"
+  "[[sources/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/open-system"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Robert Zwanzig OXFORD UNIVERSITY PRESS 2001<｜end▁of▁sentence｜> <--- Page Split ---> UNIVERSITY PRESS Oxford New York Athens Auckland Bangkok Bogotá Buenos Aires Cape Town"
+  :line
+)

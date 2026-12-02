@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Numerical Optimization（Frederick V. Field）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Numerical Optimization（Frederick V. Field）") :attributes (list :heading-level 1 :id "numerical-optimization-frederick-v-field"))
+  "Topic: Numerical Optimization/"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 17419"
+  "Pages: 651"
+  "Size: 1496474 bytes"
+  "Publisher: Department"
+  :line
+  "Source"
+  "[[sources/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/frederick-v-field|Frederick V. Field]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/numerical-optimization"
+  :line
+)

@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Samuel Kotz
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Samuel Kotz") :attributes (list :heading-level 1 :id "samuel-kotz"))
+  "Books: 0"
+  :line
+)

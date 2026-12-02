@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 内积空间
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "内积空间") :attributes (list :heading-level 1 :id "内积空间"))
+  "Matrix Analysis（Rajendra Bhatia, 2n; 最优化导论（Chong & Zak，第4版）.md"
+  :line
+  "Books: 1"
+  :line
+  "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"
+  :line
+)

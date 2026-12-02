@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 35-纯数学教程 纪念版（Hardy，第1版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "35-纯数学教程 纪念版（Hardy，第1版）") :attributes (list :heading-level 1 :id "35-纯数学教程-纪念版-hardy-第1版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 18230"
+  "Pages: 507"
+  "Size: 1179648 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 实变量……1 | 1. 实数……1 | 2. 用直线上的点表示有理数……1 | 3. 无理数……2 | 4. 无理数（续）……6 | 5. 无理数（续）……7 | 6. 无理数（续）……9 | 7. 无理数（续）……10 | 8. 实数……11 | 9. 实数之间的大小关系……12 | 10. 实数的代数运算……13 | 11. 实数的代数运算（续）……15 | 12. 数  \\( \\sqrt{2} \\) ……15 | 13. 二次根式……16 | 14. 关于二次根式的某些定理……17"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "3. 第 8 章杂例中的例 24 是新添加的. J. E. Littlewood 这一版里的改变是第 2 版以来最重大的。全书重新排版了，这使得我有机会放手改写它。 我删去了原来的附录 2(关于记号 “O, o, ~”), 并将其中的内容合并到正文中合适的地方. 改写了第 6 章和第 7 章中讨论微分系数的基本性质的部分内容. 在此, 我发现 de la Vallée-Poussin 的 Cours d'analyse 一书是一部极好的导引, 我确信本书的这一部分有了很大的改进. 这些重要的改变自然涉及到许多细小的校订. 我从过去 20 年里剑桥数学的学士荣誉学位考试 (Mathematica..."
+  :line
+)

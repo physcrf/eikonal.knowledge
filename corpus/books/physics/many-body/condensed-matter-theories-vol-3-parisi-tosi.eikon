@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Condensed Matter Theories Vol 3（Parisi, Tosi）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Condensed Matter Theories Vol 3（Parisi, Tosi）") :attributes (list :heading-level 1 :id "condensed-matter-theories-vol-3-parisi-tosi"))
+  "Topic: many-body"
+  "Pages: 394"
+  "Size: 1124036 bytes"
+  :line
+  "Source"
+  "[[sources/physics/many-body/condensed-matter-theories-vol-3-parisi-tosi#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/many-body"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "MATTER THEORIES VOLUME 3<｜end▁of▁sentence｜> <--- Page Split ---> R. F. Bishop (UMIST, Manchester, U.K.) J. W. Clark (Washington University, St. Louis, Missouri, U.S.A.) M. de Llano (North Dakota State University, Fargo, North Dakota, U.S.A.) F. B. Malik (Southern Illinois University at Carbondale, C"
+  :line
+)

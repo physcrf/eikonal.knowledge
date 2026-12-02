@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов"))
+  "Topic: 斯米尔诺夫高等数学/"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 9823"
+  "Pages: 306"
+  "Size: 873984 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/斯米尔诺夫高等数学"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§1 行列式及其性质 // 1 §2 方程组的解法 // 24 第二章 线性变换和二次型 // 59 第三章 群论基础和群的线性表示 // 155 附录 俄国大众数学传统——过去和现在 // 266 编辑手记 // 274..."
+  :line
+)

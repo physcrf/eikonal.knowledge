@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: B. H. Смирнов
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "B. H. Смирнов") :attributes (list :heading-level 1 :id "b-h-смирнов"))
+  "Books: 1"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第三分册-b-h-смирнов|斯米尔诺夫高等数学 第三卷 第三分册（B. H. Смирнов）]]"
+  :line
+)

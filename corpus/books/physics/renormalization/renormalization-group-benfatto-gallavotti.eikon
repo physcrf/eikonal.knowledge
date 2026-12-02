@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Renormalization Group（Benfatto, Gallavotti）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Renormalization Group（Benfatto, Gallavotti）") :attributes (list :heading-level 1 :id "renormalization-group-benfatto-gallavotti"))
+  "Topic: renormalization"
+  "Pages: 151"
+  "Size: 320093 bytes"
+  :line
+  "Source"
+  "[[sources/physics/renormalization/renormalization-group-benfatto-gallavotti#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/renormalization"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "RENORMALIZATION GROUP<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> Princeton University Press Princeton, New Jersey<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

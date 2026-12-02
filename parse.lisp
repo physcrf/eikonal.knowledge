@@ -71,7 +71,9 @@ string values, in file order.  BODY is TEXT after the header."
   (%emit builder (string #\Newline)))
 
 (defun %builder-string (builder)
-  (apply #'concatenate 'string (nreverse (builder-chunks builder))))
+  (with-output-to-string (out)
+    (dolist (chunk (nreverse (builder-chunks builder)))
+      (write-string chunk out))))
 
 (defstruct (%state (:constructor %make-state) (:conc-name state-))
   (anchors '())
@@ -369,6 +371,19 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
           (add alias))))
     (nreverse aliases)))
 
+(defparameter *wiki-page-text-limit* 20000
+  "Maximum characters of body text kept in a page record.
+
+Navigation and link extraction need anchors and links, not whole books; the file
+on disk remains the full text.  Keeping 500MB of OCR text in the index would
+make a full scan need several gigabytes of heap for no navigation benefit.")
+
+(defun %limit-text (text)
+  (if (and *wiki-page-text-limit*
+           (> (length text) *wiki-page-text-limit*))
+      (subseq text 0 *wiki-page-text-limit*)
+      text))
+
 (defun %make-page (relative-path fields title anchors links text format)
   (let* ((explicit-id (%field-value fields "eikonal-id"))
          (id (or explicit-id (wiki-path-id relative-path)))
@@ -383,7 +398,7 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
                     :anchors anchors
                     :links links
                     :fields fields
-                    :text text
+                    :text (%limit-text text)
                     :format format)))
 
 (defun parse-eikon-page (path &key root)
@@ -410,12 +425,24 @@ directory is used.  Returns a WIKI-PAGE.  Page code is read, never evaluated."
             (setf state (%make-state)
                   builder (%make-builder))
             (%emit builder body)))
+        (when (and (%field-value fields "eikonal-wiki-links")
+                   (string-equal (%field-value fields "eikonal-wiki-links")
+                                 "none"))
+          ;; Converted evidence pages keep LaTeX; `[[...]]` there is math, not
+          ;; a wiki link.  The header opts out of link extraction.
+          (setf (state-links state) '()))
         (let* ((page-text (%builder-string builder))
-               (anchors (state-anchors state))
-               (first-heading (find :heading anchors :key #'wiki-anchor-kind)))
+               (anchors (nreverse (state-anchors state)))
+               (first-heading (or (find-if (lambda (anchor)
+                                             (and (eq (wiki-anchor-kind anchor)
+                                                      :heading)
+                                                  (or (null (wiki-anchor-level anchor))
+                                                      (< (wiki-anchor-level anchor) 6))))
+                                           anchors)
+                                  (find :heading anchors :key #'wiki-anchor-kind))))
           (%make-page relative fields
                       (and first-heading (wiki-anchor-title first-heading))
-                      (nreverse anchors)
+                      anchors
                       (nreverse (state-links state))
                       page-text
                       :eikon))))))
@@ -479,10 +506,11 @@ anchors; OCR sentence artifacts are removed.  Links use the same `wiki:` and
                  (%emit-newline builder)
                  (dolist (link (wiki-extract-links line :offset offset))
                    (push link links))))))))
-    (let ((first-heading (find :heading anchors :key #'wiki-anchor-kind)))
+    (let* ((anchors (nreverse anchors))
+           (first-heading (find :heading anchors :key #'wiki-anchor-kind)))
       (%make-page relative nil
                   (and first-heading (wiki-anchor-title first-heading))
-                  (nreverse anchors)
+                  anchors
                   (nreverse links)
                   (%builder-string builder)
                   :markdown))))

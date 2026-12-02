@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）") :attributes (list :heading-level 1 :id "量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基"))
+  "Topic: landau-lifshitz"
+  "Pages: 427"
+  "Size: 860528 bytes"
+  :line
+  "Source"
+  "[[sources/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/landau-lifshitz"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "符号规则……1 绪论……1 § 1. 相对论范围的不确定性关系……1 第一章 光子……5 § 2. 自由电磁场的量子化……5 § 3. 光子……11"
+  :line
+)

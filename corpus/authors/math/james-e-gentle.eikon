@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: James E. Gentle
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "James E. Gentle") :attributes (list :heading-level 1 :id "james-e-gentle"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/matrix/matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle|Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）]]"
+  :line
+)

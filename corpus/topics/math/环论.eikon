@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 环论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "环论") :attributes (list :heading-level 1 :id "环论"))
+  "Methods of Modern Mathematical Phys; Hilbert Transforms（Frederick W. Kin"
+  :line
+  "Books: 0"
+  :line
+)

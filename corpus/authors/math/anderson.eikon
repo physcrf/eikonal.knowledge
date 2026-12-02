@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Anderson
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Anderson") :attributes (list :heading-level 1 :id "anderson"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版|51-多元统计分析导论（Anderson，第3版）]]"
+  :line
+)

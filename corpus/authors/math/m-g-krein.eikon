@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: M. G. Krein
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "M. G. Krein") :attributes (list :heading-level 1 :id "m-g-krein"))
+  "Books: 0"
+  :line
+)

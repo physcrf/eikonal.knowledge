@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 群论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "群论") :attributes (list :heading-level 1 :id "群论"))
+  "Group Theory in a Nutshell for Phys; 代数学引论（第3卷）（柯斯特利金）.md"
+  :line
+  "Books: 3"
+  :line
+  "[[books/math/algebra/代数学引论-第3卷-柯斯特利金|代数学引论（第3卷）（柯斯特利金）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"
+  :line
+)

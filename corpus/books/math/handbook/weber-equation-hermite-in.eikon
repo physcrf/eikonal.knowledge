@@ -1,0 +1,28 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Weber Equation（Hermite in）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Weber Equation（Hermite in）") :attributes (list :heading-level 1 :id "weber-equation-hermite-in"))
+  "Topic: handbook"
+  "Language: EN"
+  "Level: 入门"
+  "Lines: 655"
+  "Pages: 24"
+  "Size: 44544 bytes"
+  :line
+  "Source"
+  "[[sources/math/handbook/weber-equation-hermite-in#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/weber|Weber]]"
+  "[[authors/math/hermite|Hermite]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/handbook"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "\\[ U^{\\prime\\prime}(z)-2z U^{\\prime}(z)+2\\kappa U(z)=0, \\] which is satisfied by the Hermite polynomials \\[ U_{\\star}=(-1)^{\\kappa}e^{\\kappa^{2}}\\frac{d^{\\kappa}(e^{-z^{2}})}{d z^{\\kappa}} \\] when the parameter  \\( \\kappa \\)  is a positive integer, has been widely discussed. The forms of its solutio..."
+  :line
+)

@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: N. L. Johnson
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "N. L. Johnson") :attributes (list :heading-level 1 :id "n-l-johnson"))
+  "Books: 0"
+  :line
+)

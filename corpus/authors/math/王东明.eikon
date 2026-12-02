@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 王东明
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "王东明") :attributes (list :heading-level 1 :id "王东明"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  :line
+)

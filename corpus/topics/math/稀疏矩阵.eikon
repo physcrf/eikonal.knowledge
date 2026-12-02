@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 稀疏矩阵
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "稀疏矩阵") :attributes (list :heading-level 1 :id "稀疏矩阵"))
+  "Optimization Theory, Methods, and A"
+  :line
+  "Books: 0"
+  :line
+)

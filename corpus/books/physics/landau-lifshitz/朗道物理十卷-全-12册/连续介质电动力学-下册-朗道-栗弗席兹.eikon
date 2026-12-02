@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 连续介质电动力学 下册（朗道，栗弗席兹）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "连续介质电动力学 下册（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "连续介质电动力学-下册-朗道-栗弗席兹"))
+  "Topic: landau-lifshitz"
+  "Pages: 281"
+  "Size: 539513 bytes"
+  :line
+  "Source"
+  "[[sources/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/landau-lifshitz"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "第八章 电磁流体力学……293 § 51 磁场内的流体运动方程……293 § 52. 电磁流体力学波……300 § 53. 切向间隙和旋转瞬间断……308 § 54. 冲击波……316 § 55. 导电流体湍流运动时的自发磁爆……322 第九章 电磁波方程……329 § 56. 色散不存在时电介质内的塌方程……329 § 57. 运动电介质的电动力学……334 § 58. 介电常数的色散……341 § 59. 很高频率时的介电常数……345"
+  :line
+)

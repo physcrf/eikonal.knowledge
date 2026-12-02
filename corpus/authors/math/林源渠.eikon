@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 林源渠
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "林源渠") :attributes (list :heading-level 1 :id "林源渠"))
+  "Books: 1"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析解题指南-林源渠-方企勤|数学分析解题指南（林源渠, 方企勤）]]"
+  :line
+)

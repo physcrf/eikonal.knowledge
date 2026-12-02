@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 贝叶斯方法
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "贝叶斯方法") :attributes (list :heading-level 1 :id "贝叶斯方法"))
+  "40-概率导论（Bertsekas，第1版）.md; 37-计算统计 英文版（Geoff H. Givens, Jennif"
+  :line
+  "Books: 0"
+  :line
+)

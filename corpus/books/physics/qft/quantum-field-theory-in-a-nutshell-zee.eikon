@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Quantum Field Theory in a Nutshell（Zee）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Quantum Field Theory in a Nutshell（Zee）") :attributes (list :heading-level 1 :id "quantum-field-theory-in-a-nutshell-zee"))
+  "Topic: qft"
+  "Pages: 605"
+  "Size: 1649000 bytes"
+  :line
+  "Source"
+  "[[sources/physics/qft/quantum-field-theory-in-a-nutshell-zee#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/qft"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Second Edition A. Zee<｜end▁of▁sentence｜> <--- Page Split ---> “Quantum field theory is an extraordinarily beautiful subject, but it can be an intimidating one. The profound and deeply physical concepts it embodies can get lost, to the beginner, amidst its technicalities. In this book, Zee imparts th"
+  :line
+)

@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 33-金融时间序列分析（Tsay，第2版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "33-金融时间序列分析（Tsay，第2版）") :attributes (list :heading-level 1 :id "33-金融时间序列分析-tsay-第2版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 16141"
+  "Pages: 539"
+  "Size: 1362534 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/tsay|Tsay]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 金融时间序列及其特征 …… 1 | 1.1 资产收益率 …… 2 | 1.2 收益率的分布性质 …… 6 | 1.2.1 统计分布及其矩的回顾 …… 6 | 1.2.2 收益率的分布 …… 11 | 1.2.3 多元收益率 …… 15 | 1.2.4 收益率的似然函数 …… 15 | 1.2.5 收益率的经验性质 …… 16 | 1.3 其他过程 …… 17 | 练习题 …… 20 | 参考文献 …… 20"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1.1 资产收益率 …… 2 1.2 收益率的分布性质 …… 6 1.2.1 统计分布及其矩的回顾 …… 6 1.2.2 收益率的分布 …… 11 1.2.3 多元收益率 …… 15 1.2.4 收益率的似然函数 …… 15 1.2.5 收益率的经验性质 …… 16 1.3 其他过程 …… 17 第2章 线性时间序列分析及其应用 …… 21 2.1 平稳性 …… 21..."
+  :line
+)

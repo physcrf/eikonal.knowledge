@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Kalman滤波
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Kalman滤波") :attributes (list :heading-level 1 :id "kalman滤波"))
+  "Lectures on Modern Convex Optimizat; Multidimensional Systems Theory and"
+  :line
+  "Books: 0"
+  :line
+)

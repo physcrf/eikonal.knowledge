@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Online Convex Optimization（CNPq）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Online Convex Optimization（CNPq）") :attributes (list :heading-level 1 :id "online-convex-optimization-cnpq"))
+  "Topic: Online Convex Optimization/"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 5218"
+  "Pages: 197"
+  "Size: 723456 bytes"
+  :line
+  "Source"
+  "[[sources/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/cnpq|CNPq]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/online-convex-optimization"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "1 Introduction and Preliminaries 3 | 1.1 Notation and Preliminaries 4 | 1.1.1 Sequences 5 | 1.1.2 Probability 6 | 1.1.3 Linear Algebra Results 8 | 2 Online Learning and Online Convex Optimization 10 | 2.1 The Online Learning Setting 11 | 2.2 Examples of Online Learning Problems 15 | 2.2.1 Online Classification 15 | 2.2.2 Prediction with Expert Advice 16 | 2.2.3 Online Regression 18 | 2.2.4 Sequent..."
+  :line
+)

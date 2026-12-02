@@ -1,0 +1,31 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Group Theory in a Nutshell for Physicists（A. Zee）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Group Theory in a Nutshell for Physicists（A. Zee）") :attributes (list :heading-level 1 :id "group-theory-in-a-nutshell-for-physicists-a-zee"))
+  "Topic: group/"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 17625"
+  "Pages: 633"
+  "Size: 1757491 bytes"
+  "Publisher: Princeton University P"
+  :line
+  "Source"
+  "[[sources/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/a-zee|A. Zee]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/group"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "Preface xi | A Brief Review of Linear Algebra 1 | ## Part I: Groups: Discrete or Continuous, Finite or Infinite | I.1 Symmetry and Groups 37 | I.2 Finite Groups 55 | I.3 Rotations and the Notion of Lie Algebra 70 | ## Part II: Representing Group Elements by Matrices | II.1 Representation Theory 89 | II.2 Schur's Lemma and the Great Orthogonality Theorem 101 | II.3 Character Is a Function of Class ..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "2. I will get up to a “faint echo” in the closing parts of this book. 3. George Zweig, who independently discovered the notion of quarks, had this to say about the abstract approach: “Mathematics in the US was taught in a very formal manner. I learned algebra from a wonderful algebraist, Jack McLaug..."
+  :line
+)

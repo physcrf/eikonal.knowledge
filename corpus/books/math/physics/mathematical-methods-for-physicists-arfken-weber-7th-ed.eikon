@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）") :attributes (list :heading-level 1 :id "mathematical-methods-for-physicists-arfken-weber-7th-ed"))
+  "Topic: physics"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 39484"
+  "Pages: 1219"
+  "Size: 2848768 bytes"
+  "Publisher: Arfken"
+  :line
+  "Source"
+  "[[sources/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/weber|Weber]]"
+  "[[authors/math/arfken|Arfken]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/physics"
+  :line
+)

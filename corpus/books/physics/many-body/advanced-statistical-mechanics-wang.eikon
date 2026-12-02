@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Advanced Statistical Mechanics（Wang）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Advanced Statistical Mechanics（Wang）") :attributes (list :heading-level 1 :id "advanced-statistical-mechanics-wang"))
+  "Topic: many-body"
+  "Pages: 225"
+  "Size: 488972 bytes"
+  :line
+  "Source"
+  "[[sources/physics/many-body/advanced-statistical-mechanics-wang#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/many-body"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "STATISTICAL MECHANICS<｜end▁of▁sentence｜> <--- Page Split ---> STATISTICAL MECHANICS<｜end▁of▁sentence｜> <--- Page Split ---> Lectures on Statistical Mechanics by Berthold-Georg Englert"
+  :line
+)

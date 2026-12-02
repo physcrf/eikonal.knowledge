@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 随机矩阵
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "随机矩阵") :attributes (list :heading-level 1 :id "随机矩阵"))
+  "A First Course in Random Matrix The"
+  :line
+  "Books: 0"
+  :line
+)

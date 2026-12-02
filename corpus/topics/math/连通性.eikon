@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 连通性
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "连通性") :attributes (list :heading-level 1 :id "连通性"))
+  "Lie Groups, Lie Algebras, and Repre; Mathematical Analysis II（Zorich）.md"
+  :line
+  "Books: 2"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版|线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong|43-基础拓扑学（Armstrong）]]"
+  :line
+)

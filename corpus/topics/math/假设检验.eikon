@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 假设检验
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "假设检验") :attributes (list :heading-level 1 :id "假设检验"))
+  "31-实验设计与分析（Douglas C. Montgomery，第6; 04-实用非参数统计（第3版）.md"
+  :line
+  "Books: 2"
+  :line
+  "[[books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版|04-实用非参数统计（第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/31-实验设计与分析-douglas-c-montgomery-第6版|31-实验设计与分析（Douglas C. Montgomery，第6版）]]"
+  :line
+)

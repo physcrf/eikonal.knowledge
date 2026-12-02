@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）") :attributes (list :heading-level 1 :id "stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner"))
+  "Topic: Robust optimization/"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 7118"
+  "Pages: 269"
+  "Size: 700826 bytes"
+  :line
+  "Source"
+  "[[sources/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/h-j-kushner|H. J. Kushner]]"
+  "[[authors/math/k-a-ari-rama-mohan|K. A. Ari Rama Mohan]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/robust-optimization"
+  :line
+)

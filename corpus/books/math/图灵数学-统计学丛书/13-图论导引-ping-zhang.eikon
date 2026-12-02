@@ -1,0 +1,31 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 13-图论导引（Ping Zhang）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "13-图论导引（Ping Zhang）") :attributes (list :heading-level 1 :id "13-图论导引-ping-zhang"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 11363"
+  "Pages: 412"
+  "Size: 941056 bytes"
+  "Publisher: The Mc"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/13-图论导引-ping-zhang#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/ping-zhang|Ping Zhang]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 引言……1 | 1.1 图与图模型……1 | 1.2 连通图……8 | 1.3 若干常见的图类……17 | 1.4 多重图与有向图……24 | 第2章 度……27 | 2.1 顶点的度……27 | 2.2 正则图……33 | 2.3 度序列……37 | 2.4 延伸阅读：图与矩阵……41 | 2.5 专题探索：不规则图……44"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1.1 图与图模型……1 1.3 若干常见的图类……17 1.4 多重图与有向图……24 2.1 顶点的度……27 2.2 正则图……33 2.3 度序列……37 2.4 延伸阅读：图与矩阵……41 2.5 专题探索：不规则图……44 第3章 同构图……48 3.1 同构的定义……48..."
+  :line
+)

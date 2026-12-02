@@ -1,0 +1,20 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: optimazition
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "optimazition") :attributes (list :heading-level 1 :id "optimazition"))
+  "Books: 5"
+  :line
+  "[[books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228|Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）]]"
+  :line
+  "[[books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al|Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）]]"
+  :line
+  "[[books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13|Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）]]"
+  :line
+  "[[books/math/optimazition/padé-approximants-vol-2-peter-a-carruthers-los-alamos-national-laboratory-volume-14|Padé Approximants Vol. 2（Peter A. Carruthers Los Alamos National Laboratory，Volume 14）]]"
+  :line
+  "[[books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui|Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）]]"
+  :line
+)

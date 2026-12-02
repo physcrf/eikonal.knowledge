@@ -1,0 +1,28 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Convex Optimization - Slides（Boyd & Vandenberghe）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Convex Optimization - Slides（Boyd & Vandenberghe）") :attributes (list :heading-level 1 :id "convex-optimization-slides-boyd-vandenberghe"))
+  "Topic: Convex Optimization/"
+  "Language: EN"
+  "Level: 入门"
+  "Lines: 5259"
+  "Pages: 301"
+  "Size: 172646 bytes"
+  :line
+  "Source"
+  "[[sources/math/optimazition/convex-optimization/convex-optimization-slides-boyd-vandenberghe#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/vandenberghe|Vandenberghe]]"
+  "[[authors/math/boyd|Boyd]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/convex-optimization"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "3. if (1) is feasible,  \\( u := t \\) ; else  \\( l := t \\) . until  \\( u - l \\leq \\epsilon \\) . requires exactly  \\( \\lceil\\log_{2}((u-l)/\\epsilon)\\rceil \\)  iterations (where u, l are initial values) ## Linear program (LP) minimize  \\( c^{T}x + d \\) subject to  \\( Gx \\preceq h \\) • convex problem wi..."
+  :line
+)

@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 41-数值分析（Sauer，第1版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "41-数值分析（Sauer，第1版）") :attributes (list :heading-level 1 :id "41-数值分析-sauer-第1版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 18603"
+  "Pages: 586"
+  "Size: 1367962 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/sauer|Sauer]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第0章 基础……1 | 0.1 多项式计算……1 | 0.2 二进制数……4 | 0.2.1 十进制到二进制的转换……5 | 0.2.2 二进制到十进制的转换……5 | 0.3 实数的浮点表示……7 | 0.3.1 浮点格式……7 | 0.3.2 机器表示……10 | 0.3.3 浮点数的加法……12 | 0.4 有效数字的损失……15 | 0.5 微积分回顾……18"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "0.1 多项式计算……1 0.2 二进制数……4 0.2.1 十进制到二进制的转换……5 0.2.2 二进制到十进制的转换……5 0.3 实数的浮点表示……7 0.3.1 浮点格式……7 0.3.2 机器表示……10 0.3.3 浮点数的加法……12 0.4 有效数字的损失……15 0.5 微积分回顾……18..."
+  :line
+)

@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 高等数学习题全解指南 上册（同济七版，第7版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "高等数学习题全解指南 上册（同济七版，第7版）") :attributes (list :heading-level 1 :id "高等数学习题全解指南-上册-同济七版-第7版"))
+  "Topic: 同济/"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 15807"
+  "Pages: 400"
+  "Size: 907162 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/同济"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## 《高等数学》(第七版)上册习题全解 | 第一章 函数与极限 ..... 3 | 习题 1-1 映射与函数 ..... 3 | 习题 1-2 数列的极限 ..... 12 | 习题 1-3 函数的极限 ..... 16 | 习题 1-4 无穷小与无穷大 ..... 20 | 习题 1-5 极限运算法则 ..... 23 | 习题 1-6 极限存在准则 两个重要极限 ..... 27 | 习题 1-7 无穷小的比较 ..... 29 | 习题 1-8 函数的连续性与间断点 ..... 31 | 习题 1-9 连续函数的运算与初等函数的连续性 ..... 35 | 习题 1-10 闭区间上连续函数的性质 ..... 39 | 总习题一 ..... 41"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "习题 1-1 映射与函数 ..... 3 习题 1-2 数列的极限 ..... 12 习题 1-3 函数的极限 ..... 16 习题 1-4 无穷小与无穷大 ..... 20 习题 1-5 极限运算法则 ..... 23 习题 1-6 极限存在准则 两个重要极限 ..... 27 习题 1-7 无穷小的比较 ..... 29 习题 1-8 函数的连续性与间断点 ..... 31 习题 1-9 连续函数的运算与初等函数的连续性 ..... 35 习题 1-10 闭区间上连续函数的性质 ..... 39..."
+  :line
+)

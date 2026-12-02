@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Groemer
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Groemer") :attributes (list :heading-level 1 :id "groemer"))
+  "Books: 1"
+  :line
+  "[[books/math/calculus/傅立叶级数和球面调和函数的几何应用-groemer-2nd-ed|傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）]]"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 编码理论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "编码理论") :attributes (list :heading-level 1 :id "编码理论"))
+  "Solving Transcendental Equations（Jo; Introduction to Algebra（A.I. Kostri"
+  :line
+  "Books: 0"
+  :line
+)

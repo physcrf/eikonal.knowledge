@@ -1,0 +1,31 @@
+;;;; eikonal.wiki — Markdown → `.eikon` conversion tests.
+(cl:in-package #:eikonal.wiki.tests)
+
+(let* ((directory (temporary-directory))
+       (source (write-file
+                (merge-pathnames "book.md" directory)
+                (format nil "~a~%Alpha text.~%<--- Page Split --->~%## Section~%Beta text.~%<--- Page Split --->~%Gamma text.~%"
+                        "# Chapter One")))
+       (destination (merge-pathnames "book.eikon" directory))
+       (result (convert-markdown-page source destination
+                                      :title "Book"
+                                      :source-label "book.md")))
+  (with-test ("conversion writes a valid-looking page")
+    (check-equal :ok (conversion-result-status result))
+    (check-true (probe-file destination) "destination exists")
+    (check-equal 3 (conversion-result-pages result))
+    (let ((text (uiop:read-file-string destination)))
+      (check-true (search ";;; eikonal-version: 1" text) "header version")
+      (check-true (search ";;; eikonal-wiki-pages: 3" text) "page count")
+      (check-true (search "eikonal-wiki-source: book.md" text) "source label")))
+
+  (with-test ("converted page exposes page and section anchors")
+    (let* ((page (parse-eikon-page destination))
+           (anchors (mapcar #'wiki-anchor-id (wiki-page-anchors page))))
+      (check-equal "Chapter One" (wiki-page-title page))
+      (check-true (member "p-1" anchors :test #'string=) "first page anchor")
+      (check-true (member "p-2" anchors :test #'string=) "second page anchor")
+      (check-true (member "p-3" anchors :test #'string=) "third page anchor")
+      (check-true (member "section" anchors :test #'string=) "heading anchor")
+      (check-true (search "Alpha text." (wiki-page-text page)) "text kept")
+      (check-true (search "Gamma text." (wiki-page-text page)) "last page kept"))))

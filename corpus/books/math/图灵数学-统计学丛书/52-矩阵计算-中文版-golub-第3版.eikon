@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 52-矩阵计算 中文版（Golub，第3版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "52-矩阵计算 中文版（Golub，第3版）") :attributes (list :heading-level 1 :id "52-矩阵计算-中文版-golub-第3版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 22409"
+  "Pages: 592"
+  "Size: 1505587 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/52-矩阵计算-中文版-golub-第3版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/golub|Golub]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 矩阵乘法 ..... 1 | 1.1 基本算法与记号 ..... 2 | 1.2 利用结构 ..... 13 | 1.3 分块矩阵和算法 ..... 21 | 1.4 向量化与数据重复使用 ..... 30 | 第2章 矩阵分析 ..... 41 | 2.1 线性代数初步 ..... 41 | 2.2 向量范数 ..... 44 | 2.3 矩阵范数 ..... 47 | 2.4 有限精度矩阵计算 ..... 51 | 2.5 正交化与SVD ..... 59 | 2.6 投影与CS分解 ..... 64 | 2.7 正方形线性方程组的敏感性 ..... 69"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1.1 基本算法与记号 ..... 2 1.2 利用结构 ..... 13 1.3 分块矩阵和算法 ..... 21 1.4 向量化与数据重复使用 ..... 30 第2章 矩阵分析 ..... 41 2.1 线性代数初步 ..... 41 2.2 向量范数 ..... 44 2.3 矩阵范数 ..... 47 2.4 有限精度矩阵计算 ..... 51 2.5 正交化与SVD ..... 59..."
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Tadeusz Kaczorek
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Tadeusz Kaczorek") :attributes (list :heading-level 1 :id "tadeusz-kaczorek"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek|Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）]]"
+  :line
+)

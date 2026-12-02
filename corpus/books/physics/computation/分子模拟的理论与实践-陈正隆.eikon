@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 分子模拟的理论与实践（陈正隆）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "分子模拟的理论与实践（陈正隆）") :attributes (list :heading-level 1 :id "分子模拟的理论与实践-陈正隆"))
+  "Topic: computation"
+  "Pages: 358"
+  "Size: 680813 bytes"
+  :line
+  "Source"
+  "[[sources/physics/computation/分子模拟的理论与实践-陈正隆#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/computation"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "本书旨在介绍分子模拟技巧的基本原理与其在实际体系中的应用。分子模拟的方法通常包括以量子力学与经典力学为基础的两部分。为了适应各种领域的读者，本书只介绍以经典力学为基础的模拟方法，并强调这些方法的应用。分子模拟方法已发展数十年，适用的范围愈来愈广、精确度愈来愈高，已成为材料、溶液、表面、生化、药物等方面研究不可缺少的工具。 目前已有一些关于这些方法的外文著作，但大部分艰深难懂，或是局限于某些特殊的领域而不适合分子模拟技术的推广和普及。本书省略各种繁琐公式的推导，尽量以简单易懂的方式说明各种模拟所需的原理。书中以实际的计算例子显示这些原理的应用，以加强读者对应用的认识。本书介绍的模拟原理包括各种力"
+  :line
+)

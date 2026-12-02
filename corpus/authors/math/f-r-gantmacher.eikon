@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: F. R. Gantmacher
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "F. R. Gantmacher") :attributes (list :heading-level 1 :id "f-r-gantmacher"))
+  "Books: 2"
+  :line
+  "[[books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher|The Theory of Matrices, Vol. 1（F. R. Gantmacher）]]"
+  :line
+  "[[books/math/algebra/matrix/the-theory-of-matrices-vol-2-f-r-gantmacher|The Theory of Matrices, Vol. 2（F. R. Gantmacher）]]"
+  :line
+)

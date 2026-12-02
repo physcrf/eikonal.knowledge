@@ -1,0 +1,72 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 微分
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
+  "Mathematical Methods for Physicists; 50-线性代数及其应用导论（Apostol，第1版）.md"
+  :line
+  "Books: 30"
+  :line
+  "[[books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版|高等数学习题全解指南 下册（同济七版，第7版）]]"
+  :line
+  "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
+  :line
+  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  :line
+  "[[books/math/calculus/常微分方程-庞特里亚金-第6版|常微分方程（庞特里亚金，第6版）]]"
+  :line
+  "[[books/math/calculus/常微分方程-阿诺尔德|常微分方程（阿诺尔德）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会|一元函数微分学（丛书编委会）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元|初等微分几何（苏步青, 刘鼎元）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰|第一卷 习题集（R.柯朗 F.约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰|第二卷 第三分册（R. 柯朗 F. 约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰|第二卷 第二分册（R. 柯朗 F. 约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第三册-原版|数学分析新讲 第三册（原版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版|数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版|微积分学教程 第三卷（第8版）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第一卷-b-и-смирнов|斯米尔诺夫高等数学 第一卷（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet|线性与非线性泛函分析及其应用 下册（Ciarlet）]]"
+  :line
+  "[[books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction|微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
+  :line
+  "[[books/math/stochastic/随机过程论-布林斯基-施利亚耶夫|随机过程论（布林斯基, 施利亚耶夫）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版|03-流形上的微积分（双语版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版|19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦|21-微积分入门 II 多元微积分（小平邦彦）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版|25-从微分观点看拓扑（Milnor，第4版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版|35-纯数学教程 纪念版（Hardy，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
+  :line
+)

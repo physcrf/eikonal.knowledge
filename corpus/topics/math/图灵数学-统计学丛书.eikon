@@ -1,0 +1,160 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 图灵数学·统计学丛书
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
+  "Books: 75"
+  :line
+  "[[books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论|01-金融数学 衍生产品定价引论]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak|03-流形上的微积分 英文版（Spivak）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版|03-流形上的微积分（双语版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版|04-实用非参数统计（第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版|05-概率论及其应用 第1卷（Feller，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge|06-金融数学教程 英文版（Alison Etheridge）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版|06-金融数学教程（Alison Etheridge，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/07-数值线性代数-第1版|07-数值线性代数（第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版|08-概率论基础教程（第7版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed|09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版|09-概率统计（DeGroot，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel|10-应用数值线性代数（Demmel）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/11-统计模拟-ross-第4版|11-统计模拟（Ross，第4版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/12-线性代数及其应用-lay-第3版|12-线性代数及其应用（Lay，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang|13-图论导引（Ping Zhang）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/14-随机过程初级教程-ross-第2版|14-随机过程初级教程（Ross, 第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/15-分形几何-第2版|15-分形几何（第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版|16-实分析习题集（Owen Burkinshaw，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/17-应用随机过程-概率模型导论-ross-第9版|17-应用随机过程 概率模型导论（Ross，第9版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版|18-概率论及其应用 第2卷（Feller，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版|19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版|20-微积分入门 I 一元微积分（小平邦彦，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦|21-微积分入门 II 多元微积分（小平邦彦）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版|22-运筹学导论 初级篇（第8版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版|23-数论导引（Hardy，第5版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版|25-从微分观点看拓扑（Milnor，第4版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/26-陶哲轩实分析|26-陶哲轩实分析]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/27-不等式-hardy-第2版|27-不等式（Hardy，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版|28-运筹学导论 高级篇（第8版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/29-线性代数及其应用-习题解答-lax|29-线性代数及其应用 习题解答（Lax）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/29-线性代数及其应用-英文版-lax-2nd-ed|29-线性代数及其应用 英文版（Lax，2nd ed）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版|29-线性代数及其应用（Lax，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版|30-损失模型 从数据到决策（Harry H. Panjer，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed|30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/31-实验设计与分析-douglas-c-montgomery-第6版|31-实验设计与分析（Douglas C. Montgomery，第6版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版|32-应用组合数学（Tucker，第5版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版|33-金融时间序列分析（Tsay，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler|34-线性代数应该这样学 课后答案（Sheldon Axler）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版|34-线性代数应该这样学（Axler，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版|35-纯数学教程 纪念版（Hardy，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版|36-复分析 可视化方法（Needham，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/37-计算统计-英文版-geoff-h-givens-jennifer-a-hoeting-2nd-ed|37-计算统计 英文版（Geoff H. Givens, Jennifer A. Hoeting, 2nd ed）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/37-计算统计-givens-第1版|37-计算统计（Givens，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版|38-金融工程原理（Salih N. Neftci，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版|39-数值分析导论（Kendall E. Atkinson, 第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/40-概率导论-bertsekas-第1版|40-概率导论（Bertsekas，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版|41-数值分析（Sauer，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/42-概率论基础教程-ross-第8版|42-概率论基础教程（Ross，第8版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong|43-基础拓扑学（Armstrong）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版|44-随机过程（伊藤清，第9版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/45-数学分析八讲-辛钦|45-数学分析八讲（辛钦）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/46-哈代数论-hardy-第6版|46-哈代数论（Hardy，第6版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax|47-泛函分析 英文版（Lax）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/47-泛函分析-lax|47-泛函分析（Lax）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker|48-实用微积分 英文版（James S. Walker）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/48-实用微积分-第3版|48-实用微积分（第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski|49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-第1版|49-普林斯顿微积分读本（第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版|50-线性代数及其应用导论（Apostol，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed|51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版|51-多元统计分析导论（Anderson，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清|52-伊藤清概率论（伊藤清）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/52-矩阵计算-中文版-golub-第3版|52-矩阵计算 中文版（Golub，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版|52-矩阵计算 英文版（Golub，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版|53-应用随机过程 概率模型导论（Ross，第10版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/eecs应用概率论-jean-walrand-第1版|EECS应用概率论（Jean Walrand，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗|图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆|图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版|实用多元统计分析（Johnson & Wichern，第6版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-第3版|陶哲轩实分析（第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor|随机过程高级教程（Karlin & Taylor）]]"
+  :line
+)

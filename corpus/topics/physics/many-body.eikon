@@ -1,0 +1,88 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: many-body
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
+  ": Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
+  :line
+  "Books: 38"
+  :line
+  "[[books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen|Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）]]"
+  :line
+  "[[books/physics/many-body/potential-scattering-in-atomic-physics-burke|Potential Scattering in Atomic Physics（Burke）]]"
+  :line
+  "[[books/physics/many-body/fermi-surface-effects-kondo-springford|Fermi Surface Effects（Kondo, Springford）]]"
+  :line
+  "[[books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres|Theory of Quantum Liquids Vol II（Nozieres）]]"
+  :line
+  "[[books/physics/many-body/advanced-statistical-mechanics-wang|Advanced Statistical Mechanics（Wang）]]"
+  :line
+  "[[books/physics/many-body/the-method-of-second-quantization-berezin|The Method of Second Quantization（Berezin）]]"
+  :line
+  "[[books/physics/many-body/mathematical-statistical-mechanics-thompson|Mathematical Statistical Mechanics（Thompson）]]"
+  :line
+  "[[books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume|Statistical Physics II（Kubo, Toda, Hashitsume）]]"
+  :line
+  "[[books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler|Quantum Thermodynamics（Gemmer, Michel, Mahler）]]"
+  :line
+  "[[books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio|A Course in Quantum Many-Body Theory（Fabrizio）]]"
+  :line
+  "[[books/physics/many-body/symmetry-of-many-electron-systems-kaplan|Symmetry of Many-Electron Systems（Kaplan）]]"
+  :line
+  "[[books/physics/many-body/methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski|Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）]]"
+  :line
+  "[[books/physics/many-body/theory-of-quantum-liquids-vol-i-pines-nozieres|Theory of Quantum Liquids Vol I（Pines, Nozieres）]]"
+  :line
+  "[[books/physics/many-body/theory-of-interacting-fermi-systems-nozieres|Theory of Interacting Fermi Systems（Nozieres）]]"
+  :line
+  "[[books/physics/many-body/condensed-matter-theories-vol-3-parisi-tosi|Condensed Matter Theories Vol 3（Parisi, Tosi）]]"
+  :line
+  "[[books/physics/many-body/strongly-correlated-systems-avella-mancini|Strongly Correlated Systems（Avella, Mancini）]]"
+  :line
+  "[[books/physics/many-body/many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg|Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）]]"
+  :line
+  "[[books/physics/many-body/principles-of-the-theory-of-solids-ziman|Principles of the Theory of Solids（Ziman）]]"
+  :line
+  "[[books/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek|Fractional Statistics and Anyon Superconductivity（Wilczek）]]"
+  :line
+  "[[books/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett|Qualitative Methods in Quantum Theory（Migdal, Leggett）]]"
+  :line
+  "[[books/physics/many-body/the-kondo-problem-to-heavy-fermions-hewson|The Kondo Problem to Heavy Fermions（Hewson）]]"
+  :line
+  "[[books/physics/many-body/固体物理导论-kittel|固体物理导论（Kittel）]]"
+  :line
+  "[[books/physics/many-body/green-functions-in-quantum-physics-economou|Green Functions in Quantum Physics（Economou）]]"
+  :line
+  "[[books/physics/many-body/strongly-correlated-systems-fazekas|Strongly Correlated Systems（Fazekas）]]"
+  :line
+  "[[books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen|Thermodynamics and an Introduction to Thermostatistics（Callen）]]"
+  :line
+  "[[books/physics/many-body/the-theory-of-quantum-liquids-pines|The Theory of Quantum Liquids（Pines）]]"
+  :line
+  "[[books/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello|Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）]]"
+  :line
+  "[[books/physics/many-body/固体理论-李正中|固体理论（李正中）]]"
+  :line
+  "[[books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka|Quantum Theory of Many-Particle Systems（Fetter, Walecka）]]"
+  :line
+  "[[books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2|Quantum Theory of Many-Particle Systems（Fetter, Walecka）2]]"
+  :line
+  "[[books/physics/many-body/equilibrium-statistical-physics-plischke-bergersen|Equilibrium Statistical Physics（Plischke, Bergersen）]]"
+  :line
+  "[[books/physics/many-body/量子系统格林函数法的理论与应用-王怀玉|量子系统格林函数法的理论与应用（王怀玉）]]"
+  :line
+  "[[books/physics/many-body/polarons-in-advanced-materials-alexandrov|Polarons in Advanced Materials（Alexandrov）]]"
+  :line
+  "[[books/physics/many-body/understanding-quantum-phase-transitions-carr|Understanding Quantum Phase Transitions（Carr）]]"
+  :line
+  "[[books/physics/many-body/many-particle-physics-mahan|Many-Particle Physics（Mahan）]]"
+  :line
+  "[[books/physics/many-body/solid-state-physics-ashcroft-mermin|Solid State Physics（Ashcroft, Mermin）]]"
+  :line
+  "[[books/physics/renormalization/introduction-to-tensor-network-methods-montangero|Introduction to Tensor Network Methods（Montangero）]]"
+  :line
+  "[[books/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang|Density Matrix and Tensor Network Renormalization（Xiang）]]"
+  :line
+)
