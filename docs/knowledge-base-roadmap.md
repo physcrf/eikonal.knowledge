@@ -117,8 +117,12 @@
     → 408 本全量 chunk（去掉 alias 后约 41 万，命令会自动读 dedupe 映射）
     全文；`algebra` / `integral` / `量子力学` 都能回到 `source#p-N`。
   - 倒排索引按 token postings 存储，查询只扫 query term 的 postings。
-- 待做：倒排索引快照（当前全量索引在内存中）、bge-m3 / bge-reranker
-  （TEI 可选系统）、引用校验、`suspect` 降权。
+- **可选向量/重排（2026-12-03）**：`eikonal.rag/tei` 提供 TEI/OpenAI 兼容的
+  embedder/reranker 与 `rag-rerank-hits`；JSON 读取自带、transport 可注入，
+  `make tei-test` 5 项 mock 通过。实际 bge-m3/reranker 运行需要宿主机 GPU
+  栈（`~/.local-models/serve/`），本会话沙箱看不到 NVIDIA 驱动。
+- 待做：倒排索引快照（当前全量索引在内存中）、真实 GPU 向量/重排验收、
+  引用校验、`suspect` 降权。
 
 **验收：** 10 个真实问题能回到原书页；引用有效率 ≥ 90%；BM25 查询 p95 ≤ 50ms
 （热索引，按当前语料规模）。
@@ -160,6 +164,7 @@
 ```sh
 cd ../eikonal.wiki && make test        # 125 checks
 cd ../eikonal.rag  && make test        # 35 checks
+cd ../eikonal.rag  && make tei-test    # 5 mock TEI checks
 cd ../eikonal.wiki && make ocr-index   # 408 books
 cd ../eikonal.wiki && make wiki        # 888 navigation pages
 cd ../eikonal.wiki && make quality     # 400 single-source / 8 suspect
