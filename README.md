@@ -1,0 +1,68 @@
+# eikonal.rag
+
+Retrieval and context layer for the eikonal knowledge base.  It consumes text
+sources, chunks them with citations, ranks chunks with BM25 (and optionally
+vectors), and assembles a bounded context block.  It does **not** own the
+corpus model; the wiki can be one source, but any `.eikon` directory works.
+
+Status: **headless core implemented** (tokenizer, chunker, BM25, optional
+vectors + RRF, snapshots, context).  See
+[`../eikonal.wiki/docs/knowledge-base-roadmap.md`](../eikonal.wiki/docs/knowledge-base-roadmap.md)
+for the corpus-side phases.
+
+## Systems
+
+| System | Purpose |
+| --- | --- |
+| `eikonal.rag` | headless retrieval: tokenize, chunk, index, search, context |
+| `eikonal.rag/tests` | headless tests; no editor/CLIM dependency |
+
+The core depends only on UIOP.  A corpus index can be built and queried in a
+plain SBCL image; the editor integration is a later UI system.
+
+## Core API
+
+```lisp
+(asdf:load-system "eikonal.rag")
+
+(let* ((chunks (eikonal.rag:rag-chunk-document
+                text :source "calculus/zorich" :title "Zorich"))
+       (index  (eikonal.rag:rag-build-index chunks)))
+  (eikonal.rag:rag-search index "uniform convergence" :limit 5)
+  (eikonal.rag:rag-context hits :max-chars 6000)
+  (eikonal.rag:rag-citations hits))
+```
+
+Each hit carries `source` and `anchor`; `rag-context` writes `[n]` markers that
+match `rag-citations`, so an answer can link back to a page/anchor.
+
+Optional vectors:
+
+```lisp
+(let* ((embedder (eikonal.rag:make-rag-embedder #'my-embed-function))
+       (index (eikonal.rag:rag-build-index chunks :embedder embedder)))
+  (eikonal.rag:rag-search index query :embedder embedder))
+```
+
+BM25 and vector rankings are fused with reciprocal rank fusion; scores are never
+added across the two spaces.
+
+## Tokenizer
+
+- Latin/digit runs are one token.
+- CJK text is indexed as unigrams **and** bigrams, so single-character queries
+  work and phrases still discriminate.
+- No stopword list by default: formulas and identifiers matter in this corpus.
+
+## Commands
+
+```sh
+make test
+```
+
+## Boundaries
+
+- No model is required for the BM25 path.
+- The embedder is a function-backed seam; TEI/HTTP clients are optional systems.
+- Snapshots are caches/exchange formats; chunks are the truth.
+- No answer generation in the core: `rag-ask` belongs to the harness/UI layer.
