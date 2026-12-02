@@ -100,13 +100,17 @@
 
 **验收：** 关联组内的书只保留一个主版本；重复检索结果合并。
 
-### P4 RAG 索引 — 🟡 核心已实现，语料索引待建
+### P4 RAG 索引 — 🟡 首批索引已建，向量/全量正文待做
 
 - 核心：Latin/CJK tokenizer、heading-aware chunker、BM25、可选向量 + RRF、
   快照、context/citations；`eikonal.rag` 测试 23 项。
-- 待做：把 `corpus/sources/` 的 `.eikon` 页面切成 chunk（带 book/chapter/page），
-  建 `rag-index.sexp`；bge-m3 / bge-reranker 走 TEI（可选系统）；引用校验。
-- 计划：先 BM25 全量（无需 GPU），再对比向量/RRF 的召回。
+- 桥：`eikonal.wiki/rag` 把页面按 `#p-N` 切成 section，chunk 带 page/anchor；
+  `make rag-index` 已建 **11,815 chunks / 18MB** 的 BM25 索引，查询
+  `algebra` / `integral` / `量子力学` 都能回到源页/主题页。
+- 当前限制：wiki 页面正文按导航需要截到 20k 字符，所以索引用的是截断文本；
+  全量正文索引需要绕过 `*wiki-page-text-limit*`（或直接从 `.eikon` 流式切块）。
+- 待做：全量正文 chunk、bge-m3 / bge-reranker（TEI 可选系统）、引用校验、
+  `suspect` 降权。
 
 **验收：** 10 个真实问题能回到原书页；引用有效率 ≥ 90%；BM25 查询 p95 ≤ 50ms
 （热索引，按当前语料规模）。
@@ -137,6 +141,7 @@ cd ../eikonal.wiki && make ocr-index   # 408 books
 cd ../eikonal.wiki && make wiki        # 748 navigation pages
 cd ../eikonal.wiki && make quality     # 400 single-source / 8 suspect
 cd ../eikonal.wiki && make dedupe      # 10 related groups
+cd ../eikonal.wiki && make rag-index   # 11,815 chunks
 ```
 
 ## 5. 已知边界

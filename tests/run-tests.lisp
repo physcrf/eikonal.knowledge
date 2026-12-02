@@ -16,4 +16,7 @@
      (t (,(merge-pathnames "**/*.*" fasl)))
      :ignore-inherited-configuration))
   (asdf:load-asd (merge-pathnames "eikonal.wiki.asd" root))
+  (let ((rag-asd (merge-pathnames "../eikonal.rag/eikonal.rag.asd" root)))
+    (when (probe-file rag-asd)
+      (asdf:load-asd rag-asd)))
   (asdf:test-system "eikonal.wiki"))

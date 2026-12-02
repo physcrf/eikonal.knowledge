@@ -23,14 +23,20 @@
 
 (defsystem "eikonal.wiki/tests"
   :description "Headless tests for eikonal.wiki"
-  :depends-on ("eikonal.wiki")
+  :depends-on ("eikonal.wiki" "eikonal.wiki/rag")
   :components ((:file "tests/check-wiki")
                (:file "tests/check-corpus")
                (:file "tests/check-convert")
                (:file "tests/check-pages")
                (:file "tests/check-quality")
-               (:file "tests/check-dedup"))
+               (:file "tests/check-dedup")
+               (:file "tests/check-rag-bridge"))
   :perform (test-op (operation component)
              (declare (ignore operation component))
              (unless (uiop:symbol-call :eikonal.wiki.tests :run-tests)
                (error "eikonal.wiki test suite failed"))))
+
+(defsystem "eikonal.wiki/rag"
+  :description "Bridge from wiki pages to eikonal.rag chunks (optional)"
+  :depends-on ("eikonal.wiki" "eikonal.rag")
+  :components ((:file "rag-bridge")))

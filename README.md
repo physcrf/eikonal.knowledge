@@ -66,6 +66,9 @@ make test        # headless tests
 make ocr-index   # parse both OCR READMEs → documentation/ocr-index.sexp
 make wiki        # generate corpus/ navigation
 EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki   # also convert every book
+make quality     # P2 structural report
+make dedupe      # P3 related-group map
+make rag-index   # P4 first RAG index (nav + sources)
 ```
 
 The OCR roots default to `~/Nutstore/Math/OCR/README.md` and

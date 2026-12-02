@@ -33,9 +33,9 @@ Files are visited in sorted order so repeated scans produce the same ids.
 Malformed pages are reported with a warning and skipped; navigation should not
 fail because one page in a large corpus is broken."
   (let* ((root (uiop:ensure-directory-pathname
-                (if (pathnamep root)
-                    root
-                    (uiop:parse-native-namestring root))))
+                (truename (if (pathnamep root)
+                              root
+                              (uiop:parse-native-namestring root)))))
          (formats (mapcar #'string-downcase formats))
          (files (sort (%walk-page-files root formats) #'string-lessp
                       :key #'namestring))

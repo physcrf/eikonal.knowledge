@@ -82,14 +82,12 @@ one page or a list of pages (ambiguous aliases are kept, not silently won)."
 ROOT and PATH may be pathnames or strings.  A relative PATH is resolved against
 ROOT.  The result never starts with a slash."
   (let* ((root (uiop:ensure-directory-pathname
-                (if (pathnamep root)
-                    root
-                    (uiop:parse-native-namestring root))))
-         (path (uiop:ensure-absolute-pathname
-                (if (pathnamep path)
-                    path
-                    (uiop:parse-native-namestring path))
-                root))
+                (truename (if (pathnamep root)
+                              root
+                              (uiop:parse-native-namestring root)))))
+         (path (truename (if (pathnamep path)
+                             path
+                             (uiop:parse-native-namestring path))))
          (enough (uiop:enough-pathname path root))
          (text (substitute #\/ #\\
                            (uiop:native-namestring enough))))

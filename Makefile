@@ -29,3 +29,7 @@ quality:
 dedupe:
 	$(SBCL) --no-userinit --non-interactive --disable-debugger \
 	  --load tools/build-dedup.lisp
+
+rag-index:
+	$(SBCL) --no-userinit --non-interactive --disable-debugger \
+	  --load tools/build-rag-index.lisp
