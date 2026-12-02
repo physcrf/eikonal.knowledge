@@ -54,6 +54,12 @@ added across the two spaces.
   work and phrases still discriminate.
 - No stopword list by default: formulas and identifiers matter in this corpus.
 
+## Wiki bridge
+
+`eikonal.wiki/rag` (in the wiki checkout) turns `.eikon` pages into chunks with
+page anchors; `eikonal.wiki/tools/build-rag-index.lisp` builds the first index.
+The bridge is optional: the RAG core does not depend on the wiki.
+
 ## Commands
 
 ```sh
