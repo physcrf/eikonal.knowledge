@@ -62,6 +62,7 @@ anchor title can be located sequentially in the text without extra offsets."
                       :source (wiki-page-id page)
                       :title (wiki-page-title page)
                       :anchor (wiki-anchor-id (car section))
+                      :metadata (list :path (wiki-page-path page))
                       :max-chars max-chars))
         (setf (rag-chunk-anchor chunk) (wiki-anchor-id (car section)))
         (push chunk chunks)))

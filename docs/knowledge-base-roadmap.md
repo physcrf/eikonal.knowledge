@@ -142,8 +142,10 @@
 - **编辑器入口（2026-12-03）**：`eikonal.wiki/ui` 的 `M-x rag-ask-page`
   读取 query，调用 `rag-ask`，用 `make-eikon-document`（`:path` NIL、只读）
   在 document frame 里打开虚拟页；`answer-nodes` 已做无窗口验证。
-- 待做：把引用做成可点链接；度量：覆盖率、引用有效率、孤儿概念、
-  无引用回答率。
+- **引用可点（2026-12-03）**：citation 带 `:path`，UI 生成 hyperlink node，
+  URL 是 `sources/...eikon#p-N` 的绝对路径；eikon 的 anchor opener 负责打开
+  源页并跳锚点。文件不存在时退回纯文本。
+- 待做：度量：覆盖率、引用有效率、孤儿概念、无引用回答率。
 - 远端只做最终答案；批量/敏感走本地。
 
 **验收：** 问答页在缓冲区里可读、引用可点；无引用回答被标记。

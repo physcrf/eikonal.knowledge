@@ -30,6 +30,9 @@
             (setf *answer-index* (list (namestring path) mtime index))
             index)))))
 
+(defun %corpus-root ()
+  (merge-pathnames "corpus/" (asdf:system-source-directory "eikonal.wiki")))
+
 (defun %text-node (text)
   (eikonal.api:make-text-run (or text "")))
 
@@ -38,26 +41,57 @@
    :heading (list (%text-node title))
    :attributes (list :heading-level level :id id)))
 
+(defun %citation-file (path)
+  "Resolve a RAG citation path to an `.eikon` file under corpus/.
+
+The flat snapshot is built from `corpus/` (paths start with `sources/`), while a
+full-text run may be built from `corpus/sources/` (paths start with the library).
+Try both instead of guessing from the string."
+  (let* ((root (%corpus-root))
+         (suffix (if (and (> (length path) 6)
+                          (string-equal ".eikon" path
+                                        :start2 (- (length path) 6)))
+                     ""
+                     ".eikon"))
+         (direct (merge-pathnames (format nil "~a~a" path suffix) root))
+         (nested (merge-pathnames (format nil "sources/~a~a" path suffix) root)))
+    (cond ((probe-file direct) direct)
+          ((probe-file nested) nested)
+          (t nil))))
+
 (defun answer-nodes (answer)
   "Build document nodes for a `rag-ask` plist.
 
 The virtual page has no path: it is a projection of retrieval results, not a
-file, and it is read-only so the citations cannot be edited away."
+file, and it is read-only so the citations cannot be edited away.  Citations
+are hyperlink nodes when the source file exists; otherwise they fall back to
+plain `source#anchor` text."
   (let ((nodes (list (%heading-node "RAG answer" 1 "answer")
                      (%text-node (format nil "Query: ~a" (getf answer :query)))
                      (eikonal.api:make-line-break))))
-    (dolist (hit (getf answer :hits))
-      (let* ((source (eikonal.rag:rag-hit-source hit))
-             (anchor (or (eikonal.rag:rag-hit-anchor hit) "body"))
-             (title (or (eikonal.rag:rag-hit-title hit) source)))
-        (setf nodes
-              (nconc nodes
-                     (list (%heading-node (format nil "~a#~a — ~a"
-                                                  source anchor title)
-                                          2 (format nil "hit-~a" anchor))
-                           (%text-node (or (eikonal.rag:rag-hit-snippet hit)
-                                           ""))
-                           (eikonal.api:make-line-break))))))
+    (loop for hit in (getf answer :hits)
+          for citation in (getf answer :citations)
+          do (let* ((index (getf citation :index))
+                    (source (getf citation :source))
+                    (anchor (or (getf citation :anchor) "body"))
+                    (title (or (getf citation :title) source))
+                    (path (getf citation :path))
+                    (file (and path (%citation-file path)))
+                    (label (format nil "~a#~a" source anchor)))
+               (setf nodes
+                     (nconc nodes
+                            (list (%heading-node (format nil "[~d] ~a" index title)
+                                                 2 (format nil "hit-~d" index))
+                                  (if file
+                                      (eikonal.hyperlink:make-hyperlink-node
+                                       label
+                                       (format nil "~a#~a"
+                                               (namestring file) anchor)
+                                       :title title)
+                                      (%text-node label))
+                                  (%text-node (or (eikonal.rag:rag-hit-snippet hit)
+                                                  ""))
+                                  (eikonal.api:make-line-break))))))
     nodes))
 
 (defun open-rag-answer (query &key index (limit 8))
