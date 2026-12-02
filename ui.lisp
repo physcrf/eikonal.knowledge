@@ -41,24 +41,6 @@
    :heading (list (%text-node title))
    :attributes (list :heading-level level :id id)))
 
-(defun %citation-file (path)
-  "Resolve a RAG citation path to an `.eikon` file under corpus/.
-
-The flat snapshot is built from `corpus/` (paths start with `sources/`), while a
-full-text run may be built from `corpus/sources/` (paths start with the library).
-Try both instead of guessing from the string."
-  (let* ((root (%corpus-root))
-         (suffix (if (and (> (length path) 6)
-                          (string-equal ".eikon" path
-                                        :start2 (- (length path) 6)))
-                     ""
-                     ".eikon"))
-         (direct (merge-pathnames (format nil "~a~a" path suffix) root))
-         (nested (merge-pathnames (format nil "sources/~a~a" path suffix) root)))
-    (cond ((probe-file direct) direct)
-          ((probe-file nested) nested)
-          (t nil))))
-
 (defun answer-nodes (answer)
   "Build document nodes for a `rag-ask` plist.
 
@@ -76,7 +58,7 @@ plain `source#anchor` text."
                     (anchor (or (getf citation :anchor) "body"))
                     (title (or (getf citation :title) source))
                     (path (getf citation :path))
-                    (file (and path (%citation-file path)))
+                    (file (and path (eikonal.wiki.rag:citation-file path)))
                     (label (format nil "~a#~a" source anchor)))
                (setf nodes
                      (nconc nodes

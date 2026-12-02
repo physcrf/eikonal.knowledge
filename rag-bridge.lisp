@@ -12,7 +12,10 @@
    #:build-rag-index-from-directory
    #:rag-answer-elements
    #:rag-answer-eikon-string
-   #:rag-answer-metrics))
+   #:rag-answer-metrics
+   #:citation-file
+   #:validate-citation
+   #:validate-answer-citations))
 
 (cl:in-package #:eikonal.wiki.rag)
 
@@ -191,3 +194,48 @@ shown before/without a model answer."
           :sources (length sources)
           :context-chars (length (or (getf answer :context) ""))
           :has-context-p (plusp (length (or (getf answer :context) ""))))))
+
+
+;;; ---------------------------------------------------------------------------
+;;; Citation validation
+;;; ---------------------------------------------------------------------------
+
+(defun citation-file (path)
+  "Resolve a citation path to an `.eikon` file under corpus/."
+  (let* ((root (merge-pathnames "corpus/"
+                                (asdf:system-source-directory "eikonal.wiki")))
+         (suffix (if (and (> (length path) 6)
+                          (string-equal ".eikon" path
+                                        :start2 (- (length path) 6)))
+                     ""
+                     ".eikon"))
+         (direct (merge-pathnames (format nil "~a~a" path suffix) root))
+         (nested (merge-pathnames (format nil "sources/~a~a" path suffix) root)))
+    (cond ((probe-file direct) direct)
+          ((probe-file nested) nested)
+          (t nil))))
+
+(defun validate-citation (citation)
+  "Check that CITATION's source file and anchor exist.
+
+Returns a plist with :index, :source, :anchor, :status (:ok / :missing-source /
+:missing-anchor), and :file when found."
+  (let* ((source (getf citation :source))
+         (anchor (or (getf citation :anchor) "body"))
+         (file (and (getf citation :path)
+                    (citation-file (getf citation :path)))))
+    (cond
+      ((null file)
+       (list :index (getf citation :index) :source source :anchor anchor
+             :status :missing-source))
+      ((ignore-errors
+         (wiki-page-anchor (parse-eikon-page file) anchor))
+       (list :index (getf citation :index) :source source :anchor anchor
+             :status :ok :file (namestring file)))
+      (t
+       (list :index (getf citation :index) :source source :anchor anchor
+             :status :missing-anchor :file (namestring file))))))
+
+(defun validate-answer-citations (answer)
+  "Validate every citation in ANSWER; returns a list of status plists."
+  (mapcar #'validate-citation (getf answer :citations)))

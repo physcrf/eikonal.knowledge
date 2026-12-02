@@ -121,8 +121,12 @@
   embedder/reranker 与 `rag-rerank-hits`；JSON 读取自带、transport 可注入，
   `make tei-test` 5 项 mock 通过。实际 bge-m3/reranker 运行需要宿主机 GPU
   栈（`~/.local-models/serve/`），本会话沙箱看不到 NVIDIA 驱动。
-- 待做：倒排索引快照（当前全量索引在内存中）、真实 GPU 向量/重排验收、
-  引用校验、`suspect` 降权。
+- **引用校验（2026-12-03）**：`validate-citation` / `validate-answer-citations`
+  检查 citation 的 `.eikon` 文件与 `#anchor` 是否存在，状态
+  `:ok / :missing-source / :missing-anchor`。
+- 待做：真实 GPU 向量/重排验收、`suspect` 降权；倒排索引快照已支持
+  `rag-save-inverted-index`（全量快照体积大，按需写）。
+
 
 **验收：** 10 个真实问题能回到原书页；引用有效率 ≥ 90%；BM25 查询 p95 ≤ 50ms
 （热索引，按当前语料规模）。
@@ -162,7 +166,7 @@
 ## 4. 当前验证
 
 ```sh
-cd ../eikonal.wiki && make test        # 125 checks
+cd ../eikonal.wiki && make test        # 128 checks
 cd ../eikonal.rag  && make test        # 35 checks
 cd ../eikonal.rag  && make tei-test    # 5 mock TEI checks
 cd ../eikonal.wiki && make ocr-index   # 408 books

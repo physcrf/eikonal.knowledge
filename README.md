@@ -75,6 +75,7 @@ EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"
 make quality     # P2 structural report
 make dedupe      # P3 related-group map
 make rag-index   # P4 flat index (nav + truncated sources)
+make test        # citation validation is part of the 128 checks
 M-x rag-ask-page # inside eikonal: retrieve and open a read-only answer page
 ```
 
