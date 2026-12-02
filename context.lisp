@@ -1,0 +1,45 @@
+;;;; eikonal.rag — context assembly with citations.
+;;;;
+;;;; Retrieval returns chunks; the answer layer needs a bounded prompt block and
+;;;; a citation list that can be rendered as links.  Both are deterministic and
+;;;; do not call a model.
+(cl:in-package #:eikonal.rag)
+
+(defun rag-citations (hits)
+  "Return one citation plist per hit.
+
+Keys: :index (1-based), :source, :anchor, :title, :score.  The index matches the
+`[n]` marker in `rag-context`."
+  (loop for hit in hits
+        for index from 1
+        collect (list :index index
+                      :source (rag-hit-source hit)
+                      :anchor (rag-hit-anchor hit)
+                      :title (rag-hit-title hit)
+                      :score (rag-hit-score hit))))
+
+(defun %citation-line (hit index)
+  (format nil "[~d] ~a#~a — ~a"
+          index
+          (rag-hit-source hit)
+          (or (rag-hit-anchor hit) "body")
+          (or (rag-hit-title hit) (rag-hit-source hit))))
+
+(defun rag-context (hits &key (max-chars 6000))
+  "Assemble HITS into a bounded context block with `[n]` citation markers."
+  (let ((out (make-string-output-stream))
+        (used 0))
+    (loop for hit in hits
+          for index from 1
+          for header = (%citation-line hit index)
+          for body = (rag-hit-snippet hit)
+          for block = (format nil "~a~%~a~%~%" header body)
+          while (< used max-chars)
+          do (let* ((remaining (- max-chars used))
+                    (piece (if (<= (length block) remaining)
+                               block
+                               (subseq block 0 (max 0 remaining)))))
+               (when (plusp (length piece))
+                 (write-string piece out)
+                 (incf used (length piece)))))
+    (get-output-stream-string out)))
