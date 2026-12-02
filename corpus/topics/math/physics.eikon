@@ -7,9 +7,7 @@
   (eikonal.base:make-block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
   "[[concepts/math/physics|Concept page]]"
   :line
-  "Books: 26"
-  :line
-  "[[books/math/physics/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
+  "Books: 23"
   :line
   "[[books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al|Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）]]"
   :line
@@ -28,8 +26,6 @@
   "[[books/math/physics/mathematical-methods-for-physicists-arfken|Mathematical Methods for Physicists（Arfken）]]"
   :line
   "[[books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed|Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）]]"
-  :line
-  "[[books/math/physics/methods-of-mathematical-physics-vol-1-courant-hilbert|Methods of Mathematical Physics（Vol. 1）（Courant & Hilbert）]]"
   :line
   "[[books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert|Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）]]"
   :line
@@ -50,8 +46,6 @@
   "[[books/math/physics/数学物理方法-梁昆淼|数学物理方法（梁昆淼）]]"
   :line
   "[[books/math/physics/数学物理方法-梁昆淼-第1版|数学物理方法（梁昆淼，第1版）]]"
-  :line
-  "[[books/math/physics/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
   :line
   "[[books/math/physics/经典力学的数学方法-阿诺尔德-第4版|经典力学的数学方法（阿诺尔德，第4版）]]"
   :line

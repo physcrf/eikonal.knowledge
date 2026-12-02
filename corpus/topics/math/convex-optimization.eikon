@@ -7,11 +7,7 @@
   (eikonal.base:make-block-page :heading (list "Convex Optimization/") :attributes (list :heading-level 1 :id "convex-optimization"))
   "[[concepts/math/convex-optimization|Concept page]]"
   :line
-  "Books: 3"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-slides-boyd-vandenberghe|Convex Optimization - Slides（Boyd & Vandenberghe）]]"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-solutions-boyd-vandenberghe|Convex Optimization - Solutions（Boyd & Vandenberghe）]]"
+  "Books: 1"
   :line
   "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
   :line

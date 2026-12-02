@@ -68,36 +68,63 @@ anchor title can be located sequentially in the text without extra offsets."
         (push chunk chunks)))
     (nreverse chunks)))
 
-(defun wiki-corpus->rag-chunks (corpus &key (max-chars 1200))
-  "All RAG chunks for CORPUS, in page order."
+(defun %source-book-path (page)
+  "Page path with the `sources/<library>/` prefix removed, or NIL."
+  (let ((path (wiki-page-path page)))
+    (when (and (search "sources/" path)
+               (plusp (length path)))
+      (let* ((rest (subseq path (length "sources/")))
+             (slash (position #\/ rest)))
+        (if slash (subseq rest (1+ slash)) rest)))))
+
+(defun %alias-page-p (page dedupe-map)
+  (when dedupe-map
+    (let ((path (%source-book-path page)))
+      (when path
+        (dedupe-alias-p dedupe-map
+                        (format nil "~a.md"
+                                (wiki-strip-extension path)))))))
+
+(defun wiki-corpus->rag-chunks (corpus &key (max-chars 1200) (dedupe-map nil))
+  "All RAG chunks for CORPUS, in page order.
+
+DEDUPE-MAP excludes alias books, so the index does not return two copies of the
+same edition."
   (let ((chunks '()))
     (dolist (page (wiki-corpus-pages corpus))
-      (setf chunks (nconc chunks (wiki-page->rag-chunks
-                                  page :max-chars max-chars))))
+      (unless (%alias-page-p page dedupe-map)
+        (setf chunks (nconc chunks (wiki-page->rag-chunks
+                                    page :max-chars max-chars)))))
     chunks))
 
-(defun wiki-corpus->rag-index (corpus &key (max-chars 1200) embedder)
+(defun wiki-corpus->rag-index (corpus &key (max-chars 1200) embedder
+                                         (dedupe-map nil))
   "Build a flat RAG-INDEX over every page in CORPUS."
-  (rag-build-index (wiki-corpus->rag-chunks corpus :max-chars max-chars)
+  (rag-build-index (wiki-corpus->rag-chunks corpus :max-chars max-chars
+                                                  :dedupe-map dedupe-map)
                    :embedder embedder))
 
-(defun wiki-corpus->rag-inverted-index (corpus &key (max-chars 1200) embedder)
+(defun wiki-corpus->rag-inverted-index (corpus &key (max-chars 1200) embedder
+                                                 (dedupe-map nil))
   "Build a postings-based RAG-INVERTED-INDEX over every page in CORPUS."
   (rag-build-inverted-index (wiki-corpus->rag-chunks corpus
-                                                    :max-chars max-chars)
+                                                    :max-chars max-chars
+                                                    :dedupe-map dedupe-map)
                             :embedder embedder))
 
 (defun build-rag-index-from-directory (directory &key (max-chars 1200)
                                                   (formats '("eikon"))
                                                   (full-text nil)
                                                   (kind :flat)
+                                                  (dedupe-map nil)
                                                   embedder)
   "Scan DIRECTORY as a wiki corpus and build its RAG index.
 
 FULL-TEXT disables the navigation text limit; KIND is :flat or :inverted."
   (let* ((corpus (scan-corpus directory :formats formats
                                          :full-text full-text))
-         (chunks (wiki-corpus->rag-chunks corpus :max-chars max-chars)))
+         (chunks (wiki-corpus->rag-chunks corpus :max-chars max-chars
+                                                :dedupe-map dedupe-map)))
     (if (eq kind :inverted)
         (rag-build-inverted-index chunks :embedder embedder)
         (rag-build-index chunks :embedder embedder))))

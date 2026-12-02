@@ -15,8 +15,6 @@
   "[[topics/math/physics|Topic page]]"
   :line
   (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/physics/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
-  :line
   "[[books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al|Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）]]"
   :line
   "[[books/math/physics/chebyshev-polynomials-mason-handscomb|Chebyshev Polynomials（Mason & Handscomb）]]"
@@ -34,5 +32,7 @@
   "[[books/math/physics/mathematical-methods-for-physicists-arfken|Mathematical Methods for Physicists（Arfken）]]"
   :line
   "[[books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed|Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）]]"
+  :line
+  "[[books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert|Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）]]"
   :line
 )

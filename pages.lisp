@@ -341,7 +341,8 @@ page and a citation skeleton, which a local model and the author can fill in.
         (line)))
     (%write-page path (format nil "~a topics" library) (nreverse elements))))
 
-(defun generate-navigation (indexes output-root &key (authors t) (topics t) (concepts t))
+(defun generate-navigation (indexes output-root &key (authors t) (topics t)
+                                                  (concepts t) (dedupe-map nil))
   "Generate the P0 navigation skeleton for INDEXES under OUTPUT-ROOT.
 
 Returns a plist of the generated path lists."
@@ -349,7 +350,12 @@ Returns a plist of the generated path lists."
         (library-sections '()))
     (dolist (index indexes)
       (let* ((library (%library-name index))
-             (books (ocr-index-books index))
+             (books (if dedupe-map
+                        (remove-if (lambda (book)
+                                     (dedupe-alias-p dedupe-map
+                                                      (ocr-book-path book)))
+                                   (ocr-index-books index))
+                        (ocr-index-books index)))
              (topics (%all-topics (ocr-index-books index)
                                   (ocr-index-topics index)))
              (authors (ocr-index-authors index)))

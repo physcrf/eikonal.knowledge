@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "ODE") :attributes (list :heading-level 1 :id "ode"))
-  "Books: 11"
+  "Books: 10"
   :line
   "[[books/math/calculus/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
   :line
@@ -24,8 +24,6 @@
   "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1|Methods of Modern Mathematical Physics（合集，Vol. 1）]]"
   :line
   "[[books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski|Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）]]"
-  :line
-  "[[books/math/physics/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
   :line
   "[[books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed|Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）]]"
   :line

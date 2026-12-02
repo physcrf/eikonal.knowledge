@@ -5,13 +5,9 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "Boyd") :attributes (list :heading-level 1 :id "boyd"))
-  "Books: 6"
+  "Books: 4"
   :line
   "[[books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe|Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）]]"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-slides-boyd-vandenberghe|Convex Optimization - Slides（Boyd & Vandenberghe）]]"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-solutions-boyd-vandenberghe|Convex Optimization - Solutions（Boyd & Vandenberghe）]]"
   :line
   "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
   :line

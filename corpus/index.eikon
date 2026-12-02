@@ -6,7 +6,7 @@
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "Eikonal knowledge base") :attributes (list :heading-level 1 :id "index"))
   (eikonal.base:make-block-page :heading (list "math") :attributes (list :heading-level 2 :id "math"))
-  "Books: 266, topics: 133, authors: 203"
+  "Books: 254, topics: 133, authors: 203"
   :line
   "[[books/math/index|All books]]"
   :line

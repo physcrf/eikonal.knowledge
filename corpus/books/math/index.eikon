@@ -5,7 +5,7 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "math books") :attributes (list :heading-level 1 :id "index"))
-  "Total: 266"
+  "Total: 254"
   :line
   "[[books/math/the-numerical-solution-of-volterra-equations-brunner|The Numerical Solution of Volterra Equations（Brunner）]]"
   :line
@@ -74,8 +74,6 @@
   "[[books/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer|Symplectic Matrices First Order Systems and Special Relativity（Kauderer）]]"
   :line
   "[[books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher|The Theory of Matrices, Vol. 1（F. R. Gantmacher）]]"
-  :line
-  "[[books/math/algebra/matrix/the-theory-of-matrices-vol-2-f-r-gantmacher|The Theory of Matrices, Vol. 2（F. R. Gantmacher）]]"
   :line
   "[[books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson|Topics in Matrix Analysis（Horn & Johnson）]]"
   :line
@@ -287,8 +285,6 @@
   :line
   "[[books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics|Volume 2（Harry Bateman Late Professor of Mathematics）]]"
   :line
-  "[[books/math/handbook/volume-3-harry-bateman-late-professor-of-mathematics|Volume 3（Harry Bateman Late Professor of Mathematics）]]"
-  :line
   "[[books/math/handbook/weber-equation-hermite-in|Weber Equation（Hermite in）]]"
   :line
   "[[books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228|Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）]]"
@@ -297,8 +293,6 @@
   :line
   "[[books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13|Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）]]"
   :line
-  "[[books/math/optimazition/padé-approximants-vol-2-peter-a-carruthers-los-alamos-national-laboratory-volume-14|Padé Approximants Vol. 2（Peter A. Carruthers Los Alamos National Laboratory，Volume 14）]]"
-  :line
   "[[books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui|Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）]]"
   :line
   "[[books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong|An Introduction to Optimization（Edwin K. P. Chong）]]"
@@ -306,10 +300,6 @@
   "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
   :line
   "[[books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou|Combinatorial Optimization（Christos H. Papadimitriou）]]"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-slides-boyd-vandenberghe|Convex Optimization - Slides（Boyd & Vandenberghe）]]"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-solutions-boyd-vandenberghe|Convex Optimization - Solutions（Boyd & Vandenberghe）]]"
   :line
   "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
   :line
@@ -324,8 +314,6 @@
   "[[books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann|Optimization Theory, Methods, and Applications in Engineering（George Leitmann）]]"
   :line
   "[[books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner|Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）]]"
-  :line
-  "[[books/math/physics/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
   :line
   "[[books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al|Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）]]"
   :line
@@ -344,8 +332,6 @@
   "[[books/math/physics/mathematical-methods-for-physicists-arfken|Mathematical Methods for Physicists（Arfken）]]"
   :line
   "[[books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed|Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）]]"
-  :line
-  "[[books/math/physics/methods-of-mathematical-physics-vol-1-courant-hilbert|Methods of Mathematical Physics（Vol. 1）（Courant & Hilbert）]]"
   :line
   "[[books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert|Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）]]"
   :line
@@ -366,8 +352,6 @@
   "[[books/math/physics/数学物理方法-梁昆淼|数学物理方法（梁昆淼）]]"
   :line
   "[[books/math/physics/数学物理方法-梁昆淼-第1版|数学物理方法（梁昆淼，第1版）]]"
-  :line
-  "[[books/math/physics/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
   :line
   "[[books/math/physics/经典力学的数学方法-阿诺尔德-第4版|经典力学的数学方法（阿诺尔德，第4版）]]"
   :line
@@ -499,8 +483,6 @@
   :line
   "[[books/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax|47-泛函分析 英文版（Lax）]]"
   :line
-  "[[books/math/图灵数学-统计学丛书/47-泛函分析-lax|47-泛函分析（Lax）]]"
-  :line
   "[[books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker|48-实用微积分 英文版（James S. Walker）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/48-实用微积分-第3版|48-实用微积分（第3版）]]"
@@ -517,8 +499,6 @@
   :line
   "[[books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清|52-伊藤清概率论（伊藤清）]]"
   :line
-  "[[books/math/图灵数学-统计学丛书/52-矩阵计算-中文版-golub-第3版|52-矩阵计算 中文版（Golub，第3版）]]"
-  :line
   "[[books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版|52-矩阵计算 英文版（Golub，第3版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版|53-应用随机过程 概率模型导论（Ross，第10版）]]"
@@ -532,10 +512,6 @@
   "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版|实用多元统计分析（Johnson & Wichern，第6版）]]"
-  :line
-  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-第3版|陶哲轩实分析（第3版）]]"
-  :line
-  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor|随机过程高级教程（Karlin & Taylor）]]"
   :line

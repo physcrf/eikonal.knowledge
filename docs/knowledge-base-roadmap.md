@@ -26,9 +26,9 @@
 | 信任 | 约一半 PDF 无文本层，分级 `verified / single-source / suspect / broken` |
 
 `documentation/ocr-index.sexp` 是两棵 README 的解析快照（408 条书目），
-`corpus/` 是生成的导航骨架（900 个 `.eikon` 页面，含 152 个概念种子），
-`corpus/sources/` 是 P1 证据页（408 本，生成数据，gitignore）。全量扫描
-**1,311 页、0 断链、4 孤儿页**。
+`corpus/` 是生成的导航骨架（888 个 `.eikon` 页面，含 396 张书卡、152 个概念
+种子），`corpus/sources/` 是 P1 证据页（408 本，生成数据，gitignore）。全量扫描
+**1,296 页、0 断链、13 孤儿页**（12 个 alias 源页 + 顶层 index）。
 
 ## 2. 分层
 
@@ -89,16 +89,18 @@
 
 **验收：** 每本有 trust 分级；`suspect/broken` 可列；原文 PDF 页可回指。
 
-### P3 去重 — 🟡 映射已生成，导航/RAG 尚未消费
+### P3 去重 — ✅ 映射、导航、RAG 已消费
 
 - 按 README「关联文件组」选主版本；其余 alias 不进索引。
 - 同一本书的中/英文版、不同版次、习题解答分组；主版本规则写死在
   `corpus/dedup.sexp`，不靠猜。
 - 导航页只列主版本；alias 在书卡上注明。
 
-- **已完成（2026-12-02）**：10 个关联组 → `documentation/ocr-dedup.sexp`；
+- **已完成（2026-12-02/03）**：10 个关联组 → `documentation/ocr-dedup.sexp`；
   主版本按页数/行数选最大，其余 alias。
-- 待做：导航页只列主版本；RAG 建索引时跳过 alias。
+- 导航页只生成主版本（396 张书卡，alias 不再生成书卡/主题入口）；
+  `make rag-index` 读取 dedupe 映射，建索引时跳过 alias 源页。
+- alias 的 `.eikon` 证据页仍留在 `corpus/sources/`（保留证据），但不进导航/索引。
 
 **验收：** 关联组内的书只保留一个主版本；重复检索结果合并。
 
@@ -108,10 +110,11 @@
   可选向量 + RRF、快照、context/citations；`eikonal.rag` 测试 32 项。
 - 桥：`eikonal.wiki/rag` 把页面按 `#p-N` 切成 section，chunk 带 page/anchor。
 - **已完成（2026-12-02）**：
-  - 小索引：`make rag-index` → 11,979 chunks / 18MB，正文按导航需要截到 20k。
+  - 小索引：`make rag-index` → 11,634 chunks / 18MB，已按 dedupe 跳过 alias；
+    正文按导航需要截到 20k。
   - **全量索引**：`EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1
     EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"`
-    → **419,617 chunks**，覆盖 408 本
+    → 408 本全量 chunk（去掉 alias 后约 41 万，命令会自动读 dedupe 映射）
     全文；`algebra` / `integral` / `量子力学` 都能回到 `source#p-N`。
   - 倒排索引按 token postings 存储，查询只扫 query term 的 postings。
 - 待做：倒排索引快照（当前全量索引在内存中）、bge-m3 / bge-reranker
@@ -145,7 +148,9 @@
 - **引用可点（2026-12-03）**：citation 带 `:path`，UI 生成 hyperlink node，
   URL 是 `sources/...eikon#p-N` 的绝对路径；eikon 的 anchor opener 负责打开
   源页并跳锚点。文件不存在时退回纯文本。
-- 待做：度量：覆盖率、引用有效率、孤儿概念、无引用回答率。
+- **度量（2026-12-03）**：`rag-answer-metrics`（单条：hits/citations/sources/
+  context）与 `rag-answer-set-metrics`（citation coverage / unique sources /
+  hits / context）已实现；孤儿概念与无引用回答率仍是后续统计项。
 - 远端只做最终答案；批量/敏感走本地。
 
 **验收：** 问答页在缓冲区里可读、引用可点；无引用回答被标记。
@@ -153,13 +158,13 @@
 ## 4. 当前验证
 
 ```sh
-cd ../eikonal.wiki && make test        # 123 checks
-cd ../eikonal.rag  && make test        # 32 checks
+cd ../eikonal.wiki && make test        # 125 checks
+cd ../eikonal.rag  && make test        # 35 checks
 cd ../eikonal.wiki && make ocr-index   # 408 books
-cd ../eikonal.wiki && make wiki        # 900 navigation pages
+cd ../eikonal.wiki && make wiki        # 888 navigation pages
 cd ../eikonal.wiki && make quality     # 400 single-source / 8 suspect
 cd ../eikonal.wiki && make dedupe      # 10 related groups
-cd ../eikonal.wiki && make rag-index   # 11,979 chunks
+cd ../eikonal.wiki && make rag-index   # 11,634 chunks
 ```
 
 ## 5. 已知边界

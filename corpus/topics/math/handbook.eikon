@@ -7,7 +7,7 @@
   (eikonal.base:make-block-page :heading (list "handbook") :attributes (list :heading-level 1 :id "handbook"))
   "[[concepts/math/handbook|Concept page]]"
   :line
-  "Books: 7"
+  "Books: 6"
   :line
   "[[books/math/handbook/handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun|Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）]]"
   :line
@@ -18,8 +18,6 @@
   "[[books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics|Volume 1（Harry Bateman Lale Professor of Mathematics）]]"
   :line
   "[[books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics|Volume 2（Harry Bateman Late Professor of Mathematics）]]"
-  :line
-  "[[books/math/handbook/volume-3-harry-bateman-late-professor-of-mathematics|Volume 3（Harry Bateman Late Professor of Mathematics）]]"
   :line
   "[[books/math/handbook/weber-equation-hermite-in|Weber Equation（Hermite in）]]"
   :line

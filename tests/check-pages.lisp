@@ -38,3 +38,14 @@
         (check-true (search "sources/math/dir/a#p-1"
                             (wiki-page-text book-page))
                     "book card points at the evidence page")))))
+
+(let* ((directory (temporary-directory))
+       (math (parse-ocr-readme (write-math-readme directory)))
+       (output (merge-pathnames "deduped/" directory))
+       (map (dedupe-index math)))
+  (generate-navigation (list math) output :dedupe-map map)
+  (with-test ("navigation consumes the dedupe map")
+    (check-true (probe-file (merge-pathnames "books/math/dir/b.eikon" output))
+                "primary book card exists")
+    (check-true (null (probe-file (merge-pathnames "books/math/dir/a.eikon" output)))
+                "alias book card is not generated")))

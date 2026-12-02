@@ -9,7 +9,7 @@
   :line
   "[[concepts/math/积分|Concept page]]"
   :line
-  "Books: 46"
+  "Books: 44"
   :line
   "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"
   :line
@@ -73,8 +73,6 @@
   :line
   "[[books/math/physics/数学物理方法-梁昆淼-第1版|数学物理方法（梁昆淼，第1版）]]"
   :line
-  "[[books/math/physics/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
-  :line
   "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
   :line
   "[[books/math/stochastic/随机过程论-布林斯基-施利亚耶夫|随机过程论（布林斯基, 施利亚耶夫）]]"
@@ -100,7 +98,5 @@
   "[[books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-第1版|49-普林斯顿微积分读本（第1版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版|50-线性代数及其应用导论（Apostol，第1版）]]"
-  :line
-  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
   :line
 )

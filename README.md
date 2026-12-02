@@ -5,10 +5,10 @@ identity, the link graph, OCR catalog parsing, and the generated navigation
 pages.  It does **not** introduce a new document format: pages are `.eikon`
 files, and git is the version history.
 
-Status: **core + P0–P3 + P4 full-text BM25 + P5 concept seeds + P6 virtual
-answer pages**.  The current corpus scan is 1,311 pages (408 book cards, 900
-navigation pages, 408 source pages, 152 concept seeds) with 0 broken links; the
-full-text inverted index has 419,617 chunks.  The roadmap and numbers are in
+Status: **core + P0–P6 (offline scope)**.  The current corpus scan is 1,296
+pages (396 book cards, 888 navigation pages, 408 source pages, 152 concept
+seeds) with 0 broken links; the flat RAG index has 11,634 chunks and the full
+inverted index covers the 408 books.  The roadmap and numbers are in
 [`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
 
 ## Systems
@@ -69,7 +69,7 @@ make test        # headless tests
 make ocr-index   # parse both OCR READMEs → documentation/ocr-index.sexp
 make wiki        # generate corpus/ navigation
 EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki   # also convert every book
-# Full-text inverted index (419,617 chunks, in memory):
+# Full-text inverted index (about 410k chunks after dedupe, in memory):
 EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1 \
 EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"
 make quality     # P2 structural report

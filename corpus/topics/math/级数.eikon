@@ -9,7 +9,7 @@
   :line
   "[[concepts/math/级数|Concept page]]"
   :line
-  "Books: 17"
+  "Books: 15"
   :line
   "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
   :line
@@ -33,8 +33,6 @@
   :line
   "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）]]"
   :line
-  "[[books/math/physics/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
-  :line
   "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版|23-数论导引（Hardy，第5版）]]"
@@ -42,7 +40,5 @@
   "[[books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版|36-复分析 可视化方法（Needham，第1版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆|图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）]]"
-  :line
-  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
   :line
 )

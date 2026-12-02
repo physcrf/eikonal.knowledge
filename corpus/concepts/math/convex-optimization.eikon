@@ -15,10 +15,6 @@
   "[[topics/math/convex-optimization|Topic page]]"
   :line
   (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/optimazition/convex-optimization/convex-optimization-slides-boyd-vandenberghe|Convex Optimization - Slides（Boyd & Vandenberghe）]]"
-  :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-solutions-boyd-vandenberghe|Convex Optimization - Solutions（Boyd & Vandenberghe）]]"
-  :line
   "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
   :line
 )

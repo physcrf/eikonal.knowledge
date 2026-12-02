@@ -69,6 +69,7 @@
    ;; --- identity and links -------------------------------------------------
    #:wiki-slug
    #:wiki-path-id
+   #:wiki-strip-extension
    #:wiki-index-page
    #:wiki-index-add-page
    #:make-index-from-pages
@@ -182,6 +183,7 @@
    #:dedupe-alias-p
    #:dedupe-map-sexp
    #:write-dedupe-map
+   #:read-dedupe-map
    #:ocr-index-sexp
    #:ocr-index-write
    #:ocr-index-read

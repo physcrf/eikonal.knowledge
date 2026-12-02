@@ -54,7 +54,13 @@
     (when (null indexes)
       (error "no OCR README found"))
     (ensure-directories-exist output)
-    (let ((paths (wiki-call "GENERATE-NAVIGATION" indexes output)))
+    (let* ((dedupe (find "MATH" indexes
+                         :key (lambda (index)
+                                (symbol-name (wiki-call "OCR-INDEX-FORMAT" index)))
+                         :test #'string=))
+           (dedupe-map (and dedupe (wiki-call "DEDUPE-INDEX" dedupe)))
+           (paths (wiki-call "GENERATE-NAVIGATION" indexes output
+                             :dedupe-map dedupe-map)))
       (format t "~&navigation: ~d pages under ~a~%" (length paths) output))
     (when (env-flag "EIKONAL_WIKI_CONVERT_SOURCES" nil)
       (let ((limit (let ((value (funcall (intern "GETENV" "UIOP")

@@ -44,11 +44,15 @@
                                             "corpus/rag-index.sexp")
                                   wiki-root))
          (kind (if (env-flag "EIKONAL_RAG_INVERTED" nil) :inverted :flat))
+         (dedupe-path (merge-pathnames "documentation/ocr-dedup.sexp" wiki-root))
+         (dedupe-map (and (probe-file dedupe-path)
+                          (call "EIKONAL.WIKI" "READ-DEDUPE-MAP" dedupe-path)))
          (index (call "EIKONAL.WIKI.RAG" "BUILD-RAG-INDEX-FROM-DIRECTORY"
                       corpus-root
                       :max-chars 1200
                       :full-text (env-flag "EIKONAL_RAG_FULL" nil)
-                      :kind kind)))
+                      :kind kind
+                      :dedupe-map dedupe-map)))
     (if (eq kind :flat)
         (call "EIKONAL.RAG" "RAG-SAVE-INDEX" index output)
         (format t "~&inverted index is in-memory only for now~%"))

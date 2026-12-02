@@ -7,7 +7,7 @@
   (eikonal.base:make-block-page :heading (list "matrix/") :attributes (list :heading-level 1 :id "matrix"))
   "[[concepts/math/matrix|Concept page]]"
   :line
-  "Books: 13"
+  "Books: 12"
   :line
   "[[books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud|A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）]]"
   :line
@@ -24,8 +24,6 @@
   "[[books/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer|Symplectic Matrices First Order Systems and Special Relativity（Kauderer）]]"
   :line
   "[[books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher|The Theory of Matrices, Vol. 1（F. R. Gantmacher）]]"
-  :line
-  "[[books/math/algebra/matrix/the-theory-of-matrices-vol-2-f-r-gantmacher|The Theory of Matrices, Vol. 2（F. R. Gantmacher）]]"
   :line
   "[[books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson|Topics in Matrix Analysis（Horn & Johnson）]]"
   :line

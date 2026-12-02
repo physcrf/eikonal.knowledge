@@ -7,7 +7,7 @@
   (eikonal.base:make-block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
   "[[concepts/math/图灵数学-统计学丛书|Concept page]]"
   :line
-  "Books: 75"
+  "Books: 71"
   :line
   "[[books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论|01-金融数学 衍生产品定价引论]]"
   :line
@@ -119,8 +119,6 @@
   :line
   "[[books/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax|47-泛函分析 英文版（Lax）]]"
   :line
-  "[[books/math/图灵数学-统计学丛书/47-泛函分析-lax|47-泛函分析（Lax）]]"
-  :line
   "[[books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker|48-实用微积分 英文版（James S. Walker）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/48-实用微积分-第3版|48-实用微积分（第3版）]]"
@@ -137,8 +135,6 @@
   :line
   "[[books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清|52-伊藤清概率论（伊藤清）]]"
   :line
-  "[[books/math/图灵数学-统计学丛书/52-矩阵计算-中文版-golub-第3版|52-矩阵计算 中文版（Golub，第3版）]]"
-  :line
   "[[books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版|52-矩阵计算 英文版（Golub，第3版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版|53-应用随机过程 概率模型导论（Ross，第10版）]]"
@@ -152,10 +148,6 @@
   "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版|实用多元统计分析（Johnson & Wichern，第6版）]]"
-  :line
-  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-第3版|陶哲轩实分析（第3版）]]"
-  :line
-  "[[books/math/图灵数学-统计学丛书/陶哲轩实分析-英文版-terence-tao|陶哲轩实分析 英文版（Terence Tao）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor|随机过程高级教程（Karlin & Taylor）]]"
   :line

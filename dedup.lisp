@@ -80,3 +80,30 @@ match any parsed book is ignored."
       (prin1 (dedupe-map-sexp map) out)
       (terpri out)))
   path)
+
+(defun read-dedupe-map (path)
+  "Read a snapshot written by `write-dedupe-map`."
+  (with-open-file (in path :direction :input :external-format :utf-8)
+    (let* ((sexp (read in nil nil))
+           (format (getf sexp :format)))
+      (unless (eql format 1)
+        (error 'wiki-error :message (format nil "unknown dedupe format ~s"
+                                             format)))
+      (let ((groups '())
+            (by-path (make-hash-table :test #'equal)))
+        (dolist (entry (getf sexp :groups))
+          (let* ((primary-path (getf entry :primary))
+                 (alias-paths (getf entry :aliases))
+                 (primary (make-ocr-book :id primary-path :title primary-path
+                                         :path primary-path))
+                 (aliases (mapcar (lambda (path)
+                                    (make-ocr-book :id path :title path
+                                                   :path path))
+                                  alias-paths)))
+            (push (make-dedupe-group :name (getf entry :name)
+                                     :primary primary
+                                     :aliases aliases)
+                  groups)
+            (dolist (alias aliases)
+              (setf (gethash (ocr-book-path alias) by-path) primary-path))))
+        (make-dedupe-map :groups (nreverse groups) :by-path by-path)))))

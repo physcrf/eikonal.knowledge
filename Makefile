@@ -34,3 +34,6 @@ dedupe:
 rag-index:
 	$(SBCL) $(SBCL_FLAGS) --no-userinit --non-interactive --disable-debugger \
 	  --load tools/build-rag-index.lisp
+
+clean-wiki:
+	rm -rf corpus/books corpus/topics corpus/authors corpus/concepts corpus/index.eikon
