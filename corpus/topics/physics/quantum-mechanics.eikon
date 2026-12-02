@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
   ": Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)"
   :line
+  "[[concepts/physics/quantum-mechanics|Concept page]]"
+  :line
   "Books: 5"
   :line
   "[[books/physics/quantum-mechanics/量子力学-卷ii-曾谨言|量子力学 卷II（曾谨言）]]"

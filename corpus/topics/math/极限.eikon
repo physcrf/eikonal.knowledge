@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "极限") :attributes (list :heading-level 1 :id "极限"))
   "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 15-分形几何（第2版）.md"
   :line
+  "[[concepts/math/极限|Concept page]]"
+  :line
   "Books: 21"
   :line
   "[[books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版|高等数学习题全解指南 上册（同济七版，第7版）]]"

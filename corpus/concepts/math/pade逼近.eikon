@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Pade逼近
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Pade逼近") :attributes (list :heading-level 1 :id "pade逼近"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Padé Approximants Vol. 1（Peter A. C; Padé Approximants Vol. 2（Peter A. C"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/pade逼近|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+)

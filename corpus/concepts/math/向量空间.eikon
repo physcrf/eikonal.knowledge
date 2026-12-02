@@ -1,0 +1,34 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 向量空间
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "向量空间") :attributes (list :heading-level 1 :id "向量空间"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Matrix Analysis（Rajendra Bhatia, 2n; 线性代数应该这样学（Sheldon Axler，第2版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/向量空间|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/代数学引论-第2卷-柯斯特利金|代数学引论（第2卷）（柯斯特利金）]]"
+  :line
+  "[[books/math/algebra/linear/矩阵分析-roger-a-horn|矩阵分析（Roger A. Horn）]]"
+  :line
+  "[[books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版|线性代数应该这样学（Sheldon Axler，第2版）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet|线性与非线性泛函分析及其应用 下册（Ciarlet）]]"
+  :line
+  "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版|34-线性代数应该这样学（Axler，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
+  :line
+)

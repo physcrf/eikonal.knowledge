@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 动力系统
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "动力系统") :attributes (list :heading-level 1 :id "动力系统"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "非线性动力学定性理论方法 第二卷（施尔尼科夫）.md; 非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/动力系统|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction|微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫|非线性动力学定性理论方法 第二卷（施尔尼科夫）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版|19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）]]"
+  :line
+)

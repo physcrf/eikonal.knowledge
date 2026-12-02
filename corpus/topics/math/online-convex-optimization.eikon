@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "Online Convex Optimization/") :attributes (list :heading-level 1 :id "online-convex-optimization"))
+  "[[concepts/math/online-convex-optimization|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq|Online Convex Optimization（CNPq）]]"

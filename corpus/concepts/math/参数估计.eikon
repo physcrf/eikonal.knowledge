@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 参数估计
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "参数估计") :attributes (list :heading-level 1 :id "参数估计"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "多项式与多项式矩阵（王恩平）.md; 偏微分方程讲义（奥列尼克，第3版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/参数估计|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+)

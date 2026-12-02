@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "对偶理论") :attributes (list :heading-level 1 :id "对偶理论"))
   "Applied Functional Analysis（Eberhar; Online Convex Optimization（CNPq）.md"
   :line
+  "[[concepts/math/对偶理论|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

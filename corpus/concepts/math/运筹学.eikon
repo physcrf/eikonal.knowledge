@@ -1,0 +1,22 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 运筹学
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "22-运筹学导论 初级篇（第8版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/运筹学|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版|22-运筹学导论 初级篇（第8版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版|28-运筹学导论 高级篇（第8版）]]"
+  :line
+)

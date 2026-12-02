@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 随机过程
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "随机过程") :attributes (list :heading-level 1 :id "随机过程"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "随机过程论（布林斯基, 施利亚耶夫）.md; 44-随机过程（伊藤清，第9版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/随机过程|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/stochastic/随机过程论-布林斯基-施利亚耶夫|随机过程论（布林斯基, 施利亚耶夫）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/14-随机过程初级教程-ross-第2版|14-随机过程初级教程（Ross, 第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/17-应用随机过程-概率模型导论-ross-第9版|17-应用随机过程 概率模型导论（Ross，第9版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版|44-随机过程（伊藤清，第9版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版|53-应用随机过程 概率模型导论（Ross，第10版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor|随机过程高级教程（Karlin & Taylor）]]"
+  :line
+)

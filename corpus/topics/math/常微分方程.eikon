@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "常微分方程") :attributes (list :heading-level 1 :id "常微分方程"))
   "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md; Nonlinear Programming Theory and Al"
   :line
+  "[[concepts/math/常微分方程|Concept page]]"
+  :line
   "Books: 5"
   :line
   "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"

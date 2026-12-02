@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "振动理论") :attributes (list :heading-level 1 :id "振动理论"))
   "Linear Differential Equations with ; Oscillation Matrices and Kernels an"
   :line
+  "[[concepts/math/振动理论|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

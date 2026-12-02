@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "金融数学") :attributes (list :heading-level 1 :id "金融数学"))
   "38-金融工程原理（Salih N. Neftci，第1版）.md; 33-金融时间序列分析（Tsay，第2版）.md"
   :line
+  "[[concepts/math/金融数学|Concept page]]"
+  :line
   "Books: 3"
   :line
   "[[books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论|01-金融数学 衍生产品定价引论]]"

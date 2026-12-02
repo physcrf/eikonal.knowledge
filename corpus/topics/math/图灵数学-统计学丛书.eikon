@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
+  "[[concepts/math/图灵数学-统计学丛书|Concept page]]"
+  :line
   "Books: 75"
   :line
   "[[books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论|01-金融数学 衍生产品定价引论]]"

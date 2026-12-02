@@ -5,9 +5,10 @@ identity, the link graph, OCR catalog parsing, and the generated navigation
 pages.  It does **not** introduce a new document format: pages are `.eikon`
 files, and git is the version history.
 
-Status: **core + P0 navigation + P1 converter + P2 structural checks + P3 dedupe map**.  The
-current corpus scan is 1,159 pages (408 book cards, 748 navigation pages, 408
-source pages) with 0 broken links.  The roadmap and numbers are in
+Status: **core + P0 navigation + P1 converter + P2 structural checks + P3
+dedupe map + P5 concept seeds**.  The current corpus scan is 1,311 pages
+(408 book cards, 900 navigation pages, 408 source pages, 152 concept seeds)
+with 0 broken links.  The roadmap and numbers are in
 [`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
 
 ## Systems

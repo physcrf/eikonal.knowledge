@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
   "29-线性代数及其应用 习题解答（Lax）.md"
   :line
+  "[[concepts/math/格论|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"

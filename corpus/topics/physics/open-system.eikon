@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "open system") :attributes (list :heading-level 1 :id "open-system"))
   ": Open quantum systems, decoherence, quantum noise, dissipative systems"
   :line
+  "[[concepts/physics/open-system|Concept page]]"
+  :line
   "Books: 10"
   :line
   "[[books/physics/open-system/states-effects-and-operations-kraus|States, Effects, and Operations（Kraus）]]"

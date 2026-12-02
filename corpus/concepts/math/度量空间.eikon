@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 度量空间
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "度量空间") :attributes (list :heading-level 1 :id "度量空间"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Applied Mathematics Data Compressio; 16-实分析习题集（Owen Burkinshaw，第2版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/度量空间|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版|16-实分析习题集（Owen Burkinshaw，第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
+  :line
+)

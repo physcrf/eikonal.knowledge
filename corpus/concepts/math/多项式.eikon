@@ -1,0 +1,38 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 多项式
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "多项式") :attributes (list :heading-level 1 :id "多项式"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "42-概率论基础教程（Ross，第8版）.md; Volume 2（Harry Bateman Late Profess"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/多项式|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天|从一元一次方程到伽罗瓦理论（冯承天）]]"
+  :line
+  "[[books/math/algebra/polynomial/多项式与多项式矩阵-王恩平|多项式与多项式矩阵（王恩平）]]"
+  :line
+  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  :line
+  "[[books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版|整数与多项式（冯克勤, 余红兵，第1版）]]"
+  :line
+  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  :line
+  "[[books/math/calculus/常微分方程-庞特里亚金-第6版|常微分方程（庞特里亚金，第6版）]]"
+  :line
+  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+  "[[books/math/physics/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版|08-概率论基础教程（第7版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版|09-概率统计（DeGroot，第3版）]]"
+  :line
+)

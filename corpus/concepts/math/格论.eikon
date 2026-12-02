@@ -1,0 +1,20 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 格论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "29-线性代数及其应用 习题解答（Lax）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/格论|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"
+  :line
+)

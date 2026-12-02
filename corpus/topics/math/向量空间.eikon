@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "向量空间") :attributes (list :heading-level 1 :id "向量空间"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 线性代数应该这样学（Sheldon Axler，第2版）.md"
   :line
+  "[[concepts/math/向量空间|Concept page]]"
+  :line
   "Books: 8"
   :line
   "[[books/math/algebra/代数学引论-第2卷-柯斯特利金|代数学引论（第2卷）（柯斯特利金）]]"

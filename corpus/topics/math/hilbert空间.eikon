@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "Hilbert空间") :attributes (list :heading-level 1 :id "hilbert空间"))
   "随机过程论（布林斯基, 施利亚耶夫）.md; Singular Integral Equations（Muskhel"
   :line
+  "[[concepts/math/hilbert空间|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

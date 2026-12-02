@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "积分") :attributes (list :heading-level 1 :id "积分"))
   "Mathematical Methods for Physicists; Volume 2（Harry Bateman Late Profess"
   :line
+  "[[concepts/math/积分|Concept page]]"
+  :line
   "Books: 46"
   :line
   "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"

@@ -15,7 +15,9 @@
     (check-true (probe-file (merge-pathnames "topics/math/algebra.eikon" output))
                 "topic page exists")
     (check-true (probe-file (merge-pathnames "authors/math/alice.eikon" output))
-                "author page exists"))
+                "author page exists")
+    (check-true (probe-file (merge-pathnames "concepts/math/algebra.eikon" output))
+                "concept seed exists"))
 
   (with-test ("navigation pages form a link graph")
     (let* ((corpus (scan-corpus output))

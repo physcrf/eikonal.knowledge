@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
   ": Computational physics, LAMMPS, molecular simulation"
   :line
+  "[[concepts/physics/computation|Concept page]]"
+  :line
   "Books: 5"
   :line
   "[[books/physics/computation/分子模拟的理论与实践-陈正隆|分子模拟的理论与实践（陈正隆）]]"

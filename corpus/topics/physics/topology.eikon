@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "topology") :attributes (list :heading-level 1 :id "topology"))
   ": Topological quantum numbers"
   :line
+  "[[concepts/physics/topology|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/physics/topology/introduction-to-topological-quantum-numbers-thouless|Introduction to Topological Quantum Numbers（Thouless）]]"

@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "复分析") :attributes (list :heading-level 1 :id "复分析"))
   "Floquet Theory for Partial Differen"
   :line
+  "[[concepts/math/复分析|Concept page]]"
+  :line
   "Books: 4"
   :line
   "[[books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版|复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）]]"

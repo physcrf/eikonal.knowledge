@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "stochastic") :attributes (list :heading-level 1 :id "stochastic"))
+  "[[concepts/math/stochastic|Concept page]]"
+  :line
   "Books: 6"
   :line
   "[[books/math/stochastic/概率-第1卷-施利亚耶夫|概率 第1卷（施利亚耶夫）]]"

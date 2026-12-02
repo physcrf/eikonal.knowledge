@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "黎曼几何") :attributes (list :heading-level 1 :id "黎曼几何"))
   "Volume 3（Harry Bateman Late Profess; Modern Geometry Methods and Applica"
   :line
+  "[[concepts/math/黎曼几何|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

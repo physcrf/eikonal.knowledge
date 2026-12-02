@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "弹性力学") :attributes (list :heading-level 1 :id "弹性力学"))
   "Hilbert Transforms（Frederick W. Kin; 第一卷 第二分册（R.柯朗 F.约翰）.md"
   :line
+  "[[concepts/math/弹性力学|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

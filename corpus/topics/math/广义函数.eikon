@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "广义函数") :attributes (list :heading-level 1 :id "广义函数"))
   "偏微分方程讲义（奥列尼克，第3版）.md; Methods of Modern Mathematical Phys"
   :line
+  "[[concepts/math/广义函数|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"

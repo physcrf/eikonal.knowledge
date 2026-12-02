@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "数论") :attributes (list :heading-level 1 :id "数论"))
   "Volume 3（Harry Bateman Late Profess; 数学物理方法（梁昆淼，第1版）.md"
   :line
+  "[[concepts/math/数论|Concept page]]"
+  :line
   "Books: 7"
   :line
   "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"

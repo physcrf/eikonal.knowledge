@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "functional") :attributes (list :heading-level 1 :id "functional"))
+  "[[concepts/math/functional|Concept page]]"
+  :line
   "Books: 18"
   :line
   "[[books/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109|Applied Functional Analysis（Eberhard Zeidler，vol. 109）]]"

@@ -1,0 +1,22 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 偏微分方程
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "偏微分方程") :attributes (list :heading-level 1 :id "偏微分方程"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Methods of Modern Mathematical Phys; Methods of Mathematical Physics（Vol"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/偏微分方程|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"
+  :line
+)

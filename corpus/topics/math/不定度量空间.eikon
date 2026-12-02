@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "不定度量空间") :attributes (list :heading-level 1 :id "不定度量空间"))
   "Stability of Solutions of Different"
   :line
+  "[[concepts/math/不定度量空间|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

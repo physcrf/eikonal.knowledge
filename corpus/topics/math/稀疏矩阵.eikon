@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "稀疏矩阵") :attributes (list :heading-level 1 :id "稀疏矩阵"))
   "Optimization Theory, Methods, and A"
   :line
+  "[[concepts/math/稀疏矩阵|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

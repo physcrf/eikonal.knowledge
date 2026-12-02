@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "紧性") :attributes (list :heading-level 1 :id "紧性"))
   "Applied Functional Analysis（Eberhar; Lie Groups, Lie Algebras, and Repre"
   :line
+  "[[concepts/math/紧性|Concept page]]"
+  :line
   "Books: 6"
   :line
   "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版|复变函数论基础（沈燮昌，第1版）]]"

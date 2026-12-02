@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "Introduction to Linear Optimization/") :attributes (list :heading-level 1 :id "introduction-to-linear-optimization"))
+  "[[concepts/math/introduction-to-linear-optimization|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis|Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）]]"

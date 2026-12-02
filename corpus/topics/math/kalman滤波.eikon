@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "Kalman滤波") :attributes (list :heading-level 1 :id "kalman滤波"))
   "Lectures on Modern Convex Optimizat; Multidimensional Systems Theory and"
   :line
+  "[[concepts/math/kalman滤波|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "Jordan标准型") :attributes (list :heading-level 1 :id "jordan标准型"))
   "矩阵计算讲义（潘建瑜）.md; Linear Differential Equations with"
   :line
+  "[[concepts/math/jordan标准型|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

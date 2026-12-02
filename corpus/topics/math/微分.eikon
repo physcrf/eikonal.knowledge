@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
   "Mathematical Methods for Physicists; 50-线性代数及其应用导论（Apostol，第1版）.md"
   :line
+  "[[concepts/math/微分|Concept page]]"
+  :line
   "Books: 30"
   :line
   "[[books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版|高等数学习题全解指南 下册（同济七版，第7版）]]"

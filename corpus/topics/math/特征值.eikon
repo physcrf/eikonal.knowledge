@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "特征值") :attributes (list :heading-level 1 :id "特征值"))
   "Linear Differential Equations with ; 微分方程、动力系统与混沌导论（Dynamical Systems An"
   :line
+  "[[concepts/math/特征值|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"

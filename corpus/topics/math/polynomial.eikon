@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "polynomial/") :attributes (list :heading-level 1 :id "polynomial"))
+  "[[concepts/math/polynomial|Concept page]]"
+  :line
   "Books: 10"
   :line
   "[[books/math/algebra/polynomial/applied-multidimensional-systems-theory-nirmal-k-bose|Applied Multidimensional Systems Theory（Nirmal K. Bose）]]"

@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "矩阵计算") :attributes (list :heading-level 1 :id "矩阵计算"))
   "52-矩阵计算 中文版（Golub，第3版）.md; 52-矩阵计算 英文版（Golub，第3版）.md"
   :line
+  "[[concepts/math/矩阵计算|Concept page]]"
+  :line
   "Books: 4"
   :line
   "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"

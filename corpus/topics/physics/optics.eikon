@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "optics") :attributes (list :heading-level 1 :id "optics"))
   ": Quantum optics, atom-photon interactions"
   :line
+  "[[concepts/physics/optics|Concept page]]"
+  :line
   "Books: 5"
   :line
   "[[books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho|Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）]]"

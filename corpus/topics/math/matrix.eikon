@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "matrix/") :attributes (list :heading-level 1 :id "matrix"))
+  "[[concepts/math/matrix|Concept page]]"
+  :line
   "Books: 13"
   :line
   "[[books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud|A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）]]"

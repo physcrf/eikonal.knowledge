@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "谱理论") :attributes (list :heading-level 1 :id "谱理论"))
   "The Theory of Matrices, Vol. 2（F. R; Online Convex Optimization（CNPq）.md"
   :line
+  "[[concepts/math/谱理论|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"

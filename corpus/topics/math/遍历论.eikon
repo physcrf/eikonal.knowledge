@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "遍历论") :attributes (list :heading-level 1 :id "遍历论"))
   "随机过程高级教程（Karlin & Taylor）.md; 概率习题（施利亚耶夫）.md"
   :line
+  "[[concepts/math/遍历论|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

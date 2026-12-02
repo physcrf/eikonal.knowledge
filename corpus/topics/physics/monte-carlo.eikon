@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
   ": Monte Carlo methods, percolation theory"
   :line
+  "[[concepts/physics/monte-carlo|Concept page]]"
+  :line
   "Books: 5"
   :line
   "[[books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann|统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）]]"

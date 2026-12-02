@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "linear/") :attributes (list :heading-level 1 :id "linear"))
+  "[[concepts/math/linear|Concept page]]"
+  :line
   "Books: 10"
   :line
   "[[books/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang|A Concise Text on Advanced Linear Algebra（Yisong Yang）]]"

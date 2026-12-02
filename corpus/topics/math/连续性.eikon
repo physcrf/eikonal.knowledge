@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
   "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 04-实用非参数统计（第3版）.md"
   :line
+  "[[concepts/math/连续性|Concept page]]"
+  :line
   "Books: 12"
   :line
   "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"

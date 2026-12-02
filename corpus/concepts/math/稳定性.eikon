@@ -1,0 +1,22 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 稳定性
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Linear Differential Equations with ; Chebyshev Polynomials（Mason & Hands"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/稳定性|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰|第二卷 第三分册（R. 柯朗 F. 约翰）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/07-数值线性代数-第1版|07-数值线性代数（第1版）]]"
+  :line
+)

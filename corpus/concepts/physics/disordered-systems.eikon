@@ -1,0 +1,20 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: disordered-systems
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "disordered-systems") :attributes (list :heading-level 1 :id "disordered-systems"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  ": Disordered systems theory, localization"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/disordered-systems|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul|Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）]]"
+  :line
+)

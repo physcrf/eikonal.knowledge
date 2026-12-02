@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "鞅") :attributes (list :heading-level 1 :id "鞅"))
   "随机过程高级教程（Karlin & Taylor）.md; 概率习题（施利亚耶夫）.md"
   :line
+  "[[concepts/math/鞅|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/stochastic/概率习题-施利亚耶夫|概率习题（施利亚耶夫）]]"

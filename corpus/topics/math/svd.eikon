@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "SVD") :attributes (list :heading-level 1 :id "svd"))
   "Applied Mathematics Data Compressio; Matrix Computations 4th（2013）.md"
   :line
+  "[[concepts/math/svd|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/图灵数学-统计学丛书/07-数值线性代数-第1版|07-数值线性代数（第1版）]]"

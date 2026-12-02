@@ -52,6 +52,11 @@
                            library (wiki-slug (ocr-topic-name topic)))
                    output-root))
 
+(defun %concept-page-path (output-root library topic)
+  (merge-pathnames (format nil "concepts/~a/~a.eikon"
+                           library (wiki-slug (ocr-topic-name topic)))
+                   output-root))
+
 (defun %author-page-path (output-root library author)
   (merge-pathnames (format nil "authors/~a/~a.eikon"
                            library (wiki-slug (ocr-author-name author)))
@@ -187,6 +192,9 @@
           (when (ocr-topic-description topic)
             (add (ocr-topic-description topic))
             (line))
+          (add (format nil "[[concepts/~a/~a|Concept page]]"
+                       library slug))
+          (line)
           (add (format nil "Books: ~d" (length topic-books)))
           (line)
           (dolist (book topic-books)
@@ -220,6 +228,41 @@
                              (ocr-author-name author)
                              (nreverse elements))
                 paths))))
+    (nreverse paths)))
+
+(defun %write-concept-pages (output-root library topics books)
+  "P5 seed pages: definition/properties/related/sources, deterministic placeholders.
+
+The seed is intentionally not a generated essay: it gives the topic a stable
+page and a citation skeleton, which a local model and the author can fill in.
+"
+  (let ((paths '()))
+    (dolist (topic topics)
+      (let* ((slug (wiki-slug (ocr-topic-name topic)))
+             (topic-books (remove-if-not
+                           (lambda (book) (%book-matches-topic-p book topic))
+                           books))
+             (elements (list (%heading (ocr-topic-name topic) 1 slug))))
+        (labels ((add (string) (push (%text string) elements))
+                 (line () (push ":line" elements)))
+          (push (%heading "定义" 2 "definition") elements)
+          (add (or (ocr-topic-description topic) "（待补充）"))
+          (line)
+          (push (%heading "性质" 2 "properties") elements)
+          (add "（待补充）")
+          (line)
+          (push (%heading "相关" 2 "related") elements)
+          (add (format nil "[[topics/~a/~a|Topic page]]" library slug))
+          (line)
+          (push (%heading "出处" 2 "sources") elements)
+          (dolist (book (subseq topic-books 0 (min 10 (length topic-books))))
+            (add (format nil "[[books/~a/~a|~a]]"
+                         library (ocr-book-id book) (ocr-book-title book)))
+            (line)))
+        (push (%write-page (%concept-page-path output-root library topic)
+                           (ocr-topic-name topic)
+                           (nreverse elements))
+              paths)))
     (nreverse paths)))
 
 (defun %write-author-index (output-root library authors)
@@ -265,7 +308,7 @@
         (line)))
     (%write-page path (format nil "~a topics" library) (nreverse elements))))
 
-(defun generate-navigation (indexes output-root &key (authors t) (topics t))
+(defun generate-navigation (indexes output-root &key (authors t) (topics t) (concepts t))
   "Generate the P0 navigation skeleton for INDEXES under OUTPUT-ROOT.
 
 Returns a plist of the generated path lists."
@@ -284,7 +327,11 @@ Returns a plist of the generated path lists."
           (setf all-paths (nconc all-paths
                                  (%write-topic-pages output-root library books topics)))
           (setf all-paths (nconc all-paths
-                                 (list (%write-topic-index output-root library topics)))))
+                                 (list (%write-topic-index output-root library topics))))
+          (when concepts
+            (setf all-paths (nconc all-paths
+                                   (%write-concept-pages output-root library
+                                                         topics books)))))
         (when (and authors)
           (setf all-paths (nconc all-paths
                                  (%write-author-pages output-root library books authors)))

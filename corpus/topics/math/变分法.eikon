@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "变分法") :attributes (list :heading-level 1 :id "变分法"))
   "Matrix Analysis（Rajendra Bhatia, 2n; Applied Functional Analysis（Eberhar"
   :line
+  "[[concepts/math/变分法|Concept page]]"
+  :line
   "Books: 3"
   :line
   "[[books/math/functional-analysis/变分法基础-老大中|变分法基础（老大中）]]"

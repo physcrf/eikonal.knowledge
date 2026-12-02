@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
+  "[[concepts/math/group|Concept page]]"
+  :line
   "Books: 6"
   :line
   "[[books/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild|Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）]]"

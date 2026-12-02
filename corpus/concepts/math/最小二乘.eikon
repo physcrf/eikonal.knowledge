@@ -1,0 +1,20 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 最小二乘
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "最小二乘") :attributes (list :heading-level 1 :id "最小二乘"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Chebyshev Polynomials（Theodore J. R; 07-数值线性代数（第1版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/最小二乘|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/图灵数学-统计学丛书/07-数值线性代数-第1版|07-数值线性代数（第1版）]]"
+  :line
+)

@@ -1,0 +1,22 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: SVD
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "SVD") :attributes (list :heading-level 1 :id "svd"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Applied Mathematics Data Compressio; Matrix Computations 4th（2013）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/svd|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/图灵数学-统计学丛书/07-数值线性代数-第1版|07-数值线性代数（第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/52-矩阵计算-中文版-golub-第3版|52-矩阵计算 中文版（Golub，第3版）]]"
+  :line
+)

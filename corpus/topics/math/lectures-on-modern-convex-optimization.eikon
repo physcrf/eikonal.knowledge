@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "Lectures on Modern Convex Optimization/") :attributes (list :heading-level 1 :id "lectures-on-modern-convex-optimization"))
+  "[[concepts/math/lectures-on-modern-convex-optimization|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski|Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）]]"

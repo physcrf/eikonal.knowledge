@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "假设检验") :attributes (list :heading-level 1 :id "假设检验"))
   "31-实验设计与分析（Douglas C. Montgomery，第6; 04-实用非参数统计（第3版）.md"
   :line
+  "[[concepts/math/假设检验|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版|04-实用非参数统计（第3版）]]"

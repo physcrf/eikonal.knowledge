@@ -1,0 +1,38 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: calculus
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/calculus|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/calculus/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
+  :line
+  "[[books/math/calculus/a-treatise-on-differential-equations-forsyth-1888|A Treatise on Differential Equations（Forsyth, 1888）]]"
+  :line
+  "[[books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60|Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）]]"
+  :line
+  "[[books/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al|Harmonic Analysis on Semigroups（Christian Berg et al.）]]"
+  :line
+  "[[books/math/calculus/harmonic-function-theory-axler-bourdon-wade|Harmonic Function Theory（Axler, Bourdon, Wade）]]"
+  :line
+  "[[books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2|Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）]]"
+  :line
+  "[[books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii|Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）]]"
+  :line
+  "[[books/math/calculus/mathematical-analysis-ii-zorich|Mathematical Analysis II（Zorich）]]"
+  :line
+  "[[books/math/calculus/mathematical-analysis-i-zorich|Mathematical Analysis I（Zorich）]]"
+  :line
+  "[[books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed|Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）]]"
+  :line
+)

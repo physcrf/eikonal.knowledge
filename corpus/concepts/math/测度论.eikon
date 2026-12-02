@@ -1,0 +1,22 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 测度论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "测度论") :attributes (list :heading-level 1 :id "测度论"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "随机过程论（布林斯基, 施利亚耶夫）.md; 06-金融数学教程（Alison Etheridge，第1版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/测度论|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版|44-随机过程（伊藤清，第9版）]]"
+  :line
+)

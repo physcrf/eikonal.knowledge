@@ -1,0 +1,38 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 积分
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "积分") :attributes (list :heading-level 1 :id "积分"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Mathematical Methods for Physicists; Volume 2（Harry Bateman Late Profess"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/积分|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"
+  :line
+  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学教材-上册-第七版|高等数学教材 上册（第七版）]]"
+  :line
+  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  :line
+  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  :line
+  "[[books/math/calculus/常微分方程-阿诺尔德|常微分方程（阿诺尔德）]]"
+  :line
+  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会|一元函数积分学（丛书编委会）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元|初等微分几何（苏步青, 刘鼎元）]]"
+  :line
+)

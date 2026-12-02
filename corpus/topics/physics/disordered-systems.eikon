@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "disordered-systems") :attributes (list :heading-level 1 :id "disordered-systems"))
   ": Disordered systems theory, localization"
   :line
+  "[[concepts/physics/disordered-systems|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul|Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）]]"

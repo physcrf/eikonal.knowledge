@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "多项式") :attributes (list :heading-level 1 :id "多项式"))
   "42-概率论基础教程（Ross，第8版）.md; Volume 2（Harry Bateman Late Profess"
   :line
+  "[[concepts/math/多项式|Concept page]]"
+  :line
   "Books: 15"
   :line
   "[[books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天|从一元一次方程到伽罗瓦理论（冯承天）]]"

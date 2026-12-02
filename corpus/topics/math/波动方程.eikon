@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "波动方程") :attributes (list :heading-level 1 :id "波动方程"))
   "Methods of Modern Mathematical Phys; Handbook of Mathematical Functions（"
   :line
+  "[[concepts/math/波动方程|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов|斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）]]"

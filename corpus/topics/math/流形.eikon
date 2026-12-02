@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "流形") :attributes (list :heading-level 1 :id "流形"))
   "Methods of Modern Mathematical Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"
   :line
+  "[[concepts/math/流形|Concept page]]"
+  :line
   "Books: 7"
   :line
   "[[books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版|复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）]]"

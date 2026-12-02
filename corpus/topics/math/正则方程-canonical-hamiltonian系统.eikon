@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "正则方程(Canonical/Hamiltonian系统)") :attributes (list :heading-level 1 :id "正则方程-canonical-hamiltonian系统"))
   "Linear Differential Equations with"
   :line
+  "[[concepts/math/正则方程-canonical-hamiltonian系统|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

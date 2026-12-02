@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "determinant/") :attributes (list :heading-level 1 :id "determinant"))
+  "[[concepts/math/determinant|Concept page]]"
+  :line
   "Books: 4"
   :line
   "[[books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir|A Treatise on the Theory of Determinants（Thomas Muir）]]"

@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "相对论") :attributes (list :heading-level 1 :id "相对论"))
   "Modern Geometry Methods and Applica; Mathematical Methods of Classical M"
   :line
+  "[[concepts/math/相对论|Concept page]]"
+  :line
   "Books: 1"
   :line
   "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰|第一卷 第二分册（R.柯朗 F.约翰）]]"

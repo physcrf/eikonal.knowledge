@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "度量空间") :attributes (list :heading-level 1 :id "度量空间"))
   "Applied Mathematics Data Compressio; 16-实分析习题集（Owen Burkinshaw，第2版）.md"
   :line
+  "[[concepts/math/度量空间|Concept page]]"
+  :line
   "Books: 4"
   :line
   "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"

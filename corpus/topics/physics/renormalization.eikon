@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
   ": Renormalization group, phase transitions, tensor networks"
   :line
+  "[[concepts/physics/renormalization|Concept page]]"
+  :line
   "Books: 13"
   :line
   "[[books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky|The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）]]"

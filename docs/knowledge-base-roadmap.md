@@ -26,8 +26,9 @@
 | 信任 | 约一半 PDF 无文本层，分级 `verified / single-source / suspect / broken` |
 
 `documentation/ocr-index.sexp` 是两棵 README 的解析快照（408 条书目），
-`corpus/` 是生成的导航骨架（748 个 `.eikon` 页面），`corpus/sources/` 是 P1
-证据页（408 本，生成数据，gitignore）。全量扫描 1,159 页、0 断链、4 孤儿页。
+`corpus/` 是生成的导航骨架（900 个 `.eikon` 页面，含 152 个概念种子），
+`corpus/sources/` 是 P1 证据页（408 本，生成数据，gitignore）。全量扫描
+**1,311 页、0 断链、4 孤儿页**。
 
 ## 2. 分层
 
@@ -53,7 +54,7 @@
 - 实测：747 个导航页；`make test` 覆盖两种 README 形状与快照往返。
 
 **验收：** `make ocr-index` 输出 Math 266 / Physics 142；`make wiki` 输出 747 页；
-`scan-corpus` 能读出 1,159 页、0 断链（408 个 `sources/...` 全部可解析）。
+`scan-corpus` 能读出 1,311 页、0 断链（408 个 `sources/...` 全部可解析）。
 
 ### P1 md → `.eikon` — ✅ 2026-12-02（首版）
 
@@ -65,7 +66,7 @@
   `eikonal-wiki-trust`。
 - 输出 `corpus/sources/<library>/<原路径>.eikon`；路径镜像源树。
 - 实测：Zorich I 598 页 / 1.6MB / 0.44s；**408 本全部转换完成**（`corpus/sources`
-  约 500MB），全量扫描 1,159 页、0 断链。
+  约 500MB），全量扫描 1,311 页、0 断链。
 
 **验收：** 408/408 本有证据页；抽查 20 本 `#p-N` 与源页数一致；锚点可解析；
 文本投影包含首末页。
@@ -105,7 +106,7 @@
 - 核心：Latin/CJK tokenizer、heading-aware chunker、BM25、可选向量 + RRF、
   快照、context/citations；`eikonal.rag` 测试 23 项。
 - 桥：`eikonal.wiki/rag` 把页面按 `#p-N` 切成 section，chunk 带 page/anchor；
-  `make rag-index` 已建 **11,815 chunks / 18MB** 的 BM25 索引，查询
+  `make rag-index` 已建 **11,979 chunks / 18MB** 的 BM25 索引，查询
   `algebra` / `integral` / `量子力学` 都能回到源页/主题页。
 - 当前限制：wiki 页面正文按导航需要截到 20k 字符，所以索引用的是截断文本；
   全量正文索引需要绕过 `*wiki-page-text-limit*`（或直接从 `.eikon` 流式切块）。
@@ -115,19 +116,23 @@
 **验收：** 10 个真实问题能回到原书页；引用有效率 ≥ 90%；BM25 查询 p95 ≤ 50ms
 （热索引，按当前语料规模）。
 
-### P5 概念页蒸馏 — ⬜ 待做
+### P5 概念页蒸馏 — 🟡 种子页已生成，内容待起草
 
-- 从 README 120+ 主题播种；每页四段（定义/性质/相关/出处）。
-- 本地 14B 起草、人定稿；概念页引用 `suspect` 页时提示 OCR 疑点。
+- 从 README 主题播种；每页四段（定义/性质/相关/出处）。
+- **已完成（2026-12-02）**：152 个概念种子页，`concepts/<lib>/<topic>.eikon`；
+  定义取 README 主题描述，相关/出处链接到主题页和最多 10 本书。
+- 待做：本地 14B 起草定义/性质正文，人定稿；引用 `suspect` 页时提示 OCR 疑点。
 - 概念页仍是 `.eikon`，链接到主题页/书页。
 
 **验收：** 主题页有概念页入口；引用块能回指书页/PDF 页。
 
-### P6 问答与度量 — ⬜ 待做
+### P6 问答与度量 — 🟡 headless `rag-ask` 已完成，虚拟页/度量待做
 
-- `rag-ask` 结果写成虚拟页（`make-eikon-document`，`:path` NIL、只读），
-  引用可点回源。
-- 度量：覆盖率、引用有效率、孤儿概念、无引用回答率。
+- **已完成（2026-12-02）**：`eikonal.rag:rag-ask` 返回
+  `(:query :hits :context :citations)`；`rag-context` 带 `[n]` 标记，
+  `rag-citations` 给 `source#anchor`，可直接装配给模型或 UI。
+- 待做：结果写成虚拟页（`make-eikon-document`，`:path` NIL、只读），
+  引用可点回源；度量：覆盖率、引用有效率、孤儿概念、无引用回答率。
 - 远端只做最终答案；批量/敏感走本地。
 
 **验收：** 问答页在缓冲区里可读、引用可点；无引用回答被标记。
@@ -141,7 +146,7 @@ cd ../eikonal.wiki && make ocr-index   # 408 books
 cd ../eikonal.wiki && make wiki        # 748 navigation pages
 cd ../eikonal.wiki && make quality     # 400 single-source / 8 suspect
 cd ../eikonal.wiki && make dedupe      # 10 related groups
-cd ../eikonal.wiki && make rag-index   # 11,815 chunks
+cd ../eikonal.wiki && make rag-index   # 11,979 chunks
 ```
 
 ## 5. 已知边界

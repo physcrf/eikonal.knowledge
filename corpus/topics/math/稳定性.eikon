@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
   "Linear Differential Equations with ; Chebyshev Polynomials（Mason & Hands"
   :line
+  "[[concepts/math/稳定性|Concept page]]"
+  :line
   "Books: 2"
   :line
   "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰|第二卷 第三分册（R. 柯朗 F. 约翰）]]"

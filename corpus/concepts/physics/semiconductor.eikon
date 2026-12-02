@@ -1,0 +1,28 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: semiconductor
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "semiconductor") :attributes (list :heading-level 1 :id "semiconductor"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  ": Semiconductor physics, quantum processes"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/semiconductor|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho|Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）]]"
+  :line
+  "[[books/physics/many-body/fermi-surface-effects-kondo-springford|Fermi Surface Effects（Kondo, Springford）]]"
+  :line
+  "[[books/physics/semiconductor/semiconductor-physics-seeger|Semiconductor Physics（Seeger）]]"
+  :line
+  "[[books/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski|Electron Spectrum in Gapless Semiconductors（Tsidilkovski）]]"
+  :line
+  "[[books/physics/semiconductor/quantum-processes-in-semiconductors-ridley|Quantum Processes in Semiconductors（Ridley）]]"
+  :line
+)

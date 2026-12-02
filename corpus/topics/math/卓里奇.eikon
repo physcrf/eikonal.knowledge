@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "卓里奇/") :attributes (list :heading-level 1 :id "卓里奇"))
+  "[[concepts/math/卓里奇|Concept page]]"
+  :line
   "Books: 29"
   :line
   "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第一卷-第7版|数学分析 第一卷（第7版）]]"

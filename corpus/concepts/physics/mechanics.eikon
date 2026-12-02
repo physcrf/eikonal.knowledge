@@ -1,0 +1,38 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: mechanics
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  ": Classical mechanics problem collections"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/mechanics|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/landau-lifshitz/mechanics-landau-lifshitz|Mechanics（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz|Electrodynamics of Continuous Media（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz|Fluid Mechanics（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz|Quantum Mechanics（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/many-body/advanced-statistical-mechanics-wang|Advanced Statistical Mechanics（Wang）]]"
+  :line
+  "[[books/physics/many-body/mathematical-statistical-mechanics-thompson|Mathematical Statistical Mechanics（Thompson）]]"
+  :line
+  "[[books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume|Statistical Physics II（Kubo, Toda, Hashitsume）]]"
+  :line
+  "[[books/physics/mechanics/力学-上下册-强元棨-程稼夫|力学（上下册）（强元棨，程稼夫）]]"
+  :line
+  "[[books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig|Nonequilibrium Statistical Mechanics（Zwanzig）]]"
+  :line
+  "[[books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev|Path Integrals in Physics Vol 1（Chaichian, Demichev）]]"
+  :line
+)

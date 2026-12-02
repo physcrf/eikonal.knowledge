@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
   ": Spin physics, NMR, Ising model, angular momentum"
   :line
+  "[[concepts/physics/spin|Concept page]]"
+  :line
   "Books: 6"
   :line
   "[[books/physics/dynamics/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"

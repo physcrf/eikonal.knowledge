@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
   ": Quantum information, quantum computation, quantum chaos"
   :line
+  "[[concepts/physics/quantum-information|Concept page]]"
+  :line
   "Books: 3"
   :line
   "[[books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al|An Introduction to the Thermodynamics of Quantum Information（Goold et al.）]]"

@@ -7,6 +7,8 @@
   (eikonal.base:make-block-page :heading (list "博弈论") :attributes (list :heading-level 1 :id "博弈论"))
   "概率习题（施利亚耶夫）.md; 概率 第1卷（施利亚耶夫）.md"
   :line
+  "[[concepts/math/博弈论|Concept page]]"
+  :line
   "Books: 0"
   :line
 )

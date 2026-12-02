@@ -5,6 +5,8 @@
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:make-block-page :heading (list "同济/") :attributes (list :heading-level 1 :id "同济"))
+  "[[concepts/math/同济|Concept page]]"
+  :line
   "Books: 6"
   :line
   "[[books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版|线性代数学习辅导与习题全解（同济六版，第6版）]]"
