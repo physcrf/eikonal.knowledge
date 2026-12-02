@@ -132,6 +132,15 @@
       (check-equal 1 (getf (first citations) :index))
       (check-equal "a" (getf (first citations) :source)))))
 
+(with-test ("rag-ask returns context and citations")
+  (let* ((chunks (list (chunk "a" "alpha beta alpha")
+                       (chunk "b" "beta gamma")))
+         (index (rag-build-index chunks))
+         (answer (rag-ask index "alpha" :limit 2)))
+    (check-equal "alpha" (getf answer :query))
+    (check-true (search "[1]" (getf answer :context)) "context marker")
+    (check-true (plusp (length (getf answer :citations))) "citations")))
+
 (defun run-tests ()
   (format t "~&eikonal.rag: ~d checks" *checks*)
   (if (zerop *failures*)

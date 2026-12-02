@@ -65,4 +65,5 @@
 
    ;; --- context ------------------------------------------------------------
    #:rag-context
-   #:rag-citations))
+   #:rag-citations
+   #:rag-ask))

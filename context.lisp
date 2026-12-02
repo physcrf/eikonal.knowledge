@@ -43,3 +43,16 @@ Keys: :index (1-based), :source, :anchor, :title, :score.  The index matches the
                  (write-string piece out)
                  (incf used (length piece)))))
     (get-output-stream-string out)))
+
+
+(defun rag-ask (index query &key (limit 8) (max-chars 6000) embedder)
+  "Assemble everything an answer layer needs for QUERY.
+
+This is not an answer generator: it returns the ranked hits, a bounded context
+block, and stable citations.  A harness/UI system can hand the context to a
+model and render the citations as links."
+  (let ((hits (rag-search index query :limit limit :embedder embedder)))
+    (list :query query
+          :hits hits
+          :context (rag-context hits :max-chars max-chars)
+          :citations (rag-citations hits))))
