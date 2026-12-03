@@ -13,9 +13,12 @@ and the RAG core can index any directory of `.eikon` pages.  The bridge that
 turns wiki pages into RAG chunks is `eikonal.wiki/rag` (in
 `eikonal.wiki/rag-bridge.lisp`).
 
-Both histories are preserved: this repository was assembled with subtree
-merges, so `git log -- eikonal.wiki/` and `git log -- eikonal.rag/` still show
-the original commits.
+Both original histories are preserved as ancestry: the two `Add
+'eikonal.wiki/'` / `Add 'eikonal.rag/'` merge commits each join the
+corresponding repository's history, so `git log --graph` shows every pre-merge
+commit.  Path-limited output such as `git log -- eikonal.wiki/` starts at the
+import commit; use `git subtree split --prefix=eikonal.wiki` if you ever need
+to export the subproject back to a stand-alone repository.
 
 ## Layout
 
