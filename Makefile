@@ -15,9 +15,9 @@ UI_TESTS := $(sort $(wildcard tests/check-ebib-page.lisp tests/check-ebib-ui.lis
 .PHONY: test test-ui docs clean
 
 test:
-	$(SBCL) --non-interactive --disable-debugger \
-	  --load ../eikonal/dev/bootstrap.lisp \
-	  --eval '(asdf:test-system "eikonal.ebib")'
+	../eikonal/dev/run-package-tests.sh --repo . --sbcl "$(SBCL)" \
+	  --mode asdf --system eikonal.ebib \
+	  --bootstrap ../eikonal/dev/bootstrap.lisp
 
 test-ui:
 	@status=0; \
@@ -28,7 +28,9 @@ test-ui:
 	exit $$status
 
 docs:
-	python3 tools/check-doc-links.py
+	@test -f ../eikonal/tools/check-doc-links.py || \
+	  { echo 'docs 需要同级 eikonal checkout'; exit 2; }
+	python3 ../eikonal/tools/check-doc-links.py --root .
 
 clean:
 	rm -rf dist _fasl _test-tmp _test-state
