@@ -118,7 +118,8 @@ ebib database, and the stored shape is independent of the bibliography files."))
 (defun citation (&key keys pre post (form :parenthetical) database)
   "MAKE-CITATION 的短别名：`.eikon` 页面与文档里写文献引用用这个。
 
-参数与 MAKE-CITATION 完全一致；页面白名单里两个名字都登记。
+`MAKE-CITATION` 仍是 Lisp 构造器，但不再是页面操作符：旧页面写 `make-citation` 会得到占位，
+读入时打一次退役告警；迁移脚本见 `tools/migrate-page-dialect.py`。
 "
   (make-citation :keys keys :pre pre :post post :form form :database database))
 
