@@ -27,7 +27,12 @@
   (asdf:load-system "eikonal.ebib.page")
   (asdf:load-system "eikonal.eikon"))
 
-(load (merge-pathnames "dev/audits/audit-support.lisp" *eikonal-root*))
+;; GT1（2026-11-30）把 dev/audits/audit-support.lisp 下沉成 dev/checks/support.lisp；
+;; 先找新路径，旧 checkout 才退回老路径。
+(let ((support (merge-pathnames "dev/checks/support.lisp" *eikonal-root*)))
+  (load (if (probe-file support)
+            support
+            (merge-pathnames "dev/audits/audit-support.lisp" *eikonal-root*))))
 
 (defun fixture (name)
   (merge-pathnames (format nil "tests/fixtures/~a" name) *root*))
