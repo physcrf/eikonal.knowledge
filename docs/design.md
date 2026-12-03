@@ -502,7 +502,7 @@ empty.bib
 sbcl --non-interactive --load tests/run-tests.lisp
 ```
 
-如果进主仓，再接到 `dev/check-all.sh`。
+包已独立成仓，入口是 `make test`。
 
 ## 12. 里程碑
 
