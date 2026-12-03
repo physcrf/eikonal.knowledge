@@ -71,6 +71,10 @@
     (check-true (search "Intro" (rag-chunk-text (first chunks)))
                 "first chunk keeps its heading")))
 
+(with-test ("chunker's ATX reader stops at six hashes")
+  (check-equal "two" (eikonal.rag::%markdown-heading "## two"))
+  (check-equal nil (eikonal.rag::%markdown-heading "####### seven")))
+
 (with-test ("chunker enforces max-chars")
   (let ((chunks (rag-chunk-document (make-string 50 :initial-element #\a)
                                     :source "long" :max-chars 10)))

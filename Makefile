@@ -20,7 +20,9 @@ test-tei:
 	$(MAKE) -C eikonal.rag tei-test SBCL=$(SBCL)
 
 docs:
-	python3 tools/check-doc-links.py
+	@test -f ../eikonal/tools/check-doc-links.py || \
+	  { echo 'docs 需要同级 eikonal checkout'; exit 2; }
+	python3 ../eikonal/tools/check-doc-links.py --root .
 
 clean:
 	$(MAKE) -C eikonal.wiki clean

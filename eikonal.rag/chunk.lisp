@@ -34,12 +34,14 @@ or page anchor, ORDINAL the position inside the source."
       (if (zerop (length result)) "section" result))))
 
 (defun %markdown-heading (line)
-  "Return the heading title when LINE is an ATX heading."
+  "Return the heading title when LINE is an ATX heading.
+
+CommonMark allows one to six `#' characters; seven or more is plain text."
   (let ((level 0))
     (loop while (and (< level (length line))
                      (char= (char line level) #\#))
           do (incf level))
-    (when (and (plusp level)
+    (when (and (plusp level) (<= level 6)
                (< level (length line))
                (member (char line level) '(#\Space #\Tab) :test #'char=))
       (string-trim '(#\Space #\Tab) (subseq line level)))))

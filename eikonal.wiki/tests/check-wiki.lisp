@@ -194,6 +194,15 @@
         (check-equal "Alpha" (wiki-page-title alpha))
         (check-equal 2 (length (wiki-page-links alpha))))))
 
+  (with-test ("wiki and rag slug rules agree")
+    (dolist (text '("Intro" "第一章，绪论" "a  b" "A/B"))
+      (check-equal (eikonal.wiki:wiki-slug text)
+                   (eikonal.rag::%slug text))))
+
+  (with-test ("ATX headings stop at six hashes")
+    (check-equal 2 (eikonal.wiki::%markdown-heading "## two"))
+    (check-equal nil (eikonal.wiki::%markdown-heading "####### seven")))
+
   (with-test ("markdown pages expose headings and page anchors")
     (let* ((path (write-file (merge-pathnames "note.md" directory)
                              (format nil "# Note~%Body [[Alpha]].~%<--- Page Split --->~%second page~%")))

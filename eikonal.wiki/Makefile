@@ -9,8 +9,8 @@ SBCL_FLAGS ?=
 .PHONY: test ocr-index clean
 
 test:
-	$(SBCL) $(SBCL_FLAGS) --no-userinit --non-interactive --disable-debugger \
-	  --load tests/run-tests.lisp
+	../../eikonal/dev/run-package-tests.sh --repo . --sbcl "$(SBCL)" \
+	  --sbcl-arg --no-userinit --mode runner --runner tests/run-tests.lisp
 
 ocr-index:
 	$(SBCL) $(SBCL_FLAGS) --no-userinit --non-interactive --disable-debugger \

@@ -31,19 +31,6 @@
 (defun %clean-line (line)
   (string-replace-all *ocr-sentence-artifact* "" line))
 
-(defun %heading-line (line)
-  "Return (values LEVEL TITLE) for a Markdown heading."
-  (let ((level 0))
-    (loop while (and (< level (length line))
-                     (char= (char line level) #\#))
-          do (incf level))
-    (if (and (plusp level)
-             (< level (length line))
-             (member (char line level) '(#\Space #\Tab) :test #'char=))
-        (values level (string-trim '(#\Space #\Tab)
-                                    (subseq line level)))
-        (values nil nil))))
-
 (defun %unique-heading-id (base used)
   (if (null (gethash base used))
       (progn (setf (gethash base used) t) base)
@@ -95,7 +82,7 @@ is written atomically through a temporary file in the same directory."
                               (%eikon-heading (format nil "p. ~d" page)
                                               6 (format nil "p-~d" page))))
                      (t
-                      (multiple-value-bind (level heading) (%heading-line line)
+                      (multiple-value-bind (level heading) (%markdown-heading line)
                         (cond
                           (level
                            (let ((id (%unique-heading-id (wiki-slug heading)

@@ -119,7 +119,7 @@
   - 倒排索引按 token postings 存储，查询只扫 query term 的 postings。
 - **可选向量/重排（2026-12-03）**：`eikonal.rag/tei` 提供 TEI/OpenAI 兼容的
   embedder/reranker 与 `rag-rerank-hits`；JSON 读取自带、transport 可注入，
-  `make tei-test` 5 项 mock 通过。实际 bge-m3/reranker 运行需要宿主机 GPU
+  `eikonal.rag` 的 `tei-test` 目标 5 项 mock 通过。实际 bge-m3/reranker 运行需要宿主机 GPU
   栈（`~/.local-models/serve/`），本会话沙箱看不到 NVIDIA 驱动。
 - **引用校验（2026-12-03）**：`validate-citation` / `validate-answer-citations`
   检查 citation 的 `.eikon` 文件与 `#anchor` 是否存在，状态

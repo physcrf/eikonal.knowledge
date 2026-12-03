@@ -448,12 +448,16 @@ directory is used.  Returns a WIKI-PAGE.  Page code is read, never evaluated."
                       :eikon))))))
 
 (defun %markdown-heading (line)
-  "Return (values LEVEL TITLE) when LINE is an ATX heading."
+  "Return (values LEVEL TITLE) when LINE is an ATX heading.
+
+CommonMark allows one to six `#' characters; seven or more is plain text.
+This used to accept any count, so the wiki turned lines the markdown package
+treated as text into headings."
   (let ((level 0))
     (loop while (and (< level (length line))
                      (char= (char line level) #\#))
           do (incf level))
-    (if (and (plusp level)
+    (if (and (plusp level) (<= level 6)
              (< level (length line))
              (member (char line level) '(#\Space #\Tab) :test #'char=))
         (values level (string-trim '(#\Space #\Tab)

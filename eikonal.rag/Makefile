@@ -7,8 +7,8 @@ SBCL ?= sbcl
 .PHONY: test clean
 
 test:
-	$(SBCL) --no-userinit --non-interactive --disable-debugger \
-	  --load tests/run-tests.lisp
+	../../eikonal/dev/run-package-tests.sh --repo . --sbcl "$(SBCL)" \
+	  --sbcl-arg --no-userinit --mode runner --runner tests/run-tests.lisp
 
 clean:
 	rm -rf _fasl _test-tmp
