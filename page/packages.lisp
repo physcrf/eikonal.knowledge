@@ -16,6 +16,7 @@
    #:citation-object
    #:citation-object-p
    #:make-citation
+   #:citation
    #:citation-keys
    #:citation-pre
    #:citation-post

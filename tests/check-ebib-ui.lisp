@@ -166,7 +166,7 @@
              (with-open-file (in path)
                (let ((text (make-string (file-length in))))
                  (read-sequence text in)
-                 (and (search "eikonal.ebib.page:make-citation" text)
+                 (and (search "eikonal.ebib.page:citation" text)
                       (search "eikonal.ebib.page" text)))))
       (let* ((reopened (eikonal.eikon:eikon-document-load path))
              (citations (eikonal.ebib.page:citations-in-document reopened)))

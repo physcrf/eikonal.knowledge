@@ -4,8 +4,9 @@
 ;;; 也不存任何解析结果。显示时按当前 ebib 会话的 `*default-database*` 现查
 ;;; （见 RENDER.LISP），所以同一个 `.eikon` 页面在不同数据库/不同机器上都能读。
 ;;;
-;;; 序列化写 `(eikonal.ebib.page:make-citation …)`；`eikonal-requires` 由页面
-;;; 写端从页面操作符自动推导，老编辑器读到未知构造器就是 placeholder。
+;;; 序列化写 `(eikonal.ebib.page:citation …)`（MAKE-CITATION 的短别名）；
+;;; `eikonal-requires` 由页面写端从页面操作符自动推导，老编辑器读到未知构造器
+;;; 就是 placeholder。
 (cl:in-package #:eikonal.ebib.page)
 
 (defparameter *citation-forms* '(:parenthetical :textual)
@@ -114,6 +115,13 @@ ebib database, and the stored shape is independent of the bibliography files."))
                    :form (%normalize-form form)
                    :database database)))
 
+(defun citation (&key keys pre post (form :parenthetical) database)
+  "MAKE-CITATION 的短别名：`.eikon` 页面与文档里写文献引用用这个。
+
+参数与 MAKE-CITATION 完全一致；页面白名单里两个名字都登记。
+"
+  (make-citation :keys keys :pre pre :post post :form form :database database))
+
 (defun citation-set-database (object database)
   "把 OBJECT 的数据库设成 DATABASE（书级作用域用）。"
   (setf (citation-database object) database))
@@ -154,7 +162,7 @@ ebib database, and the stored shape is independent of the bibliography files."))
 (defmethod make-load-form ((object citation-object) &optional environment)
   (declare (ignore environment))
   ;; 用 LIST 写 key 表：页面读端只允许字面量/QUOTE/LIST，不执行任意代码。
-  `(eikonal.ebib.page:make-citation
+  `(eikonal.ebib.page:citation
     :keys (list ,@(citation-keys object))
     :pre ,(citation-pre object)
     :post ,(citation-post object)
@@ -198,8 +206,9 @@ ebib database, and the stored shape is independent of the bibliography files."))
              (api:unregister-document-object-kind :citation)))
 
 ;;; `.eikon` 页面构造器登记（EF1 §3.6）：provider 写进 eikonal-requires。
+;;; 旧的 MAKE-CITATION 只是 Lisp 构造器，不再登记为页面操作符。
 (eval-when (:load-toplevel :execute)
   (eikonal.page:define-page-operator
-      'make-citation
+      'citation
     :provider :eikonal.ebib.page
     :documentation "造一个文献引用对象（key/pre/post/form）。"))

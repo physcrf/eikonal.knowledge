@@ -148,7 +148,7 @@
        (form (make-load-form object))
        (plist (rest form)))
   (check "load form 用真正的构造名"
-         (eq (first form) 'eikonal.ebib.page:make-citation))
+         (eq (first form) 'eikonal.ebib.page:citation))
   (check "load form 的 keys 是 LIST 形式"
          (let ((keys-form (getf plist :keys)))
            (and (eq (first keys-form) 'list)
@@ -182,8 +182,8 @@
   (check "写出的头部声明 eikonal.ebib.page"
          (and (search ";;; eikonal-requires:" text)
               (search "eikonal.ebib.page" text)))
-  (check "正文写出 make-citation 构造名"
-         (search "eikonal.ebib.page:make-citation" text))
+  (check "正文写出 citation 短构造名"
+         (search "eikonal.ebib.page:citation" text))
   (check "重开后引用数量不变" (= (length citations) 2))
   (check "重开后 key 不变"
          (equal (getf (first citations) :keys) '("knuth1984"))
@@ -216,7 +216,7 @@
 ;;; 缺 provider 的页面：登记过但头部没声明 -> placeholder，保存逐字保留。
 (let* ((text (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~
                           ~%(eikonal.base:document ~
-                          (eikonal.ebib.page:make-citation ~
+                          (eikonal.ebib.page:citation ~
                           :keys (list \"knuth1984\")))~%"))
        (loaded (read-document-text text))
        (node (eikonal.editor.api:document-node-at loaded 0))
@@ -227,10 +227,10 @@
          object)
   (check "占位保留原始 source"
          (and (eikonal.document:placeholder-object-source object)
-              (search "eikonal.ebib.page:make-citation"
+              (search "eikonal.ebib.page:citation"
                       (eikonal.document:placeholder-object-source object))))
   (check "保存逐字保留构造名（对象没有变成正文）"
-         (search "eikonal.ebib.page:make-citation" saved))
+         (search "eikonal.ebib.page:citation" saved))
   (check "占位 provider 写回 requires"
          (search "eikonal.ebib.page" saved)))
 
