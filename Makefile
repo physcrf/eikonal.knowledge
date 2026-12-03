@@ -6,7 +6,7 @@
 
 SBCL ?= sbcl
 
-.PHONY: test test-wiki test-rag test-tei clean
+.PHONY: test test-wiki test-rag test-tei docs clean
 
 test: test-wiki test-rag
 
@@ -18,6 +18,9 @@ test-rag:
 
 test-tei:
 	$(MAKE) -C eikonal.rag tei-test SBCL=$(SBCL)
+
+docs:
+	python3 tools/check-doc-links.py
 
 clean:
 	$(MAKE) -C eikonal.wiki clean
