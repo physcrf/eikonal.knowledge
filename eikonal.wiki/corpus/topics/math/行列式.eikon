@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 行列式
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "行列式") :attributes (list :heading-level 1 :id "行列式"))
+  "Algebra A Text-Book of Determinants; Mathematical Methods for Physicists"
+  :line
+  "[[concepts/math/行列式|Concept page]]"
+  :line
+  "Books: 8"
+  :line
+  "[[books/math/algebra/linear/矩阵分析-roger-a-horn|矩阵分析（Roger A. Horn）]]"
+  :line
+  "[[books/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版|线性空间引论（T.E. 希洛夫，第1版）]]"
+  :line
+  "[[books/math/algebra/matrix/矩阵论-上卷-甘特马赫尔|矩阵论（上卷）（甘特马赫尔）]]"
+  :line
+  "[[books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版|线性代数学习辅导与习题全解（同济六版，第6版）]]"
+  :line
+  "[[books/math/algebra/同济/线性代数-第六版|线性代数（第六版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚|高等数学引论（第4册）（华罗庚）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版|29-线性代数及其应用（Lax，第2版）]]"
+  :line
+)

@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 复变函数论基础（沈燮昌，第1版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "复变函数论基础（沈燮昌，第1版）") :attributes (list :heading-level 1 :id "复变函数论基础-沈燮昌-第1版"))
+  "Topic: 卓里奇/"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 13100"
+  "Pages: 476"
+  "Size: 827085 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/沈燮昌|沈燮昌]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/卓里奇"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "序言 …… i | 编者的话 …… iii | ## 第一章 复 数 | 第一节 复数的概念……1 | 1.1 复数及其表示法……1 | 1.2 复数的运算及几何意义……6 | 习题1.1……16 | 第二节 平面的点集及区域……17 | 习题1.2……23 | 第三节 序列与级数……24 | 3.1 序列的极限……24 | 3.2 矩形套定理 列紧性定理 覆盖定理……23 | 3.3 复数球面 无穷远点……31 | 3.4 复数项级数……53 | 习题1.3……38"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "第一章复习讨论题……40 ## 第二章 解析函数 第一节 复变函数……48 1.1 复变函数的概念……43 1.2 复变函数的极限与连续……45 第二节 解析函数的概念……53 2.1 复变函数的导数……53 2.2 解析函数及其性质……56 第三节 柯西-黎曼方程……60 第四节 初等解析函数……68..."
+  :line
+)

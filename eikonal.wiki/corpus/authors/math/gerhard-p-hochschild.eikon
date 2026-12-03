@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Gerhard P. Hochschild
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Gerhard P. Hochschild") :attributes (list :heading-level 1 :id "gerhard-p-hochschild"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild|Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）]]"
+  :line
+)

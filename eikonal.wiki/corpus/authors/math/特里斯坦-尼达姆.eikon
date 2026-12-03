@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 特里斯坦·尼达姆
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "特里斯坦·尼达姆") :attributes (list :heading-level 1 :id "特里斯坦-尼达姆"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆|图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）]]"
+  :line
+)

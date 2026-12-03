@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Path Integrals in Physics Vol 2（Chaichian, Demichev）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Path Integrals in Physics Vol 2（Chaichian, Demichev）") :attributes (list :heading-level 1 :id "path-integrals-in-physics-vol-2-chaichian-demichev"))
+  "Topic: path integral"
+  "Pages: 343"
+  "Size: 1200935 bytes"
+  :line
+  "Source"
+  "[[sources/physics/path-integral/path-integrals-in-physics-vol-2-chaichian-demichev#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/path-integral"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Volume II Quantum Field Theory, Statistical Physics and other Modern Applications M Chaichian Department of Physics, University of Helsinki and Helsinki Institute of Physics, Finland and"
+  :line
+)

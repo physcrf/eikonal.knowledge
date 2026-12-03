@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）") :attributes (list :heading-level 1 :id "复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版"))
+  "Topic: calculus"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 7824"
+  "Pages: 253"
+  "Size: 639181 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/b-b-沙巴特|B. B. 沙巴特]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/calculus"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "《俄罗斯数学教材选译》序 | 第一版序言 | 第一章 全纯函数 ..... 1 | §1. 复平面 ..... 1 | 1. 复数 ..... 1 | 2. 复平面的拓扑 ..... 5 | 3. 道路与曲线 ..... 8 | 4. 区域 ..... 10 | §2. 单复变函数 ..... 12 | 5. 函数的概念 ..... 12 | 6. 可微性 ..... 17 | 7. 几何的以及流体力学的解释 ..... 24 | §3. 分式线性函数的性质 ..... 29 | 8. 分式线性函数 ..... 29 | 9. 几何性质 ..... 32"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§1. 复平面 ..... 1 1. 复数 ..... 1 2. 复平面的拓扑 ..... 5 3. 道路与曲线 ..... 8 4. 区域 ..... 10 §2. 单复变函数 ..... 12 5. 函数的概念 ..... 12 6. 可微性 ..... 17 7. 几何的以及流体力学的解释 ..... 24 §3. 分式线性函数的性质 ..... 29..."
+  :line
+)

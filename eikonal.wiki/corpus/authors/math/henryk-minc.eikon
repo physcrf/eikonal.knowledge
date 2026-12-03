@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Henryk Minc
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Henryk Minc") :attributes (list :heading-level 1 :id "henryk-minc"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/determinant/permanents-henryk-minc|Permanents（Henryk Minc）]]"
+  :line
+)

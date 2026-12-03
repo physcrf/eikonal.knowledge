@@ -1,0 +1,42 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 连续性
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 04-实用非参数统计（第3版）.md"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "间都具有相同的维数。这个命题的证明引出了若当标准形的概念。 欧几里得结构第一次出现是在第7章。第8章中我用它推导出自伴随矩阵的谱理论。书中给出了两种证明：一种基于普通矩阵的谱理论，另一种利用了本征向量和本征值的特征。费希尔（Fischer）的最小最大原理也在这一章中介绍。 第9章介绍了单变元向量值、矩阵值函数的微积分，这是在本科生教材中不常见到的一个重要内容。这一章最重要的结果是非退化可微矩阵函数…"
+  :line
+  "习题 1-1 映射与函数 ..... 3 习题 1-2 数列的极限 ..... 12 习题 1-3 函数的极限 ..... 16 习题 1-4 无穷小与无穷大 ..... 20 习题 1-5 极限运算法则 ..... 23 习题 1-6 极限存在准则 两个重要极限 ..... 27 习题 1-7 无穷小的比较 ..... 29 习题 1-8 函数的连续性与间断点 ..... 31 习题 1-9 连…"
+  :line
+  "1.1 实数连续统 …… (1) a. 自然数系及其扩充 计数和度量 (2) b. 实数和区间套 (7) c. 十进小数. 其他进位制 (9) d. 邻域的定义 (13) e. 不等式 (14) 1.2 函数的概念 …… (19) a. 映射 —— 图形 (21) b. 单连续变量的函数概念的定义. 函数的定义域和值域 (24) c. 函数的图形表示. 单调函数 (27) d. 连续性 (34) …"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/连续性|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版|高等数学习题全解指南 上册（同济七版，第7版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰|第一卷 第一分册（R.柯朗 F.约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰|第二卷 第一分册（R. 柯朗 F. 约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第一册-原版|数学分析新讲 第一册（原版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce|数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第一卷-第8版|微积分学教程 第一卷（第8版）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第一分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版|线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版|03-流形上的微积分（双语版）]]"
+  :line
+)

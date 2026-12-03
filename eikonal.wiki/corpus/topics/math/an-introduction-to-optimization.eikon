@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: An Introduction to Optimization/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "An Introduction to Optimization/") :attributes (list :heading-level 1 :id "an-introduction-to-optimization"))
+  "[[concepts/math/an-introduction-to-optimization|Concept page]]"
+  :line
+  "Books: 2"
+  :line
+  "[[books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong|An Introduction to Optimization（Edwin K. P. Chong）]]"
+  :line
+  "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
+  :line
+)

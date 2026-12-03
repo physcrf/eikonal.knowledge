@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Angular Momentum in Quantum Physics（Biedenharn, Louck）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Angular Momentum in Quantum Physics（Biedenharn, Louck）") :attributes (list :heading-level 1 :id "angular-momentum-in-quantum-physics-biedenharn-louck"))
+  "Topic: spin"
+  "Pages: 747"
+  "Size: 1993720 bytes"
+  :line
+  "Source"
+  "[[sources/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/spin"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "MOMENTUM IN QUANTUM PHYSICS L. C. BIEDENHARN J. D. LOUCK<｜end▁of▁sentence｜> <--- Page Split ---> OF MATHEMATICS and Its Applications GIAN-CARLO ROTA, Editor"
+  :line
+)

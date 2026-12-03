@@ -1,0 +1,31 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）") :attributes (list :heading-level 1 :id "lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries"))
+  "Topic: group/"
+  "Language: EN"
+  "Level: 入门"
+  "Lines: 9616"
+  "Pages: 359"
+  "Size: 980787 bytes"
+  "Publisher: Francisco State"
+  :line
+  "Source"
+  "[[sources/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/hans-freudenthal|Hans Freudenthal]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/group"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "Part I General Theory | 1 Matrix Lie Groups ..... 3 | 1.1 Definition of a Matrix Lie Group ..... 3 | 1.1.1 Counterexamples ..... 4 | 1.2 Examples of Matrix Lie Groups ..... 4 | 1.2.1 The general linear groups  \\( \\mathrm{GL}(n;\\mathbb{R}) \\)  and  \\( \\mathrm{GL}(n;\\mathbb{C}) \\)  ..... 4 | 1.2.2 The special linear groups  \\( \\mathrm{SL}(n;\\mathbb{R}) \\)  and  \\( \\mathrm{SL}(n;\\mathbb{C}) \\)  ........"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "QA387.H34 2003 512'.55—dc21 ISBN 0-387-40122-9 Printed on acid-free paper. © 2003 Springer-Verlag New York, Inc. All rights reserved. This work may not be translated or copied in whole or in part without the written permission of the publisher (Springer Science+Business Media, Inc., 233 Spring Stree..."
+  :line
+)

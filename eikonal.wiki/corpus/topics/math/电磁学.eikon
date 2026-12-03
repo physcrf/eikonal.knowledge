@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 电磁学
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "电磁学") :attributes (list :heading-level 1 :id "电磁学"))
+  "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md; 第二卷 第三分册（R. 柯朗 F. 约翰）.md"
+  :line
+  "[[concepts/math/电磁学|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

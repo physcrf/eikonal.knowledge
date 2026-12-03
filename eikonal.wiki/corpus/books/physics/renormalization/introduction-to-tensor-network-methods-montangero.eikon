@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Introduction to Tensor Network Methods（Montangero）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Introduction to Tensor Network Methods（Montangero）") :attributes (list :heading-level 1 :id "introduction-to-tensor-network-methods-montangero"))
+  "Topic: renormalization"
+  "Pages: 172"
+  "Size: 453992 bytes"
+  :line
+  "Source"
+  "[[sources/physics/renormalization/introduction-to-tensor-network-methods-montangero#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/renormalization"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Tensor Network Methods Numerical Simulations of Low-Dimensional Many-Body Quantum Systems<｜end▁of▁sentence｜> <--- Page Split ---> Introduction to Tensor Network Methods<｜end▁of▁sentence｜> <--- Page Split ---> Simone Montangero Network Methods"
+  :line
+)

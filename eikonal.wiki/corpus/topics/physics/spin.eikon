@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: spin
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
+  "Spin physics, NMR, Ising model, angular momentum"
+  :line
+  "[[concepts/physics/spin|Concept page]]"
+  :line
+  "Books: 6"
+  :line
+  "[[books/physics/dynamics/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"
+  :line
+  "[[books/physics/spin/spin-glasses-and-complexity-stein-newman|Spin Glasses and Complexity（Stein, Newman）]]"
+  :line
+  "[[books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2|The Two-Dimensional Ising Model（McCoy, Wu）2]]"
+  :line
+  "[[books/physics/spin/the-two-dimensional-ising-model-mccoy-wu|The Two-Dimensional Ising Model（McCoy, Wu）]]"
+  :line
+  "[[books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck|Angular Momentum in Quantum Physics（Biedenharn, Louck）]]"
+  :line
+  "[[books/physics/spin/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"
+  :line
+)

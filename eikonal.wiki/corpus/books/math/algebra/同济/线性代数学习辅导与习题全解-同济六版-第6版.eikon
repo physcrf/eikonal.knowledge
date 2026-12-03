@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 线性代数学习辅导与习题全解（同济六版，第6版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "线性代数学习辅导与习题全解（同济六版，第6版）") :attributes (list :heading-level 1 :id "线性代数学习辅导与习题全解-同济六版-第6版"))
+  "Topic: 同济/"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 7883"
+  "Pages: 207"
+  "Size: 586240 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/同济"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 行列式 ..... 1 | 基本要求 ..... 1 | 内容提要 ..... 1 | 学习要点 ..... 3 | 释疑解难 ..... 4 | 例题剖析与增补 ..... 5 | 习题解答 ..... 11 | 习题1(附答案和提示) ..... 22 | 第2章 矩阵及其运算 ..... 25 | 基本要求 ..... 25 | 内容提要 ..... 25 | 学习要点 ..... 27 | 释疑解难 ..... 28 | 例题剖析与增补 ..... 31 | 习题解答 ..... 36"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "基本要求 ..... 1 内容提要 ..... 1 学习要点 ..... 3 释疑解难 ..... 4 例题剖析与增补 ..... 5 习题解答 ..... 11 习题1(附答案和提示) ..... 22 第2章 矩阵及其运算 ..... 25 基本要求 ..... 25 内容提要 ..... 25..."
+  :line
+)

@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 李群李代数
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "李群李代数") :attributes (list :heading-level 1 :id "李群李代数"))
+  "Group Theory in a Nutshell for Phys; Basic Theory of Algebraic Groups an"
+  :line
+  "[[concepts/math/李群李代数|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

@@ -1,0 +1,20 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 矩阵计算
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "矩阵计算") :attributes (list :heading-level 1 :id "矩阵计算"))
+  "52-矩阵计算 中文版（Golub，第3版）.md; 52-矩阵计算 英文版（Golub，第3版）.md"
+  :line
+  "[[concepts/math/矩阵计算|Concept page]]"
+  :line
+  "Books: 3"
+  :line
+  "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"
+  :line
+  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版|52-矩阵计算 英文版（Golub，第3版）]]"
+  :line
+)

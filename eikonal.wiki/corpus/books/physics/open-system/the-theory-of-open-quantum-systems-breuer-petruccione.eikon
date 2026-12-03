@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: The Theory of Open Quantum Systems（Breuer, Petruccione）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "The Theory of Open Quantum Systems（Breuer, Petruccione）") :attributes (list :heading-level 1 :id "the-theory-of-open-quantum-systems-breuer-petruccione"))
+  "Topic: open system"
+  "Pages: 645"
+  "Size: 1564667 bytes"
+  :line
+  "Source"
+  "[[sources/physics/open-system/the-theory-of-open-quantum-systems-breuer-petruccione#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/open-system"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "QUANTUM SYSTEMS Heinz-Peter Breuer and Francesco Petruccione Albert-Ludwigs-Universität Freiburg, Fakultät für Physik and Istituto Italiano per gli Studi Filosofici<｜end▁of▁sentence｜> <--- Page Split ---> UNIVERSITY PRESS"
+  :line
+)

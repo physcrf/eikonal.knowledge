@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 辛矩阵
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "辛矩阵") :attributes (list :heading-level 1 :id "辛矩阵"))
+  "Symplectic Matrices First Order Sys; Notes on Dynamical Systems（Moser &"
+  :line
+  "[[concepts/math/辛矩阵|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

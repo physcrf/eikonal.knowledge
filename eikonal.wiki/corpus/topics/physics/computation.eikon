@@ -1,0 +1,24 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: computation
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
+  "Computational physics, LAMMPS, molecular simulation"
+  :line
+  "[[concepts/physics/computation|Concept page]]"
+  :line
+  "Books: 5"
+  :line
+  "[[books/physics/computation/分子模拟的理论与实践-陈正隆|分子模拟的理论与实践（陈正隆）]]"
+  :line
+  "[[books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton|Extending and Modifying LAMMPS（Mubin, Li, Plimpton）]]"
+  :line
+  "[[books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  :line
+  "[[books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang|Quantum Computation and Quantum Information（Nielsen, Chuang）]]"
+  :line
+  "[[books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  :line
+)

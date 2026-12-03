@@ -1,0 +1,46 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: mechanics
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
+  "Classical mechanics problem collections"
+  :line
+  "[[concepts/physics/mechanics|Concept page]]"
+  :line
+  "Books: 16"
+  :line
+  "[[books/physics/landau-lifshitz/mechanics-landau-lifshitz|Mechanics（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz|Electrodynamics of Continuous Media（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz|Fluid Mechanics（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz|Quantum Mechanics（Landau, Lifshitz）]]"
+  :line
+  "[[books/physics/many-body/advanced-statistical-mechanics-wang|Advanced Statistical Mechanics（Wang）]]"
+  :line
+  "[[books/physics/many-body/mathematical-statistical-mechanics-thompson|Mathematical Statistical Mechanics（Thompson）]]"
+  :line
+  "[[books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume|Statistical Physics II（Kubo, Toda, Hashitsume）]]"
+  :line
+  "[[books/physics/mechanics/力学-上下册-强元棨-程稼夫|力学（上下册）（强元棨，程稼夫）]]"
+  :line
+  "[[books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig|Nonequilibrium Statistical Mechanics（Zwanzig）]]"
+  :line
+  "[[books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev|Path Integrals in Physics Vol 1（Chaichian, Demichev）]]"
+  :line
+  "[[books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs|Quantum Mechanics and Path Integrals（Feynman, Hibbs）]]"
+  :line
+  "[[books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai|Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）]]"
+  :line
+  "[[books/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert|Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）]]"
+  :line
+  "[[books/physics/quantum-mechanics/高等量子力学-喀兴林|高等量子力学（喀兴林）]]"
+  :line
+  "[[books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines|Quantum Statistical Mechanics（Kadanoff, Baym, Pines）]]"
+  :line
+  "[[books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter|Exactly Solved Models in Statistical Mechanics（Baxter）]]"
+  :line
+)

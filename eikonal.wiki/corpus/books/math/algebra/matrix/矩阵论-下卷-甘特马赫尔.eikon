@@ -1,0 +1,24 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 矩阵论（下卷）（甘特马赫尔）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "矩阵论（下卷）（甘特马赫尔）") :attributes (list :heading-level 1 :id "矩阵论-下卷-甘特马赫尔"))
+  "Topic: matrix/"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 10144"
+  "Pages: 279"
+  "Size: 680550 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/matrix/矩阵论-下卷-甘特马赫尔#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/matrix"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§2 复矩阵的极分解式 //5 §3 复对称矩阵的范式 //7 §4 复反对称矩阵的范式 //9 §5 复正交矩阵的范式 //14 ## 第 12 章 奇异矩阵束 //19 §2 正则矩阵束 //20 §3 奇异矩阵束,化简定理 //23 §4 奇异矩阵束的范式 //28 §5 矩阵束的最小指标,矩阵束的严格等价性判定 //30 §6 奇异二次型束 //32..."
+  :line
+)

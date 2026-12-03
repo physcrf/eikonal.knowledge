@@ -1,0 +1,46 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: physics topics
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "physics topics") :attributes (list :heading-level 1 :id "index"))
+  "[[topics/physics/computation|computation]] (2752)"
+  :line
+  "[[topics/physics/disordered-systems|disordered-systems]] (1486)"
+  :line
+  "[[topics/physics/dynamics|dynamics]] (124842)"
+  :line
+  "[[topics/physics/landau-lifshitz|landau-lifshitz]] (2314436)"
+  :line
+  "[[topics/physics/many-body|many-body]] (3515917)"
+  :line
+  "[[topics/physics/mathematical-methods|mathematical-methods]] (2735)"
+  :line
+  "[[topics/physics/mechanics|mechanics]] (11091)"
+  :line
+  "[[topics/physics/monte-carlo|monte carlo]] (51671)"
+  :line
+  "[[topics/physics/open-system|open system]] (104353)"
+  :line
+  "[[topics/physics/optics|optics]] (21167)"
+  :line
+  "[[topics/physics/path-integral|path integral]] (135560)"
+  :line
+  "[[topics/physics/qft|qft]] (21823)"
+  :line
+  "[[topics/physics/quantum-information|quantum information]] (31436)"
+  :line
+  "[[topics/physics/quantum-mechanics|quantum-mechanics]] (53213)"
+  :line
+  "[[topics/physics/renormalization|renormalization]] (123435)"
+  :line
+  "[[topics/physics/semiconductor|semiconductor]] (3869)"
+  :line
+  "[[topics/physics/spin|spin]] (52804)"
+  :line
+  "[[topics/physics/statistical-physics|statistical-physics]] (52045)"
+  :line
+  "[[topics/physics/topology|topology]] (175)"
+  :line
+)

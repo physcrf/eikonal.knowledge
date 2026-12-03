@@ -1,0 +1,31 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Chebyshev Polynomials（Mason & Handscomb）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Chebyshev Polynomials（Mason & Handscomb）") :attributes (list :heading-level 1 :id "chebyshev-polynomials-mason-handscomb"))
+  "Topic: physics"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 9990"
+  "Pages: 334"
+  "Size: 657715 bytes"
+  :line
+  "Source"
+  "[[sources/math/physics/chebyshev-polynomials-mason-handscomb#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/handscomb|Handscomb]]"
+  "[[authors/math/mason|Mason]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/physics"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## 1 Definitions | 1.1 Preliminary remarks | 1.2 Trigonometric definitions and recurrences | 1.2.1 The first-kind polynomial  \\( T_{n} \\) | 1.2.2 The second-kind polynomial  \\( U_{n} \\) | 1.2.3 The third- and fourth-kind polynomials  \\( V_{n} \\)  and  \\( W_{n} \\)  (the airfoil polynomials) | 1.2.4 Connections between the four kinds of polynomial | 1.3 Shifted Chebyshev polynomials | 1.3.1 The shif..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "QA404.5 .M37 2002 515'.55—dc21 This book contains information obtained from authentic and highly regarded sources. Reprinted material is quoted with permission, and sources are indicated. A wide variety of references are listed. Reasonable efforts have been made to publish reliable data and informat..."
+  :line
+)

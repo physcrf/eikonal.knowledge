@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов"))
+  "Topic: 斯米尔诺夫高等数学/"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 9062"
+  "Pages: 290"
+  "Size: 655258 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/斯米尔诺夫高等数学"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§ 3 保角变换 //11 § 4 积分 //13 § 5 柯西定理 //15 § 6 积分学的基本公式 //18 § 7 柯西公式 //20 § 8 柯西型积分 //25 § 9 柯西公式的推论 //28 § 10 孤立奇异点 //29 § 11 具复数项的无穷级数 //31 § 12 魏尔斯特拉斯定理 //34..."
+  :line
+)

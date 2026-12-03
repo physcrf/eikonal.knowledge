@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）") :attributes (list :heading-level 1 :id "introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul"))
+  "Topic: disordered-systems"
+  "Pages: 486"
+  "Size: 1213870 bytes"
+  :line
+  "Source"
+  "[[sources/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/disordered-systems"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "THE THEORY OF DISORDERED SYSTEMS II'ya M. Lifshits • Sergei A. Gredeskul • Leonid A. Pastur QC173.4 073 L5413 1988<｜end▁of▁sentence｜> <--- Page Split ---> DUQUESNE UNIVERSITY LIBRARY<｜end▁of▁sentence｜>"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Bourdon
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Bourdon") :attributes (list :heading-level 1 :id "bourdon"))
+  "Books: 1"
+  :line
+  "[[books/math/calculus/harmonic-function-theory-axler-bourdon-wade|Harmonic Function Theory（Axler, Bourdon, Wade）]]"
+  :line
+)

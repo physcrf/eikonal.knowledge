@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）") :attributes (list :heading-level 1 :id "introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe"))
+  "Topic: linear/"
+  "Language: EN"
+  "Level: 入门"
+  "Lines: 11409"
+  "Pages: 473"
+  "Size: 1070797 bytes"
+  "Publisher: Engineering"
+  :line
+  "Source"
+  "[[sources/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/vandenberghe|Vandenberghe]]"
+  "[[authors/math/boyd|Boyd]]"
+  "[[authors/math/stephen-boyd|Stephen Boyd]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/linear"
+  :line
+)

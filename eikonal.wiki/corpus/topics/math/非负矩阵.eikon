@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 非负矩阵
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "非负矩阵") :attributes (list :heading-level 1 :id "非负矩阵"))
+  "Oscillation Matrices and Kernels an"
+  :line
+  "[[concepts/math/非负矩阵|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

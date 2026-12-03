@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Theory of Elasticity（Landau, Lifshitz）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Theory of Elasticity（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "theory-of-elasticity-landau-lifshitz"))
+  "Topic: landau-lifshitz"
+  "Pages: 197"
+  "Size: 608754 bytes"
+  :line
+  "Source"
+  "[[sources/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/landau-lifshitz"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Theory of Elasticity 3rd Edition Landau and Lifshitz Course of Theoretical Physics Volume 7 L. D. Landau and E. M. Lifshitz Institute of Physical Problems. USSR Academy of Sciences, Moscow USSR Translated by J.B. Sykes and W. H. Reid <｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

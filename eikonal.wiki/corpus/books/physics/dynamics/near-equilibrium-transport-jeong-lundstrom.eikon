@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Near-Equilibrium Transport（Jeong, Lundstrom）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Near-Equilibrium Transport（Jeong, Lundstrom）") :attributes (list :heading-level 1 :id "near-equilibrium-transport-jeong-lundstrom"))
+  "Topic: dynamics"
+  "Pages: 250"
+  "Size: 440921 bytes"
+  :line
+  "Source"
+  "[[sources/physics/dynamics/near-equilibrium-transport-jeong-lundstrom#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/dynamics"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "TRANSPORT Fundamentals and Applications Mark Lundstrom Changwook Jeong<｜end▁of▁sentence｜> <--- Page Split ---> TRANSPORT Fundamentals and Applications<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

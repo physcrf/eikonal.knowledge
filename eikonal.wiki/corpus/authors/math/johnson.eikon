@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Johnson
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Johnson") :attributes (list :heading-level 1 :id "johnson"))
+  "Books: 3"
+  :line
+  "[[books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson|Topics in Matrix Analysis（Horn & Johnson）]]"
+  :line
+  "[[books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed|Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版|实用多元统计分析（Johnson & Wichern，第6版）]]"
+  :line
+)

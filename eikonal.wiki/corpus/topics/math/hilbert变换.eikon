@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Hilbert变换
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Hilbert变换") :attributes (list :heading-level 1 :id "hilbert变换"))
+  "Hilbert-Huang Transform and Its App; Hilbert Transforms（Frederick W. Kin"
+  :line
+  "[[concepts/math/hilbert变换|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

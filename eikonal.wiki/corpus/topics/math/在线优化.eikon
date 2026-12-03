@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 在线优化
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "在线优化") :attributes (list :heading-level 1 :id "在线优化"))
+  "Convex Optimization（Boyd & Vandenbe; Hilbert-Huang Transform and Its App"
+  :line
+  "[[concepts/math/在线优化|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

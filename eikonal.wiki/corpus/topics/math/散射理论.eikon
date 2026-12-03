@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 散射理论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "散射理论") :attributes (list :heading-level 1 :id "散射理论"))
+  "Methods of Modern Mathematical Phys; Methods of Modern Mathematical Phys"
+  :line
+  "[[concepts/math/散射理论|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

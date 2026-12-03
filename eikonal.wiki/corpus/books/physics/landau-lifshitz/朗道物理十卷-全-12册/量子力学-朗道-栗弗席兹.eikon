@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 量子力学（朗道，栗弗席兹）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "量子力学（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "量子力学-朗道-栗弗席兹"))
+  "Topic: landau-lifshitz"
+  "Pages: 622"
+  "Size: 1567189 bytes"
+  :line
+  "Source"
+  "[[sources/physics/landau-lifshitz/朗道物理十卷-全-12册/量子力学-朗道-栗弗席兹#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/landau-lifshitz"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "几.几.朗道 E.M. 栗弗席兹 著 严肃 译 喀兴林 校 高等教育出版社<｜end▁of▁sentence｜> <--- Page Split ---> 《理论物理学教程》(共十卷)是一部享誉世界的理论物理学巨著,是反映经典物理学向现代物理学转变的里程碑式的重要著作,于1962年获得列宁奖。原著为俄文,现已有十余种文字的分卷译本,六种文字的全卷译本。本教程中的七卷是由诺贝尔物理学奖获得者、苏联科学院院士、伟大的理论物理学家J.Λ.朗道和他的学生、苏联科学院院士、杰出的理论物理学家E.M.栗弗席兹在20世纪40—50年代陆续编写而成的,另外三卷由栗弗席兹和俄罗斯科学院院士J.Π.皮塔耶夫斯基等"
+  :line
+)

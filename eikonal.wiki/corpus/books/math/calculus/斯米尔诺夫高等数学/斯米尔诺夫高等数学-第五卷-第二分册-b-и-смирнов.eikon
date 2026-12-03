@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов"))
+  "Topic: 斯米尔诺夫高等数学/"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 11792"
+  "Pages: 358"
+  "Size: 1059635 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/斯米尔诺夫高等数学"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "第五章 希尔伯特空间 //97 § 1 有界算子论 //97 § 2 空间  \\( l_{2} \\)  及  \\( L_{2} \\)  //192 § 3 无界算子 //234 附录 俄国大众数学传统——过去和现在 //318 ## 度量空间与赋范空间 ## 84. 度量空间 在这一章开始我们先叙述抽象空间的理论,然后再介绍这些理论对各种具体空间(其中主要是函数空间,即某一类型函数的集合)的应用.同一个抽象空间可以有多种不同的具体实现,因此研究抽象空间的理论是适宜的. 任一抽象空间都是满足若干公理的非空集合.集合中元的性质是不加规定的,任一抽象空间的理论只是确定该空间的那些公理的推论.为使叙述..."
+  :line
+)

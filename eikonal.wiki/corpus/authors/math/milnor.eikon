@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Milnor
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Milnor") :attributes (list :heading-level 1 :id "milnor"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版|25-从微分观点看拓扑（Milnor，第4版）]]"
+  :line
+)

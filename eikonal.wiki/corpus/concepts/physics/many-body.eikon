@@ -1,0 +1,42 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: many-body
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "Many-Body Theory of Quantum Systems A Modern Introduction <｜end▁of▁sentence｜> <--- Page Split ---> QUANTUM SYSTEMS The Green’s function method is one of the most powerful and versatile formalisms in p…"
+  :line
+  "→ ∑(i∈n, k) Michele Fabrizio in Quantum Many-Body Theory From Conventional Fermi Liquids to Strongly Correlated Systems<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+  "Tensor Network Methods Numerical Simulations of Low-Dimensional Many-Body Quantum Systems<｜end▁of▁sentence｜> <--- Page Split ---> Introduction to Tensor Network Methods<｜end▁of▁sentence｜> <--- Page Sp…"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/many-body|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen|Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）]]"
+  :line
+  "[[books/physics/many-body/potential-scattering-in-atomic-physics-burke|Potential Scattering in Atomic Physics（Burke）]]"
+  :line
+  "[[books/physics/many-body/fermi-surface-effects-kondo-springford|Fermi Surface Effects（Kondo, Springford）]]"
+  :line
+  "[[books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres|Theory of Quantum Liquids Vol II（Nozieres）]]"
+  :line
+  "[[books/physics/many-body/advanced-statistical-mechanics-wang|Advanced Statistical Mechanics（Wang）]]"
+  :line
+  "[[books/physics/many-body/the-method-of-second-quantization-berezin|The Method of Second Quantization（Berezin）]]"
+  :line
+  "[[books/physics/many-body/mathematical-statistical-mechanics-thompson|Mathematical Statistical Mechanics（Thompson）]]"
+  :line
+  "[[books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume|Statistical Physics II（Kubo, Toda, Hashitsume）]]"
+  :line
+  "[[books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler|Quantum Thermodynamics（Gemmer, Michel, Mahler）]]"
+  :line
+  "[[books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio|A Course in Quantum Many-Body Theory（Fabrizio）]]"
+  :line
+)

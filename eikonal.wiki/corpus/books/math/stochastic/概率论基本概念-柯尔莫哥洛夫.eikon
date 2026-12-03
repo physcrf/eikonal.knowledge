@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 概率论基本概念（柯尔莫哥洛夫）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "概率论基本概念（柯尔莫哥洛夫）") :attributes (list :heading-level 1 :id "概率论基本概念-柯尔莫哥洛夫"))
+  "Topic: stochastic"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 3208"
+  "Pages: 120"
+  "Size: 173773 bytes"
+  :line
+  "Source"
+  "[[sources/math/stochastic/概率论基本概念-柯尔莫哥洛夫#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/柯尔莫哥洛夫|柯尔莫哥洛夫]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/stochastic"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§ 2 與經驗世界的聯系..... 3 § 3 術語的詮解..... 6 § 4 公理的直接推論，條件機率，巴葉斯定理..... 7 § 5 獨立性..... 9 § 6 作為隨機變數的條件機率，馬可夫氏鏈 ..... 14 ## 第二章 無限機率場 § 1 連續公理.....17 § 2 波黑爾氏機率場.....20 § 3 無限機率場實例.....22 ## 第三章 隨機變數..."
+  :line
+)

@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Strongly Correlated Systems（Fazekas）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Strongly Correlated Systems（Fazekas）") :attributes (list :heading-level 1 :id "strongly-correlated-systems-fazekas"))
+  "Topic: many-body"
+  "Pages: 487"
+  "Size: 1386011 bytes"
+  :line
+  "Source"
+  "[[sources/physics/many-body/strongly-correlated-systems-fazekas#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/many-body"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Adolfo Avella Ferdinando Mancini Editors Strongly Correlated Systems Theoretical Methods<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> SOLID-STATE SCIENCES Series Editors:"
+  :line
+)

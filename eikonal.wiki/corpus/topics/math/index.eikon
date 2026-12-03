@@ -1,0 +1,274 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: math topics
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "math topics") :attributes (list :heading-level 1 :id "index"))
+  "[[topics/math/积分|积分]] (54)"
+  :line
+  "[[topics/math/连续性|连续性]] (36)"
+  :line
+  "[[topics/math/极限|极限]] (33)"
+  :line
+  "[[topics/math/多项式|多项式]] (32)"
+  :line
+  "[[topics/math/微分|微分]] (32)"
+  :line
+  "[[topics/math/级数|级数]] (27)"
+  :line
+  "[[topics/math/对偶空间|对偶空间]] (23)"
+  :line
+  "[[topics/math/概率论|概率论]] (23)"
+  :line
+  "[[topics/math/特征值|特征值]] (19)"
+  :line
+  "[[topics/math/常微分方程|常微分方程]] (18)"
+  :line
+  "[[topics/math/算子理论|算子理论]] (17)"
+  :line
+  "[[topics/math/行列式|行列式]] (17)"
+  :line
+  "[[topics/math/向量空间|向量空间]] (16)"
+  :line
+  "[[topics/math/图论|图论]] (15)"
+  :line
+  "[[topics/math/统计学|统计学]] (15)"
+  :line
+  "[[topics/math/表示论|表示论]] (15)"
+  :line
+  "[[topics/math/内积空间|内积空间]] (14)"
+  :line
+  "[[topics/math/多元分析|多元分析]] (14)"
+  :line
+  "[[topics/math/多元分布|多元分布]] (1)"
+  :line
+  "[[topics/math/banach空间|Banach空间]] (13)"
+  :line
+  "[[topics/math/变分法|变分法]] (13)"
+  :line
+  "[[topics/math/最优化|最优化]] (13)"
+  :line
+  "[[topics/math/测度论|测度论]] (13)"
+  :line
+  "[[topics/math/谱理论|谱理论]] (12)"
+  :line
+  "[[topics/math/逼近论|逼近论]] (12)"
+  :line
+  "[[topics/math/hilbert空间|Hilbert空间]] (11)"
+  :line
+  "[[topics/math/傅里叶分析|傅里叶分析]] (11)"
+  :line
+  "[[topics/math/拓扑学|拓扑学]] (11)"
+  :line
+  "[[topics/math/环论|环论]] (11)"
+  :line
+  "[[topics/math/对偶理论|对偶理论]] (10)"
+  :line
+  "[[topics/math/插值|插值]] (10)"
+  :line
+  "[[topics/math/域论|域论]] (9)"
+  :line
+  "[[topics/math/参数估计|参数估计]] (8)"
+  :line
+  "[[topics/math/稳定性|稳定性]] (8)"
+  :line
+  "[[topics/math/线性变换|线性变换]] (8)"
+  :line
+  "[[topics/math/连通性|连通性]] (8)"
+  :line
+  "[[topics/math/hamiltonian系统|Hamiltonian系统]] (7)"
+  :line
+  "[[topics/math/markov链|Markov链]] (7)"
+  :line
+  "[[topics/math/紧性|紧性]] (7)"
+  :line
+  "[[topics/math/lagrange乘子|Lagrange乘子]] (6)"
+  :line
+  "[[topics/math/广义函数|广义函数]] (6)"
+  :line
+  "[[topics/math/振动理论|振动理论]] (6)"
+  :line
+  "[[topics/math/流形|流形]] (6)"
+  :line
+  "[[topics/math/渐近分析|渐近分析]] (6)"
+  :line
+  "[[topics/math/线性规划|线性规划]] (6)"
+  :line
+  "[[topics/math/贝叶斯方法|贝叶斯方法]] (6)"
+  :line
+  "[[topics/math/迭代法|迭代法]] (6)"
+  :line
+  "[[topics/math/jordan标准型|Jordan标准型]] (5)"
+  :line
+  "[[topics/math/svd|SVD]] (5)"
+  :line
+  "[[topics/math/偏微分方程|偏微分方程]] (5)"
+  :line
+  "[[topics/math/度量空间|度量空间]] (5)"
+  :line
+  "[[topics/math/张量|张量]] (5)"
+  :line
+  "[[topics/math/数值分析|数值分析]] (5)"
+  :line
+  "[[topics/math/数论|数论]] (5)"
+  :line
+  "[[topics/math/单纯形法|单纯形法]] (4)"
+  :line
+  "[[topics/math/在线优化|在线优化]] (4)"
+  :line
+  "[[topics/math/调和分析|调和分析]] (4)"
+  :line
+  "[[topics/math/辛矩阵|辛矩阵]] (4)"
+  :line
+  "[[topics/math/遍历论|遍历论]] (4)"
+  :line
+  "[[topics/math/量子力学|量子力学]] (4)"
+  :line
+  "[[topics/math/金融数学|金融数学]] (4)"
+  :line
+  "[[topics/math/随机过程|随机过程]] (4)"
+  :line
+  "[[topics/math/hilbert变换|Hilbert变换]] (3)"
+  :line
+  "[[topics/math/lu分解|LU分解]] (3)"
+  :line
+  "[[topics/math/lebesgue积分|Lebesgue积分]] (3)"
+  :line
+  "[[topics/math/凸优化|凸优化]] (3)"
+  :line
+  "[[topics/math/博弈论|博弈论]] (3)"
+  :line
+  "[[topics/math/布朗运动|布朗运动]] (3)"
+  :line
+  "[[topics/math/散射理论|散射理论]] (3)"
+  :line
+  "[[topics/math/最小二乘|最小二乘]] (3)"
+  :line
+  "[[topics/math/李群李代数|李群李代数]] (3)"
+  :line
+  "[[topics/math/波动方程|波动方程]] (3)"
+  :line
+  "[[topics/math/相对论|相对论]] (3)"
+  :line
+  "[[topics/math/矩阵计算|矩阵计算]] (3)"
+  :line
+  "[[topics/math/编码理论|编码理论]] (3)"
+  :line
+  "[[topics/math/鞅|鞅]] (3)"
+  :line
+  "[[topics/math/黎曼几何|黎曼几何]] (3)"
+  :line
+  "[[topics/math/kalman滤波|Kalman滤波]] (2)"
+  :line
+  "[[topics/math/pade逼近|Pade逼近]] (2)"
+  :line
+  "[[topics/math/假设检验|假设检验]] (2)"
+  :line
+  "[[topics/math/全局优化|全局优化]] (2)"
+  :line
+  "[[topics/math/动力系统|动力系统]] (2)"
+  :line
+  "[[topics/math/回归分析|回归分析]] (2)"
+  :line
+  "[[topics/math/弹性力学|弹性力学]] (2)"
+  :line
+  "[[topics/math/控制论|控制论]] (2)"
+  :line
+  "[[topics/math/流体力学|流体力学]] (2)"
+  :line
+  "[[topics/math/热传导方程|热传导方程]] (2)"
+  :line
+  "[[topics/math/牛顿法|牛顿法]] (2)"
+  :line
+  "[[topics/math/电磁学|电磁学]] (2)"
+  :line
+  "[[topics/math/积分方程|积分方程]] (2)"
+  :line
+  "[[topics/math/群论|群论]] (2)"
+  :line
+  "[[topics/math/不定度量空间|不定度量空间]] (1)"
+  :line
+  "[[topics/math/复分析|复分析]] (1)"
+  :line
+  "[[topics/math/奇异积分方程|奇异积分方程]] (1)"
+  :line
+  "[[topics/math/数据压缩|数据压缩]] (1)"
+  :line
+  "[[topics/math/时间序列|时间序列]] (1)"
+  :line
+  "[[topics/math/有限元|有限元]] (1)"
+  :line
+  "[[topics/math/有限差分|有限差分]] (1)"
+  :line
+  "[[topics/math/格论|格论]] (1)"
+  :line
+  "[[topics/math/模论|模论]] (1)"
+  :line
+  "[[topics/math/正则方程-canonical-hamiltonian系统|正则方程(Canonical/Hamiltonian系统)]] (1)"
+  :line
+  "[[topics/math/稀疏矩阵|稀疏矩阵]] (1)"
+  :line
+  "[[topics/math/统计力学|统计力学]] (1)"
+  :line
+  "[[topics/math/范畴论|范畴论]] (1)"
+  :line
+  "[[topics/math/运筹学|运筹学]] (1)"
+  :line
+  "[[topics/math/随机矩阵|随机矩阵]] (1)"
+  :line
+  "[[topics/math/非负矩阵|非负矩阵]] (1)"
+  :line
+  "[[topics/math/鲁棒优化|鲁棒优化]] (1)"
+  :line
+  "[[topics/math/nil|NIL]] (0)"
+  :line
+  "[[topics/math/algebra|algebra]] (0)"
+  :line
+  "[[topics/math/determinant|determinant/]] (0)"
+  :line
+  "[[topics/math/group|group/]] (0)"
+  :line
+  "[[topics/math/linear|linear/]] (0)"
+  :line
+  "[[topics/math/matrix|matrix/]] (0)"
+  :line
+  "[[topics/math/polynomial|polynomial/]] (0)"
+  :line
+  "[[topics/math/同济|同济/]] (0)"
+  :line
+  "[[topics/math/calculus|calculus]] (0)"
+  :line
+  "[[topics/math/卓里奇|卓里奇/]] (0)"
+  :line
+  "[[topics/math/斯米尔诺夫高等数学|斯米尔诺夫高等数学/]] (0)"
+  :line
+  "[[topics/math/functional|functional]] (0)"
+  :line
+  "[[topics/math/handbook|handbook]] (0)"
+  :line
+  "[[topics/math/optimazition|optimazition]] (0)"
+  :line
+  "[[topics/math/an-introduction-to-optimization|An Introduction to Optimization/]] (0)"
+  :line
+  "[[topics/math/combinatorial-optimization|Combinatorial Optimization/]] (0)"
+  :line
+  "[[topics/math/convex-optimization|Convex Optimization/]] (0)"
+  :line
+  "[[topics/math/introduction-to-linear-optimization|Introduction to Linear Optimization/]] (0)"
+  :line
+  "[[topics/math/lectures-on-modern-convex-optimization|Lectures on Modern Convex Optimization/]] (0)"
+  :line
+  "[[topics/math/numerical-optimization|Numerical Optimization/]] (0)"
+  :line
+  "[[topics/math/online-convex-optimization|Online Convex Optimization/]] (0)"
+  :line
+  "[[topics/math/robust-optimization|Robust optimization/]] (0)"
+  :line
+  "[[topics/math/physics|physics]] (0)"
+  :line
+  "[[topics/math/stochastic|stochastic]] (0)"
+  :line
+  "[[topics/math/图灵数学-统计学丛书|图灵数学·统计学丛书]] (0)"
+  :line
+)

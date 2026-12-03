@@ -1,0 +1,7 @@
+_fasl/
+_test-tmp/
+_test-state/
+*.fasl
+corpus/sources/
+.probe/
+corpus/rag-index.sexp

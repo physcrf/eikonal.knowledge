@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Christian Berg
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Christian Berg") :attributes (list :heading-level 1 :id "christian-berg"))
+  "Books: 1"
+  :line
+  "[[books/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al|Harmonic Analysis on Semigroups（Christian Berg et al.）]]"
+  :line
+)

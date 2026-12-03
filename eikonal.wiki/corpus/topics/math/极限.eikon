@@ -1,0 +1,52 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 极限
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "极限") :attributes (list :heading-level 1 :id "极限"))
+  "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 15-分形几何（第2版）.md"
+  :line
+  "[[concepts/math/极限|Concept page]]"
+  :line
+  "Books: 19"
+  :line
+  "[[books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版|高等数学习题全解指南 上册（同济七版，第7版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学教材-上册-第七版|高等数学教材 上册（第七版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会|一元函数微分学（丛书编委会）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元|初等微分几何（苏步青, 刘鼎元）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版|复变函数论基础（沈燮昌，第1版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰|第一卷 第一分册（R.柯朗 F.约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰|第二卷 第一分册（R. 柯朗 F. 约翰）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚|高等数学引论（第1册）（华罗庚）]]"
+  :line
+  "[[books/math/functional-analysis/泛函分析-peter-d-lax|泛函分析（Peter D. Lax）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet|线性与非线性泛函分析及其应用 下册（Ciarlet）]]"
+  :line
+  "[[books/math/physics/数学物理方法-梁昆淼|数学物理方法（梁昆淼）]]"
+  :line
+  "[[books/math/stochastic/概率-第1卷-施利亚耶夫|概率 第1卷（施利亚耶夫）]]"
+  :line
+  "[[books/math/stochastic/概率习题-施利亚耶夫|概率习题（施利亚耶夫）]]"
+  :line
+  "[[books/math/stochastic/随机过程论-布林斯基-施利亚耶夫|随机过程论（布林斯基, 施利亚耶夫）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/15-分形几何-第2版|15-分形几何（第2版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版|20-微积分入门 I 一元微积分（小平邦彦，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦|21-微积分入门 II 多元微积分（小平邦彦）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/37-计算统计-givens-第1版|37-计算统计（Givens，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/45-数学分析八讲-辛钦|45-数学分析八讲（辛钦）]]"
+  :line
+)

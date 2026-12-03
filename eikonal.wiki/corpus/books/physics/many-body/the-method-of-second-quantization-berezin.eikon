@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: The Method of Second Quantization（Berezin）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "The Method of Second Quantization（Berezin）") :attributes (list :heading-level 1 :id "the-method-of-second-quantization-berezin"))
+  "Topic: many-body"
+  "Pages: 239"
+  "Size: 541007 bytes"
+  :line
+  "Source"
+  "[[sources/physics/many-body/the-method-of-second-quantization-berezin#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/many-body"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "A SERIES OF MONOGRAPHS AND TEXTBOOKS CONSULTING EDITORS H. S. W. MASSEY KEITH A. BRUECKNER University College, London, England University of California, San Diego La Jolla, California"
+  :line
+)

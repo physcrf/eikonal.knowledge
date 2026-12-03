@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: The Classical Theory of Fields（Landau, Lifshitz）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "The Classical Theory of Fields（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "the-classical-theory-of-fields-landau-lifshitz"))
+  "Topic: landau-lifshitz"
+  "Pages: 344"
+  "Size: 988741 bytes"
+  :line
+  "Source"
+  "[[sources/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/landau-lifshitz"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "The Classical Theory of Fields Fourth Revised English Edition Course of Theoretical Physics Volume 2 L.D. Landau and E.M. Lifshitz <｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 井竹君
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "井竹君") :attributes (list :heading-level 1 :id "井竹君"))
+  "Books: 1"
+  :line
+  "[[books/math/physics/群在物理学中的应用-井竹君|群在物理学中的应用（井竹君）]]"
+  :line
+)

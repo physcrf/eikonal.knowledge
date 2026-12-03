@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）") :attributes (list :heading-level 1 :id "mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed"))
+  "Topic: physics"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 15196"
+  "Pages: 530"
+  "Size: 1238323 bytes"
+  :line
+  "Source"
+  "[[sources/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/vladimir-i-arnold|Vladimir I. Arnold]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/physics"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "Preface v | Preface to the second edition vii | Part I | NEWTONIAN MECHANICS 1 | Chapter 1 | Experimental facts 3 | 1. The principles of relativity and determinacy 3 | 2. The galilean group and Newton's equations 4 | 3. Examples of mechanical systems 11"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "QA805.A6813 1989 531'.01'515—dc19 Title of the Russian Original Edition: Matematicheskie metody klassicheskoi mekhaniki. Nauka, Moscow, 1974. © 1978, 1989 Springer Science+Business Media New York Originally published by Springer Science+Business Media, Inc. in 1989 Softcover reprint of the hardcover..."
+  :line
+)

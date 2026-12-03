@@ -1,0 +1,28 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 流形
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "流形") :attributes (list :heading-level 1 :id "流形"))
+  "Methods of Modern Mathematical Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"
+  :line
+  "[[concepts/math/流形|Concept page]]"
+  :line
+  "Books: 7"
+  :line
+  "[[books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版|复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）]]"
+  :line
+  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak|03-流形上的微积分 英文版（Spivak）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版|03-流形上的微积分（双语版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版|25-从微分观点看拓扑（Milnor，第4版）]]"
+  :line
+)

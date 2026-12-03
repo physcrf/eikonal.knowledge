@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Arfken
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Arfken") :attributes (list :heading-level 1 :id "arfken"))
+  "Books: 2"
+  :line
+  "[[books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed|Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）]]"
+  :line
+  "[[books/math/physics/mathematical-methods-for-physicists-arfken|Mathematical Methods for Physicists（Arfken）]]"
+  :line
+)

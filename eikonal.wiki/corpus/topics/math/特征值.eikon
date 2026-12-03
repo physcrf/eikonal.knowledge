@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 特征值
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "特征值") :attributes (list :heading-level 1 :id "特征值"))
+  "Linear Differential Equations with ; 微分方程、动力系统与混沌导论（Dynamical Systems An"
+  :line
+  "[[concepts/math/特征值|Concept page]]"
+  :line
+  "Books: 2"
+  :line
+  "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版|19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）]]"
+  :line
+)

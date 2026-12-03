@@ -1,0 +1,28 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 线性与非线性泛函分析及其应用 下册（Ciarlet）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "线性与非线性泛函分析及其应用 下册（Ciarlet）") :attributes (list :heading-level 1 :id "线性与非线性泛函分析及其应用-下册-ciarlet"))
+  "Topic: functional"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 14051"
+  "Pages: 398"
+  "Size: 1043558 bytes"
+  "Publisher: Higher Education P"
+  :line
+  "Source"
+  "[[sources/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/ciarlet|Ciarlet]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/functional"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第 7 章 赋范向量空间中的微分学 1 | 引言 1 | 7.1 Fréchet 导数；链式法则；Piola 恒等式；对实值函数极值的应用 2 | 7.2 赋范向量空间中的中值定理；第一个应用 16 | 7.3 中值定理的应用：可微函数序列极限的可微性 20 | 7.4 中值定理的应用：由积分定义函数的可微性 23 | 7.5 中值定理的应用：Sard 定理 25 | 7.6 取值于 Banach 空间的  \\( C^{1} \\)  类函数的中值定理 28 | 7.7 解非线性方程的 Newton 方法；Banach 空间中的 Newton-Kantorovich 定理 29 | 7.8 高阶导数；Schwarz 引理 51 | 7.9 Taylor 公式；对实值函数极值的应用 59 | 7.10 应用：二阶线性椭圆算子的极大值原理 65 | 7.11 应用： \\( R^{n} \\)  中..."
+  :line
+)

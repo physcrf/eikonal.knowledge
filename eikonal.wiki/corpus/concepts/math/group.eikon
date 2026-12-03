@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: group/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/group|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild|Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）]]"
+  :line
+  "[[books/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee|Group Theory in a Nutshell for Physicists（A. Zee）]]"
+  :line
+  "[[books/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries|Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）]]"
+  :line
+  "[[books/math/algebra/group/visual-group-theory-nathan-carter|Visual Group Theory（Nathan Carter）]]"
+  :line
+  "[[books/math/algebra/group/古典数学难题与伽罗瓦理论-徐诚浩|古典数学难题与伽罗瓦理论（徐诚浩）]]"
+  :line
+  "[[books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天|从一元一次方程到伽罗瓦理论（冯承天）]]"
+  :line
+)

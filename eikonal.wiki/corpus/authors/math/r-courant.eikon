@@ -1,0 +1,10 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: R. Courant
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "R. Courant") :attributes (list :heading-level 1 :id "r-courant"))
+  "Books: 0"
+  :line
+)

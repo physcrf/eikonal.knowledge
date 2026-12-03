@@ -1,0 +1,31 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）") :attributes (list :heading-level 1 :id "continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed"))
+  "Topic: stochastic"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 21351"
+  "Pages: 735"
+  "Size: 1732096 bytes"
+  :line
+  "Source"
+  "[[sources/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/johnson|Johnson]]"
+  "[[authors/math/ode|ODE]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/stochastic"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## Contents | Preface xv | List of Tables xix | List of Figures xxi | 44 Systems of Continuous Multivariate Distributions 1 | 1 Introduction, 1 | 2 Historical Remarks, 4 | 3 Multivariate Generalization of Pearson System, 6 | 4 Series Expansions and Multivariate Central Limit Theorems, 10 | 5 Translation Systems, 20 | 6 Multivariate Linear Exponential-Type Distributions, 28 | 7 Sarmanov's Distributions, 30 | 8 Multivariate Linnik's Distributions, 33 | 9 Multivariate Kagan's Distributions, 34 | 10 Generation of Multivariate Nonnormal Random Variables, 36 | 11 Fréchet Bounds, 44 | 12 Fréchet, Plackett and Mardia's Systems, 47 | 13 Farlie-Gumbel-Morgenstern Distributions, 51 | 14 Multivariate Phase-Type Distributions, 62 | 15 Chebyshev-Type and Bonferroni Inequalities, 63 | 16 Singular Distributions, 67 | 17 Distributions with Almost-Lack of Memory, 69 | 18 Distributions with Specified Conditionals, 70 | 19 Distributions with Given Marginals, 73 | 20 Measures of Multivariate Skewness and Kurtosis, 77 | ## 45 Multivariate Normal Distributions | 1 Introduction and Genesis, 105 | 2 Definition and Moments, 107 | 3 Other Properties, 111 | 4 Order Statistics, 116 | 5 Evaluation of Multivariate Normal Probabilities, 121 | 6 Quadrivariate Normal Orthant Probabilities, 145 | 7 Characterizations, 151 | 8 Estimation, 161 | ## 46 Bivariate and Trivariate Normal Distributions | ## 47 Multivariate Exponential Distributions | ## 48 Multivariate Gamma Distributions | ## 49 Dirichlet and Inverted Dirichlet Distributions | ## 50 Multivariate Liouville Distributions | ## 51 Multivariate Logistic Distributions | ## 52 Multivariate Pareto Distributions | ## 53 Bivariate and Multivariate Extreme Value Distributions | ## 54 Natural Exponential Families"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "The multivariate normal distribution (which will be the subject of Chapter 45) has been studied far more extensively than any other continuous multivariate distribution. Indeed, its position of preeminence among continuous multivariate distributions was until at least the early 1990s more marked than that of the normal among continuous univariate distributions. However, the need for usable alternatives to the multivariate normal distribution has been recognized since the publication of the first edition of this volume in 1972. This has resulted in a significant growth in work relating to multivariate nonnormal distributions as will be clearly evident from materials presented after Chapter 46 of this volume. In the present chapter, we describe some systems of multivariate distributions that may provide acceptable models for practical use."
+  :line
+)

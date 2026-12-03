@@ -1,0 +1,38 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: open system
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "open system") :attributes (list :heading-level 1 :id "open-system"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Open quantum systems, decoherence, quantum noise, dissipative systems"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/open-system|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/open-system/states-effects-and-operations-kraus|States, Effects, and Operations（Kraus）]]"
+  :line
+  "[[books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig|Nonequilibrium Statistical Mechanics（Zwanzig）]]"
+  :line
+  "[[books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  :line
+  "[[books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael|Statistical Methods in Quantum Optics 1（Carmichael）]]"
+  :line
+  "[[books/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer|Decoherence and the Quantum-to-Classical Transition（Schlosshauer）]]"
+  :line
+  "[[books/physics/open-system/quantum-noise-gardiner-zoller|Quantum Noise（Gardiner, Zoller）]]"
+  :line
+  "[[books/physics/open-system/quantum-dissipative-systems-weiss|Quantum Dissipative Systems（Weiss）]]"
+  :line
+  "[[books/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov|Quantum Noise in Mesoscopic Physics（Nazarov）]]"
+  :line
+  "[[books/physics/open-system/the-theory-of-open-quantum-systems-breuer-petruccione|The Theory of Open Quantum Systems（Breuer, Petruccione）]]"
+  :line
+  "[[books/physics/open-system/understanding-quantum-phase-transitions-carr|Understanding Quantum Phase Transitions（Carr）]]"
+  :line
+)

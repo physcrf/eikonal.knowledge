@@ -1,0 +1,40 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: functional
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "functional") :attributes (list :heading-level 1 :id "functional"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "ordering this title, use ISBN 0-07-100944-2 Printed in Singapore In addition to Functional Analysis, Second Edition, Walter Rudin is the author of two other books: Principles of Mathematical Analysis and Real and Complex Analysis, whose widespread use is illustrated b..."
+  :line
+  "摘录自 [[books/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed|Functional Analysis（Walter Rudin，2nd ed）]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "QA320.R83 1991 515'.7-dc20 When ordering this title, use ISBN 0-07-100944-2 Printed in Singapore In addition to Functional Analysis, Second Edition, Walter Rudin is the author of two other books: Prin…"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/functional|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109|Applied Functional Analysis（Eberhard Zeidler，vol. 109）]]"
+  :line
+  "[[books/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed|Functional Analysis（Walter Rudin，2nd ed）]]"
+  :line
+  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-1-functional-analysis-reed-simon|Methods of Modern Mathematical Physics Vol.1 Functional Analysis（Reed & Simon）]]"
+  :line
+  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon|Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）]]"
+  :line
+  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-3-scattering-theory-reed-simon-vol-3|Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）]]"
+  :line
+  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4|Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）]]"
+  :line
+  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1|Methods of Modern Mathematical Physics（合集，Vol. 1）]]"
+  :line
+  "[[books/math/functional-analysis/函数论与泛函分析初步-柯尔莫戈洛夫-第7版|函数论与泛函分析初步（柯尔莫戈洛夫，第7版）]]"
+  :line
+  "[[books/math/functional-analysis/变分法基础-老大中|变分法基础（老大中）]]"
+  :line
+  "[[books/math/functional-analysis/变分法基础-老大中-第2版|变分法基础（老大中，第2版）]]"
+  :line
+)

@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 奇异积分方程
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "奇异积分方程") :attributes (list :heading-level 1 :id "奇异积分方程"))
+  "Methods of Mathematical Physics（Vol"
+  :line
+  "[[concepts/math/奇异积分方程|Concept page]]"
+  :line
+  "Books: 1"
+  :line
+  "[[books/math/physics/奇异积分方程-穆斯海里什维里-第1版|奇异积分方程（穆斯海里什维里，第1版）]]"
+  :line
+)

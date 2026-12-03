@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Yinyu Ye
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Yinyu Ye") :attributes (list :heading-level 1 :id "yinyu-ye"))
+  "Books: 1"
+  :line
+  "[[books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228|Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）]]"
+  :line
+)

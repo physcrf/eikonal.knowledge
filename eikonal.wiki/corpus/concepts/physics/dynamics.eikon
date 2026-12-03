@@ -1,0 +1,42 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: dynamics
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "dynamics") :attributes (list :heading-level 1 :id "dynamics"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "new mathematical monographs: 18 Tomasz Downarowicz CAMBRIDGE more information - www.cambridge.org/9780521888851<｜end▁of▁sentence｜> <--- Page Split ---> This comprehensive text on entropy covers three …"
+  :line
+  "Volkhard May and Oliver Kühn Charge and Energy Transfer Dynamics in Molecular Systems<｜end▁of▁sentence｜> <--- Page Split ---> Demtröder, W. Molecular Physics Theoretical Principles and Experimental Me…"
+  :line
+  "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/dynamics|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta|Electron Transport in Mesoscopic Systems（Datta）]]"
+  :line
+  "[[books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers|Semiclassical Dynamics and Relaxation（Crothers）]]"
+  :line
+  "[[books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom|Near-Equilibrium Transport（Jeong, Lundstrom）]]"
+  :line
+  "[[books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk|Theory of Quantum Transport at Nanoscale（Ryndyk）]]"
+  :line
+  "[[books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng|Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）]]"
+  :line
+  "[[books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho|Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）]]"
+  :line
+  "[[books/physics/dynamics/entropy-in-dynamical-systems-downarowicz|Entropy in Dynamical Systems（Downarowicz）]]"
+  :line
+  "[[books/physics/dynamics/transport-in-multilayered-nanostructures-freericks|Transport in Multilayered Nanostructures（Freericks）]]"
+  :line
+  "[[books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn|Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）]]"
+  :line
+  "[[books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen|Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）]]"
+  :line
+)

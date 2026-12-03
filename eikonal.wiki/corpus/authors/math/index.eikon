@@ -1,0 +1,372 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: math authors
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "math authors") :attributes (list :heading-level 1 :id "index"))
+  "[[authors/math/v-i-smirnov|V. I. Smirnov]] (11)"
+  :line
+  "[[authors/math/b-и-смирнов|B. И. Смирнов]] (10)"
+  :line
+  "[[authors/math/christian-berg|Christian Berg]] (8)"
+  :line
+  "[[authors/math/peter-d-lax|Peter D. Lax]] (8)"
+  :line
+  "[[authors/math/r-courant|R. Courant]] (8)"
+  :line
+  "[[authors/math/john-p-boyd|John P. Boyd]] (6)"
+  :line
+  "[[authors/math/sheldon-axler|Sheldon Axler]] (6)"
+  :line
+  "[[authors/math/eberhard-zeidler|Eberhard Zeidler]] (5)"
+  :line
+  "[[authors/math/f-r-gantmacher|F. R. Gantmacher]] (5)"
+  :line
+  "[[authors/math/g-h-hardy|G. H. Hardy]] (5)"
+  :line
+  "[[authors/math/sheldon-ross|Sheldon Ross]] (5)"
+  :line
+  "[[authors/math/华罗庚|华罗庚]] (5)"
+  :line
+  "[[authors/math/a-i-kostrikin|A. I. Kostrikin]] (4)"
+  :line
+  "[[authors/math/d-hilbert|D. Hilbert]] (4)"
+  :line
+  "[[authors/math/kiyoshi-itô|Kiyoshi Itô]] (4)"
+  :line
+  "[[authors/math/reed|Reed]] (4)"
+  :line
+  "[[authors/math/simon|Simon]] (4)"
+  :line
+  "[[authors/math/vandenberghe|Vandenberghe]] (4)"
+  :line
+  "[[authors/math/vladimir-i-arnold|Vladimir I. Arnold]] (4)"
+  :line
+  "[[authors/math/施利亚耶夫|施利亚耶夫]] (4)"
+  :line
+  "[[authors/math/boyd|Boyd]] (3)"
+  :line
+  "[[authors/math/harry-bateman|Harry Bateman]] (3)"
+  :line
+  "[[authors/math/alison-etheridge|Alison Etheridge]] (2)"
+  :line
+  "[[authors/math/armstrong|Armstrong]] (2)"
+  :line
+  "[[authors/math/b-b-沙巴特|B. B. 沙巴特]] (2)"
+  :line
+  "[[authors/math/birkh|Birkh]] (2)"
+  :line
+  "[[authors/math/chong|Chong]] (2)"
+  :line
+  "[[authors/math/ciarlet|Ciarlet]] (2)"
+  :line
+  "[[authors/math/dimitri-p-bertsekas|Dimitri P. Bertsekas]] (2)"
+  :line
+  "[[authors/math/feller|Feller]] (2)"
+  :line
+  "[[authors/math/g-v-milovanović|G. V. Milovanović]] (2)"
+  :line
+  "[[authors/math/geoff-h-givens|Geoff H. Givens]] (2)"
+  :line
+  "[[authors/math/gohberg|Gohberg]] (2)"
+  :line
+  "[[authors/math/golub|Golub]] (2)"
+  :line
+  "[[authors/math/johnson|Johnson]] (2)"
+  :line
+  "[[authors/math/lancaster|Lancaster]] (2)"
+  :line
+  "[[authors/math/m-g-krein|M. G. Krein]] (2)"
+  :line
+  "[[authors/math/morris-h-degroot|Morris H. DeGroot]] (2)"
+  :line
+  "[[authors/math/muskhelishvili|Muskhelishvili]] (2)"
+  :line
+  "[[authors/math/nirmal-k-bose|Nirmal K. Bose]] (2)"
+  :line
+  "[[authors/math/peter-a-carruthers|Peter A. Carruthers]] (2)"
+  :line
+  "[[authors/math/roger-a-horn|Roger A. Horn]] (2)"
+  :line
+  "[[authors/math/samuel-s-wilks|SAMUEL S. WILKS]] (2)"
+  :line
+  "[[authors/math/terence-tao|Terence Tao]] (3)"
+  :line
+  "[[authors/math/v-a-yakubovich|V. A. Yakubovich]] (2)"
+  :line
+  "[[authors/math/v-m-starzhinskii|V. M. Starzhinskii]] (2)"
+  :line
+  "[[authors/math/watson|Watson]] (2)"
+  :line
+  "[[authors/math/weber|Weber]] (2)"
+  :line
+  "[[authors/math/whittaker|Whittaker]] (2)"
+  :line
+  "[[authors/math/zorich|Zorich]] (2)"
+  :line
+  "[[authors/math/丛书编委会|丛书编委会]] (2)"
+  :line
+  "[[authors/math/史都华|史都华]] (2)"
+  :line
+  "[[authors/math/小平邦彦|小平邦彦]] (2)"
+  :line
+  "[[authors/math/施尔尼科夫|施尔尼科夫]] (2)"
+  :line
+  "[[authors/math/梁昆淼|梁昆淼]] (2)"
+  :line
+  "[[authors/math/王竹溪|王竹溪]] (2)"
+  :line
+  "[[authors/math/老大中|老大中]] (2)"
+  :line
+  "[[authors/math/郭敦仁|郭敦仁]] (2)"
+  :line
+  "[[authors/math/a-zee|A. Zee]] (1)"
+  :line
+  "[[authors/math/abramowitz|Abramowitz]] (1)"
+  :line
+  "[[authors/math/aharon-ben-tal|Aharon Ben-Tal]] (1)"
+  :line
+  "[[authors/math/anderson|Anderson]] (1)"
+  :line
+  "[[authors/math/apostol|Apostol]] (1)"
+  :line
+  "[[authors/math/arfken|Arfken]] (1)"
+  :line
+  "[[authors/math/arkadi-nemirovski|Arkadi Nemirovski]] (1)"
+  :line
+  "[[authors/math/b-h-смирнов|B. H. Смирнов]] (1)"
+  :line
+  "[[authors/math/birkhoff|Birkhoff]] (1)"
+  :line
+  "[[authors/math/bourdon|Bourdon]] (1)"
+  :line
+  "[[authors/math/cnpq|CNPq]] (1)"
+  :line
+  "[[authors/math/christos-h-papadimitriou|Christos H. Papadimitriou]] (1)"
+  :line
+  "[[authors/math/colin-adams|Colin Adams]] (1)"
+  :line
+  "[[authors/math/david-g-luenberger|David G. Luenberger]] (1)"
+  :line
+  "[[authors/math/demmel|Demmel]] (1)"
+  :line
+  "[[authors/math/dennis-s-bernstein|Dennis S. Bernstein]] (1)"
+  :line
+  "[[authors/math/douglas-c-montgomery|Douglas C. Montgomery]] (1)"
+  :line
+  "[[authors/math/dynamical-systems-an-introduction|Dynamical Systems An Introduction]] (1)"
+  :line
+  "[[authors/math/e-v-krishnamurthy|E.V. Krishnamurthy]] (1)"
+  :line
+  "[[authors/math/forsyth|Forsyth]] (1)"
+  :line
+  "[[authors/math/frederick-v-field|Frederick V. Field]] (1)"
+  :line
+  "[[authors/math/frederick-w-king|Frederick W. King]] (1)"
+  :line
+  "[[authors/math/g-beylkin|G. Beylkin]] (1)"
+  :line
+  "[[authors/math/gpai-ben-di-er-ce|GPAI BEN) (DI-ER CE)]] (1)"
+  :line
+  "[[authors/math/gpai-ben-di-yi-ce|GPAI BEN)( DI-YI CE)]] (1)"
+  :line
+  "[[authors/math/gpai-ben-di-san-ce|GPAI BEN)(DI-SAN CE)]] (1)"
+  :line
+  "[[authors/math/george-leitmann|George Leitmann]] (1)"
+  :line
+  "[[authors/math/gerhard-p-hochschild|Gerhard P. Hochschild]] (1)"
+  :line
+  "[[authors/math/gradshteyn|Gradshteyn]] (1)"
+  :line
+  "[[authors/math/groemer|Groemer]] (1)"
+  :line
+  "[[authors/math/h-brunner|H. Brunner]] (1)"
+  :line
+  "[[authors/math/h-j-kushner|H. J. Kushner]] (1)"
+  :line
+  "[[authors/math/haim-brezis|Haim Brezis]] (1)"
+  :line
+  "[[authors/math/handscomb|Handscomb]] (1)"
+  :line
+  "[[authors/math/hans-freudenthal|Hans Freudenthal]] (1)"
+  :line
+  "[[authors/math/harry-h-panjer|Harry H. Panjer]] (1)"
+  :line
+  "[[authors/math/henryk-minc|Henryk Minc]] (1)"
+  :line
+  "[[authors/math/hermite|Hermite]] (1)"
+  :line
+  "[[authors/math/jack-k-hale|Jack K. Hale]] (1)"
+  :line
+  "[[authors/math/james-e-gentle|James E. Gentle]] (1)"
+  :line
+  "[[authors/math/james-s-walker|James S. Walker]] (1)"
+  :line
+  "[[authors/math/jean-walrand|Jean Walrand]] (1)"
+  :line
+  "[[authors/math/jean-philippe-bouchaud|Jean-Philippe Bouchaud]] (1)"
+  :line
+  "[[authors/math/jennifer-a-hoeting|Jennifer A. Hoeting]] (1)"
+  :line
+  "[[authors/math/john-n-tsitsiklis|John N. Tsitsiklis]] (1)"
+  :line
+  "[[authors/math/jon-rogawski|Jon Rogawski]] (1)"
+  :line
+  "[[authors/math/ju-l-daleckii|Ju. L. Daleckii]] (1)"
+  :line
+  "[[authors/math/k-a-ari-rama-mohan|K. A. Ari Rama Mohan]] (1)"
+  :line
+  "[[authors/math/karlin|Karlin]] (1)"
+  :line
+  "[[authors/math/kauderer|Kauderer]] (1)"
+  :line
+  "[[authors/math/kendall-e-atkinson|Kendall E. Atkinson]] (1)"
+  :line
+  "[[authors/math/khinchin|Khinchin]] (1)"
+  :line
+  "[[authors/math/kreyszig|Kreyszig]] (1)"
+  :line
+  "[[authors/math/laurent-el-ghaoui|Laurent El Ghaoui]] (1)"
+  :line
+  "[[authors/math/lay|Lay]] (1)"
+  :line
+  "[[authors/math/louis-comtet|Louis Comtet]] (1)"
+  :line
+  "[[authors/math/maclane|MacLane]] (1)"
+  :line
+  "[[authors/math/marc-potters|Marc Potters]] (1)"
+  :line
+  "[[authors/math/mark-j-schervish|Mark J. Schervish]] (1)"
+  :line
+  "[[authors/math/mason|Mason]] (1)"
+  :line
+  "[[authors/math/milnor|Milnor]] (1)"
+  :line
+  "[[authors/math/mohammad-ashraf-et-al|Mohammad Ashraf et al.]] (1)"
+  :line
+  "[[authors/math/mokhtar-s-bazaraa|Mokhtar S. Bazaraa]] (1)"
+  :line
+  "[[authors/math/moser|Moser]] (1)"
+  :line
+  "[[authors/math/n-balakrishnan|N. Balakrishnan]] (1)"
+  :line
+  "[[authors/math/nathan-carter|Nathan Carter]] (1)"
+  :line
+  "[[authors/math/needham|Needham]] (1)"
+  :line
+  "[[authors/math/n-l-johnson|N. L. Johnson]] (1)"
+  :line
+  "[[authors/math/norden-e-huang|Norden E. Huang]] (1)"
+  :line
+  "[[authors/math/ode|ODE]] (1)"
+  :line
+  "[[authors/math/owen-burkinshaw|Owen Burkinshaw]] (1)"
+  :line
+  "[[authors/math/ping-zhang|Ping Zhang]] (1)"
+  :line
+  "[[authors/math/rajendra-bhatia|Rajendra Bhatia]] (1)"
+  :line
+  "[[authors/math/robert-g-burns|Robert G. Burns]] (1)"
+  :line
+  "[[authors/math/rodman|Rodman]] (1)"
+  :line
+  "[[authors/math/ryzhik|Ryzhik]] (1)"
+  :line
+  "[[authors/math/salih-n-neftci|Salih N. Neftci]] (1)"
+  :line
+  "[[authors/math/samuel-kotz|Samuel Kotz]] (1)"
+  :line
+  "[[authors/math/sauer|Sauer]] (1)"
+  :line
+  "[[authors/math/spivak|Spivak]] (1)"
+  :line
+  "[[authors/math/stegun|Stegun]] (1)"
+  :line
+  "[[authors/math/stephen-boyd|Stephen Boyd]] (1)"
+  :line
+  "[[authors/math/stephen-smale|Stephen Smale]] (1)"
+  :line
+  "[[authors/math/t-e-希洛夫|T.E. 希洛夫]] (1)"
+  :line
+  "[[authors/math/tadeusz-kaczorek|Tadeusz Kaczorek]] (1)"
+  :line
+  "[[authors/math/taylor|Taylor]] (1)"
+  :line
+  "[[authors/math/the-matrix-cookbook|The Matrix Cookbook]] (1)"
+  :line
+  "[[authors/math/theodore-j-rivlin|Theodore J. Rivlin]] (1)"
+  :line
+  "[[authors/math/thomas-muir|Thomas Muir]] (1)"
+  :line
+  "[[authors/math/tsay|Tsay]] (1)"
+  :line
+  "[[authors/math/tucker|Tucker]] (1)"
+  :line
+  "[[authors/math/w-l-ferrar|W. L. Ferrar]] (1)"
+  :line
+  "[[authors/math/walter-a-shewhart|WALTER A. SHEWHART]] (1)"
+  :line
+  "[[authors/math/wade|Wade]] (1)"
+  :line
+  "[[authors/math/walter-rudin|Walter Rudin]] (1)"
+  :line
+  "[[authors/math/wichern|Wichern]] (1)"
+  :line
+  "[[authors/math/yinyu-ye|Yinyu Ye]] (1)"
+  :line
+  "[[authors/math/yisong-yang|Yisong Yang]] (1)"
+  :line
+  "[[authors/math/zak|Zak]] (1)"
+  :line
+  "[[authors/math/zehnder|Zehnder]] (1)"
+  :line
+  "[[authors/math/严士健|严士健]] (1)"
+  :line
+  "[[authors/math/井竹君|井竹君]] (1)"
+  :line
+  "[[authors/math/余红兵|余红兵]] (1)"
+  :line
+  "[[authors/math/冯克勤|冯克勤]] (1)"
+  :line
+  "[[authors/math/冯承天|冯承天]] (1)"
+  :line
+  "[[authors/math/刘鼎元|刘鼎元]] (1)"
+  :line
+  "[[authors/math/利特尔伍德|利特尔伍德]] (1)"
+  :line
+  "[[authors/math/奥列尼克|奥列尼克]] (1)"
+  :line
+  "[[authors/math/布林斯基|布林斯基]] (1)"
+  :line
+  "[[authors/math/庞特里亚金|庞特里亚金]] (1)"
+  :line
+  "[[authors/math/徐诚浩|徐诚浩]] (1)"
+  :line
+  "[[authors/math/方企勤|方企勤]] (1)"
+  :line
+  "[[authors/math/林源渠|林源渠]] (1)"
+  :line
+  "[[authors/math/柯尔莫哥洛夫|柯尔莫哥洛夫]] (1)"
+  :line
+  "[[authors/math/柯尔莫戈洛夫|柯尔莫戈洛夫]] (1)"
+  :line
+  "[[authors/math/沈燮昌|沈燮昌]] (1)"
+  :line
+  "[[authors/math/波利亚|波利亚]] (1)"
+  :line
+  "[[authors/math/潘建瑜|潘建瑜]] (1)"
+  :line
+  "[[authors/math/特里斯坦-尼达姆|特里斯坦·尼达姆]] (1)"
+  :line
+  "[[authors/math/王东明|王东明]] (1)"
+  :line
+  "[[authors/math/王恩平|王恩平]] (1)"
+  :line
+  "[[authors/math/苏步青|苏步青]] (1)"
+  :line
+  "[[authors/math/蒋昌俊|蒋昌俊]] (1)"
+  :line
+  "[[authors/math/阎春纲|阎春纲]] (1)"
+  :line
+)

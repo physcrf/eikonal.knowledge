@@ -1,0 +1,36 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: matrix/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "matrix/") :attributes (list :heading-level 1 :id "matrix"))
+  "[[concepts/math/matrix|Concept page]]"
+  :line
+  "Books: 12"
+  :line
+  "[[books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud|A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）]]"
+  :line
+  "[[books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster|Matrices and Indefinite Scalar Products（Gohberg, Lancaster）]]"
+  :line
+  "[[books/math/algebra/matrix/matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle|Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）]]"
+  :line
+  "[[books/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed|Matrix Analysis（Rajendra Bhatia, 2nd ed）]]"
+  :line
+  "[[books/math/algebra/matrix/matrix-computations-4th-2013|Matrix Computations 4th（2013）]]"
+  :line
+  "[[books/math/algebra/matrix/matrix-mathematics-theory-facts-and-formulas-dennis-s-bernstein-2nd-ed|Matrix Mathematics Theory, Facts, and Formulas（Dennis S. Bernstein，2nd ed）]]"
+  :line
+  "[[books/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer|Symplectic Matrices First Order Systems and Special Relativity（Kauderer）]]"
+  :line
+  "[[books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher|The Theory of Matrices, Vol. 1（F. R. Gantmacher）]]"
+  :line
+  "[[books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson|Topics in Matrix Analysis（Horn & Johnson）]]"
+  :line
+  "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"
+  :line
+  "[[books/math/algebra/matrix/矩阵论-上卷-甘特马赫尔|矩阵论（上卷）（甘特马赫尔）]]"
+  :line
+  "[[books/math/algebra/matrix/矩阵论-下卷-甘特马赫尔|矩阵论（下卷）（甘特马赫尔）]]"
+  :line
+)

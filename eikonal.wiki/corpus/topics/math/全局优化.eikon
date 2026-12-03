@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 全局优化
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "全局优化") :attributes (list :heading-level 1 :id "全局优化"))
+  "Stochastic Global Optimization（K. A; Optimization Theory, Methods, and A"
+  :line
+  "[[concepts/math/全局优化|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

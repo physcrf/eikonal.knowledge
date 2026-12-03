@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 逼近论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "逼近论") :attributes (list :heading-level 1 :id "逼近论"))
+  "Applied Functional Analysis（Eberhar; Applied Mathematics Data Compressio"
+  :line
+  "[[concepts/math/逼近论|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

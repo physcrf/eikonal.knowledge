@@ -1,0 +1,21 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Spin Dynamics（Levitt）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Spin Dynamics（Levitt）") :attributes (list :heading-level 1 :id "spin-dynamics-levitt"))
+  "Topic: spin"
+  "Pages: 752"
+  "Size: 1717562 bytes"
+  :line
+  "Source"
+  "[[sources/physics/spin/spin-dynamics-levitt#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/physics/spin"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split --->"
+  :line
+)

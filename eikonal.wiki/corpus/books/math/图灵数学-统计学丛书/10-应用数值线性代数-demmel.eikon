@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 10-应用数值线性代数（Demmel）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "10-应用数值线性代数（Demmel）") :attributes (list :heading-level 1 :id "10-应用数值线性代数-demmel"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 10828"
+  "Pages: 360"
+  "Size: 1044787 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/demmel|Demmel]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 引论 ..... 1 | 1.1 基本符号 ..... 1 | 1.2 数值线性代数的标准问题 ..... 1 | 1.3 一般的方法 ..... 2 | 1.3.1 矩阵分解 ..... 2 | 1.3.2 扰动理论和条件数 ..... 3 | 1.3.3 舍入误差对算法的影响 ..... 4 | 1.3.4 分析算法的速度 ..... 4 | 1.3.5 数值计算软件 ..... 5 | 1.4 例：多项式求值 ..... 6 | 1.5 浮点算术运算 ..... 8 | 1.6 再议多项式求值 ..... 13 | 1.7 向量和矩阵范数 ..... 17 | 1.8 第1章的参考书目和其他话题 ..... 20 | 1.9 第1章问题 ..... 21"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1.1 基本符号 ..... 1 1.2 数值线性代数的标准问题 ..... 1 1.3 一般的方法 ..... 2 1.3.1 矩阵分解 ..... 2 1.3.2 扰动理论和条件数 ..... 3 1.3.3 舍入误差对算法的影响 ..... 4 1.3.4 分析算法的速度 ..... 4 1.3.5 数值计算软件 ..... 5 1.4 例：多项式求值 ..... 6 1.5 浮点算术运算 ..... 8..."
+  :line
+)

@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 29-线性代数及其应用（Lax，第2版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "29-线性代数及其应用（Lax，第2版）") :attributes (list :heading-level 1 :id "29-线性代数及其应用-lax-第2版"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 12743"
+  "Pages: 325"
+  "Size: 638259 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "第1章 预备知识……1 | 线性空间和同构 \\( ^{①} \\) ……1 | 子空间……3 | 线性相关……4 | 基和维数……5 | 商空间……7 | 第2章 对偶……11 | 线性函数……11 | 线性空间的对偶……11 | 零化子……13 | 余维数……13 | 求积公式……14"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "线性空间和同构 \\( ^{①} \\) ……1 线性空间的对偶……11 第3章 线性空间……17 域空间与目标空间……17 线性方程亚定组……19 线性映射的代数……21 零空间与值域的维数……24 第5章 行列式和迹……38 第6章 谱理论……50 线性映射的迭代……50..."
+  :line
+)

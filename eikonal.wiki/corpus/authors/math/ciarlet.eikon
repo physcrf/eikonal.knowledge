@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Ciarlet
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Ciarlet") :attributes (list :heading-level 1 :id "ciarlet"))
+  "Books: 2"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版|线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）]]"
+  :line
+  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet|线性与非线性泛函分析及其应用 下册（Ciarlet）]]"
+  :line
+)

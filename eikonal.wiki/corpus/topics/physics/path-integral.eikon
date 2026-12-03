@@ -1,0 +1,40 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: path integral
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "path integral") :attributes (list :heading-level 1 :id "path-integral"))
+  "Path integrals, Feynman integrals, quantum mechanics"
+  :line
+  "[[concepts/physics/path-integral|Concept page]]"
+  :line
+  "Books: 13"
+  :line
+  "[[books/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff|Path Integral Approach to Quantum Physics（Roepstorff）]]"
+  :line
+  "[[books/physics/path-integral/modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn|Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）]]"
+  :line
+  "[[books/physics/path-integral/the-method-of-second-quantization-berezin|The Method of Second Quantization（Berezin）]]"
+  :line
+  "[[books/physics/path-integral/path-integrals-in-physics-vol-2-chaichian-demichev|Path Integrals in Physics Vol 2（Chaichian, Demichev）]]"
+  :line
+  "[[books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev|Path Integrals in Physics Vol 1（Chaichian, Demichev）]]"
+  :line
+  "[[books/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner|Open Quantum Systems and Feynman Integrals（Exner）]]"
+  :line
+  "[[books/physics/path-integral/techniques-and-applications-of-path-integration-schulman|Techniques and Applications of Path Integration（Schulman）]]"
+  :line
+  "[[books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs|Quantum Mechanics and Path Integrals（Feynman, Hibbs）]]"
+  :line
+  "[[books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai|Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）]]"
+  :line
+  "[[books/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner|Handbook of Feynman Path Integrals（Grosche, Steiner）]]"
+  :line
+  "[[books/physics/path-integral/quantum-dissipative-systems-weiss|Quantum Dissipative Systems（Weiss）]]"
+  :line
+  "[[books/physics/path-integral/quantum-many-particle-systems-negele-orland|Quantum Many-Particle Systems（Negele, Orland）]]"
+  :line
+  "[[books/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert|Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）]]"
+  :line
+)

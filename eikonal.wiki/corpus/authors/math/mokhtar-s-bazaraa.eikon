@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Mokhtar S. Bazaraa
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Mokhtar S. Bazaraa") :attributes (list :heading-level 1 :id "mokhtar-s-bazaraa"))
+  "Books: 1"
+  :line
+  "[[books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al|Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）]]"
+  :line
+)

@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 29-线性代数及其应用 习题解答（Lax）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "29-线性代数及其应用 习题解答（Lax）") :attributes (list :heading-level 1 :id "29-线性代数及其应用-习题解答-lax"))
+  "Topic: 图灵数学·统计学丛书"
+  "Language: EN"
+  "Level: 中级"
+  "Pages: 54"
+  "Size: 163533 bytes"
+  :line
+  "Source"
+  "[[sources/math/图灵数学-统计学丛书/29-线性代数及其应用-习题解答-lax#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/图灵数学-统计学丛书"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "1 Fundamentals 4 | 2 Duality 7 | 3 Linear Mappings 9 | 4 Matrices 12 | 5 Determinant and Trace 14 | 6 Spectral Theory 17 | 7 Euclidean Structure 20 | 8 Spectral Theory of Self-Adjoint Mappings of a Euclidean Space into Itself 24 | 9 Calculus of Vector- and Matrix- Valued Functions 27 | 10 Matrix Inequalities 29 | 11 Kinematics and Dynamics 32 | 12 Convexity 34 | 13 The Duality Theorem 37 | 14 Norm..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "(1) If x is an interior point of K in the linear sense, then x is an interior point of K in the topological sense. Consequently, being open in the linear sense is the same as being open in the topological sense. Proof. Let  \\( e_{1},\\cdots,e_{n} \\)  be a basis of X. There exists  \\( \\varepsilon>0 \\)..."
+  :line
+)

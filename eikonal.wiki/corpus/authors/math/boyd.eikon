@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Boyd
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Boyd") :attributes (list :heading-level 1 :id "boyd"))
+  "Books: 4"
+  :line
+  "[[books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe|Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）]]"
+  :line
+  "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
+  :line
+  "[[books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd|Chebyshev and Fourier Spectral Methods（John P. Boyd）]]"
+  :line
+  "[[books/math/physics/solving-transcendental-equations-john-p-boyd|Solving Transcendental Equations（John P. Boyd）]]"
+  :line
+)

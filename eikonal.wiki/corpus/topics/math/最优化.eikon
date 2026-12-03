@@ -1,0 +1,18 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 最优化
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "最优化") :attributes (list :heading-level 1 :id "最优化"))
+  "Applied Functional Analysis（Eberhar; Online Convex Optimization（CNPq）.md"
+  :line
+  "[[concepts/math/最优化|Concept page]]"
+  :line
+  "Books: 2"
+  :line
+  "[[books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed|非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）]]"
+  :line
+  "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
+  :line
+)

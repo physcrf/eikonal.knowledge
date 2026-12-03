@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Frederick W. King
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Frederick W. King") :attributes (list :heading-level 1 :id "frederick-w-king"))
+  "Books: 1"
+  :line
+  "[[books/math/physics/hilbert-transforms-frederick-w-king-volume-1|Hilbert Transforms（Frederick W. King，Volume 1）]]"
+  :line
+)

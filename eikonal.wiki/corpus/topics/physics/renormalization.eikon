@@ -1,0 +1,40 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: renormalization
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
+  "Renormalization group, phase transitions, tensor networks"
+  :line
+  "[[concepts/physics/renormalization|Concept page]]"
+  :line
+  "Books: 13"
+  :line
+  "[[books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky|The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）]]"
+  :line
+  "[[books/physics/renormalization/renormalization-group-benfatto-gallavotti|Renormalization Group（Benfatto, Gallavotti）]]"
+  :line
+  "[[books/physics/renormalization/the-nature-of-critical-points-fisher|The Nature of Critical Points（Fisher）]]"
+  :line
+  "[[books/physics/renormalization/introduction-to-tensor-network-methods-montangero|Introduction to Tensor Network Methods（Montangero）]]"
+  :line
+  "[[books/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский|Флуктуационная теория фазовых переходов（Паташинский, Покровский）]]"
+  :line
+  "[[books/physics/renormalization/相变和临界现象-于渌-郝柏林|相变和临界现象（于渌，郝柏林）]]"
+  :line
+  "[[books/physics/renormalization/introduction-to-renormalization-group-creswick-farach-poole|Introduction to Renormalization Group（Creswick, Farach, Poole）]]"
+  :line
+  "[[books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  :line
+  "[[books/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky|Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）]]"
+  :line
+  "[[books/physics/renormalization/renormalization-collins|Renormalization（Collins）]]"
+  :line
+  "[[books/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang|Density Matrix and Tensor Network Renormalization（Xiang）]]"
+  :line
+  "[[books/physics/renormalization/understanding-quantum-phase-transitions-carr|Understanding Quantum Phase Transitions（Carr）]]"
+  :line
+  "[[books/physics/statistical-physics/statistical-physics-kadanoff|Statistical Physics（Kadanoff）]]"
+  :line
+)

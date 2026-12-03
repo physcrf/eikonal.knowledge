@@ -1,0 +1,26 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Eikonal knowledge base
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Eikonal knowledge base") :attributes (list :heading-level 1 :id "index"))
+  (eikonal.base:make-block-page :heading (list "math") :attributes (list :heading-level 2 :id "math"))
+  "Books: 254, topics: 133, authors: 203"
+  :line
+  "[[books/math/index|All books]]"
+  :line
+  "[[topics/math/index|All topics]]"
+  :line
+  "[[authors/math/index|All authors]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "physics") :attributes (list :heading-level 2 :id "physics"))
+  "Books: 142, topics: 19, authors: 0"
+  :line
+  "[[books/physics/index|All books]]"
+  :line
+  "[[topics/physics/index|All topics]]"
+  :line
+  "Generated from the OCR README catalogs."
+  :line
+)

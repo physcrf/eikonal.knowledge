@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Frederick V. Field
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Frederick V. Field") :attributes (list :heading-level 1 :id "frederick-v-field"))
+  "Books: 1"
+  :line
+  "[[books/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field|Numerical Optimization（Frederick V. Field）]]"
+  :line
+)

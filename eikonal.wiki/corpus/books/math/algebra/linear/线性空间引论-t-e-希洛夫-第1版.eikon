@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 线性空间引论（T.E. 希洛夫，第1版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "线性空间引论（T.E. 希洛夫，第1版）") :attributes (list :heading-level 1 :id "线性空间引论-t-e-希洛夫-第1版"))
+  "Topic: linear/"
+  "Language: CN"
+  "Level: 中级"
+  "Lines: 9468"
+  "Pages: 258"
+  "Size: 668467 bytes"
+  :line
+  "Source"
+  "[[sources/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/t-e-希洛夫|T.E. 希洛夫]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/linear"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## 《俄罗斯数学教材选译》序 | ## 第 2 版序言 | 第一章 行列式 ..... 1 | §1 线性方程组 ..... 1 | §2 n 阶行列式 ..... 2 | §3 n 阶行列式的性质 ..... 5 | §4 行列式按行或列的展开. 余因子 ..... 8 | §5 子式. 用子式表示余因子 ..... 9 | §6 行列式的实际计算 ..... 10 | §7 克拉默法则 ..... 13 | §8 任意阶的子式. 拉普拉斯定理 ..... 15 | §9 关于行列式的列与列之间的线性关系 ..... 17"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§1 线性方程组 ..... 1 §2 n 阶行列式 ..... 2 §3 n 阶行列式的性质 ..... 5 §4 行列式按行或列的展开. 余因子 ..... 8 §5 子式. 用子式表示余因子 ..... 9 §6 行列式的实际计算 ..... 10 §7 克拉默法则 ..... 13 §8 任意阶的子式. 拉普拉斯定理 ..... 15 §9 关于行列式的列与列之间的线性关系 ..... 17 第二章 线性空间 ..... 22..."
+  :line
+)

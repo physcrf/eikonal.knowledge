@@ -1,0 +1,42 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 多项式
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "多项式") :attributes (list :heading-level 1 :id "多项式"))
+  "42-概率论基础教程（Ross，第8版）.md; Volume 2（Harry Bateman Late Profess"
+  :line
+  "[[concepts/math/多项式|Concept page]]"
+  :line
+  "Books: 14"
+  :line
+  "[[books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天|从一元一次方程到伽罗瓦理论（冯承天）]]"
+  :line
+  "[[books/math/algebra/polynomial/多项式与多项式矩阵-王恩平|多项式与多项式矩阵（王恩平）]]"
+  :line
+  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  :line
+  "[[books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版|整数与多项式（冯克勤, 余红兵，第1版）]]"
+  :line
+  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  :line
+  "[[books/math/calculus/常微分方程-庞特里亚金-第6版|常微分方程（庞特里亚金，第6版）]]"
+  :line
+  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版|08-概率论基础教程（第7版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版|09-概率统计（DeGroot，第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel|10-应用数值线性代数（Demmel）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版|39-数值分析导论（Kendall E. Atkinson, 第3版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版|41-数值分析（Sauer，第1版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/42-概率论基础教程-ross-第8版|42-概率论基础教程（Ross，第8版）]]"
+  :line
+  "[[books/math/图灵数学-统计学丛书/48-实用微积分-第3版|48-实用微积分（第3版）]]"
+  :line
+)

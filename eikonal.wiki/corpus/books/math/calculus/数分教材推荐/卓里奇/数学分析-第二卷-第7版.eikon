@@ -1,0 +1,27 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 数学分析 第二卷（第7版）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "数学分析 第二卷（第7版）") :attributes (list :heading-level 1 :id "数学分析-第二卷-第7版"))
+  "Topic: 卓里奇/"
+  "Language: CN"
+  "Level: 入门"
+  "Lines: 23647"
+  "Pages: 638"
+  "Size: 1711411 bytes"
+  :line
+  "Source"
+  "[[sources/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版#p-1|Source]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/卓里奇"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "《俄罗斯数学教材选译》序 ..... i | 中文版序言 ..... iii | 再版序言 ..... iv | 第 1 版序言 ..... vi | * 第九章 连续映射（一般理论） ..... 1 | §1. 度量空间 ..... 1 | 1. 定义和实例 (1) 2. 度量空间的开子集和闭子集 (4) 3. 度量空间的子空间 (6) 4. 度量空间的直积 (7) 习题 (7) ..... 8 | §2. 拓扑空间 ..... 8 | 1. 基本定义 (8) 2. 拓扑空间的子空间 (11) 3. 拓扑空间的直积 (11) 习题 (12) ..... 13 | §3. 紧集 ..... 13 | 1. 紧集的定义和一般性质 (13) 2. 度量紧集 (14) 习题 (16) ..... 16 | §4. 连通的拓扑空间 ..... 16 | 习题 (17) ..... 16 | §5...."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "本卷关于多元函数积分学的新内容主要始自第十一章. 其实, 在本教程第一卷之后可以从这一章开始阅读第二卷, 而不会影响理解的连贯性. 在介绍曲线积分和曲面积分理论时阐述并使用了微分形式的语言．首先基于初等材料引入全部基本的几何概念和解析结构，然后由它们构成一系列抽象定义，从而得到一般的斯托克斯公式. 第十五章也这样总结了流形上的微分形式积分理论. 我认为, 这是对必学的第十一章至第十四章中的理论叙述和实际应用的非常恰当的系统性补充.<｜end▁of▁sentence｜> 关于级数和含参变量的积分的章节既包含传统材料，也包含关于积分的渐近级数和渐近式的初步知识（第十九章），因为这无疑是大有用处的高..."
+  :line
+)

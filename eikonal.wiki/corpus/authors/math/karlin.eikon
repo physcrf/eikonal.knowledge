@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Karlin
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Karlin") :attributes (list :heading-level 1 :id "karlin"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor|随机过程高级教程（Karlin & Taylor）]]"
+  :line
+)

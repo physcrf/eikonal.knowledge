@@ -1,0 +1,42 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 积分
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "积分") :attributes (list :heading-level 1 :id "积分"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Mathematical Methods for Physicists; Volume 2（Harry Bateman Late Profess"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "1.1 有限的、无限的、积分的 不等式 ..... 1 1.2 记号 ..... 2 1.3 正不等式 ..... 2 1.4 齐次不等式 ..... 3 1.5 代数不等式的公理基础 ..... 4 1.6 可比较的函数 ..... 5 1.7 证明的选择 ..... 5 1.8 主题的选择 ..... 7 第2章 初等平均值 ..... 9..."
+  :line
+  "间都具有相同的维数。这个命题的证明引出了若当标准形的概念。 欧几里得结构第一次出现是在第7章。第8章中我用它推导出自伴随矩阵的谱理论。书中给出了两种证明：一种基于普通矩阵的谱理论，另一种利用了本征向量和本征值的特征。费希尔（Fischer）的最小最大原理也在这一章中介绍。 第9章介绍了单变元向量值、矩阵值函数的微积分，这是在本科生教材中不常见到的一个重要内容。这一章最重要的结果是非退化可微矩阵函数…"
+  :line
+  "第一节 不定积分的概念与性质……184 一、原函数与不定积分的概念(184) 二、基本积分表(188) 三、不定积分的性质(189) 习题4-1(192) 第二节 换元积分法……193 一、第一类换元法(194) 二、第二类换元法(200) 习题4-2(207) 第三节 分部积分法……208 第四节 有理函数的积分……213 一、有理函数的积分(213) 二、可化为有理函数的积分举例(216) 习…"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/积分|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"
+  :line
+  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学教材-上册-第七版|高等数学教材 上册（第七版）]]"
+  :line
+  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  :line
+  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  :line
+  "[[books/math/calculus/常微分方程-阿诺尔德|常微分方程（阿诺尔德）]]"
+  :line
+  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会|一元函数积分学（丛书编委会）]]"
+  :line
+  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元|初等微分几何（苏步青, 刘鼎元）]]"
+  :line
+)

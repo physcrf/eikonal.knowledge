@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Methods of Modern Mathematical Physics（合集，Vol. 1）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Methods of Modern Mathematical Physics（合集，Vol. 1）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-合集-vol-1"))
+  "Topic: functional"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 45765"
+  "Pages: 1424"
+  "Size: 4467405 bytes"
+  "Publisher: Mathematics"
+  :line
+  "Source"
+  "[[sources/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/ode|ODE]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/functional"
+  :line
+)

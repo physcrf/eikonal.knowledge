@@ -1,0 +1,25 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Topics in Matrix Analysis（Horn & Johnson）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Topics in Matrix Analysis（Horn & Johnson）") :attributes (list :heading-level 1 :id "topics-in-matrix-analysis-horn-johnson"))
+  "Topic: matrix/"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 15512"
+  "Pages: 615"
+  "Size: 1518285 bytes"
+  "Publisher: Tokyo"
+  :line
+  "Source"
+  "[[sources/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/johnson|Johnson]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/matrix"
+  :line
+)

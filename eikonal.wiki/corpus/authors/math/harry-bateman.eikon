@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Harry Bateman
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Harry Bateman") :attributes (list :heading-level 1 :id "harry-bateman"))
+  "Books: 2"
+  :line
+  "[[books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics|Volume 1（Harry Bateman Lale Professor of Mathematics）]]"
+  :line
+  "[[books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics|Volume 2（Harry Bateman Late Professor of Mathematics）]]"
+  :line
+)

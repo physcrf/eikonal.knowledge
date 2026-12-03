@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Singular Integral Equations（Muskhelishvili）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Singular Integral Equations（Muskhelishvili）") :attributes (list :heading-level 1 :id "singular-integral-equations-muskhelishvili"))
+  "Topic: physics"
+  "Language: EN"
+  "Level: 中级"
+  "Lines: 13640"
+  "Pages: 450"
+  "Size: 1028710 bytes"
+  :line
+  "Source"
+  "[[sources/math/physics/singular-integral-equations-muskhelishvili#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/muskhelishvili|Muskhelishvili]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/physics"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "## PART 1 | ## FUNDAMENTAL PROPERTIES OF CAUCHY INTEGRALS | ## Chapter 1 | ## The Hölder Condition | § 1 Smooth and piecewise smooth lines ..... 7 | § 2 Some properties of smooth lines ..... 9 | § 3 The Hölder Condition (II condition) ..... 11 | § 4 Generalization to the case of several variables ..... 12 | § 5 Two auxiliary inequalities ..... 12 | § 6 Sufficient conditions for the H condition to ..."
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "§ 2 Some properties of smooth lines ..... 9 § 3 The Hölder Condition (II condition) ..... 11 § 4 Generalization to the case of several variables ..... 12 § 5 Two auxiliary inequalities ..... 12 § 6 Sufficient conditions for the H condition to be satisfied ..... 13 § 7 Sufficient conditions for the H..."
+  :line
+)

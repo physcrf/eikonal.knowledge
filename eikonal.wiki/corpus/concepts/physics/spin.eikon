@@ -1,0 +1,34 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: spin
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "Spin physics, NMR, Ising model, angular momentum"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
+  :line
+  "Daniel L. Stein and Charles M. Newman<｜end▁of▁sentence｜> <--- Page Split ---> SPIN GLASSES AND COMPLEXITY<｜end▁of▁sentence｜> <--- Page Split ---> Editorial Advisory Board John H. Miller, Editor-in-Chi…"
+  :line
+  "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/physics/spin|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/physics/dynamics/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"
+  :line
+  "[[books/physics/spin/spin-glasses-and-complexity-stein-newman|Spin Glasses and Complexity（Stein, Newman）]]"
+  :line
+  "[[books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2|The Two-Dimensional Ising Model（McCoy, Wu）2]]"
+  :line
+  "[[books/physics/spin/the-two-dimensional-ising-model-mccoy-wu|The Two-Dimensional Ising Model（McCoy, Wu）]]"
+  :line
+  "[[books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck|Angular Momentum in Quantum Physics（Biedenharn, Louck）]]"
+  :line
+  "[[books/physics/spin/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"
+  :line
+)

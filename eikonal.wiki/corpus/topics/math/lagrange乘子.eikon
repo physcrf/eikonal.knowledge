@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Lagrange乘子
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Lagrange乘子") :attributes (list :heading-level 1 :id "lagrange乘子"))
+  "线性与非线性泛函分析及其应用 下册（Ciarlet）.md; 特殊函数概论（王竹溪, 郭敦仁）.md"
+  :line
+  "[[concepts/math/lagrange乘子|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Lebesgue积分
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Lebesgue积分") :attributes (list :heading-level 1 :id "lebesgue积分"))
+  "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）.md; Methods of Modern Mathematical Phys"
+  :line
+  "[[concepts/math/lebesgue积分|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

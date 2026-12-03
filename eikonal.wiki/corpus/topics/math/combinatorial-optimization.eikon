@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Combinatorial Optimization/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Combinatorial Optimization/") :attributes (list :heading-level 1 :id "combinatorial-optimization"))
+  "[[concepts/math/combinatorial-optimization|Concept page]]"
+  :line
+  "Books: 1"
+  :line
+  "[[books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou|Combinatorial Optimization（Christos H. Papadimitriou）]]"
+  :line
+)

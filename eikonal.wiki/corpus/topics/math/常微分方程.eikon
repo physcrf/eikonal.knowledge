@@ -1,0 +1,24 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 常微分方程
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "常微分方程") :attributes (list :heading-level 1 :id "常微分方程"))
+  "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md; Nonlinear Programming Theory and Al"
+  :line
+  "[[concepts/math/常微分方程|Concept page]]"
+  :line
+  "Books: 5"
+  :line
+  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  :line
+  "[[books/math/calculus/常微分方程-庞特里亚金-第6版|常微分方程（庞特里亚金，第6版）]]"
+  :line
+  "[[books/math/calculus/常微分方程-阿诺尔德|常微分方程（阿诺尔德）]]"
+  :line
+  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
+  :line
+)

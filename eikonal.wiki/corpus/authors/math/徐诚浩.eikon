@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 徐诚浩
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "徐诚浩") :attributes (list :heading-level 1 :id "徐诚浩"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/group/古典数学难题与伽罗瓦理论-徐诚浩|古典数学难题与伽罗瓦理论（徐诚浩）]]"
+  :line
+)

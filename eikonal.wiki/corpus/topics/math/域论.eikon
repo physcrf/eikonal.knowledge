@@ -1,0 +1,16 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 域论
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "域论") :attributes (list :heading-level 1 :id "域论"))
+  "Algebra A Text-Book of Determinants; 多项式代数（王东明 等，第1版）.md"
+  :line
+  "[[concepts/math/域论|Concept page]]"
+  :line
+  "Books: 1"
+  :line
+  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Laurent El Ghaoui
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Laurent El Ghaoui") :attributes (list :heading-level 1 :id "laurent-el-ghaoui"))
+  "Books: 1"
+  :line
+  "[[books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui|Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）]]"
+  :line
+)

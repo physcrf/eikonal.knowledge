@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Rajendra Bhatia
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Rajendra Bhatia") :attributes (list :heading-level 1 :id "rajendra-bhatia"))
+  "Books: 1"
+  :line
+  "[[books/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed|Matrix Analysis（Rajendra Bhatia, 2nd ed）]]"
+  :line
+)

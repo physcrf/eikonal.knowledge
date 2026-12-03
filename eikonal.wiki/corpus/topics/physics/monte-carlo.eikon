@@ -1,0 +1,24 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: monte carlo
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
+  "Monte Carlo methods, percolation theory"
+  :line
+  "[[concepts/physics/monte-carlo|Concept page]]"
+  :line
+  "Books: 5"
+  :line
+  "[[books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann|统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）]]"
+  :line
+  "[[books/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony|Introduction to Percolation Theory（Stauffer, Aharony）]]"
+  :line
+  "[[books/physics/monte-carlo/蒙特卡罗方法-徐钟济|蒙特卡罗方法（徐钟济）]]"
+  :line
+  "[[books/physics/monte-carlo/a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder|A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）]]"
+  :line
+  "[[books/physics/monte-carlo/quantum-monte-carlo-methods-gubernatis-kawashima-werner|Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）]]"
+  :line
+)

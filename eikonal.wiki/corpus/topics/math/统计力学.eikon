@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 统计力学
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "统计力学") :attributes (list :heading-level 1 :id "统计力学"))
+  "Methods of Modern Mathematical Phys"
+  :line
+  "[[concepts/math/统计力学|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

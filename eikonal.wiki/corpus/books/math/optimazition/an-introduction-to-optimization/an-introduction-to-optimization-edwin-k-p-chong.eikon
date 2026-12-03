@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: An Introduction to Optimization（Edwin K. P. Chong）
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "An Introduction to Optimization（Edwin K. P. Chong）") :attributes (list :heading-level 1 :id "an-introduction-to-optimization-edwin-k-p-chong"))
+  "Topic: An Introduction to Optimization/"
+  "Language: EN"
+  "Level: 入门"
+  "Lines: 17551"
+  "Pages: 601"
+  "Size: 1297306 bytes"
+  :line
+  "Source"
+  "[[sources/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong#p-1|Source]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  "[[authors/math/chong|Chong]]"
+  :line
+  "Topic page"
+  "wiki:topics/math/an-introduction-to-optimization"
+  :line
+  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  "Cover | Half Title page | Title page | Copyright page | Dedication | Preface | ## Part I: Mathematical Review | Chapter 1: Methods of Proof and Some Notation | 1.1 Methods of Proof | 1.2 Notation | Exercises"
+  :line
+  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  "1.1 Methods of Proof 1.2 Notation Chapter 2: Vector Spaces and Matrices 2.1 Vector and Matrix 2.2 Rank of a Matrix 2.3 Linear Equations 2.4 Inner Products and Norms Chapter 3: Transformations<｜end▁of▁sentence｜>..."
+  :line
+)

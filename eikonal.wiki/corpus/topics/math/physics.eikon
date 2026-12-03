@@ -1,0 +1,58 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: physics
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
+  "[[concepts/math/physics|Concept page]]"
+  :line
+  "Books: 23"
+  :line
+  "[[books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al|Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）]]"
+  :line
+  "[[books/math/physics/chebyshev-polynomials-mason-handscomb|Chebyshev Polynomials（Mason & Handscomb）]]"
+  :line
+  "[[books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1|Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）]]"
+  :line
+  "[[books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd|Chebyshev and Fourier Spectral Methods（John P. Boyd）]]"
+  :line
+  "[[books/math/physics/hilbert-transforms-frederick-w-king-volume-1|Hilbert Transforms（Frederick W. King，Volume 1）]]"
+  :line
+  "[[books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al|Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）]]"
+  :line
+  "[[books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed|Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）]]"
+  :line
+  "[[books/math/physics/mathematical-methods-for-physicists-arfken|Mathematical Methods for Physicists（Arfken）]]"
+  :line
+  "[[books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed|Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）]]"
+  :line
+  "[[books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert|Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）]]"
+  :line
+  "[[books/math/physics/notes-on-dynamical-systems-moser-zehnder|Notes on Dynamical Systems（Moser & Zehnder）]]"
+  :line
+  "[[books/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein|Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）]]"
+  :line
+  "[[books/math/physics/singular-integral-equations-muskhelishvili|Singular Integral Equations（Muskhelishvili）]]"
+  :line
+  "[[books/math/physics/solving-transcendental-equations-john-p-boyd|Solving Transcendental Equations（John P. Boyd）]]"
+  :line
+  "[[books/math/physics/topics-in-polynomials-g-v-milovanović-et-al|Topics in Polynomials（G. V. Milovanović et al.）]]"
+  :line
+  "[[books/math/physics/奇异积分方程-穆斯海里什维里-第1版|奇异积分方程（穆斯海里什维里，第1版）]]"
+  :line
+  "[[books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction|微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）]]"
+  :line
+  "[[books/math/physics/数学物理方法-梁昆淼|数学物理方法（梁昆淼）]]"
+  :line
+  "[[books/math/physics/数学物理方法-梁昆淼-第1版|数学物理方法（梁昆淼，第1版）]]"
+  :line
+  "[[books/math/physics/经典力学的数学方法-阿诺尔德-第4版|经典力学的数学方法（阿诺尔德，第4版）]]"
+  :line
+  "[[books/math/physics/群在物理学中的应用-井竹君|群在物理学中的应用（井竹君）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
+  :line
+  "[[books/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫|非线性动力学定性理论方法 第二卷（施尔尼科夫）]]"
+  :line
+)

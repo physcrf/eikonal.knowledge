@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 牛顿法
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "牛顿法") :attributes (list :heading-level 1 :id "牛顿法"))
+  "非线性泛函分析及其应用 第1卷 不动点定理（宰德勒，Vol. 1）.m; 37-计算统计 英文版（Geoff H. Givens, Jennif"
+  :line
+  "[[concepts/math/牛顿法|Concept page]]"
+  :line
+  "Books: 0"
+  :line
+)

@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Harry H. Panjer
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "Harry H. Panjer") :attributes (list :heading-level 1 :id "harry-h-panjer"))
+  "Books: 1"
+  :line
+  "[[books/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版|30-损失模型 从数据到决策（Harry H. Panjer，第2版）]]"
+  :line
+)

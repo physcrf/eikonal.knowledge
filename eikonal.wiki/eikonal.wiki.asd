@@ -1,0 +1,51 @@
+;;;; eikonal.wiki — system definition.
+;;;;
+;;;; The core is headless: `uiop` is the only dependency.  A UI/editor system can
+;;;; be added later without changing the corpus layer.
+(defsystem "eikonal.wiki"
+  :license "BSD"
+  :version "0.1.0"
+  :description "Corpus, page identity, and link graph for the eikonal wiki"
+  :depends-on ("uiop")
+  :serial t
+  :components ((:file "packages")
+               (:file "model")
+               (:file "parse")
+               (:file "corpus")
+               (:file "convert")
+               (:file "quality")
+               (:file "dedup")
+               (:file "pages")
+               (:file "index")
+               (:file "scan")
+               (:file "store"))
+  :in-order-to ((test-op (test-op "eikonal.wiki/tests"))))
+
+(defsystem "eikonal.wiki/tests"
+  :description "Headless tests for eikonal.wiki"
+  :depends-on ("eikonal.wiki" "eikonal.wiki/rag")
+  :components ((:file "tests/check-wiki")
+               (:file "tests/check-corpus")
+               (:file "tests/check-convert")
+               (:file "tests/check-pages")
+               (:file "tests/check-quality")
+               (:file "tests/check-dedup")
+               (:file "tests/check-rag-bridge")
+               (:file "tests/check-answer-page")
+               (:file "tests/check-citations"))
+  :perform (test-op (operation component)
+             (declare (ignore operation component))
+             (unless (uiop:symbol-call :eikonal.wiki.tests :run-tests)
+               (error "eikonal.wiki test suite failed"))))
+
+(defsystem "eikonal.wiki/rag"
+  :description "Bridge from wiki pages to eikonal.rag chunks (optional)"
+  :depends-on ("eikonal.wiki" "eikonal.rag")
+  :components ((:file "rag-bridge")))
+
+(defsystem "eikonal.wiki/ui"
+  :description "Editor commands for the wiki/RAG corpus (optional)"
+  :depends-on ("eikonal.wiki" "eikonal.wiki/rag"
+               "eikonal.api" "eikonal.editor.api" "eikonal.eikon"
+               "eikonal.clim")
+  :components ((:file "ui")))

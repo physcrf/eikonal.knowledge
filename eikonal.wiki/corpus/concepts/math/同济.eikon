@@ -1,0 +1,30 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: 同济/
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:make-block-page :heading (list "同济/") :attributes (list :heading-level 1 :id "同济"))
+  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  "（待补充）"
+  :line
+  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  "[[topics/math/同济|Topic page]]"
+  :line
+  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  "[[books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版|线性代数学习辅导与习题全解（同济六版，第6版）]]"
+  :line
+  "[[books/math/algebra/同济/线性代数-第六版|线性代数（第六版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版|高等数学习题全解指南 上册（同济七版，第7版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版|高等数学习题全解指南 下册（同济七版，第7版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学教材-上册-第七版|高等数学教材 上册（第七版）]]"
+  :line
+  "[[books/math/algebra/同济/高等数学教材-下册-第七版|高等数学教材 下册（第七版）]]"
+  :line
+)
