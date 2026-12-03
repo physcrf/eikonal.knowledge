@@ -1,7 +1,8 @@
 # eikonal.ebib
 
 BibTeX/BibLaTeX bibliography manager for [eikonal](../eikonal/), inspired by
-Emacs ebib.
+Emacs ebib. 七个可安装包之一；版本/API/系统见
+[eikonal 包索引](../eikonal/documentation/package-index.md)。
 
 Status: **Phase 1–3 implemented** — the core parser/database/citation protocol
 and the editor UI are loadable and tested.  Reference formatting (BibTeX styles,
