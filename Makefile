@@ -12,7 +12,7 @@ EIKONAL_CHAT ?= 0
 export SDL_VIDEODRIVER EIKONAL_CHAT
 UI_TESTS := $(sort $(wildcard tests/check-ebib-page.lisp tests/check-ebib-ui.lisp))
 
-.PHONY: test test-ui clean
+.PHONY: test test-ui docs clean
 
 test:
 	$(SBCL) --non-interactive --disable-debugger \
@@ -26,6 +26,9 @@ test-ui:
 	  $(SBCL) --non-interactive --disable-debugger --load "$$test" || status=1; \
 	done; \
 	exit $$status
+
+docs:
+	python3 tools/check-doc-links.py
 
 clean:
 	rm -rf dist _fasl _test-tmp _test-state
