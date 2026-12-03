@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Lay") :attributes (list :heading-level 1 :id "lay"))
+  (eikonal.base:block-page :heading (list "Lay") :attributes (list :heading-level 1 :id "lay"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/12-线性代数及其应用-lay-第3版|12-线性代数及其应用（Lay，第3版）]]"

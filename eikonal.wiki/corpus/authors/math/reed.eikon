@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Reed") :attributes (list :heading-level 1 :id "reed"))
+  (eikonal.base:block-page :heading (list "Reed") :attributes (list :heading-level 1 :id "reed"))
   "Books: 4"
   :line
   "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-1-functional-analysis-reed-simon|Methods of Modern Mathematical Physics Vol.1 Functional Analysis（Reed & Simon）]]"

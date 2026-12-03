@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "A Treatise on Differential Equations（Forsyth, 1888）") :attributes (list :heading-level 1 :id "a-treatise-on-differential-equations-forsyth-1888"))
+  (eikonal.base:block-page :heading (list "A Treatise on Differential Equations（Forsyth, 1888）") :attributes (list :heading-level 1 :id "a-treatise-on-differential-equations-forsyth-1888"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/calculus/a-treatise-on-differential-equations-forsyth-1888#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/forsyth|Forsyth]]"
   :line
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "ABT. PAGE | 266. Modification of the subsidiary equations 407 | 267. Equations to be satisfied by a function W 408 | 268. When this function W is known, a solution of the equation is given 409 | 269. General form of W 410 | 270, 271. Generalisation of an integral containing a number of arbitrary constants by the method of variation of parameters 410 | Miscellaneous Examples 417<｜end▁of▁sentence｜> ..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "184. Lagrange's Linear Equation; the differential equation equivalent to  \\( \\phi(u, v)=0 \\)  . . . . . . . . . . . . . . . . . . . . 299 185. Derivation of integral of  \\( Pp + Qq = R \\)  . . . . . . . . . . . . . . . . . . . . 300 186. This integral is the most general . . . . . . . . . . . . . . ..."
   :line
 )

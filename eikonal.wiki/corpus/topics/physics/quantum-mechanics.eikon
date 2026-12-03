@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
+  (eikonal.base:block-page :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
   "Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)"
   :line
   "[[concepts/physics/quantum-mechanics|Concept page]]"

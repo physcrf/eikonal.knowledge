@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "郭敦仁") :attributes (list :heading-level 1 :id "郭敦仁"))
+  (eikonal.base:block-page :heading (list "郭敦仁") :attributes (list :heading-level 1 :id "郭敦仁"))
   "Books: 1"
   :line
   "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"

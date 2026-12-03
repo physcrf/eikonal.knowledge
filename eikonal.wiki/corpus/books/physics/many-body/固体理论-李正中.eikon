@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "固体理论（李正中）") :attributes (list :heading-level 1 :id "固体理论-李正中"))
+  (eikonal.base:block-page :heading (list "固体理论（李正中）") :attributes (list :heading-level 1 :id "固体理论-李正中"))
   "Topic: many-body"
   "Pages: 597"
   "Size: 1510619 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "研究生教学用书 教育部研究生工作办公室推荐 (第二版) 李正中 著 高等教育出版社<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

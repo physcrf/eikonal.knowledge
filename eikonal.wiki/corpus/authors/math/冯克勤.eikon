@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "冯克勤") :attributes (list :heading-level 1 :id "冯克勤"))
+  (eikonal.base:block-page :heading (list "冯克勤") :attributes (list :heading-level 1 :id "冯克勤"))
   "Books: 1"
   :line
   "[[books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版|整数与多项式（冯克勤, 余红兵，第1版）]]"

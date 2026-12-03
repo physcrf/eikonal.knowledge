@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
+  (eikonal.base:block-page :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
   "Applied Mathematics Data Compressio; Algebra A Text-Book of Determinants"
   :line
   "[[concepts/math/线性变换|Concept page]]"

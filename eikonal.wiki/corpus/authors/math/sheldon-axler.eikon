@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Sheldon Axler") :attributes (list :heading-level 1 :id "sheldon-axler"))
+  (eikonal.base:block-page :heading (list "Sheldon Axler") :attributes (list :heading-level 1 :id "sheldon-axler"))
   "Books: 4"
   :line
   "[[books/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler|Linear Algebra Done Right - Solutions Manual（Sheldon Axler）]]"

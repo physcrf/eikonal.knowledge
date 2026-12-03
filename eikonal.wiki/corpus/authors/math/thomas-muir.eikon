@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Thomas Muir") :attributes (list :heading-level 1 :id "thomas-muir"))
+  (eikonal.base:block-page :heading (list "Thomas Muir") :attributes (list :heading-level 1 :id "thomas-muir"))
   "Books: 1"
   :line
   "[[books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir|A Treatise on the Theory of Determinants（Thomas Muir）]]"

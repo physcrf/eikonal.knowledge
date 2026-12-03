@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "D. Hilbert") :attributes (list :heading-level 1 :id "d-hilbert"))
+  (eikonal.base:block-page :heading (list "D. Hilbert") :attributes (list :heading-level 1 :id "d-hilbert"))
   "Books: 0"
   :line
 )

@@ -4,19 +4,19 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Monte Carlo methods, percolation theory"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "David P. Landau & Kurt Binder <｜end▁of▁sentence｜> <--- Page Split ---> This page intentionally left blank<｜end▁of▁sentence｜> <--- Page Split ---> Third Edition Dealing with all aspects of Monte Carlo …"
   :line
   "Featuring detailed explanations of the major algorithms used in quantum Monte Carlo simulations, this is the first textbook of its kind to provide a pedagogical overview of the field and its applicati…"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/monte-carlo|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann|统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）]]"
   :line
   "[[books/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony|Introduction to Percolation Theory（Stauffer, Aharony）]]"

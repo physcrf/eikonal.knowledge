@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Fractional Statistics and Anyon Superconductivity（Wilczek）") :attributes (list :heading-level 1 :id "fractional-statistics-and-anyon-superconductivity-wilczek"))
+  (eikonal.base:block-page :heading (list "Fractional Statistics and Anyon Superconductivity（Wilczek）") :attributes (list :heading-level 1 :id "fractional-statistics-and-anyon-superconductivity-wilczek"))
   "Topic: many-body"
   "Pages: 457"
   "Size: 1316482 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "物理所 550172 AND ANYON SUPERCONDUCTIVITY<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> AND ANYON SUPERCONDUCTIVITY"
   :line
 )

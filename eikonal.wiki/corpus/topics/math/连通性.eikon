@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "连通性") :attributes (list :heading-level 1 :id "连通性"))
+  (eikonal.base:block-page :heading (list "连通性") :attributes (list :heading-level 1 :id "连通性"))
   "Lie Groups, Lie Algebras, and Repre; Mathematical Analysis II（Zorich）.md"
   :line
   "[[concepts/math/连通性|Concept page]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Birkhoff") :attributes (list :heading-level 1 :id "birkhoff"))
+  (eikonal.base:block-page :heading (list "Birkhoff") :attributes (list :heading-level 1 :id "birkhoff"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"

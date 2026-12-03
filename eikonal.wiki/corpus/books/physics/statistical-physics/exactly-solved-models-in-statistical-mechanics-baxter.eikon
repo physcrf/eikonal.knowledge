@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Exactly Solved Models in Statistical Mechanics（Baxter）") :attributes (list :heading-level 1 :id "exactly-solved-models-in-statistical-mechanics-baxter"))
+  (eikonal.base:block-page :heading (list "Exactly Solved Models in Statistical Mechanics（Baxter）") :attributes (list :heading-level 1 :id "exactly-solved-models-in-statistical-mechanics-baxter"))
   "Topic: statistical-physics"
   "Pages: 502"
   "Size: 1102713 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/statistical-physics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "SOLVED MODELS IN STATISTICAL MECHANICS R.J.BAXTER<｜end▁of▁sentence｜> <--- Page Split ---> in Statistical Mechanics Rodney J. Baxter F.R.S. Department of Theoretical Physics,"
   :line
 )

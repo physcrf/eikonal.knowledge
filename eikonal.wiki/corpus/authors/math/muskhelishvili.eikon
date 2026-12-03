@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Muskhelishvili") :attributes (list :heading-level 1 :id "muskhelishvili"))
+  (eikonal.base:block-page :heading (list "Muskhelishvili") :attributes (list :heading-level 1 :id "muskhelishvili"))
   "Books: 1"
   :line
   "[[books/math/physics/singular-integral-equations-muskhelishvili|Singular Integral Equations（Muskhelishvili）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "47-泛函分析 英文版（Lax）") :attributes (list :heading-level 1 :id "47-泛函分析-英文版-lax"))
+  (eikonal.base:block-page :heading (list "47-泛函分析 英文版（Lax）") :attributes (list :heading-level 1 :id "47-泛函分析-英文版-lax"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## Foreword | ## 1. Linear Spaces | Axioms for linear spaces—Infinite-dimensional examples—Subspace, linear span—Quotient space—Isomorphism—Convex sets—Extreme subsets | ## 2. Linear Maps | 2.1 Algebra of linear maps, 8 | Axioms for linear maps—Sums and composites—Invertible linear maps—Nullspace and range—Invariant subspaces | 2.2. Index of a linear map, 12 | Degenerate maps—Pseudoinverse—Index—P..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA320.L345 2002 Printed in the United States of America 10 9 8 7 6 5 4 3 2<｜end▁of▁sentence｜> ## CONTENTS ## Foreword ## 1. Linear Spaces Axioms for linear spaces—Infinite-dimensional examples—Subspace, linear span—Quotient space—Isomorphism—Convex sets—Extreme subsets ## 2. Linear Maps 2.1 Algebra ..."
   :line
 )

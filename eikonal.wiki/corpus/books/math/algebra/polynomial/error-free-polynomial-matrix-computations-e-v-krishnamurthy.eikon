@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）") :attributes (list :heading-level 1 :id "error-free-polynomial-matrix-computations-e-v-krishnamurthy"))
+  (eikonal.base:block-page :heading (list "Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）") :attributes (list :heading-level 1 :id "error-free-polynomial-matrix-computations-e-v-krishnamurthy"))
   "Topic: polynomial/"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/algebra/polynomial/error-free-polynomial-matrix-computations-e-v-krishnamurthy#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/e-v-krishnamurthy|E.V. Krishnamurthy]]"
   :line
   "Topic page"
   "wiki:topics/math/polynomial"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Glossary xiii | CHAPTER I | Algebraic Concepts 1 | 1 Introduction 1 | 2 Groups, Rings, Integral Domains, and Fields 1 | 2.1 Groups 1 | 2.2 Rings 2 | 2.3 Integral domain 3 | 2.4 Unique factorization domain 4 | 2.5 Euclidean domains 5 | 2.6 Field F 8 | 2.7 Use of EEA to compute multiplicative inverse 8 | 2.8 Additional properties of EEA 9 | 2.9 Ideals, principal ideals, quotient rings 10 | 3 Power S..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Data processing. 3. Polynomials—Data processing. I. Title. II. Series. QA281.K75 1985 511'.42 85-2845 ISBN-13: 978-1-4612-9572-3 e-ISBN-13: 978-1-4612-5118-7 DOI: 10.1007/978-1-4612-5118-7 © 1985 by Springer-Verlag New York Inc. Softcover reprint of the hardcover 1st edition 1985 All rights reserved..."
   :line
 )

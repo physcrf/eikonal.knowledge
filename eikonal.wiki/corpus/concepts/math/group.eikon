@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/group|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild|Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）]]"
   :line
   "[[books/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee|Group Theory in a Nutshell for Physicists（A. Zee）]]"

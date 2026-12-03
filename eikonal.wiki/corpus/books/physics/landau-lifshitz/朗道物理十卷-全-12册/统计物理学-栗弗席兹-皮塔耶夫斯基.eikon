@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）") :attributes (list :heading-level 1 :id "统计物理学-栗弗席兹-皮塔耶夫斯基"))
+  (eikonal.base:block-page :heading (list "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）") :attributes (list :heading-level 1 :id "统计物理学-栗弗席兹-皮塔耶夫斯基"))
   "Topic: landau-lifshitz"
   "Pages: 376"
   "Size: 998049 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/landau-lifshitz"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Е. М. ЛИФШИЛ Л. П. ПИТАЕВСКИЙ СТАТИСТИЧЕСКАЯ ФИЗИКА Часть 2 (ТЕОРИЯ КОНДЕНСИРОВАННОГО СОСТОЯНИЯ) 理论物理学教程 第九卷 统计物理学Ⅱ （凝聚态理论）（第四版） E.M. 栗弗席兹 几.几. 皮塔耶夫斯基 著 王锡绂 译"
   :line
 )

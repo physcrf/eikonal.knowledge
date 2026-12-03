@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Theodore J. Rivlin") :attributes (list :heading-level 1 :id "theodore-j-rivlin"))
+  (eikonal.base:block-page :heading (list "Theodore J. Rivlin") :attributes (list :heading-level 1 :id "theodore-j-rivlin"))
   "Books: 1"
   :line
   "[[books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1|Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）]]"

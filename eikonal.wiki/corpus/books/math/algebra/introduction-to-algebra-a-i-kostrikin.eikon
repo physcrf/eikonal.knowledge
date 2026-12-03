@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Introduction to Algebra（A.I. Kostrikin）") :attributes (list :heading-level 1 :id "introduction-to-algebra-a-i-kostrikin"))
+  (eikonal.base:block-page :heading (list "Introduction to Algebra（A.I. Kostrikin）") :attributes (list :heading-level 1 :id "introduction-to-algebra-a-i-kostrikin"))
   "Topic: algebra"
   "Language: EN"
   "Level: 入门"

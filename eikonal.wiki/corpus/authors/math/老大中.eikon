@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "老大中") :attributes (list :heading-level 1 :id "老大中"))
+  (eikonal.base:block-page :heading (list "老大中") :attributes (list :heading-level 1 :id "老大中"))
   "Books: 2"
   :line
   "[[books/math/functional-analysis/变分法基础-老大中|变分法基础（老大中）]]"

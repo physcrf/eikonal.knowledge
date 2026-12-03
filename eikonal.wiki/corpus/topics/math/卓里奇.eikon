@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "卓里奇/") :attributes (list :heading-level 1 :id "卓里奇"))
+  (eikonal.base:block-page :heading (list "卓里奇/") :attributes (list :heading-level 1 :id "卓里奇"))
   "[[concepts/math/卓里奇|Concept page]]"
   :line
   "Books: 29"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Kreyszig") :attributes (list :heading-level 1 :id "kreyszig"))
+  (eikonal.base:block-page :heading (list "Kreyszig") :attributes (list :heading-level 1 :id "kreyszig"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"

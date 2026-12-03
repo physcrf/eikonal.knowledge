@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "John P. Boyd") :attributes (list :heading-level 1 :id "john-p-boyd"))
+  (eikonal.base:block-page :heading (list "John P. Boyd") :attributes (list :heading-level 1 :id "john-p-boyd"))
   "Books: 2"
   :line
   "[[books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd|Chebyshev and Fourier Spectral Methods（John P. Boyd）]]"

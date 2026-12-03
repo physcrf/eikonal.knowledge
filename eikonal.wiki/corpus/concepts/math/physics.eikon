@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/physics|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al|Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）]]"
   :line
   "[[books/math/physics/chebyshev-polynomials-mason-handscomb|Chebyshev Polynomials（Mason & Handscomb）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Hamiltonian系统") :attributes (list :heading-level 1 :id "hamiltonian系统"))
+  (eikonal.base:block-page :heading (list "Hamiltonian系统") :attributes (list :heading-level 1 :id "hamiltonian系统"))
   "Methods of Modern Mathematical Phys; Group Theory in a Nutshell for Phys"
   :line
   "[[concepts/math/hamiltonian系统|Concept page]]"

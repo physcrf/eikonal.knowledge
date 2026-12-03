@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "A Course in Quantum Many-Body Theory（Fabrizio）") :attributes (list :heading-level 1 :id "a-course-in-quantum-many-body-theory-fabrizio"))
+  (eikonal.base:block-page :heading (list "A Course in Quantum Many-Body Theory（Fabrizio）") :attributes (list :heading-level 1 :id "a-course-in-quantum-many-body-theory-fabrizio"))
   "Topic: many-body"
   "Pages: 350"
   "Size: 964410 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "→ ∑(i∈n, k) Michele Fabrizio in Quantum Many-Body Theory From Conventional Fermi Liquids to Strongly Correlated Systems<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

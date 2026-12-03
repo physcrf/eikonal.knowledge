@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "ODE") :attributes (list :heading-level 1 :id "ode"))
+  (eikonal.base:block-page :heading (list "ODE") :attributes (list :heading-level 1 :id "ode"))
   "Books: 10"
   :line
   "[[books/math/calculus/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"

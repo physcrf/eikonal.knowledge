@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "SAMUEL S. WILKS") :attributes (list :heading-level 1 :id "samuel-s-wilks"))
+  (eikonal.base:block-page :heading (list "SAMUEL S. WILKS") :attributes (list :heading-level 1 :id "samuel-s-wilks"))
   "Books: 2"
   :line
   "[[books/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed|30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）]]"

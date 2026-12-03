@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Quantum Field Theory and Critical Phenomena（Zinn-Justin）") :attributes (list :heading-level 1 :id "quantum-field-theory-and-critical-phenomena-zinn-justin"))
+  (eikonal.base:block-page :heading (list "Quantum Field Theory and Critical Phenomena（Zinn-Justin）") :attributes (list :heading-level 1 :id "quantum-field-theory-and-critical-phenomena-zinn-justin"))
   "Topic: qft"
   "Pages: 1218"
   "Size: 3495534 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/qft"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Fourth Edition JEAN ZINN-JUSTIN Commissariat à l'Energie Atomique Direction des Sciences de la matière Gif sur Yvette, France CLARENDON PRESS • OXFORD 2002<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

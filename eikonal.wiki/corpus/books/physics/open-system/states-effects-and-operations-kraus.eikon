@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "States, Effects, and Operations（Kraus）") :attributes (list :heading-level 1 :id "states-effects-and-operations-kraus"))
+  (eikonal.base:block-page :heading (list "States, Effects, and Operations（Kraus）") :attributes (list :heading-level 1 :id "states-effects-and-operations-kraus"))
   "Topic: open system"
   "Pages: 160"
   "Size: 372302 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/open-system"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "in Physics Edited by H. Araki, Kyoto, J. Ehlers, München, K. Hepp, Zürich R. Kippenhahn, München, H. A. Weidenmüller, Heidelberg and J. Zittartz, Köln 190 Karl Kraus States, Effects, and Operations Fundamental Notions of Quantum Theory"
   :line
 )

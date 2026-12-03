@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "朗道理论物理学教程 十卷本全集（英文版）") :attributes (list :heading-level 1 :id "朗道理论物理学教程-十卷本全集-英文版"))
+  (eikonal.base:block-page :heading (list "朗道理论物理学教程 十卷本全集（英文版）") :attributes (list :heading-level 1 :id "朗道理论物理学教程-十卷本全集-英文版"))
   "Topic: landau-lifshitz"
   "Pages: 4999"
   "Size: 13143845 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/landau-lifshitz"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "(1908～1968) Л.Д. Лев Давидович Ландау Lendau, Lev Davidovich 朗道，凡凡 苏联著名的物理学家。最著名的贡献有“朗道十诫”：量子力学中的密度矩阵和统计物理学（1927）；自由电子抗磁性的理论(1930)；二级相变的研究(1936～1937)；铁磁性的磁畴理论和反铁磁性的理论解释(1935)；超导体的混合态理论(1934)；原子核的几率理论(1937)；氦Ⅱ超流性的量子理论(1940～1941)；基本粒子的电荷约束理论(1954)；费米液体的量子理论(1956)；弱相互作用的CP不变性(1957)。因凝聚态特别是液氦的先驱性理论，被授予1"
   :line
 )

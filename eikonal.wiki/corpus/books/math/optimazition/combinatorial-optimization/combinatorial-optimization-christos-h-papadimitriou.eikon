@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Combinatorial Optimization（Christos H. Papadimitriou）") :attributes (list :heading-level 1 :id "combinatorial-optimization-christos-h-papadimitriou"))
+  (eikonal.base:block-page :heading (list "Combinatorial Optimization（Christos H. Papadimitriou）") :attributes (list :heading-level 1 :id "combinatorial-optimization-christos-h-papadimitriou"))
   "Topic: Combinatorial Optimization/"
   "Language: EN"
   "Level: 中级"
@@ -16,16 +16,16 @@
   "Source"
   "[[sources/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/christos-h-papadimitriou|Christos H. Papadimitriou]]"
   :line
   "Topic page"
   "wiki:topics/math/combinatorial-optimization"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## Volume A | 1 Introduction ..... 1 | 1.1 Introduction ..... 1 | 1.2 Matchings ..... 2 | 1.3 But what about nonbipartite graphs? ..... 4 | 1.4 Hamiltonian circuits and the traveling salesman problem ..... 5 | 1.5 Historical and further notes ..... 6 | 1.5a Historical sketch on polyhedral combinatorics ..... 6 | 1.5b Further notes ..... 8 | 2 General preliminaries ..... 9 | 2.1 Sets ..... 9 | 2.2 ..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "7. Shortest paths: nonnegative lengths ..... 96 8. Shortest paths: arbitrary lengths ..... 107 9. Disjoint paths ..... 131 10. Maximum flow ..... 148 11. Circulations and transshipments ..... 170 12. Minimum-cost flows and circulations ..... 177 13. Path and flow polyhedra and total unimodularity ....."
   :line
 )

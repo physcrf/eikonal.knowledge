@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "统计物理学Ⅰ（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "统计物理学-朗道-栗弗席兹"))
+  (eikonal.base:block-page :heading (list "统计物理学Ⅰ（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "统计物理学-朗道-栗弗席兹"))
   "Topic: landau-lifshitz"
   "Pages: 480"
   "Size: 1155620 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/landau-lifshitz"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "ТЕОРЕТИЧЕСКАЯ ФИЗИКА ТОМ V Л. Д. ЛАНДАУ Е. М. ЛИФШИЛ СТАТИСТИЧЕСКАЯ ФИЗИКА Часть 1 理论物理学教程 第五卷 统计物理学 I (第五版) 几. 朗道 E. M. 栗弗席兹 著 束仁贵 束纯 译 郑伟谋 校"
   :line
 )

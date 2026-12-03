@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
+  (eikonal.base:block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
   "[[concepts/math/physics|Concept page]]"
   :line
   "Books: 23"

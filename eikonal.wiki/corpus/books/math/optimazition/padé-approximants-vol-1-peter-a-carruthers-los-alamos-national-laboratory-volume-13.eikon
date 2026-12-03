@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）") :attributes (list :heading-level 1 :id "padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13"))
+  (eikonal.base:block-page :heading (list "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）") :attributes (list :heading-level 1 :id "padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13"))
   "Topic: optimazition"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/peter-a-carruthers|Peter A. Carruthers]]"
   :line
   "Topic page"
   "wiki:topics/math/optimazition"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Contents of companion volume | Padé Approximants, Part II: Extensions and Applications | by George A. Baker, Jr. and Peter Graves-Morris | (ENCYCLOPEDIA OF MATHEMATICS AND ITS | APPLICATIONS, Volume 14) ..... xiii | Editor's Statement ..... xv | Section Editor's Foreword ..... xvii | Preface ..... xix | Chapter 1 Introduction and Definitions ..... 1 | 1.1 Introduction and Notational Conventions ....."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 Introduction and Notational Conventions ..... 1 1.2 Padé Approximants to the Exponential Function ..... 8 1.3 Sequences and Series; Obstacles ..... 14 1.4 The Baker Definition, the C-Table, and Block Structure ..... 19 1.5 Duality and Invariance ..... 31 1.6 Bigradients and Hadamard's Formula ....."
   :line
 )

@@ -141,7 +141,7 @@ FULL-TEXT disables the navigation text limit; KIND is :flat or :inverted."
   (with-output-to-string (out) (prin1 object out)))
 
 (defun %answer-heading (title level id)
-  (format nil "(eikonal.base:make-block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
+  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           title level id))
 
 (defun rag-answer-elements (answer)

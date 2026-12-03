@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）") :attributes (list :heading-level 1 :id "many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg"))
+  (eikonal.base:block-page :heading (list "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）") :attributes (list :heading-level 1 :id "many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg"))
   "Topic: many-body"
   "Pages: 421"
   "Size: 1365568 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Introduction to Henrik Bruus and Karsten Flensberg Ørsted Laboratory, Niels Bohr Institute, University of Copenhagen Mikroelektronik Centret, Technical University of Denmark Copenhagen, 1 September 2003<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

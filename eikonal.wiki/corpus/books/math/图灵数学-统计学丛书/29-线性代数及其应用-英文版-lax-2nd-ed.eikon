@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "29-线性代数及其应用 英文版（Lax，2nd ed）") :attributes (list :heading-level 1 :id "29-线性代数及其应用-英文版-lax-2nd-ed"))
+  (eikonal.base:block-page :heading (list "29-线性代数及其应用 英文版（Lax，2nd ed）") :attributes (list :heading-level 1 :id "29-线性代数及其应用-英文版-lax-2nd-ed"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ___ xi | Preface to the First Edition ___ xiii | 1. Fundamentals ___ 1 | Linear Space, Isomorphism ___ 1 | Subspace ___ 4 | Linear Dependence ___ 4 | Basis, Dimension ___ 5 | Quotient Space ___ 8 | 2. Duality ___ 13 | Linear Functions ___ 13 | Dual of a Linear Space ___ 14 | Annihilator ___ 15 | Codimension ___ 16 | Quadrature Formula ___ 17 | 3. Linear Mappings ___ 19"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Linear Space, Isomorphism ___ 1 Subspace ___ 4 Linear Dependence ___ 4 Basis, Dimension ___ 5 Quotient Space ___ 8 2. Duality ___ 13 Linear Functions ___ 13 Dual of a Linear Space ___ 14 Annihilator ___ 15 Codimension ___ 16..."
   :line
 )

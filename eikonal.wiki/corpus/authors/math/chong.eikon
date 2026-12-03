@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Chong") :attributes (list :heading-level 1 :id "chong"))
+  (eikonal.base:block-page :heading (list "Chong") :attributes (list :heading-level 1 :id "chong"))
   "Books: 2"
   :line
   "[[books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong|An Introduction to Optimization（Edwin K. P. Chong）]]"

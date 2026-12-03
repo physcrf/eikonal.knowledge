@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）") :attributes (list :heading-level 1 :id "linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2"))
+  (eikonal.base:block-page :heading (list "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）") :attributes (list :heading-level 1 :id "linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -19,10 +19,10 @@
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface . . . . . . . . . . . . . . . . . . . . . | Contents of Volume 2 . . . . . . . . . . . . . . . . . . . . xi | Chapter I. PREREQUISITES FROM LINEAR ALGEBRA AND MATRIX THEORY . . . . . . . . . . . . . . . . . . . . 1 | §1. Finite-Dimensional Complex Linear Spaces and Matrices . . . . . . . . . . . . . . . . . . . . 1 | 1.1. Complex linear n-space (1). 1.2. Matrices and operations on matrices..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA372.1213 515'.35 75-4982 ISBN 0-470-96953-9 Distributors for the U.K., Europe, Africa and the Middle East JOHN WILEY & SONS, LTD., CHICHESTER Distributors for Japan, Southeast Asia, and India TOPPAN COMPANY, LTD., TOKYO AND SINGAPORE Distributed in the rest of the world by KETER PUBLISHING HOUSE J..."
   :line
 )

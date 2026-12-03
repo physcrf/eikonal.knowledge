@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）") :attributes (list :heading-level 1 :id "applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al"))
+  (eikonal.base:block-page :heading (list "Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）") :attributes (list :heading-level 1 :id "applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/g-beylkin|G. Beylkin]]"
   :line
   "Topic page"
   "wiki:topics/math/physics"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Teaching Guide ..... xv | Figures ..... xxi | 1 Linear Spaces ..... 1 | 1.1 Vector Spaces ..... 3 | 1.2 Sequence and Function Spaces ..... 14 | 1.3 Inner-Product Spaces ..... 25 | 1.4 Bases of Sequence and Function Spaces ..... 34 | 1.5 Metric Spaces and Completion ..... 54 | 2 Linear Analysis ..... 63 | 2.1 Matrix Analysis ..... 64 | 2.2 Linear Transformations ..... 79 | 2.3 Eigenspaces ..... 89 ..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. Teaching Guide (Emphasis on computations and data compressions) <｜end▁of▁sentence｜> 3. Teaching Guide (Emphasis on data analysis and data representations) 4. Teaching Guide (Emphasis on time-frequency analysis) <｜end▁of▁sentence｜> 5. Teaching Guide (Emphasis on time-frequency/time-scale methods) ..."
   :line
 )

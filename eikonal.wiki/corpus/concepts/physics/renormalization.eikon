@@ -4,21 +4,21 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Renormalization group, phase transitions, tensor networks"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "The renormalization-group method in the theory of phase transitions This article has been downloaded from IOPscience. Please scroll down to see the full text article. 1977 Sov. Phys. Usp. 20 31 (http:…"
   :line
   "RENORMALIZATION GROUP<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> Princeton University Press Princeton, New Jersey<｜end▁of▁sentence…"
   :line
   "An introduction to renormalization, the renormalization group, and the operator-product expansion JOHN C. COLLINS Illinois Institute of Technology CAMBRIDGE UNIVERSITY PRESS CAMBRIDGE LONDON NEW YORK …"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/renormalization|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky|The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）]]"
   :line
   "[[books/physics/renormalization/renormalization-group-benfatto-gallavotti|Renormalization Group（Benfatto, Gallavotti）]]"

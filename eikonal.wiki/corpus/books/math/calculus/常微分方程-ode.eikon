@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "常微分方程（ODE）") :attributes (list :heading-level 1 :id "常微分方程-ode"))
+  (eikonal.base:block-page :heading (list "常微分方程（ODE）") :attributes (list :heading-level 1 :id "常微分方程-ode"))
   "Topic: calculus"
   "Language: CN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/calculus/常微分方程-ode#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/ode|ODE]]"
   :line
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 基本概念 ..... 1 | § 1. 微分方程及其解的定义 ..... 1 | § 2. 微分方程及其解的几何解释 ..... 11 | 第二章 初等积分法 ..... 18 | § 1. 恰当方程 ..... 18 | § 2. 变量分离的方程 ..... 24 | § 3. 一阶线性方程 ..... 30 | § 4. 初等变换法 ..... 37 | 4.1 齐次方程 ..... 37 | 4.2 伯努里方程 ..... 40 | 4.3 黎卡提方程 ..... 40 | § 5. 积分因子法 ..... 44 | § 6. 应用举例 ..... 50"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第七章涉及古典解析理论中一些常见的内容。而第八章比较简要地介绍了现代定性理论中的基本思想和方法。这些内容有利于培养学生对一般微分方程进行分析的能力。 另外，根据我们的教学经验，有不少精力充沛的学生常常不满足于课堂讲授的内容，而另找合适的课外读物又不容易。为了使这部分学生能顺手得到自学的材料，本书专门在某些节目上增添了适当的内容和难度，并以 \\( ^{*} \\) 号标明，例如：皮亚诺存在定理，微分方程比较定理，奇解存在定理，解析解存在定理，算子法，拉普拉斯变换法，结构稳定与分支现象，非线性边值问题与周期边值问题，大范围的首次积分等。对于一般读者，可以根据自己的需要和兴趣，部分或全部跳过上述内容也..."
   :line
 )

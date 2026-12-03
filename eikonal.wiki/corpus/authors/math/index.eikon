@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "math authors") :attributes (list :heading-level 1 :id "index"))
+  (eikonal.base:block-page :heading (list "math authors") :attributes (list :heading-level 1 :id "index"))
   "[[authors/math/v-i-smirnov|V. I. Smirnov]] (11)"
   :line
   "[[authors/math/b-и-смирнов|B. И. Смирнов]] (10)"

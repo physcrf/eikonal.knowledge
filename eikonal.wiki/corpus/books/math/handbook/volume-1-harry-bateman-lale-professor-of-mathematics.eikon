@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Volume 1（Harry Bateman Lale Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-1-harry-bateman-lale-professor-of-mathematics"))
+  (eikonal.base:block-page :heading (list "Volume 1（Harry Bateman Lale Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-1-harry-bateman-lale-professor-of-mathematics"))
   "Topic: handbook"
   "Language: EN"
   "Level: 中级"
@@ -16,7 +16,7 @@
   "Source"
   "[[sources/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/harry-bateman|Harry Bateman]]"
   :line
   "Topic page"

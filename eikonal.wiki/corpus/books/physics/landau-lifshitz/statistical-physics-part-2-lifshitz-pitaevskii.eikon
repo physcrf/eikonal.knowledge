@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Statistical Physics Part 2（Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "statistical-physics-part-2-lifshitz-pitaevskii"))
+  (eikonal.base:block-page :heading (list "Statistical Physics Part 2（Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "statistical-physics-part-2-lifshitz-pitaevskii"))
   "Topic: landau-lifshitz"
   "Pages: 397"
   "Size: 1175617 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/landau-lifshitz"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "of Science, Technology, Engineering and Social Studies The 1000-volume original paperback library in aid of education, industrial training and the enjoyment of leisure Publisher: Robert Maxwell, M.C. L. D. LANDAU and E. M. LIFSHITZ COURSE OF THEORETICAL PHYSICS Volume 9 STATISTICAL PHYSICS"
   :line
 )

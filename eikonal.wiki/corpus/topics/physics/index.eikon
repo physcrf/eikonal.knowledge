@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "physics topics") :attributes (list :heading-level 1 :id "index"))
+  (eikonal.base:block-page :heading (list "physics topics") :attributes (list :heading-level 1 :id "index"))
   "[[topics/physics/computation|computation]] (2752)"
   :line
   "[[topics/physics/disordered-systems|disordered-systems]] (1486)"

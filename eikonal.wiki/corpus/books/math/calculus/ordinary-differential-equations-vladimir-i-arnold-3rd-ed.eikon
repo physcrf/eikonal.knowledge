@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-vladimir-i-arnold-3rd-ed"))
+  (eikonal.base:block-page :heading (list "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-vladimir-i-arnold-3rd-ed"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -16,7 +16,7 @@
   "Source"
   "[[sources/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/vladimir-i-arnold|Vladimir I. Arnold]]"
   :line
   "Topic page"

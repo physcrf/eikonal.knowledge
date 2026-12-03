@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Numerical Optimization（Frederick V. Field）") :attributes (list :heading-level 1 :id "numerical-optimization-frederick-v-field"))
+  (eikonal.base:block-page :heading (list "Numerical Optimization（Frederick V. Field）") :attributes (list :heading-level 1 :id "numerical-optimization-frederick-v-field"))
   "Topic: Numerical Optimization/"
   "Language: EN"
   "Level: 中级"
@@ -16,7 +16,7 @@
   "Source"
   "[[sources/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/frederick-v-field|Frederick V. Field]]"
   :line
   "Topic page"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "利特尔伍德") :attributes (list :heading-level 1 :id "利特尔伍德"))
+  (eikonal.base:block-page :heading (list "利特尔伍德") :attributes (list :heading-level 1 :id "利特尔伍德"))
   "Books: 1"
   :line
   "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"

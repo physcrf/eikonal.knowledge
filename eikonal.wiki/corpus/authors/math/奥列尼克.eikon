@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "奥列尼克") :attributes (list :heading-level 1 :id "奥列尼克"))
+  (eikonal.base:block-page :heading (list "奥列尼克") :attributes (list :heading-level 1 :id "奥列尼克"))
   "Books: 1"
   :line
   "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"

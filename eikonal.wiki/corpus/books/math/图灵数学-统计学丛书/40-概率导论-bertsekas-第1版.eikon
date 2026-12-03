@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "40-概率导论（Bertsekas，第1版）") :attributes (list :heading-level 1 :id "40-概率导论-bertsekas-第1版"))
+  (eikonal.base:block-page :heading (list "40-概率导论（Bertsekas，第1版）") :attributes (list :heading-level 1 :id "40-概率导论-bertsekas-第1版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第 1 章 样本空间与概率 ..... 1 | 1.1 集合 ..... 2 | 1.1.1 集合运算 ..... 3 | 1.1.2 集合的代数 ..... 4 | 1.2 概率模型 ..... 4 | 1.2.1 样本空间和事件 ..... 5 | 1.2.2 选择适当的样本空间 ..... 5 | 1.2.3 序贯模型 ..... 6 | 1.2.4 概率律 ..... 7 | 1.2.5 离散模型 ..... 8 | 1.2.6 连续模型 ..... 10 | 1.2.7 概率律的性质 ..... 11 | 1.2.8 模型和现实 ..... 12 | 1.3 条件概率 ..... 15 | 1.3.1 条件概率是一个概率律 ..... 15"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "3.1 连续随机变量和概率密度函数……122 3.1.1 期望……126 3.1.2 指数随机变量……128 3.2 分布函数……129 3.3 正态随机变量……134 3.4 多个随机变量的联合概率密度……139 3.4.1 联合分布函数……142 3.4.2 期望……143 3.4.3 多于两个随机变量的情况……143 3.5 条件……145..."
   :line
 )

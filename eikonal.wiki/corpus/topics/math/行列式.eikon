@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "行列式") :attributes (list :heading-level 1 :id "行列式"))
+  (eikonal.base:block-page :heading (list "行列式") :attributes (list :heading-level 1 :id "行列式"))
   "Algebra A Text-Book of Determinants; Mathematical Methods for Physicists"
   :line
   "[[concepts/math/行列式|Concept page]]"

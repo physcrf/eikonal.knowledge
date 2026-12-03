@@ -4,21 +4,21 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Computational physics, LAMMPS, molecular simulation"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglb…"
   :line
   "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
   "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglb…"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/computation|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/physics/computation/分子模拟的理论与实践-陈正隆|分子模拟的理论与实践（陈正隆）]]"
   :line
   "[[books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton|Extending and Modifying LAMMPS（Mubin, Li, Plimpton）]]"

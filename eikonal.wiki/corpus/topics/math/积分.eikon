@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "积分") :attributes (list :heading-level 1 :id "积分"))
+  (eikonal.base:block-page :heading (list "积分") :attributes (list :heading-level 1 :id "积分"))
   "Mathematical Methods for Physicists; Volume 2（Harry Bateman Late Profess"
   :line
   "[[concepts/math/积分|Concept page]]"

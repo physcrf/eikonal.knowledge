@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "GPAI BEN)( DI-YI CE)") :attributes (list :heading-level 1 :id "gpai-ben-di-yi-ce"))
+  (eikonal.base:block-page :heading (list "GPAI BEN)( DI-YI CE)") :attributes (list :heading-level 1 :id "gpai-ben-di-yi-ce"))
   "Books: 1"
   :line
   "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce|数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "苏步青") :attributes (list :heading-level 1 :id "苏步青"))
+  (eikonal.base:block-page :heading (list "苏步青") :attributes (list :heading-level 1 :id "苏步青"))
   "Books: 1"
   :line
   "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元|初等微分几何（苏步青, 刘鼎元）]]"

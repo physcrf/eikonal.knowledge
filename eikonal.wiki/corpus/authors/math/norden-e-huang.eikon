@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Norden E. Huang") :attributes (list :heading-level 1 :id "norden-e-huang"))
+  (eikonal.base:block-page :heading (list "Norden E. Huang") :attributes (list :heading-level 1 :id "norden-e-huang"))
   "Books: 1"
   :line
   "[[books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al|Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）]]"

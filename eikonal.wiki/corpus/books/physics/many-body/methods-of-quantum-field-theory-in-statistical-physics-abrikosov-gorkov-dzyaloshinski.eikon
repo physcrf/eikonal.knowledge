@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）") :attributes (list :heading-level 1 :id "methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski"))
+  (eikonal.base:block-page :heading (list "Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）") :attributes (list :heading-level 1 :id "methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski"))
   "Topic: many-body"
   "Pages: 379"
   "Size: 1102318 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QUANTUM FIELD THEORY IN STATISTICAL PHYSICS A.A Abrikosov, L.P. Gorkov, & I.E. Dzyaloshinski Revised Eng ich Edition Translated and Edited by Richard A. Sikeeman<｜end▁of▁sentence｜> <--- Page Split ---> THE PRESENT monograph by three prominent Russian theoreticians from Landau's Institute is by now w"
   :line
 )

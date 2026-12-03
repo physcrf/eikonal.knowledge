@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "多元分析") :attributes (list :heading-level 1 :id "多元分析"))
+  (eikonal.base:block-page :heading (list "多元分析") :attributes (list :heading-level 1 :id "多元分析"))
   "一元函数微分学（丛书编委会）.md; Solving Transcendental Equations（Jo"
   :line
   "[[concepts/math/多元分析|Concept page]]"

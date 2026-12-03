@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Stephen Smale") :attributes (list :heading-level 1 :id "stephen-smale"))
+  (eikonal.base:block-page :heading (list "Stephen Smale") :attributes (list :heading-level 1 :id "stephen-smale"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版|19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）]]"

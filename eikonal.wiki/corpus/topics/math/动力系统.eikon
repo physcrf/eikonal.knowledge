@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "动力系统") :attributes (list :heading-level 1 :id "动力系统"))
+  (eikonal.base:block-page :heading (list "动力系统") :attributes (list :heading-level 1 :id "动力系统"))
   "非线性动力学定性理论方法 第二卷（施尔尼科夫）.md; 非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md"
   :line
   "[[concepts/math/动力系统|Concept page]]"

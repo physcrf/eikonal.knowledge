@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "拓扑学") :attributes (list :heading-level 1 :id "拓扑学"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "拓扑学") :attributes (list :heading-level 1 :id "拓扑学"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "泛函分析（Haim Brezis）.md; 非线性动力学定性理论方法 第二卷（施尔尼科夫）.md"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/拓扑学|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong|43-基础拓扑学（Armstrong）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗|图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）]]"

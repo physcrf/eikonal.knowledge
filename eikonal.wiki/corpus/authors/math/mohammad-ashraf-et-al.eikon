@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Mohammad Ashraf et al.") :attributes (list :heading-level 1 :id "mohammad-ashraf-et-al"))
+  (eikonal.base:block-page :heading (list "Mohammad Ashraf et al.") :attributes (list :heading-level 1 :id "mohammad-ashraf-et-al"))
   "Books: 1"
   :line
   "[[books/math/algebra/linear/advanced-linear-algebra-with-applications-mohammad-ashraf-et-al|Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）]]"

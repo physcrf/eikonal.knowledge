@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）") :attributes (list :heading-level 1 :id "linear-algebra-done-right-solutions-manual-sheldon-axler"))
+  (eikonal.base:block-page :heading (list "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）") :attributes (list :heading-level 1 :id "linear-algebra-done-right-solutions-manual-sheldon-axler"))
   "Topic: linear/"
   "Language: EN"
   "Level: 中级"
@@ -16,13 +16,13 @@
   "Source"
   "[[sources/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/sheldon-axler|Sheldon Axler]]"
   :line
   "Topic page"
   "wiki:topics/math/linear"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ 1/(a+bi)=c+di. \\] SOLUTION: Multiplying both the numerator and the denominator of the left side of the equation above by  \\( a - bi \\)  gives \\[ \\frac{a-bi}{a^{2}+b^{2}}=c+di. \\] Thus we must have \\[ c=\\frac{a}{a^{2}+b^{2}}\\quad and\\quad d=\\frac{-b}{a^{2}+b^{2}}; \\] because a and b are not both 0..."
   :line
 )

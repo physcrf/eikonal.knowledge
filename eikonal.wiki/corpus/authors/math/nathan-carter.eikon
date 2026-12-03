@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Nathan Carter") :attributes (list :heading-level 1 :id "nathan-carter"))
+  (eikonal.base:block-page :heading (list "Nathan Carter") :attributes (list :heading-level 1 :id "nathan-carter"))
   "Books: 1"
   :line
   "[[books/math/algebra/group/visual-group-theory-nathan-carter|Visual Group Theory（Nathan Carter）]]"

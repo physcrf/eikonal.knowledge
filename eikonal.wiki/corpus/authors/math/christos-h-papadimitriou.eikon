@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Christos H. Papadimitriou") :attributes (list :heading-level 1 :id "christos-h-papadimitriou"))
+  (eikonal.base:block-page :heading (list "Christos H. Papadimitriou") :attributes (list :heading-level 1 :id "christos-h-papadimitriou"))
   "Books: 1"
   :line
   "[[books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou|Combinatorial Optimization（Christos H. Papadimitriou）]]"

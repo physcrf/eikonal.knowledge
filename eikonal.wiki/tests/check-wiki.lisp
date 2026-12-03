@@ -66,7 +66,7 @@
            title body)))
 
 (defun heading-form (title &key (level 1) id)
-  (format nil "(eikonal.base:make-block-page :heading (list ~s) :attributes (list :heading-level ~d~@[ :id ~s~]))"
+  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d~@[ :id ~s~]))"
           title level id))
 
 (defun make-corpus-fixture ()

@@ -212,7 +212,7 @@ syntax are removed."
 
 The wiki scanner does not need the provider packages to exist, and creating stubs
 would still require every exported symbol.  A lexical rewrite lets `read` intern
-`document` and `make-block-page` in the reader package while keywords (`:heading`)
+`document` and `block-page` in the reader package while keywords (`:heading`)
 keep their meaning."
   (let ((out (make-string-output-stream))
         (length (length text))
@@ -296,6 +296,15 @@ keep their meaning."
         ((consp form) (format nil "~{~a~}" (mapcar #'%collect-strings form)))
         (t "")))
 
+(defun %block-page-form-p (form)
+  "FORM 是不是块页面元素构造器。
+
+当前方言写 `BLOCK-PAGE`；迁移窗口内也认 `MAKE-BLOCK-PAGE`，旧语料读得进来，
+但生成器只写短名（A1/A3，见 eikonal `documentation/tasks/A-page-dialect.md`）。"
+  (and (consp form)
+       (or (%symbol-name-is (first form) "BLOCK-PAGE")
+           (%symbol-name-is (first form) "MAKE-BLOCK-PAGE"))))
+
 (defun %walk-form (form builder state)
   "Append FORM's text to BUILDER and collect anchors/links.
 
@@ -310,7 +319,7 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
     ((symbolp form) nil)
     ((consp form)
      (cond
-       ((%symbol-name-is (first form) "MAKE-BLOCK-PAGE")
+       ((%block-page-form-p form)
         (let* ((kind (second form))
                (children (third form))
                (attributes (%quoted-value

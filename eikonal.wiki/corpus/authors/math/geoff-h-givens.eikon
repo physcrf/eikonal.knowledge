@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Geoff H. Givens") :attributes (list :heading-level 1 :id "geoff-h-givens"))
+  (eikonal.base:block-page :heading (list "Geoff H. Givens") :attributes (list :heading-level 1 :id "geoff-h-givens"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/37-计算统计-英文版-geoff-h-givens-jennifer-a-hoeting-2nd-ed|37-计算统计 英文版（Geoff H. Givens, Jennifer A. Hoeting, 2nd ed）]]"

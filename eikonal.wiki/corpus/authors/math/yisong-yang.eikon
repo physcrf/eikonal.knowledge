@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Yisong Yang") :attributes (list :heading-level 1 :id "yisong-yang"))
+  (eikonal.base:block-page :heading (list "Yisong Yang") :attributes (list :heading-level 1 :id "yisong-yang"))
   "Books: 1"
   :line
   "[[books/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang|A Concise Text on Advanced Linear Algebra（Yisong Yang）]]"

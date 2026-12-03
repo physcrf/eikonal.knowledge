@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "28-运筹学导论 高级篇（第8版）") :attributes (list :heading-level 1 :id "28-运筹学导论-高级篇-第8版"))
+  (eikonal.base:block-page :heading (list "28-运筹学导论 高级篇（第8版）") :attributes (list :heading-level 1 :id "28-运筹学导论-高级篇-第8版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第 13 章 高级线性规划 ..... 517 | 13.1 单纯形法的基本原理 ..... 517 | 13.1.1 从极点到基本解 ..... 519 | 13.1.2 广义单纯形表的矩阵表示形式 ..... 523 | 13.2 修正单纯形法 ..... 525 | 13.2.1 最优性条件与可行性条件的建立 ..... 526 | 13.2.2 修正单纯形算法 ..... 528 | 13.3 有界变量算法 ..... 533 | 13.4 对偶 ..... 539 | 13.4.1 对偶问题的矩阵定义 ..... 539 | 13.4.2 最优对偶解 ..... 540 | 13.5 参数线性规划 ..... 544 | 13.5.1 C 中的参数变化 ..... 544 | 13.5.2 b 中的参数变化 ..... 547 | 参考文献 ..... 550"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "4. 本书中，TORA 仍然充当教学软件的重要角色. - 所有与计算机相关的材料都相对独立，有的作为单独的章节，有的按照标题 AMPL/Excel/Solver/TORA 程序作为一小节，以尽量不影响本书的主要内容的介绍. 为了限制本书的页数, 我们把一些小节、一部分整章以及两个附录都放在了附带的光盘里. 作者根据运筹学导论课程中不太经常用到的内容藏选下来, 放在光盘里. \\( ^{①} \\) 我首先要感谢新泽西理工学院的 Layek L. Abdel-Malek、路易斯安那州立大学的 Evangelos Triantaphyllou、俄克拉荷马州立大学的 Michael Branson、中央..."
   :line
 )

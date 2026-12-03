@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "第一卷 第二分册（R.柯朗 F.约翰）") :attributes (list :heading-level 1 :id "第一卷-第二分册-r-柯朗-f-约翰"))
+  (eikonal.base:block-page :heading (list "第一卷 第二分册（R.柯朗 F.约翰）") :attributes (list :heading-level 1 :id "第一卷-第二分册-r-柯朗-f-约翰"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/卓里奇"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第四章 在物理和几何中的应用 ..... (349) | 4.1 平面曲线理论 ..... (349) | a. 参数表示 (349) b. 参数变换 (351) c. 沿曲线的运动. 时间作为参量. 摆线的例子 (352). d. 曲线的分类. 定向 (357). e. 导数. 切线和法线的参数表示 (367) f. 曲线的长度 (371) g. 弧长作为参数 (376) h. 曲率 (378) i. 坐标轴变换. 不变量 (384) j. 狭义相对论中的匀速运动 (386) k. 表示闭曲线内部面积的积分 (389) l. 质量中心和曲线的矩 (397) m. 旋转曲面的面积和体积 (398) n. 惯性矩 (399) | 4.2 例 ..... (400) | a. 普通摆线 (400) b. 悬链线 (402) c. 椭圆和双纽线 (402) | 4.3 二维向量 ..... (4..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "4.1 平面曲线理论 ..... (349) a. 参数表示 (349) b. 参数变换 (351) c. 沿曲线的运动. 时间作为参量. 摆线的例子 (352). d. 曲线的分类. 定向 (357). e. 导数. 切线和法线的参数表示 (367) f. 曲线的长度 (371) g. 弧长作为参数 (376) h. 曲率 (378) i. 坐标轴变换. 不变量 (384) j. 狭义相对论中的匀速运动 (386) k. 表示闭曲线内部面积的积分 (389) l. 质量中心和曲线的矩 (397) m. 旋转曲面的面积和体积 (398) n. 惯性矩 (399) 4.2 例 ..... (40..."
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）") :attributes (list :heading-level 1 :id "an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al"))
+  (eikonal.base:block-page :heading (list "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）") :attributes (list :heading-level 1 :id "an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al"))
   "Topic: quantum information"
   "Pages: 132"
   "Size: 333862 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/quantum-information"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Thermodynamics An introduction to the thermodynamics of quantum information Sebastian Deffner Steve Campbell<｜end▁of▁sentence｜> <--- Page Split ---> An introduction to the thermodynamics of quantum information<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

@@ -4,19 +4,19 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "群论") :attributes (list :heading-level 1 :id "群论"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "群论") :attributes (list :heading-level 1 :id "群论"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Group Theory in a Nutshell for Phys; 代数学引论（第3卷）（柯斯特利金）.md"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "§1 行列式及其性质 // 1 §2 方程组的解法 // 24 第二章 线性变换和二次型 // 59 第三章 群论基础和群的线性表示 // 155 附录 俄国大众数学传统——过去和现在 // 266 编辑手记 // 274..."
   :line
   "第 11 章对布尔代数和格论的介绍完全重写了，后面第 12 章，是有关超限数的简短讨论。最后的三章介绍了一般交换代数和算术：理想和商环、域的扩张、代数数及其因子分解以及伽罗瓦理论。 许多章是相互独立的.例如,群论一章可以紧接第1章之后介绍,而关于理想和 域的内容 (13.1 节和 14.1 节) 可以直接在向量空间后来研究. 这种独立性是为了使这本书既适用于只具备中学代数知识的学生的全年课程，又适…"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/群论|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/algebra/代数学引论-第3卷-柯斯特利金|代数学引论（第3卷）（柯斯特利金）]]"
   :line
   "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Nonequilibrium Statistical Mechanics（Zwanzig）") :attributes (list :heading-level 1 :id "nonequilibrium-statistical-mechanics-zwanzig"))
+  (eikonal.base:block-page :heading (list "Nonequilibrium Statistical Mechanics（Zwanzig）") :attributes (list :heading-level 1 :id "nonequilibrium-statistical-mechanics-zwanzig"))
   "Topic: open system"
   "Pages: 230"
   "Size: 461433 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/open-system"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Robert Zwanzig OXFORD UNIVERSITY PRESS 2001<｜end▁of▁sentence｜> <--- Page Split ---> UNIVERSITY PRESS Oxford New York Athens Auckland Bangkok Bogotá Buenos Aires Cape Town"
   :line
 )

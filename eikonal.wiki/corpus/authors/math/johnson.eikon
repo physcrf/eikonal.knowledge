@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Johnson") :attributes (list :heading-level 1 :id "johnson"))
+  (eikonal.base:block-page :heading (list "Johnson") :attributes (list :heading-level 1 :id "johnson"))
   "Books: 3"
   :line
   "[[books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson|Topics in Matrix Analysis（Horn & Johnson）]]"

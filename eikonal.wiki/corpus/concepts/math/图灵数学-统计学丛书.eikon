@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/图灵数学-统计学丛书|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论|01-金融数学 衍生产品定价引论]]"
   :line
   "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"

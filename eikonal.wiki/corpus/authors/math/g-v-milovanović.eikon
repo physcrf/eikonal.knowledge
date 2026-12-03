@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "G. V. Milovanović") :attributes (list :heading-level 1 :id "g-v-milovanović"))
+  (eikonal.base:block-page :heading (list "G. V. Milovanović") :attributes (list :heading-level 1 :id "g-v-milovanović"))
   "Books: 2"
   :line
   "[[books/math/algebra/polynomial/topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al|Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）]]"

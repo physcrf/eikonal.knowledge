@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов"))
+  (eikonal.base:block-page :heading (list "斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов"))
   "Topic: 斯米尔诺夫高等数学/"
   "Language: CN"
   "Level: 中级"
@@ -15,13 +15,13 @@
   "Source"
   "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
   :line
   "Topic page"
   "wiki:topics/math/斯米尔诺夫高等数学"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1 波动方程 //1 163. 弦的振动方程 //1 164. 达朗贝尔解 //4 165. 特殊情形 //7 166. 有界弦 //10 167. 傅里叶法 //14 168. 调和素与驻波 //16 169. 强迫振动 //18 170. 集中的力 //20 171. 泊松公式 //24..."
   :line
 )

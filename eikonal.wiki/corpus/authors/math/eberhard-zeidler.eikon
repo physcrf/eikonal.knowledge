@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Eberhard Zeidler") :attributes (list :heading-level 1 :id "eberhard-zeidler"))
+  (eikonal.base:block-page :heading (list "Eberhard Zeidler") :attributes (list :heading-level 1 :id "eberhard-zeidler"))
   "Books: 1"
   :line
   "[[books/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109|Applied Functional Analysis（Eberhard Zeidler，vol. 109）]]"

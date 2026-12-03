@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）") :attributes (list :heading-level 1 :id "charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn"))
+  (eikonal.base:block-page :heading (list "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）") :attributes (list :heading-level 1 :id "charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn"))
   "Topic: dynamics"
   "Pages: 577"
   "Size: 1606742 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/dynamics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Volkhard May and Oliver Kühn Charge and Energy Transfer Dynamics in Molecular Systems<｜end▁of▁sentence｜> <--- Page Split ---> Demtröder, W. Molecular Physics Theoretical Principles and Experimental Methods"
   :line
 )

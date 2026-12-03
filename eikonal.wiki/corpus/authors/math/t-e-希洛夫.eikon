@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "T.E. 希洛夫") :attributes (list :heading-level 1 :id "t-e-希洛夫"))
+  (eikonal.base:block-page :heading (list "T.E. 希洛夫") :attributes (list :heading-level 1 :id "t-e-希洛夫"))
   "Books: 1"
   :line
   "[[books/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版|线性空间引论（T.E. 希洛夫，第1版）]]"

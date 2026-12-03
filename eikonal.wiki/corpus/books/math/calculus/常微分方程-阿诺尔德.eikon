@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "常微分方程（阿诺尔德）") :attributes (list :heading-level 1 :id "常微分方程-阿诺尔德"))
+  (eikonal.base:block-page :heading (list "常微分方程（阿诺尔德）") :attributes (list :heading-level 1 :id "常微分方程-阿诺尔德"))
   "Topic: calculus"
   "Language: CN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "常用记号..... vii | 第一章 基本概念..... 1 | § 1 相空间和相流..... 1 | § 2 直线上的向量场..... 11 | § 3 直线上的相流..... 20 | § 4 平面上的向量场和相流..... 25 | § 5 非自治方程..... 29 | § 6 切空间..... 34 | 第二章 基本理论..... 49 | § 7 常点附近的向量场..... 49 | § 8 在非自治系统上的应用..... 57 | § 9 在高阶方程中的应用..... 60 | § 10 自治系统的相曲线..... 69 | § 11 方向导数，首次积分..... 73 | § 12 一个自由度的保守系统..... 80"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 1 相空间和相流..... 1 § 2 直线上的向量场..... 11 § 3 直线上的相流..... 20 § 4 平面上的向量场和相流..... 25 § 5 非自治方程..... 29 § 6 切空间..... 34 第二章 基本理论..... 49 § 7 常点附近的向量场..... 49 § 8 在非自治系统上的应用..... 57 § 9 在高阶方程中的应用..... 60..."
   :line
 )

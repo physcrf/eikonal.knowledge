@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "变分法基础（老大中）") :attributes (list :heading-level 1 :id "变分法基础-老大中"))
+  (eikonal.base:block-page :heading (list "变分法基础（老大中）") :attributes (list :heading-level 1 :id "变分法基础-老大中"))
   "Topic: functional"
   "Language: CN"
   "Level: 中级"
@@ -15,7 +15,7 @@
   "Source"
   "[[sources/math/functional-analysis/变分法基础-老大中#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/老大中|老大中]]"
   :line
   "Topic page"

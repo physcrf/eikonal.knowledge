@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Symmetry of Many-Electron Systems（Kaplan）") :attributes (list :heading-level 1 :id "symmetry-of-many-electron-systems-kaplan"))
+  (eikonal.base:block-page :heading (list "Symmetry of Many-Electron Systems（Kaplan）") :attributes (list :heading-level 1 :id "symmetry-of-many-electron-systems-kaplan"))
   "Topic: many-body"
   "Pages: 373"
   "Size: 1187859 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Many-Electron Systems I. G. KAPLAN L. Ya. Karpov Physico-Chemical Institute Moscow, USSR TRANSLATED BY J. GERRATT Department of Theoretical Chemistry University of Bristol, England"
   :line
 )

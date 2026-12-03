@@ -15,7 +15,7 @@
   "DeepSeek-OCR sentence separator; it is noise in a page.")
 
 (defun %eikon-heading (title level id)
-  (format nil "(eikonal.base:make-block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
+  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           title level id))
 
 (defun %write-eikon-header (out title source pages trust)

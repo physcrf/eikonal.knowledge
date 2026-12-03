@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Kauderer") :attributes (list :heading-level 1 :id "kauderer"))
+  (eikonal.base:block-page :heading (list "Kauderer") :attributes (list :heading-level 1 :id "kauderer"))
   "Books: 1"
   :line
   "[[books/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer|Symplectic Matrices First Order Systems and Special Relativity（Kauderer）]]"

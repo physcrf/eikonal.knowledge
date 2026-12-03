@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）") :attributes (list :heading-level 1 :id "table-of-integrals-series-and-products-gradshteyn-ryzhik"))
+  (eikonal.base:block-page :heading (list "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）") :attributes (list :heading-level 1 :id "table-of-integrals-series-and-products-gradshteyn-ryzhik"))
   "Topic: handbook"
   "Language: EN"
   "Level: 入门"
@@ -15,14 +15,14 @@
   "Source"
   "[[sources/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/gradshteyn|Gradshteyn]]"
   "[[authors/math/ryzhik|Ryzhik]]"
   :line
   "Topic page"
   "wiki:topics/math/handbook"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. The exponential function. 3. The hyperbolic functions. 4. The trigonometric functions. 5. The logarithmic function. 6. The inverse hyperbolic functions. (These are replaced with the corresponding logarithms in the formulas containing definite<｜end▁of▁sentence｜> integrals.) 7. The inverse trigonom..."
   :line
 )

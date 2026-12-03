@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "金融数学") :attributes (list :heading-level 1 :id "金融数学"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "金融数学") :attributes (list :heading-level 1 :id "金融数学"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "38-金融工程原理（Salih N. Neftci，第1版）.md; 33-金融时间序列分析（Tsay，第2版）.md"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/金融数学|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论|01-金融数学 衍生产品定价引论]]"
   :line
   "[[books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge|06-金融数学教程 英文版（Alison Etheridge）]]"

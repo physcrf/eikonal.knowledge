@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Quantum Theory of Many-Particle Systems（Fetter, Walecka）2") :attributes (list :heading-level 1 :id "quantum-theory-of-many-particle-systems-fetter-walecka-2"))
+  (eikonal.base:block-page :heading (list "Quantum Theory of Many-Particle Systems（Fetter, Walecka）2") :attributes (list :heading-level 1 :id "quantum-theory-of-many-particle-systems-fetter-walecka-2"))
   "Topic: many-body"
   "Pages: 623"
   "Size: 1579007 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "THEORY OF MANY-PARTICLE SYSTEMS ALEXANDER L. FETTER JOHN DIRK WALECKA<｜end▁of▁sentence｜> <--- Page Split ---> Fetter and Waldeck MANY-PARTICLE SYSTEMS QUANTUM THEORY OF<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

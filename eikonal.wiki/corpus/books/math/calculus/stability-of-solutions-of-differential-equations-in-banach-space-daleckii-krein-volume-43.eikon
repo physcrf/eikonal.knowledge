@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）") :attributes (list :heading-level 1 :id "stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43"))
+  (eikonal.base:block-page :heading (list "Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）") :attributes (list :heading-level 1 :id "stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "AUTHORS' PREFACE TO ENGLISH EDITION VI | PREFACE ..... 1 | INTRODUCTION ..... 5 | CHAPTER I. SOME INFORMATION FROM THE THEORY OF BOUNDED OPERATORS IN BANACH SPACES ..... 9 | 1. General propositions on the geometry of Banach spaces and their linear mappings ..... 10 | 2. Functions of bounded linear operators ..... 15 | 3. Solution of some linear operator equations ..... 21 | 4. Exponential operator..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. Banach spaces. 3. Linear operators. I. Krein, Mark Grigor'evich, 1907- joint author. III. Series. QA371.D25513 ISBN 0-8218-1593-0..."
   :line
 )

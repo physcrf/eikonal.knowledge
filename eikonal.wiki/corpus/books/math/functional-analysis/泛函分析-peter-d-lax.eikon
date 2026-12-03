@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "泛函分析（Peter D. Lax）") :attributes (list :heading-level 1 :id "泛函分析-peter-d-lax"))
+  (eikonal.base:block-page :heading (list "泛函分析（Peter D. Lax）") :attributes (list :heading-level 1 :id "泛函分析-peter-d-lax"))
   "Topic: functional"
   "Language: CN"
   "Level: 入门"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/functional-analysis/泛函分析-peter-d-lax#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/peter-d-lax|Peter D. Lax]]"
   :line
   "Topic page"
   "wiki:topics/math/functional"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第 1 章 线性空间 …… 1 | 第 2 章 线性映射 …… 7 | §2.1 线性映射生成的代数 …… 7 | §2.2 线性映射的指标 …… 10 | 第 3 章 Hahn-Banach 定理 …… 16 | §3.1 延拓定理 …… 16 | §3.2 Hahn-Banach 定理的几何形式 …… 17 | §3.3 Hahn-Banach 定理的延拓 …… 20 | 第 4 章 Hahn-Banach 定理的应用 …… 24 | §4.1 正线性泛函的延拓 …… 24 | §4.2 Banach 极限 …… 25 | §4.3 有限可加的不变集函数 …… 27 | 第 5 章 赋范线性空间 …… 29 | §5.1 范数 …… 29 | §5.2 单位球的非紧性 …… 34"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§2.2 线性映射的指标 …… 10 第 3 章 Hahn-Banach 定理 …… 16 §3.1 延拓定理 …… 16 §3.2 Hahn-Banach 定理的几何形式 …… 17 §3.3 Hahn-Banach 定理的延拓 …… 20 第 4 章 Hahn-Banach 定理的应用 …… 24 §4.1 正线性泛函的延拓 …… 24 §4.2 Banach 极限 …… 25 §4.3 有限可加的不变集函数 …… 27 第 5 章 赋范线性空间 …… 29..."
   :line
 )

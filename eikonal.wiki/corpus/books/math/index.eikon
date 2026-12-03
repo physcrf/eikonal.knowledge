@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "math books") :attributes (list :heading-level 1 :id "index"))
+  (eikonal.base:block-page :heading (list "math books") :attributes (list :heading-level 1 :id "index"))
   "Total: 254"
   :line
   "[[books/math/the-numerical-solution-of-volterra-equations-brunner|The Numerical Solution of Volterra Equations（Brunner）]]"

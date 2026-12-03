@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
+  (eikonal.base:block-page :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
   "Linear Differential Equations with ; Chebyshev Polynomials（Mason & Hands"
   :line
   "[[concepts/math/稳定性|Concept page]]"

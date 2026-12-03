@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
+  (eikonal.base:block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
   "Quantum information, quantum computation, quantum chaos"
   :line
   "[[concepts/physics/quantum-information|Concept page]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "The Method of Second Quantization（Berezin）") :attributes (list :heading-level 1 :id "the-method-of-second-quantization-berezin"))
+  (eikonal.base:block-page :heading (list "The Method of Second Quantization（Berezin）") :attributes (list :heading-level 1 :id "the-method-of-second-quantization-berezin"))
   "Topic: path integral"
   "Pages: 239"
   "Size: 543721 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/path-integral"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "A SERIES OF MONOGRAPHS AND TEXTBOOKS CONSULTING EDITORS H. S. W. MASSEY KEITH A. BRUECKNER University College, London, England University of California, San Diego La Jolla, California"
   :line
 )

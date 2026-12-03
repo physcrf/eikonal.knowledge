@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Physical Kinetics（Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "physical-kinetics-lifshitz-pitaevskii"))
+  (eikonal.base:block-page :heading (list "Physical Kinetics（Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "physical-kinetics-lifshitz-pitaevskii"))
   "Topic: landau-lifshitz"
   "Pages: 460"
   "Size: 1294927 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/landau-lifshitz"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "by E. M. LIFSHITZ and L. P. PITAEVSKI Institute of Physical Problems, U.S.S.R. Academy of Sciences Volume 10 of Course of Theoretical Physics Translated from the Russian by J. B. SYKES and R. N. FRANKLIN"
   :line
 )

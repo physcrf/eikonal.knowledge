@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "张量分析（黄克智）") :attributes (list :heading-level 1 :id "张量分析-黄克智"))
+  (eikonal.base:block-page :heading (list "张量分析（黄克智）") :attributes (list :heading-level 1 :id "张量分析-黄克智"))
   "Topic: mathematical-methods"
   "Pages: 300"
   "Size: 875512 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/mathematical-methods"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第 2 版 TENSOR ANALYSIS 黄克智 薛明德 陆明万 编著 清华大学出版社 北 京<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

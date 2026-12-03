@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "43-基础拓扑学（Armstrong）") :attributes (list :heading-level 1 :id "43-基础拓扑学-armstrong"))
+  (eikonal.base:block-page :heading (list "43-基础拓扑学（Armstrong）") :attributes (list :heading-level 1 :id "43-基础拓扑学-armstrong"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/armstrong|Armstrong]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "1. 引论.....1 | 1.1 Euler 定理.....1 | 1.2 拓扑等价.....5 | 1.3 曲面.....9 | 1.4 抽象空间.....13 | 1.5 一个分类定理.....17 | 1.6 拓扑不变量.....21 | 2. 连续性.....28 | 2.1 开集与闭集.....28 | 2.2 连续映射.....34 | 2.3 充满空间的曲线.....39 | 2.4 Tietze 扩张定理.....41 | 3. 紧致性与连通性.....47 | 3.1  \\( E^{n} \\)  的有界闭集.....47 | 3.2 Heine-Borel 定理.....48"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ h\\left(0\\right)=0, \\] \\[ h(re^{i\\theta})=r\\exp\\left[i\\left(\\theta+\\frac{2\\pi r}{1-r}\\right)\\right]. \\] 证明 h 为同胚，但 h 不能扩张为一个从 D 到 D 的同胚。画图显示 h 在 D 的一条直径上的影响。 23. 用连通性的直观概念论证圆周与长了一个角的圆周不能同胚(图1.26)。 24. 设X, Y为平面上的子空间, 如图1.27. 假定环形区域到 自身的同胚必将两个边界圆周上的点映到边界圆周上 \\( ^{①} \\) ，论证X不能同胚于Y。 如上题，考虑  \\( E^{3} \\)..."
   :line
 )

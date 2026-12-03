@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
+  (eikonal.base:block-page :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
   "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 04-实用非参数统计（第3版）.md"
   :line
   "[[concepts/math/连续性|Concept page]]"

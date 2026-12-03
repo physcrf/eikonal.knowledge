@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Mark J. Schervish") :attributes (list :heading-level 1 :id "mark-j-schervish"))
+  (eikonal.base:block-page :heading (list "Mark J. Schervish") :attributes (list :heading-level 1 :id "mark-j-schervish"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed|09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）]]"

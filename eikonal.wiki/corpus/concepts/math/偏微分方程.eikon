@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "偏微分方程") :attributes (list :heading-level 1 :id "偏微分方程"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "偏微分方程") :attributes (list :heading-level 1 :id "偏微分方程"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Methods of Modern Mathematical Phys; Methods of Mathematical Physics（Vol"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "2.1 归结为偏微分方程的一些物理问题 ..... 29 2.2 柯西问题. 特征. 方程的分类 ..... 35 第3章 拉普拉斯方程 ..... 48 3.1 调和函数. 泊松方程. 格林公式 ..... 48 3.2 基本解 ..... 50 3.3 借助势表示解 ..... 52 3.4 基本边值问题 ..... 54 3.5 算术平均定理. 极值原理 ..... 55 3.6 格林函数.…"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/偏微分方程|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
   :line
   "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）") :attributes (list :heading-level 1 :id "modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn"))
+  (eikonal.base:block-page :heading (list "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）") :attributes (list :heading-level 1 :id "modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn"))
   "Topic: path integral"
   "Pages: 113"
   "Size: 306929 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/path-integral"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Aidan Strathern Non-Markovian Quantum Systems Using Tensor Networks<｜end▁of▁sentence｜> <--- Page Split ---> Springer Theses Recognizing Outstanding Ph.D. Research<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

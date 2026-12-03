@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）") :attributes (list :heading-level 1 :id "extending-and-modifying-lammps-mubin-li-plimpton"))
+  (eikonal.base:block-page :heading (list "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）") :attributes (list :heading-level 1 :id "extending-and-modifying-lammps-mubin-li-plimpton"))
   "Topic: computation"
   "Pages: 394"
   "Size: 692221 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/computation"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Modifying LAMMPS Writing Your Own Source Code A pragmatic guide to extending LAMMPS as per custom simulation requirements <｜end▁of▁sentence｜> <--- Page Split ---> Modifying LAMMPS Writing Your Own Source Code"
   :line
 )

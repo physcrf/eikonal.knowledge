@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）") :attributes (list :heading-level 1 :id "topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al"))
+  (eikonal.base:block-page :heading (list "Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）") :attributes (list :heading-level 1 :id "topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al"))
   "Topic: polynomial/"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/algebra/polynomial/topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/g-v-milovanović|G. V. Milovanović]]"
   :line
   "Topic page"
   "wiki:topics/math/polynomial"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## Preface | CHAPTER 1 | General Concept of Algebraic Polynomials | 1.1. POLYNOMIALS AND EQUATIONS ..... 1 | 1.1.1. Preliminaries ..... 1 | 1.1.2. Polynomial equations ..... 5 | 1.1.3. The quadratic equation ..... 9 | 1.1.4. The cubic equation ..... 9 | 1.1.5. The quartic equation ..... 11 | 1.1.5. The quintic equation ..... 15 | 1.2. SOME CLASSES OF POLYNOMIALS ..... 16 | 1.2.1. Self-inversive po..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. Démonstration de l'impossibilité de la résolution algébrique des équations générales qui passent le quatrième degré. J. Reine Angew. Math. 1 (1826) [Œuvres I, pp. 66–87]. ABRAMOWITZ, M. and I. A. STEGUN 1. Handbook of Mathematical Functions. National Bureau of Standards, Washington, 1970. 1. Eine..."
   :line
 )

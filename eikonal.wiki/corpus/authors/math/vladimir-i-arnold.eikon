@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Vladimir I. Arnold") :attributes (list :heading-level 1 :id "vladimir-i-arnold"))
+  (eikonal.base:block-page :heading (list "Vladimir I. Arnold") :attributes (list :heading-level 1 :id "vladimir-i-arnold"))
   "Books: 2"
   :line
   "[[books/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed|Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）]]"

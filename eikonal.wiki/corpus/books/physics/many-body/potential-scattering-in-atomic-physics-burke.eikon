@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Potential Scattering in Atomic Physics（Burke）") :attributes (list :heading-level 1 :id "potential-scattering-in-atomic-physics-burke"))
+  (eikonal.base:block-page :heading (list "Potential Scattering in Atomic Physics（Burke）") :attributes (list :heading-level 1 :id "potential-scattering-in-atomic-physics-burke"))
   "Topic: many-body"
   "Pages: 56"
   "Size: 151485 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "OF POTENTIAL SCATTERING T. REGGE ISTITUTO DI·FISICA DELL' UNIVERSITA DI TORINO, TORINO, ITALY Before we go into a detailed discussion of the potential scattering we would like to spend a few words on the reason potential scattering is interesting. We think that one of the main reasons of success of"
   :line
 )

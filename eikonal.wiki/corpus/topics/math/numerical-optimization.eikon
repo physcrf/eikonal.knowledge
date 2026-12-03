@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Numerical Optimization/") :attributes (list :heading-level 1 :id "numerical-optimization"))
+  (eikonal.base:block-page :heading (list "Numerical Optimization/") :attributes (list :heading-level 1 :id "numerical-optimization"))
   "[[concepts/math/numerical-optimization|Concept page]]"
   :line
   "Books: 1"

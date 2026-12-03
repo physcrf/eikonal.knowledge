@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "量子系统格林函数法的理论与应用（王怀玉）") :attributes (list :heading-level 1 :id "量子系统格林函数法的理论与应用-王怀玉"))
+  (eikonal.base:block-page :heading (list "量子系统格林函数法的理论与应用（王怀玉）") :attributes (list :heading-level 1 :id "量子系统格林函数法的理论与应用-王怀玉"))
   "Topic: many-body"
   "Pages: 648"
   "Size: 1540523 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "“十三五”国家重点出版物出版规划项目 Theory and Application of Green's Function Method for Quantum Systems 王怀玉 著 格林函数法的 理论与应用 中国科学技术大学出版社<｜end▁of▁sentence｜> <--- Page Split ---> 国家出版基金项目"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "一元函数积分学（丛书编委会）") :attributes (list :heading-level 1 :id "一元函数积分学-丛书编委会"))
+  (eikonal.base:block-page :heading (list "一元函数积分学（丛书编委会）") :attributes (list :heading-level 1 :id "一元函数积分学-丛书编委会"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/丛书编委会|丛书编委会]]"
   :line
   "Topic page"
   "wiki:topics/math/卓里奇"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 序言 | ## 编者的话 | ## 第一章 不定积分的概念与计算法则 | 第一节 原函数与不定积分的 | 概念 ..... 1 | 1.1 原函数 ..... 1 | 1.2 不定积分 ..... 2 | 1.3 不定积分的几何意义 ..... 4 | 习题一 ..... 6 | 第二节 不定积分的计算 ..... 6 | 2.1 基本积分表 ..... 6 | 2.2 积分法的两个简单法则 ..... 8 | 习题二 ..... 11 | 2.3 换元积分法 ..... 12 | 习题三 ..... 22"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "## 第二章 几类可以表为有限形式的不定积分 第一节 有理函数的积分……76 1.1 真分式分解为最简分 1.2 真分式的积分法 ……84 第二节 三角函数的有理式的 第一节 定积分的概念……119 1.1 两个例子……119 1.2 定积分的定义……125 1.3 定积分的几何意义……127 1.4 关于定积分概念的两点说明……128..."
   :line
 )

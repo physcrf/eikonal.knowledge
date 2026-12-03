@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Many-Particle Physics（Mahan）") :attributes (list :heading-level 1 :id "many-particle-physics-mahan"))
+  (eikonal.base:block-page :heading (list "Many-Particle Physics（Mahan）") :attributes (list :heading-level 1 :id "many-particle-physics-mahan"))
   "Topic: many-body"
   "Pages: 792"
   "Size: 2459674 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "THIRD EDITION Gerald D. Mahan<｜end▁of▁sentence｜> <--- Page Split ---> THIRD EDITION<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "张量") :attributes (list :heading-level 1 :id "张量"))
+  (eikonal.base:block-page :heading (list "张量") :attributes (list :heading-level 1 :id "张量"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 无误差多项式矩阵计算（蒋昌俊, 阎春纲）.md"
   :line
   "[[concepts/math/张量|Concept page]]"

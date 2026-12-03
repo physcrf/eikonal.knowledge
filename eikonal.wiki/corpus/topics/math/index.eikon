@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "math topics") :attributes (list :heading-level 1 :id "index"))
+  (eikonal.base:block-page :heading (list "math topics") :attributes (list :heading-level 1 :id "index"))
   "[[topics/math/积分|积分]] (54)"
   :line
   "[[topics/math/连续性|连续性]] (36)"

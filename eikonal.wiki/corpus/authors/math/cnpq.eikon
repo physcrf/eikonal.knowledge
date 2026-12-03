@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "CNPq") :attributes (list :heading-level 1 :id "cnpq"))
+  (eikonal.base:block-page :heading (list "CNPq") :attributes (list :heading-level 1 :id "cnpq"))
   "Books: 1"
   :line
   "[[books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq|Online Convex Optimization（CNPq）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
+  (eikonal.base:block-page :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
   "Renormalization group, phase transitions, tensor networks"
   :line
   "[[concepts/physics/renormalization|Concept page]]"

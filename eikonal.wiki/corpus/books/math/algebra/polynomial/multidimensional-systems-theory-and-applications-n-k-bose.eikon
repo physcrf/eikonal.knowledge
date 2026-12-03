@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Multidimensional Systems Theory and Applications（N. K. Bose）") :attributes (list :heading-level 1 :id "multidimensional-systems-theory-and-applications-n-k-bose"))
+  (eikonal.base:block-page :heading (list "Multidimensional Systems Theory and Applications（N. K. Bose）") :attributes (list :heading-level 1 :id "multidimensional-systems-theory-and-applications-n-k-bose"))
   "Topic: polynomial/"
   "Language: EN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/polynomial"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "List of Acronyms xi | List of Notations xii | Preface xiii | Acknowledgments xvii | Introduction xix | 1. TRENDS IN MULTIDIMENSIONAL SYSTEMS THEORY 1 | 1 Introduction 1 | 2 Multidimensional Systems Stability 2 | 2.1 Multidimensional Digital Filters 3 | 2.2 Multivariate Networks 9 | 2.3 Delay-Differential Systems 12 | 2.4 Stiff Differential Systems 13 | 2.5 Multipass Processes 15 | 3 Multivariate R..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1 Introduction 1 2 Multidimensional Systems Stability 2 2.1 Multidimensional Digital Filters 3 2.2 Multivariate Networks 9 2.3 Delay-Differential Systems 12 2.4 Stiff Differential Systems 13 2.5 Multipass Processes 15 3 Multivariate Realization Theory 15 3.1 State-space Realization Theory 16 3.2 Tra..."
   :line
 )

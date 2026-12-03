@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Taylor") :attributes (list :heading-level 1 :id "taylor"))
+  (eikonal.base:block-page :heading (list "Taylor") :attributes (list :heading-level 1 :id "taylor"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor|随机过程高级教程（Karlin & Taylor）]]"

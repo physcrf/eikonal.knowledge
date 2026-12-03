@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）") :attributes (list :heading-level 1 :id "robust-optimization-aharon-ben-tal-laurent-el-ghaoui"))
+  (eikonal.base:block-page :heading (list "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）") :attributes (list :heading-level 1 :id "robust-optimization-aharon-ben-tal-laurent-el-ghaoui"))
   "Topic: optimazition"
   "Language: EN"
   "Level: 中级"
@@ -16,17 +16,17 @@
   "Source"
   "[[sources/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/aharon-ben-tal|Aharon Ben-Tal]]"
   "[[authors/math/laurent-el-ghaoui|Laurent El Ghaoui]]"
   :line
   "Topic page"
   "wiki:topics/math/optimazition"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ix | PART I. ROBUST LINEAR OPTIMIZATION 1 | Chapter 1. Uncertain Linear Optimization Problems and their Robust Counterparts 3 | 1.1 Data Uncertainty in Linear Optimization 3 | 1.2 Uncertain Linear Problems and their Robust Counterparts 7 | 1.3 Tractability of Robust Counterparts 16 | 1.4 Non-Affine Perturbations 23 | 1.5 Exercises 25 | 1.6 Notes and Remarks 25"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 Data Uncertainty in Linear Optimization 3 1.2 Uncertain Linear Problems and their Robust Counterparts 7 1.3 Tractability of Robust Counterparts 16 1.4 Non-Affine Perturbations 23 1.5 Exercises 25 1.6 Notes and Remarks 25 Chapter 2. Robust Counterpart Approximations of Scalar Chance Constraints 2..."
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "50-线性代数及其应用导论（Apostol，第1版）") :attributes (list :heading-level 1 :id "50-线性代数及其应用导论-apostol-第1版"))
+  (eikonal.base:block-page :heading (list "50-线性代数及其应用导论（Apostol，第1版）") :attributes (list :heading-level 1 :id "50-线性代数及其应用导论-apostol-第1版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/apostol|Apostol]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第0章 预备知识 …… 1 | I. 与微积分无关的预备知识 …… 1 | 0.1 用直线上的点表示实数 …… 1 | 0.2 用平面上的点表示实数对 …… 1 | 0.3 极坐标 …… 3 | 0.4 复数 …… 4 | 0.5 复数的定义与代数性质 …… 4 | 0.6 复数作为实数的推广 …… 6 | 0.7 虚数单位 i …… 6 | 0.8 习题 …… 7 | 0.9 几何解释·模与辐角 …… 7 | 0.10 共轭复数 …… 9 | 0.11 习题 …… 9 | 0.12 数学归纳法 …… 10 | 0.13 习题 …… 12"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "I. 与微积分无关的预备知识 …… 1 0.1 用直线上的点表示实数 …… 1 0.2 用平面上的点表示实数对 …… 1 0.3 极坐标 …… 3 0.4 复数 …… 4 0.5 复数的定义与代数性质 …… 4 0.6 复数作为实数的推广 …… 6 0.7 虚数单位 i …… 6 0.8 习题 …… 7 0.9 几何解释·模与辐角 …… 7..."
   :line
 )

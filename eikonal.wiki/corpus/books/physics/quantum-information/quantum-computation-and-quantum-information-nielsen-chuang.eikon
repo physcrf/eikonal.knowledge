@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Quantum Computation and Quantum Information（Nielsen, Chuang）") :attributes (list :heading-level 1 :id "quantum-computation-and-quantum-information-nielsen-chuang"))
+  (eikonal.base:block-page :heading (list "Quantum Computation and Quantum Information（Nielsen, Chuang）") :attributes (list :heading-level 1 :id "quantum-computation-and-quantum-information-nielsen-chuang"))
   "Topic: quantum information"
   "Pages: 710"
   "Size: 2189042 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/quantum-information"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

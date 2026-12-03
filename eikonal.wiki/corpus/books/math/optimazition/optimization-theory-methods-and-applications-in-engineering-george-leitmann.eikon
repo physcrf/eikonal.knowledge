@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）") :attributes (list :heading-level 1 :id "optimization-theory-methods-and-applications-in-engineering-george-leitmann"))
+  (eikonal.base:block-page :heading (list "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）") :attributes (list :heading-level 1 :id "optimization-theory-methods-and-applications-in-engineering-george-leitmann"))
   "Topic: Online Convex Optimization/"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/george-leitmann|George Leitmann]]"
   :line
   "Topic page"
   "wiki:topics/math/online-convex-optimization"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Optimization Theory, Methods, and Applications in Engineering, Jung-Fa Tsai, John Gunnar Carlsson, Dongdong Ge, Yi-Chung Hu, and Jianming Shi Volume 2012, Article ID 759548, 7 pages | A Stone Resource Assignment Model under the Fuzzy Environment, Liming Yao, Jiuping Xu, and Feng Guo | Volume 2012, Article ID 265837, 26 pages | Dynamic Programming and Heuristic for Stochastic Uncapacitated Lot-Sizi..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. Constraint handling method 2.1 The Gradient Repair Method. Repair particles that violate the constraints by directing the infeasible solution toward the feasible region. 2.2 Identify solutions (that fulfill the constraint conditions) and arrange them in the order of good to bad. 3. Nelder-Mead Me..."
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "华罗庚") :attributes (list :heading-level 1 :id "华罗庚"))
+  (eikonal.base:block-page :heading (list "华罗庚") :attributes (list :heading-level 1 :id "华罗庚"))
   "Books: 5"
   :line
   "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"

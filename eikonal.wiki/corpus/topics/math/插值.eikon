@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "插值") :attributes (list :heading-level 1 :id "插值"))
+  (eikonal.base:block-page :heading (list "插值") :attributes (list :heading-level 1 :id "插值"))
   "线性与非线性泛函分析及其应用 下册（Ciarlet）.md; Floquet Theory for Partial Differen"
   :line
   "[[concepts/math/插值|Concept page]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Harmonic Analysis on Semigroups（Christian Berg et al.）") :attributes (list :heading-level 1 :id "harmonic-analysis-on-semigroups-christian-berg-et-al"))
+  (eikonal.base:block-page :heading (list "Harmonic Analysis on Semigroups（Christian Berg et al.）") :attributes (list :heading-level 1 :id "harmonic-analysis-on-semigroups-christian-berg-et-al"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -15,7 +15,7 @@
   "Source"
   "[[sources/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/christian-berg|Christian Berg]]"
   :line
   "Topic page"

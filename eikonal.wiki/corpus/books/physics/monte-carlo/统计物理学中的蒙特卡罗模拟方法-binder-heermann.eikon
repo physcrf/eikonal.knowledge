@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）") :attributes (list :heading-level 1 :id "统计物理学中的蒙特卡罗模拟方法-binder-heermann"))
+  (eikonal.base:block-page :heading (list "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）") :attributes (list :heading-level 1 :id "统计物理学中的蒙特卡罗模拟方法-binder-heermann"))
   "Topic: monte carlo"
   "Pages: 165"
   "Size: 266658 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/monte-carlo"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1 引言：本书的目的和范围及一些一般性的评述……(1) 2 蒙特卡罗方法的理论基础及其在统计物理学中的应用 2.1 简单抽样对重要性抽样……(6) 2.1.1 各种模型……(6) 2.1.2 简单抽样……(8) 2.1.3 随机行走和自回避行走……(10)"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "open system") :attributes (list :heading-level 1 :id "open-system"))
+  (eikonal.base:block-page :heading (list "open system") :attributes (list :heading-level 1 :id "open-system"))
   "Open quantum systems, decoherence, quantum noise, dissipative systems"
   :line
   "[[concepts/physics/open-system|Concept page]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Ryzhik") :attributes (list :heading-level 1 :id "ryzhik"))
+  (eikonal.base:block-page :heading (list "Ryzhik") :attributes (list :heading-level 1 :id "ryzhik"))
   "Books: 1"
   :line
   "[[books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik|Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）]]"

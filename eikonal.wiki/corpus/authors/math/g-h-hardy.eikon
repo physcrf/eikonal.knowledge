@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "G. H. Hardy") :attributes (list :heading-level 1 :id "g-h-hardy"))
+  (eikonal.base:block-page :heading (list "G. H. Hardy") :attributes (list :heading-level 1 :id "g-h-hardy"))
   "Books: 0"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
+  (eikonal.base:block-page :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
   "非线性泛函分析及其应用 第1卷 不动点定理（宰德勒，Vol. 1）.m; The Numerical Solution of Volterra"
   :line
   "[[concepts/math/积分方程|Concept page]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "概率习题（施利亚耶夫）") :attributes (list :heading-level 1 :id "概率习题-施利亚耶夫"))
+  (eikonal.base:block-page :heading (list "概率习题（施利亚耶夫）") :attributes (list :heading-level 1 :id "概率习题-施利亚耶夫"))
   "Topic: stochastic"
   "Language: CN"
   "Level: 入门"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/stochastic/概率习题-施利亚耶夫#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/施利亚耶夫|施利亚耶夫]]"
   :line
   "Topic page"
   "wiki:topics/math/stochastic"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《俄罗斯数学教材选译》序 | 第一章 初等概率论 ..... 1 | §1. 有限种结局试验的概率模型 ..... 1 | §2. 某些经典模型和分布 ..... 11 | §3. 条件概率. 独立性 ..... 22 | §4. 随机变量及其特征 ..... 24 | §5. 伯努利概型 I. 大数定律 ..... 29 | §6. 伯努利概型 II. 极限定理 (棣莫弗-拉普拉斯局部定理、泊松定理) ..... 31 | §7. 伯努利概型中“成功”概率的估计 ..... 34 | §8. 关于分割的条件概率与条件数学期望 ..... 36 | §9. 随机游动 I. 掷硬币博弈的破产概率和平均持续时间 ..... 39 | §10. 随机游动 II. 反射原理. 反正弦定律 ..... 42 | §11. 鞅. 鞅对随机游动的某些应用 ..... 46 | §12. 马尔可夫链..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1. 有限种结局试验的概率模型 ..... 1 §2. 某些经典模型和分布 ..... 11 §3. 条件概率. 独立性 ..... 22 §4. 随机变量及其特征 ..... 24 §5. 伯努利概型 I. 大数定律 ..... 29 §6. 伯努利概型 II. 极限定理 (棣莫弗-拉普拉斯局部定理、泊松定理) ..... 31 §7. 伯努利概型中“成功”概率的估计 ..... 34 §8. 关于分割的条件概率与条件数学期望 ..... 36 §9. 随机游动 I. 掷硬币博弈的破产概率和平均持续时间 ..... 39 §10. 随机游动 II. 反射原理. 反正弦定律 ..... 42..."
   :line
 )

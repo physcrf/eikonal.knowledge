@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "矩阵计算") :attributes (list :heading-level 1 :id "矩阵计算"))
+  (eikonal.base:block-page :heading (list "矩阵计算") :attributes (list :heading-level 1 :id "矩阵计算"))
   "52-矩阵计算 中文版（Golub，第3版）.md; 52-矩阵计算 英文版（Golub，第3版）.md"
   :line
   "[[concepts/math/矩阵计算|Concept page]]"

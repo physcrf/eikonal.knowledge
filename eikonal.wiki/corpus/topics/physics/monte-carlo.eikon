@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
+  (eikonal.base:block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
   "Monte Carlo methods, percolation theory"
   :line
   "[[concepts/physics/monte-carlo|Concept page]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Robert G. Burns") :attributes (list :heading-level 1 :id "robert-g-burns"))
+  (eikonal.base:block-page :heading (list "Robert G. Burns") :attributes (list :heading-level 1 :id "robert-g-burns"))
   "Books: 1"
   :line
   "[[books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed|Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）]]"

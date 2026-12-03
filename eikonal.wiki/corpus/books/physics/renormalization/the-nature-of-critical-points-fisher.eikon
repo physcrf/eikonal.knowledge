@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "The Nature of Critical Points（Fisher）") :attributes (list :heading-level 1 :id "the-nature-of-critical-points-fisher"))
+  (eikonal.base:block-page :heading (list "The Nature of Critical Points（Fisher）") :attributes (list :heading-level 1 :id "the-nature-of-critical-points-fisher"))
   "Topic: renormalization"
   "Pages: 159"
   "Size: 314360 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/renormalization"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Michael E. Fisher \\( ^{†} \\) The Rockefeller Institute New York, New York These lecture notes present an informal review of the experimental facts and theories concerning critical points, especially in fluid and magnetic systems. The main emphasis is on the fundamental problems and recent theoretica"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Theory of Quantum Liquids Vol I（Pines, Nozieres）") :attributes (list :heading-level 1 :id "theory-of-quantum-liquids-vol-i-pines-nozieres"))
+  (eikonal.base:block-page :heading (list "Theory of Quantum Liquids Vol I（Pines, Nozieres）") :attributes (list :heading-level 1 :id "theory-of-quantum-liquids-vol-i-pines-nozieres"))
   "Topic: many-body"
   "Pages: 380"
   "Size: 945017 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QUANTUM LIQUIDS VOLUME I DAVID PINES PHILIPPE NOZIERES ADVANCED BOOK Classics<｜end▁of▁sentence｜> <--- Page Split ---> The Theory of Quantum Liquids"
   :line
 )

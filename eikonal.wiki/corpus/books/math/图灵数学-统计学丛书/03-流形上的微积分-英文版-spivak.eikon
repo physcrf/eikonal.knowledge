@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "03-流形上的微积分 英文版（Spivak）") :attributes (list :heading-level 1 :id "03-流形上的微积分-英文版-spivak"))
+  (eikonal.base:block-page :heading (list "03-流形上的微积分 英文版（Spivak）") :attributes (list :heading-level 1 :id "03-流形上的微积分-英文版-spivak"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -16,16 +16,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/spivak|Spivak]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Editors' Foreword, v | Preface, vii | 1. Functions on Euclidean Space | NORM AND INNER PRODUCT, 1 | SUBSETS OF EUCLIDEAN SPACE, 5 | FUNCTIONS AND CONTINUITY, 11 | 2. Differentiation | BASIC DEFINITIONS, 15 | BASIC THEOREMS, 19 | PARTIAL DERIVATIVES, 25 | DERIVATIVES, 30 | INVERSE FUNCTIONS, 34 | IMPLICIT FUNCTIONS, 40 | NOTATION, 44"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "NORM AND INNER PRODUCT, 1 SUBSETS OF EUCLIDEAN SPACE, 5 FUNCTIONS AND CONTINUITY, 11 2. Differentiation BASIC DEFINITIONS, 15 BASIC THEOREMS, 19 PARTIAL DERIVATIVES, 25 DERIVATIVES, 30 INVERSE FUNCTIONS, 34 IMPLICIT FUNCTIONS, 40..."
   :line
 )

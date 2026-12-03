@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "热传导方程") :attributes (list :heading-level 1 :id "热传导方程"))
+  (eikonal.base:block-page :heading (list "热传导方程") :attributes (list :heading-level 1 :id "热传导方程"))
   "Methods of Mathematical Physics（Vol; Introduction to Algebra（A.I. Kostri"
   :line
   "[[concepts/math/热传导方程|Concept page]]"

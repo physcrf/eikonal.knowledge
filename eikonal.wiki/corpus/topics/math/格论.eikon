@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
+  (eikonal.base:block-page :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
   "29-线性代数及其应用 习题解答（Lax）.md"
   :line
   "[[concepts/math/格论|Concept page]]"

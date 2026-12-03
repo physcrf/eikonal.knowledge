@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Mathematical Methods for Physicists（Arfken）") :attributes (list :heading-level 1 :id "mathematical-methods-for-physicists-arfken"))
+  (eikonal.base:block-page :heading (list "Mathematical Methods for Physicists（Arfken）") :attributes (list :heading-level 1 :id "mathematical-methods-for-physicists-arfken"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -16,16 +16,16 @@
   "Source"
   "[[sources/math/physics/mathematical-methods-for-physicists-arfken#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/arfken|Arfken]]"
   :line
   "Topic page"
   "wiki:topics/math/physics"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Chapter 1 VECTOR ANALYSIS 1 | 1.1 Definitions, Elementary Approach 1 | 1.2 Advanced Definitions 7 | 1.3 Scalar or Dot Product 13 | 1.4 Vector or Cross Product 18 | 1.5 Triple Scalar Product, Triple Vector Product 26 | 1.6 Gradient 33 | 1.7 Divergence 37 | 1.8 Curl 42 | 1.9 Successive Applications of ∇ 47 | 1.10 Vector Integration 51 | 1.11 Gauss's Theorem 57 | 1.12 Stokes's Theorem 61 | 1.13 Poten..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 Definitions, Elementary Approach 1 1.2 Advanced Definitions 7 1.3 Scalar or Dot Product 13 1.4 Vector or Cross Product 18 1.5 Triple Scalar Product, Triple Vector Product 26 1.6 Gradient 33 1.7 Divergence 37 1.8 Curl 42 1.9 Successive Applications of ∇ 47 1.10 Vector Integration 51..."
   :line
 )

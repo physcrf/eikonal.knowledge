@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Harmonic Function Theory（Axler, Bourdon, Wade）") :attributes (list :heading-level 1 :id "harmonic-function-theory-axler-bourdon-wade"))
+  (eikonal.base:block-page :heading (list "Harmonic Function Theory（Axler, Bourdon, Wade）") :attributes (list :heading-level 1 :id "harmonic-function-theory-axler-bourdon-wade"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -15,17 +15,17 @@
   "Source"
   "[[sources/math/calculus/harmonic-function-theory-axler-bourdon-wade#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/bourdon|Bourdon]]"
   "[[authors/math/wade|Wade]]"
   :line
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ix | Acknowledgments xi | CHAPTER 1 | Basic Properties of Harmonic Functions 1 | Definitions and Examples 1 | Invariance Properties 2 | The Mean-Value Property 4 | The Maximum Principle 7 | The Poisson Kernel for the Ball 9 | The Dirichlet Problem for the Ball 12 | Converse of the Mean-Value Property 17 | Real Analyticity and Homogeneous Expansions 19 | Origin of the Term “Harmonic” 25 | E..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "PROOF OF THEOREM 1.26: We first observe that on the rectangle  \\( R((1,1,\\ldots,1)) \\) , we have \\[ \\sum_{\\alpha}D^{\\beta}(x^{\\alpha})=D^{\\beta}[(1-x_{1})^{-1}(1-x_{2})^{-1}\\cdots(1-x_{n})^{-1}] \\] for every multi-index  \\( \\beta \\) , as the reader should verify (start with  \\( \\beta = 0 \\) ). Now a..."
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
+  (eikonal.base:block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
   "Classical mechanics problem collections"
   :line
   "[[concepts/physics/mechanics|Concept page]]"

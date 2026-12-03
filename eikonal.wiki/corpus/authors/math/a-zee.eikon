@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "A. Zee") :attributes (list :heading-level 1 :id "a-zee"))
+  (eikonal.base:block-page :heading (list "A. Zee") :attributes (list :heading-level 1 :id "a-zee"))
   "Books: 1"
   :line
   "[[books/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee|Group Theory in a Nutshell for Physicists（A. Zee）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）") :attributes (list :heading-level 1 :id "mesoscopic-quantum-physics-akkermans-montambaux-et-al"))
+  (eikonal.base:block-page :heading (list "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）") :attributes (list :heading-level 1 :id "mesoscopic-quantum-physics-akkermans-montambaux-et-al"))
   "Topic: dynamics"
   "Pages: 641"
   "Size: 1390696 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/dynamics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Les Houches Session LXXXI nanophysics: coherence and transport H. Bouchiat Y. Gefen S. Guéron G. Montambaux J. Dalibard<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

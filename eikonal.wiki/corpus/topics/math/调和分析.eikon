@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "调和分析") :attributes (list :heading-level 1 :id "调和分析"))
+  (eikonal.base:block-page :heading (list "调和分析") :attributes (list :heading-level 1 :id "调和分析"))
   "Group Theory in a Nutshell for Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"
   :line
   "[[concepts/math/调和分析|Concept page]]"

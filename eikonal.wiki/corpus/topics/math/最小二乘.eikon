@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "最小二乘") :attributes (list :heading-level 1 :id "最小二乘"))
+  (eikonal.base:block-page :heading (list "最小二乘") :attributes (list :heading-level 1 :id "最小二乘"))
   "Chebyshev Polynomials（Theodore J. R; 07-数值线性代数（第1版）.md"
   :line
   "[[concepts/math/最小二乘|Concept page]]"

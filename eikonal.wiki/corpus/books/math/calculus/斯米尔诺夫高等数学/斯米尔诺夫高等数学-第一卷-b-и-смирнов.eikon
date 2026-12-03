@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "斯米尔诺夫高等数学 第一卷（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第一卷-b-и-смирнов"))
+  (eikonal.base:block-page :heading (list "斯米尔诺夫高等数学 第一卷（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第一卷-b-и-смирнов"))
   "Topic: 斯米尔诺夫高等数学/"
   "Language: CN"
   "Level: 中级"
@@ -15,13 +15,13 @@
   "Source"
   "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第一卷-b-и-смирнов#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
   :line
   "Topic page"
   "wiki:topics/math/斯米尔诺夫高等数学"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 2 一级微商与微分 //88 § 3 高级微商与微分 //108 § 4 应用微商概念研究函数 //115 § 5 二元函数 //146 § 6 微商概念的几何应用 //151 ## 第三章 定积分与不定积分概念 //191 § 1 积分学的基本问题与不定积分 //191 § 2 定积分的性质 //215 § 3 定积分概念的应用 //231 § 4 关于定积分的补充知识 //265..."
   :line
 )

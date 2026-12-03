@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "52-伊藤清概率论（伊藤清）") :attributes (list :heading-level 1 :id "52-伊藤清概率论-伊藤清"))
+  (eikonal.base:block-page :heading (list "52-伊藤清概率论（伊藤清）") :attributes (list :heading-level 1 :id "52-伊藤清概率论-伊藤清"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第 1 章 概率论的基本 | 概念……1 | §1 概率空间的定义……1 | §2 概率空间的实际 | 意义……4 | §3 概率测度的简单 | 性质……6 | §4 事件, 条件, 推断……13 | §5 随机变量的定义……15 | §6 随机变量的合成与随机 | 变量的函数……19 | §7 随机变量序列的 | 收敛性……20 | §8 条件概率、相依性与 | 独立性……27"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§4 事件, 条件, 推断……13 §5 随机变量的定义……15 §6 随机变量的合成与随机 §8 条件概率、相依性与 第 2 章 实值随机变量的概 §10 实值随机变量的 §11 R-概率测度的 §12 R-概率测度之间的 §13 R-概率测度集合的 §14 R-概率测度的数字..."
   :line
 )

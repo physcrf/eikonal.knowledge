@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）") :attributes (list :heading-level 1 :id "quantum-statistical-mechanics-kadanoff-baym-pines"))
+  (eikonal.base:block-page :heading (list "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）") :attributes (list :heading-level 1 :id "quantum-statistical-mechanics-kadanoff-baym-pines"))
   "Topic: statistical-physics"
   "Pages: 224"
   "Size: 516735 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/statistical-physics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Kadanoff/Baym Statistical Mechanics<｜end▁of▁sentence｜> <--- Page Split ---> Quantum Statistical Mechanics<｜end▁of▁sentence｜> <--- Page Split ---> Taylor & Francis Group"
   :line
 )

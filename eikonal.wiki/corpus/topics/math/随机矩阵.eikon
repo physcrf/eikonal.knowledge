@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "随机矩阵") :attributes (list :heading-level 1 :id "随机矩阵"))
+  (eikonal.base:block-page :heading (list "随机矩阵") :attributes (list :heading-level 1 :id "随机矩阵"))
   "A First Course in Random Matrix The"
   :line
   "[[concepts/math/随机矩阵|Concept page]]"

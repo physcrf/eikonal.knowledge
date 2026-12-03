@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Strongly Correlated Systems（Avella, Mancini）") :attributes (list :heading-level 1 :id "strongly-correlated-systems-avella-mancini"))
+  (eikonal.base:block-page :heading (list "Strongly Correlated Systems（Avella, Mancini）") :attributes (list :heading-level 1 :id "strongly-correlated-systems-avella-mancini"))
   "Topic: many-body"
   "Pages: 405"
   "Size: 1039921 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Fermions and Bosons in Low-Dimensional Disordered Systems Edited by I.V. Lerner, B.L. Althsuler, V.I. Fal'ko, T. Giamarchi NATO Science Series II. Mathematics, Physics and Chemistry – Vol. 72<｜end▁of▁sentence｜>"
   :line
 )

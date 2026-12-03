@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "36-复分析 可视化方法（Needham，第1版）") :attributes (list :heading-level 1 :id "36-复分析-可视化方法-needham-第1版"))
+  (eikonal.base:block-page :heading (list "36-复分析 可视化方法（Needham，第1版）") :attributes (list :heading-level 1 :id "36-复分析-可视化方法-needham-第1版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/needham|Needham]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 几何和复算术 ..... 1 | 1.1 引言 ..... 1 | 1.1.1 历史的概述 ..... 1 | 1.1.2 庞贝利的“奇想” ..... 3 | 1.1.3 一些术语和记号 ..... 5 | 1.1.4 练习 ..... 6 | 1.1.5 符号算术和几何算术的等价性 ..... 7 | 1.2 欧拉公式 ..... 8 | 1.2.1 引言 ..... 8 | 1.2.2 用质点运动来论证 ..... 9 | 1.2.3 用幂级数来论证 ..... 10 | 1.2.4 用欧拉公式来表示正弦和余弦 ..... 12 | 1.3 一些应用 ..... 12 | 1.3.1 引言 ..... 12 | 1.3.2 三角 ..... 13"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 引言 ..... 1 1.1.1 历史的概述 ..... 1 1.1.2 庞贝利的“奇想” ..... 3 1.1.3 一些术语和记号 ..... 5 1.1.4 练习 ..... 6 1.1.5 符号算术和几何算术的等价性 ..... 7 1.2 欧拉公式 ..... 8 1.2.1 引言 ..... 8 1.2.2 用质点运动来论证 ..... 9 1.2.3 用幂级数来论证 ..... 10..."
   :line
 )

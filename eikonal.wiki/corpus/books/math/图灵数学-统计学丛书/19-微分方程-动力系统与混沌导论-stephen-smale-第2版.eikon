@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）") :attributes (list :heading-level 1 :id "19-微分方程-动力系统与混沌导论-stephen-smale-第2版"))
+  (eikonal.base:block-page :heading (list "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）") :attributes (list :heading-level 1 :id "19-微分方程-动力系统与混沌导论-stephen-smale-第2版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/stephen-smale|Stephen Smale]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 一阶方程……1 | 1.1 最简单的例子……1 | 1.2 合理的物种总量模型……3 | 1.3 常值收割与分岔……6 | 1.4 周期收割与周期解……8 | 1.5 计算庞加莱映射……10 | 1.6 探索：一个双参数族……12 | 习题……13 | 第2章 平面线性系统……16 | 2.1 二阶微分方程……17 | 2.2 平面系统……18 | 2.3 代数预备知识……20 | 2.4 平面线性系统……22 | 2.5 特征值和特征向量……23 | 2.6 求解线性系统……25"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 最简单的例子……1 1.2 合理的物种总量模型……3 1.3 常值收割与分岔……6 1.4 周期收割与周期解……8 1.5 计算庞加莱映射……10 1.6 探索：一个双参数族……12 第2章 平面线性系统……16 2.1 二阶微分方程……17 2.2 平面系统……18 2.3 代数预备知识……20..."
   :line
 )

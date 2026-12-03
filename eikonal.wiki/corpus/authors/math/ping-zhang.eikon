@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Ping Zhang") :attributes (list :heading-level 1 :id "ping-zhang"))
+  (eikonal.base:block-page :heading (list "Ping Zhang") :attributes (list :heading-level 1 :id "ping-zhang"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang|13-图论导引（Ping Zhang）]]"

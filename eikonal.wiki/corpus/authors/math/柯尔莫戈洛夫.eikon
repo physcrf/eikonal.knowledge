@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "柯尔莫戈洛夫") :attributes (list :heading-level 1 :id "柯尔莫戈洛夫"))
+  (eikonal.base:block-page :heading (list "柯尔莫戈洛夫") :attributes (list :heading-level 1 :id "柯尔莫戈洛夫"))
   "Books: 1"
   :line
   "[[books/math/functional-analysis/函数论与泛函分析初步-柯尔莫戈洛夫-第7版|函数论与泛函分析初步（柯尔莫戈洛夫，第7版）]]"

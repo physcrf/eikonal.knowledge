@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）") :attributes (list :heading-level 1 :id "symplectic-matrices-first-order-systems-and-special-relativity-kauderer"))
+  (eikonal.base:block-page :heading (list "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）") :attributes (list :heading-level 1 :id "symplectic-matrices-first-order-systems-and-special-relativity-kauderer"))
   "Topic: matrix/"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/kauderer|Kauderer]]"
   :line
   "Topic page"
   "wiki:topics/math/matrix"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ..... v | Acknowledgements ..... ix | 1. Complex Symmetric Matrices and the Theory of First Order Systems ..... 1 | I. Introduction ..... 2 | II. The connection between symplectic matrices and the Heisenberg commutation relations ..... 2 | III. The connection between the matrix and integral representations of the symplectic group ..... 9 | IV. The symplectic embedding theorem and reflectio..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "I. Introduction ..... 2 II. The connection between symplectic matrices and the Heisenberg commutation relations ..... 2 III. The connection between the matrix and integral representations of the symplectic group ..... 9 IV. The symplectic embedding theorem and reflections ..... 32 V. Complex integra..."
   :line
 )

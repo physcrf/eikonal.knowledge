@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "34-线性代数应该这样学 课后答案（Sheldon Axler）") :attributes (list :heading-level 1 :id "34-线性代数应该这样学-课后答案-sheldon-axler"))
+  (eikonal.base:block-page :heading (list "34-线性代数应该这样学 课后答案（Sheldon Axler）") :attributes (list :heading-level 1 :id "34-线性代数应该这样学-课后答案-sheldon-axler"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -16,13 +16,13 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/sheldon-axler|Sheldon Axler]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ 1/(a+b i)=c+d i. \\] SOLUTION: Multiplying both the numerator and the denominator of the left side of the equation above by \\(a - b i\\) gives \\[ \\frac{a-b i}{a^{2}+b^{2}}=c+d i. \\] Thus we must have \\[ c=\\frac{a}{a^{2}+b^{2}}\\quad and\\quad d=\\frac{-b}{a^{2}+b^{2}}; \\] because a and b are not both ..."
   :line
 )

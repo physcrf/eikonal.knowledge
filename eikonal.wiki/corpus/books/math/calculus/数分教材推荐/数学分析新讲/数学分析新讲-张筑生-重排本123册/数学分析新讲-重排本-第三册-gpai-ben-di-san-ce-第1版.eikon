@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）") :attributes (list :heading-level 1 :id "数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版"))
+  (eikonal.base:block-page :heading (list "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）") :attributes (list :heading-level 1 :id "数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 入门"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/gpai-ben-di-san-ce|GPAI BEN)(DI-SAN CE)]]"
   :line
   "Topic page"
   "wiki:topics/math/卓里奇"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 第五篇 曲线、曲面与微积分 | 第十四章 微分学的几何应用 ..... (3) | § 1 曲线的切线与曲面的切平面 ..... (4) | § 2 曲线的曲率与挠率, 弗莱纳公式 ..... (10) | § 3 曲面的第一与第二基本形式 ..... (22) | 第十五章 第一型曲线积分与第一型曲面积分 ..... (27) | § 1 第一型曲线积分 ..... (27) | § 2 曲面面积与第一型曲面积分 ..... (33) | 第十六章 第二型曲线积分与第二型曲面积分 ..... (46) | § 1 第二型曲线积分 ..... (46) | § 2 曲面的定向与第二型曲面积分 ..... (54) | § 3 格林公式、高斯公式与斯托克斯公式 ..... (70) | § 4 微分形式 ..... (84) | § 5 布劳威尔不动点定理 ..... (92) | §..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 1 曲线的切线与曲面的切平面 ..... (4) § 2 曲线的曲率与挠率, 弗莱纳公式 ..... (10) § 3 曲面的第一与第二基本形式 ..... (22) 第十五章 第一型曲线积分与第一型曲面积分 ..... (27) § 1 第一型曲线积分 ..... (27) § 2 曲面面积与第一型曲面积分 ..... (33) 第十六章 第二型曲线积分与第二型曲面积分 ..... (46) § 1 第二型曲线积分 ..... (46) § 2 曲面的定向与第二型曲面积分 ..... (54) § 3 格林公式、高斯公式与斯托克斯公式 ..... (70)..."
   :line
 )

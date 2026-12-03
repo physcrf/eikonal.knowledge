@@ -4,19 +4,19 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Applied Mathematics Data Compressio; Algebra A Text-Book of Determinants"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "§1 行列式及其性质 // 1 §2 方程组的解法 // 24 第二章 线性变换和二次型 // 59 第三章 群论基础和群的线性表示 // 155 附录 俄国大众数学传统——过去和现在 // 266 编辑手记 // 274..."
   :line
   "1.1 证明方法 ..... 2 1.2 记法 ..... 3 第2章 向量空间与矩阵 ..... 5 2.1 向量与矩阵 ..... 5 2.2 矩阵的秩 ..... 9 2.3 线性方程组 ..... 12 2.4 内积和范数 ..... 14 习题 ..... 16 第3章 变换 ..... 18 3.1 线性变换 ..... 18..."
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/线性变换|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）]]"
   :line
   "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"

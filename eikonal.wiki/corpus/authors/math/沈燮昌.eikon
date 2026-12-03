@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "沈燮昌") :attributes (list :heading-level 1 :id "沈燮昌"))
+  (eikonal.base:block-page :heading (list "沈燮昌") :attributes (list :heading-level 1 :id "沈燮昌"))
   "Books: 1"
   :line
   "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版|复变函数论基础（沈燮昌，第1版）]]"

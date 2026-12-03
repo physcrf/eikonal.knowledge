@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "48-实用微积分 英文版（James S. Walker）") :attributes (list :heading-level 1 :id "48-实用微积分-英文版-james-s-walker"))
+  (eikonal.base:block-page :heading (list "48-实用微积分 英文版（James S. Walker）") :attributes (list :heading-level 1 :id "48-实用微积分-英文版-james-s-walker"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/james-s-walker|James S. Walker]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 1 FUNCTIONS AND CHANGE | 1.1 WHAT IS A FUNCTION? 2 | 1.2 LINEAR FUNCTIONS 8 | 1.3 AVERAGE RATE OF CHANGE AND RELATIVE CHANGE 16 | 1.4 APPLICATIONS OF FUNCTIONS TO ECONOMICS 27 | 1.5 EXPONENTIAL FUNCTIONS 38 | 1.6 THE NATURAL LOGARITHM 46 | 1.7 EXPONENTIAL GROWTH AND DECAY 51 | 1.8 NEW FUNCTIONS FROM OLD 59 | 1.9 PROPORTIONALITY AND POWER FUNCTIONS 64 | 1.10 PERIODIC FUNCTIONS 70 | REVIEW PROBLE..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "## Chapter 2: Rate of Change: The Derivative Chapter 2 presents the key concept of the derivative according to the Rule of Four. The purpose of this chapter is to give the student a practical understanding of the meaning of the derivative and its interpretation as an instantaneous rate of change. St..."
   :line
 )

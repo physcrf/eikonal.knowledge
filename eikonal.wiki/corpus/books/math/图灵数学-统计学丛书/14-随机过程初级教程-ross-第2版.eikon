@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "14-随机过程初级教程（Ross, 第2版）") :attributes (list :heading-level 1 :id "14-随机过程初级教程-ross-第2版"))
+  (eikonal.base:block-page :heading (list "14-随机过程初级教程（Ross, 第2版）") :attributes (list :heading-level 1 :id "14-随机过程初级教程-ross-第2版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 随机过程初步 ..... 1 | 1.1 基本术语、随机变量和分布函数性质的复习 ..... 1 | 1.2 随机过程的两个简单例子 ..... 17 | 1.3 一般随机过程的分类 ..... 21 | 1.4 随机过程的确定 ..... 26 | 初等问题 ..... 27 | 问题 ..... 29 | 附记 ..... 36 | 参考书目 ..... 36"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 基本术语、随机变量和分布函数性质的复习 ..... 1 1.2 随机过程的两个简单例子 ..... 17 1.3 一般随机过程的分类 ..... 21 1.4 随机过程的确定 ..... 26 初等问题 ..... 27 问题 ..... 29 附记 ..... 36 参考书目 ..... 36 第2章 马尔可夫链 ..... 37 2.1 定义 ..... 37..."
   :line
 )

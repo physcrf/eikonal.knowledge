@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
+  (eikonal.base:block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
   "Spin physics, NMR, Ising model, angular momentum"
   :line
   "[[concepts/physics/spin|Concept page]]"

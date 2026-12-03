@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "30-损失模型 从数据到决策（Harry H. Panjer，第2版）") :attributes (list :heading-level 1 :id "30-损失模型-从数据到决策-harry-h-panjer-第2版"))
+  (eikonal.base:block-page :heading (list "30-损失模型 从数据到决策（Harry H. Panjer，第2版）") :attributes (list :heading-level 1 :id "30-损失模型-从数据到决策-harry-h-panjer-第2版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/harry-h-panjer|Harry H. Panjer]]"
   :line
   "Topic page"
   "wiki:topics/math/图灵数学-统计学丛书"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一部分 引言 | 第1章 建模……3 | 1.1 模型化方法……3 | 1.1.1 建模流程……3 | 1.1.2 建模方法的优势……4 | 1.2 本书的结构……5 | 第二部分 精算模型 | 第2章 随机变量……9 | 2.1 引言……9 | 2.2 重要函数和4个模型……10 | 习题……18"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 模型化方法……3 1.1.1 建模流程……3 1.1.2 建模方法的优势……4 1.2 本书的结构……5 第2章 随机变量……9 2.2 重要函数和4个模型……10 第3章 分布函数的数字特征……19 3.2 分位数……25 3.3 生成函数与随机变量和……27 第4章 分布函数的分类与构造……29..."
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "古典数学难题与伽罗瓦理论（徐诚浩）") :attributes (list :heading-level 1 :id "古典数学难题与伽罗瓦理论-徐诚浩"))
+  (eikonal.base:block-page :heading (list "古典数学难题与伽罗瓦理论（徐诚浩）") :attributes (list :heading-level 1 :id "古典数学难题与伽罗瓦理论-徐诚浩"))
   "Topic: group/"
   "Language: CN"
   "Level: 中级"
@@ -15,13 +15,13 @@
   "Source"
   "[[sources/math/algebra/group/古典数学难题与伽罗瓦理论-徐诚浩#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/徐诚浩|徐诚浩]]"
   :line
   "Topic page"
   "wiki:topics/math/group"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1 高次代数方程的求根公式 //1 §2 圆规直尺作图 //10 第2章 群的基本知识 //18 §1 集合与映射 //18 §2 群的定义 //25 §3 变换群与置换群 //29 §4 子群与拉格朗日定理 //38 §5 循环群 //42 §6 正规子群与商群 //49 §7 同态与同构 //56..."
   :line
 )

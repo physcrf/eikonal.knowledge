@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "潘建瑜") :attributes (list :heading-level 1 :id "潘建瑜"))
+  (eikonal.base:block-page :heading (list "潘建瑜") :attributes (list :heading-level 1 :id "潘建瑜"))
   "Books: 1"
   :line
   "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"

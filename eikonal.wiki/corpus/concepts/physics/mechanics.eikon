@@ -4,21 +4,21 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Classical mechanics problem collections"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Other titles in the COURSE OF THEORETICAL PHYSICS by LANDAU and LIFSHITZ Volume 2: The Classical Theory of Fields, 4th Edition Volume 3: Quantum Mechanics (Non-relativistic Theory), 3rd Edition Volume…"
   :line
   "Other Titles in the COURSE OF THEORETICAL PHYSICS by L. D. Landau and E. M. Lifshitz Vol. 1 Mechanics, 3rd edition Vol. 2 The Classical Theory of Fields, 4th edition Vol. 3 Quantum Mechanics – Non-rel…"
   :line
   "COURSE OF THEORETICAL PHYSICS Volume 3 Non-relativistic Theory Third edition, revised and enlarged<｜end▁of▁sentence｜> <--- Page Split ---> Vol. 1. Mechanics, 3rd Ed."
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/mechanics|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/physics/landau-lifshitz/mechanics-landau-lifshitz|Mechanics（Landau, Lifshitz）]]"
   :line
   "[[books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz|Electrodynamics of Continuous Media（Landau, Lifshitz）]]"

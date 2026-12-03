@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "流体力学") :attributes (list :heading-level 1 :id "流体力学"))
+  (eikonal.base:block-page :heading (list "流体力学") :attributes (list :heading-level 1 :id "流体力学"))
   "高等数学引论（第2册）（华罗庚）.md; 复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）.md"
   :line
   "[[concepts/math/流体力学|Concept page]]"

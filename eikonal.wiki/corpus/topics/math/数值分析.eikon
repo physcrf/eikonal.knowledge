@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "数值分析") :attributes (list :heading-level 1 :id "数值分析"))
+  (eikonal.base:block-page :heading (list "数值分析") :attributes (list :heading-level 1 :id "数值分析"))
   "10-应用数值线性代数（Demmel）.md; 矩阵计算讲义（潘建瑜）.md"
   :line
   "[[concepts/math/数值分析|Concept page]]"

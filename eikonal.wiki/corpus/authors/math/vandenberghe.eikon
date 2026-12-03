@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Vandenberghe") :attributes (list :heading-level 1 :id "vandenberghe"))
+  (eikonal.base:block-page :heading (list "Vandenberghe") :attributes (list :heading-level 1 :id "vandenberghe"))
   "Books: 2"
   :line
   "[[books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe|Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）]]"

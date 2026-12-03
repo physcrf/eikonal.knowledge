@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Jean-Philippe Bouchaud") :attributes (list :heading-level 1 :id "jean-philippe-bouchaud"))
+  (eikonal.base:block-page :heading (list "Jean-Philippe Bouchaud") :attributes (list :heading-level 1 :id "jean-philippe-bouchaud"))
   "Books: 1"
   :line
   "[[books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud|A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）]]"

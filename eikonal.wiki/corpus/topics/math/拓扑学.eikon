@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "拓扑学") :attributes (list :heading-level 1 :id "拓扑学"))
+  (eikonal.base:block-page :heading (list "拓扑学") :attributes (list :heading-level 1 :id "拓扑学"))
   "泛函分析（Haim Brezis）.md; 非线性动力学定性理论方法 第二卷（施尔尼科夫）.md"
   :line
   "[[concepts/math/拓扑学|Concept page]]"

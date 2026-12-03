@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "高等数学引论（第4册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第4册-华罗庚"))
+  (eikonal.base:block-page :heading (list "高等数学引论（第4册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第4册-华罗庚"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/华罗庚|华罗庚]]"
   :line
   "Topic page"
   "wiki:topics/math/卓里奇"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "序言 又序……1 | 第一章 线性方程组与行列式(复习提纲)……1 | § 1. 线性方程组……1 | § 2. 消去法……1 | § 3. 消去法的几何解释……3 | § 4. 消去法的力学解释……4 | § 5. 经济平衡……5 | § 6. 线性递归分析……5 | § 7. 行列式……7 | § 8. Vandermonde 行列式……9 | § 9. 对称函数……13 | § 10. 对称函数的基本定理……16 | § 11. 两个代数方程有无公根……17 | § 12. 代数曲线的交点……19 | § 13. 行列式的幂级数……20"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 1. 线性方程组……1 § 2. 消去法……1 § 3. 消去法的几何解释……3 § 4. 消去法的力学解释……4 § 5. 经济平衡……5 § 6. 线性递归分析……5 § 7. 行列式……7 § 8. Vandermonde 行列式……9 § 9. 对称函数……13 § 10. 对称函数的基本定理……16..."
   :line
 )

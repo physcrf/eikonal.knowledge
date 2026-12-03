@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "固体物理导论（Kittel）") :attributes (list :heading-level 1 :id "固体物理导论-kittel"))
+  (eikonal.base:block-page :heading (list "固体物理导论（Kittel）") :attributes (list :heading-level 1 :id "固体物理导论-kittel"))
   "Topic: many-body"
   "Pages: 474"
   "Size: 1426437 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "(原著第八版) [美] C. 基泰尔 (CHARLES KITTEL) 著 项金钟 吴兴惠 译 EIGHTH EDITION Introduction to Solid State Physics"
   :line
 )

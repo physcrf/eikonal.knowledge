@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Weber") :attributes (list :heading-level 1 :id "weber"))
+  (eikonal.base:block-page :heading (list "Weber") :attributes (list :heading-level 1 :id "weber"))
   "Books: 2"
   :line
   "[[books/math/handbook/weber-equation-hermite-in|Weber Equation（Hermite in）]]"

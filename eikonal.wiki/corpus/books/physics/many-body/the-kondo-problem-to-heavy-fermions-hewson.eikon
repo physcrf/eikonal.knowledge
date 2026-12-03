@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "The Kondo Problem to Heavy Fermions（Hewson）") :attributes (list :heading-level 1 :id "the-kondo-problem-to-heavy-fermions-hewson"))
+  (eikonal.base:block-page :heading (list "The Kondo Problem to Heavy Fermions（Hewson）") :attributes (list :heading-level 1 :id "the-kondo-problem-to-heavy-fermions-hewson"))
   "Topic: many-body"
   "Pages: 460"
   "Size: 1093200 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> The behaviour of magnetic impurities in metals has posed problems to challenge the condensed matter theorist over the past thirty years. This book deals with the concepts and techniques which have been developed to meet this ch"
   :line
 )

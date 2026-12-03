@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "单纯形法") :attributes (list :heading-level 1 :id "单纯形法"))
+  (eikonal.base:block-page :heading (list "单纯形法") :attributes (list :heading-level 1 :id "单纯形法"))
   "Linear and Nonlinear Programming（Da; Nonlinear Programming Theory and Al"
   :line
   "[[concepts/math/单纯形法|Concept page]]"

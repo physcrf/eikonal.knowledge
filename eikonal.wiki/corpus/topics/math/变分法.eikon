@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "变分法") :attributes (list :heading-level 1 :id "变分法"))
+  (eikonal.base:block-page :heading (list "变分法") :attributes (list :heading-level 1 :id "变分法"))
   "Matrix Analysis（Rajendra Bhatia, 2n; Applied Functional Analysis（Eberhar"
   :line
   "[[concepts/math/变分法|Concept page]]"

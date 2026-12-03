@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Sauer") :attributes (list :heading-level 1 :id "sauer"))
+  (eikonal.base:block-page :heading (list "Sauer") :attributes (list :heading-level 1 :id "sauer"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版|41-数值分析（Sauer，第1版）]]"

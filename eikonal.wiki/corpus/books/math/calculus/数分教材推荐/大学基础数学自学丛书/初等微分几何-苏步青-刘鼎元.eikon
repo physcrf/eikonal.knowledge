@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "初等微分几何（苏步青, 刘鼎元）") :attributes (list :heading-level 1 :id "初等微分几何-苏步青-刘鼎元"))
+  (eikonal.base:block-page :heading (list "初等微分几何（苏步青, 刘鼎元）") :attributes (list :heading-level 1 :id "初等微分几何-苏步青-刘鼎元"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 入门"
@@ -15,17 +15,17 @@
   "Source"
   "[[sources/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/刘鼎元|刘鼎元]]"
   "[[authors/math/苏步青|苏步青]]"
   :line
   "Topic page"
   "wiki:topics/math/卓里奇"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "序言 | 编者的话 | 第一章 空间曲线论 | 第一节 空间曲线的表示式 ..... 1 | 1.1 参数方程 ..... 1 | 1.2 向量方程 ..... 1 | 习题 ..... 1 | 第二节 向量函数 ..... 7 | 2.1 向量代数 ..... 7 | 习题二 ..... 7 | 2.2 向量函数的极限 ..... 8 | 2.3 向量函数的微分 ..... 14 | 2.4 向量函数的积分 ..... 18 | 2.5 向量微分方程 ..... 3 | 2.6 特殊向量函数 ..... 21"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第一节 空间曲线的表示式 ..... 1 1.1 参数方程 ..... 1 1.2 向量方程 ..... 1 第二节 向量函数 ..... 7 2.1 向量代数 ..... 7 习题二 ..... 7 2.2 向量函数的极限 ..... 8 2.3 向量函数的微分 ..... 14 2.4 向量函数的积分 ..... 18 2.5 向量微分方程 ..... 3..."
   :line
 )

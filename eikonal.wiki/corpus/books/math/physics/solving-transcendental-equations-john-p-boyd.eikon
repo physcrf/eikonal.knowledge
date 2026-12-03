@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Solving Transcendental Equations（John P. Boyd）") :attributes (list :heading-level 1 :id "solving-transcendental-equations-john-p-boyd"))
+  (eikonal.base:block-page :heading (list "Solving Transcendental Equations（John P. Boyd）") :attributes (list :heading-level 1 :id "solving-transcendental-equations-john-p-boyd"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -15,17 +15,17 @@
   "Source"
   "[[sources/math/physics/solving-transcendental-equations-john-p-boyd#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/john-p-boyd|John P. Boyd]]"
   "[[authors/math/boyd|Boyd]]"
   :line
   "Topic page"
   "wiki:topics/math/physics"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xiii | Notation xvii | I Introduction and Overview 1 | 1 Introduction: Key Themes in Rootfinding 3 | 1.1 Statement of the Problem 3 | 1.2 An Elementary Example: Polynomializing Transcendental Functions 4 | 1.3 The Shakespeare–Weierstrass Principle: A Transcendental Function Is a Polynomial in Disguise 5 | 1.4 Applications 6 | 1.5 Key Themes 9 | 1.6 Extensions and Nonextensions to Multivari..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA353.T7B69 2014 515'.22--dc23 siam is a registered trademark. ## Contents Preface xiii Notation xvii I Introduction and Overview 1 1 Introduction: Key Themes in Rootfinding 3 1.1 Statement of the Problem 3 1.2 An Elementary Example: Polynomializing Transcendental Functions 4..."
   :line
 )

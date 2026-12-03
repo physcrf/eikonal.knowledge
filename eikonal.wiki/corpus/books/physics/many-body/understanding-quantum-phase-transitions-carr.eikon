@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Understanding Quantum Phase Transitions（Carr）") :attributes (list :heading-level 1 :id "understanding-quantum-phase-transitions-carr"))
+  (eikonal.base:block-page :heading (list "Understanding Quantum Phase Transitions（Carr）") :attributes (list :heading-level 1 :id "understanding-quantum-phase-transitions-carr"))
   "Topic: many-body"
   "Pages: 752"
   "Size: 1819139 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QUANTUM PHASE TRANSITIONS LINCOLN D. CARR<｜end▁of▁sentence｜> <--- Page Split ---> Understanding Quantum Phase Transitions<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

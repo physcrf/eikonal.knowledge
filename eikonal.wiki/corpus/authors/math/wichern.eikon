@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Wichern") :attributes (list :heading-level 1 :id "wichern"))
+  (eikonal.base:block-page :heading (list "Wichern") :attributes (list :heading-level 1 :id "wichern"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版|实用多元统计分析（Johnson & Wichern，第6版）]]"

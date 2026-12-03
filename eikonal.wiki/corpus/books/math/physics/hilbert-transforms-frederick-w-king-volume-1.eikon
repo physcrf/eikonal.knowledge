@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Hilbert Transforms（Frederick W. King，Volume 1）") :attributes (list :heading-level 1 :id "hilbert-transforms-frederick-w-king-volume-1"))
+  (eikonal.base:block-page :heading (list "Hilbert Transforms（Frederick W. King，Volume 1）") :attributes (list :heading-level 1 :id "hilbert-transforms-frederick-w-king-volume-1"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/physics/hilbert-transforms-frederick-w-king-volume-1#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/frederick-w-king|Frederick W. King]]"
   :line
   "Topic page"
   "wiki:topics/math/physics"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Notes | Exercises | 23 Some further applications of Hilbert transforms | 23.1 Introduction | 23.2 Hilbert transform spectroscopy | 23.2.1 The Josephson junction | 23.2.2 Absorption enhancement | 23.3 The phase retrieval problem | 23.4 X-ray crystallography | 23.5 Electron-atom scattering | 23.5.1 Potential scattering | 23.5.2 Dispersion relations for potential scattering | 23.5.3 Dispersion relati..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA432.K56 2008 515'.723–dc22 2008013534 ISBN 978-0-521-88762-5 Cambridge University Press has no responsibility for the persistence or accuracy of URLs for external or third-party internet websites referred to in this publication, and does not guarantee that any content on such websites is, or will ..."
   :line
 )

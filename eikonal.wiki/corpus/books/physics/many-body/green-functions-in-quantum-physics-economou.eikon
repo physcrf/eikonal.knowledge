@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Green Functions in Quantum Physics（Economou）") :attributes (list :heading-level 1 :id "green-functions-in-quantum-physics-economou"))
+  (eikonal.base:block-page :heading (list "Green Functions in Quantum Physics（Economou）") :attributes (list :heading-level 1 :id "green-functions-in-quantum-physics-economou"))
   "Topic: many-body"
   "Pages: 477"
   "Size: 1265056 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "E. N. Economou in Quantum Physics Third Edition<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> Series Editors: M. Cardona P. Fulde K. von Klitzing R. Merlin H.-J. Queisser H. Störmer 90 Earlier and Recent Aspects of Superconductivity"
   :line
 )

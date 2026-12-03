@@ -4,17 +4,17 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "optimazition") :attributes (list :heading-level 1 :id "optimazition"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "optimazition") :attributes (list :heading-level 1 :id "optimazition"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/optimazition|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228|Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）]]"
   :line
   "[[books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al|Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）]]"

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "微积分学教程 第一卷（第8版）") :attributes (list :heading-level 1 :id "微积分学教程-第一卷-第8版"))
+  (eikonal.base:block-page :heading (list "微积分学教程 第一卷（第8版）") :attributes (list :heading-level 1 :id "微积分学教程-第一卷-第8版"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/卓里奇"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "绪论 实数 ..... 1 | §1. 有理数域 ..... 1 | 1. 前言 (1) 2. 有理数域的序 (2) 3. 有理数的加法及减法 (2) 4. 有理数的乘法及除法 (4) 5. 阿基米德公理 (5) | §2. 无理数的导入·实数域的序 ..... 6 | 6. 无理数的定义 (6) 7. 实数域的序 (8) 8. 辅助命题 (9) 9. 用无限小数来表示实数 (10) 10. 实数域的连续性 (12) 11. 数集的界 (12) | §3. 实数的算术运算 ..... 15 | 12. 实数的和的定义 (15) 13. 加法的性质 (16) 14. 实数的积的定义 (17) 15. 乘法的性质 (18) 16. 结论 (19) 17. 绝对值 (20) | §4. 实数的其他性质及应用 ..... 21 | 18. 根的存在·以有理数为指数的幂 (21) 19. 以任意实数..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1. 前言 (1) 2. 有理数域的序 (2) 3. 有理数的加法及减法 (2) 4. 有理数的乘法及除法 (4) 5. 阿基米德公理 (5) §2. 无理数的导入·实数域的序 ..... 6 6. 无理数的定义 (6) 7. 实数域的序 (8) 8. 辅助命题 (9) 9. 用无限小数来表示实数 (10) 10. 实数域的连续性 (12) 11. 数集的界 (12) §3. 实数的算术运算 ..... 15 12. 实数的和的定义 (15) 13. 加法的性质 (16) 14. 实数的积的定义 (17) 15. 乘法的性质 (18) 16. 结论 (19) 17. 绝对值 (20) §4. ..."
   :line
 )

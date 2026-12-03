@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "John N. Tsitsiklis") :attributes (list :heading-level 1 :id "john-n-tsitsiklis"))
+  (eikonal.base:block-page :heading (list "John N. Tsitsiklis") :attributes (list :heading-level 1 :id "john-n-tsitsiklis"))
   "Books: 1"
   :line
   "[[books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis|Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）]]"

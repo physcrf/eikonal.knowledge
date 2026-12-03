@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）") :attributes (list :heading-level 1 :id "非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed"))
+  (eikonal.base:block-page :heading (list "非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）") :attributes (list :heading-level 1 :id "非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed"))
   "Topic: functional"
   "Language: EN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/functional"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Introduction to the Subject 1 | General Basic Ideas 4 | CHAPTER 37 | Introductory Typical Examples 12 | §37.1. Real Functions in  \\( R^{1} \\)  13 | §37.2. Convex Functions in  \\( R^{1} \\)  15 | §37.3. Real Functions in  \\( R^{N} \\) , Lagrange Multipliers, Saddle Points, and Critical Points 16 | §37.4. One-Dimensional Classical Variational Problems and Ordinary Differential Equations, Legendre Tran..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§37.2. Convex Functions in  \\( R^{1} \\)  15 §37.3. Real Functions in  \\( R^{N} \\) , Lagrange Multipliers, Saddle Points, and Critical Points 16 §37.4. One-Dimensional Classical Variational Problems and Ordinary Differential Equations, Legendre Transformations, the Hamilton–Jacobi Differential Equati..."
   :line
 )

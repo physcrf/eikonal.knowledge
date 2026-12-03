@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Peter A. Carruthers") :attributes (list :heading-level 1 :id "peter-a-carruthers"))
+  (eikonal.base:block-page :heading (list "Peter A. Carruthers") :attributes (list :heading-level 1 :id "peter-a-carruthers"))
   "Books: 1"
   :line
   "[[books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13|Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）]]"

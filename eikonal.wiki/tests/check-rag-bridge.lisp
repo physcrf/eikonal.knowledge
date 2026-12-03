@@ -5,9 +5,9 @@
        (path (write-file
               (merge-pathnames "bridge.eikon" directory)
               (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-title: Bridge~%(eikonal.base:document~%  ~a~%  ~s~%  ~a~%  ~s~%)~%"
-                      "(eikonal.base:make-block-page :heading (list \"p. 1\") :attributes (list :heading-level 6 :id \"p-1\"))"
+                      "(eikonal.base:block-page :heading (list \"p. 1\") :attributes (list :heading-level 6 :id \"p-1\"))"
                       "Alpha text."
-                      "(eikonal.base:make-block-page :heading (list \"p. 2\") :attributes (list :heading-level 6 :id \"p-2\"))"
+                      "(eikonal.base:block-page :heading (list \"p. 2\") :attributes (list :heading-level 6 :id \"p-2\"))"
                       "Beta text.")))
        (corpus (scan-corpus directory))
        (page (first (wiki-corpus-pages corpus)))

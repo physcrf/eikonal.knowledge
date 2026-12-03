@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "紧性") :attributes (list :heading-level 1 :id "紧性"))
+  (eikonal.base:block-page :heading (list "紧性") :attributes (list :heading-level 1 :id "紧性"))
   "Applied Functional Analysis（Eberhar; Lie Groups, Lie Algebras, and Repre"
   :line
   "[[concepts/math/紧性|Concept page]]"

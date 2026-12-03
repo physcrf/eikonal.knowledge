@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）") :attributes (list :heading-level 1 :id "algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar"))
+  (eikonal.base:block-page :heading (list "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）") :attributes (list :heading-level 1 :id "algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar"))
   "Topic: determinant/"
   "Language: EN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/determinant"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## PART I | DETERMINANTS | PRELIMINARY NOTE: NUMBER, NUMBER FIELDS, AND MATRICES . . . . . . . . . . . . . . . . . . . . 1 | I. ELEMENTARY PROPERTIES OF DETERMINANTS . . . . . . . . . . . . . . . . . . . . 5 | II. THE MINORS OF A DETERMINANT . . . . . . . . . . . . . . . . . . . . 28 | III. THE PRODUCT OF TWO DETERMINANTS . . . . . . . . . . . . . . . . . . . . 41 | IV. JACOBI'S THEOREM AND ITS EX..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ \\Delta=\\left|\\begin{array}{cccc}{{{87}}}&{{{42}}}&{{{3}}}&{{{-1}}} \\\\{{{45}}}&{{{18}}}&{{{7}}}&{{{4}}} \\\\{{{50}}}&{{{17}}}&{{{3}}}&{{{-5}}} \\\\{{{91}}}&{{{9}}}&{{{6}}}&{{{0}}} \\\\\\end{array}\\right|. \\] The working that follows is an illustration of how one may deal with an isolated numerical determ..."
   :line
 )

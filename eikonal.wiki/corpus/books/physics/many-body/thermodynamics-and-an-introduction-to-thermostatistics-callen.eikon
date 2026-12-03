@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Thermodynamics and an Introduction to Thermostatistics（Callen）") :attributes (list :heading-level 1 :id "thermodynamics-and-an-introduction-to-thermostatistics-callen"))
+  (eikonal.base:block-page :heading (list "Thermodynamics and an Introduction to Thermostatistics（Callen）") :attributes (list :heading-level 1 :id "thermodynamics-and-an-introduction-to-thermostatistics-callen"))
   "Topic: many-body"
   "Pages: 511"
   "Size: 1087197 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/many-body"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "AND AN INTRODUCTION TO THERMOSTATISTICS SECOND EDITION HERBERT B. CALLEN<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> AND AN INTRODUCTION TO THERMOSTATISTICS"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
+  (eikonal.base:block-page :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
   "22-运筹学导论 初级篇（第8版）.md"
   :line
   "[[concepts/math/运筹学|Concept page]]"

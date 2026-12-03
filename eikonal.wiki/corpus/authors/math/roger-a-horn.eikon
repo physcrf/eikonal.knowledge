@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Roger A. Horn") :attributes (list :heading-level 1 :id "roger-a-horn"))
+  (eikonal.base:block-page :heading (list "Roger A. Horn") :attributes (list :heading-level 1 :id "roger-a-horn"))
   "Books: 1"
   :line
   "[[books/math/algebra/linear/矩阵分析-roger-a-horn|矩阵分析（Roger A. Horn）]]"

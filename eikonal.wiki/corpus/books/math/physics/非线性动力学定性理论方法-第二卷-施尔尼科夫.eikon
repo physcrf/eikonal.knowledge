@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "非线性动力学定性理论方法 第二卷（施尔尼科夫）") :attributes (list :heading-level 1 :id "非线性动力学定性理论方法-第二卷-施尔尼科夫"))
+  (eikonal.base:block-page :heading (list "非线性动力学定性理论方法 第二卷（施尔尼科夫）") :attributes (list :heading-level 1 :id "非线性动力学定性理论方法-第二卷-施尔尼科夫"))
   "Topic: physics"
   "Language: CN"
   "Level: 中级"
@@ -15,13 +15,13 @@
   "Source"
   "[[sources/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/施尔尼科夫|施尔尼科夫]]"
   :line
   "Topic page"
   "wiki:topics/math/physics"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "《俄罗斯数学教材选译》序 | 中文版序 | 译者序 | 第二卷引言 | 第 7 章 结构稳定系统 ..... 303 | 7.1 平面上的粗系统. Andronov-Pontryagin 定理 ..... 304 | 7.2 中心运动的集合 ..... 307 | 7.3 中心运动的一般分类 ..... 310 | 7.4 关于高阶动力系统粗性的说明 ..... 314 | 7.5 Morse-Smale 系统 ..... 317 | 7.6 Morse-Smale 系统的一些性质 ..... 321 | 第 8 章 动力系统的分支 ..... 327 | 8.1 一阶非粗系统 ..... 328 | 8.2 关于高维系统分支的说明 ..... 333 | 8.3 结构不稳定的同宿和异宿轨道. 拓扑等价性的模数 ..... 335"
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Theory of Quantum Transport at Nanoscale（Ryndyk）") :attributes (list :heading-level 1 :id "theory-of-quantum-transport-at-nanoscale-ryndyk"))
+  (eikonal.base:block-page :heading (list "Theory of Quantum Transport at Nanoscale（Ryndyk）") :attributes (list :heading-level 1 :id "theory-of-quantum-transport-at-nanoscale-ryndyk"))
   "Topic: dynamics"
   "Pages: 251"
   "Size: 574677 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/dynamics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Dmitry A. Ryndyk Quantum Transport at Nanoscale An Introduction<｜end▁of▁sentence｜> <--- Page Split ---> Volume 184"
   :line
 )

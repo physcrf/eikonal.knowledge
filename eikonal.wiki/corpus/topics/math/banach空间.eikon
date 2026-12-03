@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Banach空间") :attributes (list :heading-level 1 :id "banach空间"))
+  (eikonal.base:block-page :heading (list "Banach空间") :attributes (list :heading-level 1 :id "banach空间"))
   "Applied Functional Analysis（Eberhar; 泛函分析（Haim Brezis）.md"
   :line
   "[[concepts/math/banach空间|Concept page]]"

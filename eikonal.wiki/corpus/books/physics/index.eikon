@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "physics books") :attributes (list :heading-level 1 :id "index"))
+  (eikonal.base:block-page :heading (list "physics books") :attributes (list :heading-level 1 :id "index"))
   "Total: 142"
   :line
   "[[books/physics/computation/分子模拟的理论与实践-陈正隆|分子模拟的理论与实践（陈正隆）]]"

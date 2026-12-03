@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "B. И. Смирнов") :attributes (list :heading-level 1 :id "b-и-смирнов"))
+  (eikonal.base:block-page :heading (list "B. И. Смирнов") :attributes (list :heading-level 1 :id "b-и-смирнов"))
   "Books: 10"
   :line
   "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第一卷-b-и-смирнов|斯米尔诺夫高等数学 第一卷（B. И. Смирнов）]]"

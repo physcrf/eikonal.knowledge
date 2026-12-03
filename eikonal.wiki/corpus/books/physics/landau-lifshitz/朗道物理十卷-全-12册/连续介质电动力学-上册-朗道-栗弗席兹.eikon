@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "连续介质电动力学 上册（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "连续介质电动力学-上册-朗道-栗弗席兹"))
+  (eikonal.base:block-page :heading (list "连续介质电动力学 上册（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "连续介质电动力学-上册-朗道-栗弗席兹"))
   "Topic: landau-lifshitz"
   "Pages: 294"
   "Size: 545740 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/landau-lifshitz"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "序言 主要符号 第一章 导体的静电学 § 1. 导体的静电 § 2. 导体的静电场能量 § 3. 静电学问题的解法"
   :line
 )

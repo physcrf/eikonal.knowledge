@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "数据压缩") :attributes (list :heading-level 1 :id "数据压缩"))
+  (eikonal.base:block-page :heading (list "数据压缩") :attributes (list :heading-level 1 :id "数据压缩"))
   "Applied Mathematics Data Compressio"
   :line
   "[[concepts/math/数据压缩|Concept page]]"

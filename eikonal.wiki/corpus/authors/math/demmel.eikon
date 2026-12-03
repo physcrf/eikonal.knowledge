@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Demmel") :attributes (list :heading-level 1 :id "demmel"))
+  (eikonal.base:block-page :heading (list "Demmel") :attributes (list :heading-level 1 :id "demmel"))
   "Books: 1"
   :line
   "[[books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel|10-应用数值线性代数（Demmel）]]"

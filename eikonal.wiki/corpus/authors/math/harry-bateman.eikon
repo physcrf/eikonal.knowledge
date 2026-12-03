@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Harry Bateman") :attributes (list :heading-level 1 :id "harry-bateman"))
+  (eikonal.base:block-page :heading (list "Harry Bateman") :attributes (list :heading-level 1 :id "harry-bateman"))
   "Books: 2"
   :line
   "[[books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics|Volume 1（Harry Bateman Lale Professor of Mathematics）]]"

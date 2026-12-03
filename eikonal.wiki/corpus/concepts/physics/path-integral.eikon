@@ -4,21 +4,21 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "path integral") :attributes (list :heading-level 1 :id "path-integral"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "path integral") :attributes (list :heading-level 1 :id "path-integral"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Path integrals, Feynman integrals, quantum mechanics"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Richard MacKenzie \\( ^{\\dagger} \\) Laboratoire René-J.-A.-Lévesque Université de Montréal Montréal, QC H3C 3J7 Canada UdeM-GPP-TH-00-71 These lectures are intended as an introduction to the technique …"
   :line
   "Path Integrals in Physics Volume I Stochastic Processes and Quantum Mechanics<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> Volume I …"
   :line
   "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets<｜end▁of▁sentence｜> <--- Page Split ---> in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets…"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/physics/path-integral|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff|Path Integral Approach to Quantum Physics（Roepstorff）]]"
   :line
   "[[books/physics/path-integral/modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn|Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）]]"

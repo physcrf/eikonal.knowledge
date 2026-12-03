@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Path Integrals in Physics Vol 1（Chaichian, Demichev）") :attributes (list :heading-level 1 :id "path-integrals-in-physics-vol-1-chaichian-demichev"))
+  (eikonal.base:block-page :heading (list "Path Integrals in Physics Vol 1（Chaichian, Demichev）") :attributes (list :heading-level 1 :id "path-integrals-in-physics-vol-1-chaichian-demichev"))
   "Topic: path integral"
   "Pages: 346"
   "Size: 1030561 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/path-integral"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Path Integrals in Physics Volume I Stochastic Processes and Quantum Mechanics<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> Volume I Stochastic Processes and Quantum Mechanics M Chaichian"
   :line
 )

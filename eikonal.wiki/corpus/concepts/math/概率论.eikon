@@ -4,21 +4,21 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "概率论") :attributes (list :heading-level 1 :id "概率论"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "概率论") :attributes (list :heading-level 1 :id "概率论"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "04-实用非参数统计（第3版）.md; 15-分形几何（第2版）.md"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "1.2 计数基本法则……1 1.5 多项式系数……7 *1.6 方程的整数解个数……9 第2章 概率论公理化……19 2.2 样本空间和事件……19 2.3 概率论公理……22 2.4 几个简单命题……24 2.5 等可能结果的样本空间……28 *2.6 概率：连续集函数……37 2.7 概率：确信程度的度量……40..."
   :line
   "1.1 集合论基础 ..... 3 1.2 函数和极限 ..... 6 1.3 测度和质量分布 ..... 10 1.4 有关概率论的注记 ..... 16 1.5 注记和参考文献 ..... 23 第2章 豪斯多夫测度和维数 ..... 26 2.1 豪斯多夫测度 ..... 26 2.2 豪斯多夫维数 ..... 29 2.3 豪斯多夫维数的计算——简单的例子 ..... 32 *2.4 豪斯…"
   :line
   "直观的背景 ..... 1 §2 概率分布 ..... 3 §3 测度论观点下的概率论 (2) 逻辑的构成 ..... 7 §4 分布函数、特征函数、均值和方差 ..... 9 §5 随机过程 ..... 16 第 2 章 可加过程 ..... 17 §6 可加过程的定义 ..... 17 §7 可加过程的例子 ..... 18 §8 关于独立随机变量之和的不等式 ..... 20..."
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/概率论|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版|概率论与数理统计基础（严士健，第1版）]]"
   :line
   "[[books/math/stochastic/概率-第1卷-施利亚耶夫|概率 第1卷（施利亚耶夫）]]"

@@ -4,19 +4,19 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "2. One-variable Differential Calculus ..... 546 3. Integration. Introduction to Several Variables ..... 547 4. Differential Calculus of Several Variables ..... 549<｜end▁of▁sentence｜> Examination Topics ..... 551 1. First Semester ..... 551 1.1. Introduction and One-var"
   :line
   "摘录自 [[books/math/calculus/mathematical-analysis-i-zorich|Mathematical Analysis I（Zorich）]]"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "2. One-variable Differential Calculus ..... 546 3. Integration. Introduction to Several Variables ..... 547 4. Differential Calculus of Several Variables ..... 549<｜end▁of▁sentence｜> Examination Topic…"
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/calculus|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/calculus/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
   :line
   "[[books/math/calculus/a-treatise-on-differential-equations-forsyth-1888|A Treatise on Differential Equations（Forsyth, 1888）]]"

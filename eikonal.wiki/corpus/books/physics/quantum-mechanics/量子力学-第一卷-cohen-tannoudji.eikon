@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "量子力学 第一卷（Cohen-Tannoudji）") :attributes (list :heading-level 1 :id "量子力学-第一卷-cohen-tannoudji"))
+  (eikonal.base:block-page :heading (list "量子力学 第一卷（Cohen-Tannoudji）") :attributes (list :heading-level 1 :id "量子力学-第一卷-cohen-tannoudji"))
   "Topic: quantum-mechanics"
   "Pages: 936"
   "Size: 2085051 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/quantum-mechanics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1997年诺贝尔物理学奖获得者 C. COHEN-TANNOUDJI 著作选译 第一辑 MÉCANIQUE QUANTIQUE TOME I 量子力学（第一卷） C. Cohen-Tannoudji B. Diu F. Laloe 著 刘家谟 陈星奎 译 高等教育出版社<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

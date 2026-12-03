@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Moser") :attributes (list :heading-level 1 :id "moser"))
+  (eikonal.base:block-page :heading (list "Moser") :attributes (list :heading-level 1 :id "moser"))
   "Books: 1"
   :line
   "[[books/math/physics/notes-on-dynamical-systems-moser-zehnder|Notes on Dynamical Systems（Moser & Zehnder）]]"

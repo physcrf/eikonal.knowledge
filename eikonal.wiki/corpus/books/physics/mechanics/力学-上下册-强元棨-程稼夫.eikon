@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "力学（上下册）（强元棨，程稼夫）") :attributes (list :heading-level 1 :id "力学-上下册-强元棨-程稼夫"))
+  (eikonal.base:block-page :heading (list "力学（上下册）（强元棨，程稼夫）") :attributes (list :heading-level 1 :id "力学-上下册-强元棨-程稼夫"))
   "Topic: mechanics"
   "Pages: 1091"
   "Size: 2460582 bytes"
@@ -15,7 +15,7 @@
   "Topic page"
   "wiki:topics/physics/mechanics"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "物理学大题典 力学 上册 A Grand Dictionary of Physics Problems And Solutions 强元荣 程稼夫 / 编著 科学出版社 www.sciencep.com<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

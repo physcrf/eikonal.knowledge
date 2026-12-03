@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "随机过程论（布林斯基, 施利亚耶夫）") :attributes (list :heading-level 1 :id "随机过程论-布林斯基-施利亚耶夫"))
+  (eikonal.base:block-page :heading (list "随机过程论（布林斯基, 施利亚耶夫）") :attributes (list :heading-level 1 :id "随机过程论-布林斯基-施利亚耶夫"))
   "Topic: stochastic"
   "Language: CN"
   "Level: 入门"
@@ -15,17 +15,17 @@
   "Source"
   "[[sources/math/stochastic/随机过程论-布林斯基-施利亚耶夫#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/施利亚耶夫|施利亚耶夫]]"
   "[[authors/math/布林斯基|布林斯基]]"
   :line
   "Topic page"
   "wiki:topics/math/stochastic"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《俄罗斯数学教材选译》序 | ## 前言 | ## 基本符号 | ## 第一章 随机过程. 随机过程的分布 | 随机过程论的研究对象，一些问题。随机元及其分布，单调类定理，概率空间的完全化，可测映射的极限，构造具有给定分布的独立随机变量族，部分和过程，经验测度，更新过程，克拉默－卢恩伯格保险模型，泊松随机测度，柱集 \\( \\sigma \\) -代数 \\( B_{T} \\) 。随机函数作为随机元族，又可作为一个随机映射，随机函数的有限维分布，关于柯尔莫戈洛夫相容性定理，空间 \\( (\\mathbb{R}^{n},\\mathcal{B}(\\mathbb{R}^{n})) \\) 上测度的特征函数，用特征函数来表述在欧几里得空间（欧氏空间）上测度的相容性条件，对无穷大 \\( T_{1} \\) ， \\( B_{T} \\) 的描述，连续轨道过程，测度投影的相容性，等价的随机函数，可测过程。 | ..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "简单随机函数对维纳过程的随机积分．对适应博雷尔可测随机函数的伊滕随机积分的构造．随机积分的性质．伊滕变量替换公式．朗之万方程．奥恩斯坦－乌伦贝克过程．随机微分方程强解的存在、唯一性定理．随机微分方程解的马氏性． 附录 1 柯尔莫戈洛夫定理的证明．……288 附录 2 普罗霍洛夫定理的证明．……294 附录 3 林德伯格－杜布定理的证明．……298 附录 4 博赫纳－辛钦定理的证明．……307 附录 5 柯尔莫戈洛夫－塞格定理的证明．……310 附录 6 布朗运动族的强马氏性的证明．……315 附录 7 狄利克雷问题的概率解．……325 附录 8 大偏差．……336..."
   :line
 )

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "有限差分") :attributes (list :heading-level 1 :id "有限差分"))
+  (eikonal.base:block-page :heading (list "有限差分") :attributes (list :heading-level 1 :id "有限差分"))
   "Chebyshev and Fourier Spectral Meth"
   :line
   "[[concepts/math/有限差分|Concept page]]"

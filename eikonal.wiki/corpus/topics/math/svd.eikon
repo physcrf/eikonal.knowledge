@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "SVD") :attributes (list :heading-level 1 :id "svd"))
+  (eikonal.base:block-page :heading (list "SVD") :attributes (list :heading-level 1 :id "svd"))
   "Applied Mathematics Data Compressio; Matrix Computations 4th（2013）.md"
   :line
   "[[concepts/math/svd|Concept page]]"

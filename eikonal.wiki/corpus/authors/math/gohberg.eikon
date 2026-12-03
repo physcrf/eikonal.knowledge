@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Gohberg") :attributes (list :heading-level 1 :id "gohberg"))
+  (eikonal.base:block-page :heading (list "Gohberg") :attributes (list :heading-level 1 :id "gohberg"))
   "Books: 2"
   :line
   "[[books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster|Matrices and Indefinite Scalar Products（Gohberg, Lancaster）]]"

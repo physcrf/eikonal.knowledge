@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "度量空间") :attributes (list :heading-level 1 :id "度量空间"))
+  (eikonal.base:block-page :heading (list "度量空间") :attributes (list :heading-level 1 :id "度量空间"))
   "Applied Mathematics Data Compressio; 16-实分析习题集（Owen Burkinshaw，第2版）.md"
   :line
   "[[concepts/math/度量空间|Concept page]]"

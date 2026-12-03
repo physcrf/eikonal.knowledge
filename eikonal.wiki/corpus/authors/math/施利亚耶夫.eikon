@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "施利亚耶夫") :attributes (list :heading-level 1 :id "施利亚耶夫"))
+  (eikonal.base:block-page :heading (list "施利亚耶夫") :attributes (list :heading-level 1 :id "施利亚耶夫"))
   "Books: 4"
   :line
   "[[books/math/stochastic/概率-第1卷-施利亚耶夫|概率 第1卷（施利亚耶夫）]]"

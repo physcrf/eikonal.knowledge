@@ -4,21 +4,21 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "极限") :attributes (list :heading-level 1 :id "极限"))
-  (eikonal.base:make-block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+  (eikonal.base:block-page :heading (list "极限") :attributes (list :heading-level 1 :id "极限"))
+  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 15-分形几何（第2版）.md"
   :line
-  (eikonal.base:make-block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "习题 1-1 映射与函数 ..... 3 习题 1-2 数列的极限 ..... 12 习题 1-3 函数的极限 ..... 16 习题 1-4 无穷小与无穷大 ..... 20 习题 1-5 极限运算法则 ..... 23 习题 1-6 极限存在准则 两个重要极限 ..... 27 习题 1-7 无穷小的比较 ..... 29 习题 1-8 函数的连续性与间断点 ..... 31 习题 1-9 连…"
   :line
   "## 第二章 数列的极限 第一节 极限相谈……94 1.2 初步认识……99 2.1 早期的极限问题……94 1.3 数列……100 第二节 数列的极限 …… 103 2.1 数列的极限 …… 103 2.2 几何解释(点列的设 2.3 例题 …… 108 2.4 关于收敛数列的几点..."
   :line
   "第一节 空间曲线的表示式 ..... 1 1.1 参数方程 ..... 1 1.2 向量方程 ..... 1 第二节 向量函数 ..... 7 2.1 向量代数 ..... 7 习题二 ..... 7 2.2 向量函数的极限 ..... 8 2.3 向量函数的微分 ..... 14 2.4 向量函数的积分 ..... 18 2.5 向量微分方程 ..... 3..."
   :line
-  (eikonal.base:make-block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
   "[[topics/math/极限|Topic page]]"
   :line
-  (eikonal.base:make-block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
   "[[books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版|高等数学习题全解指南 上册（同济七版，第7版）]]"
   :line
   "[[books/math/algebra/同济/高等数学教材-上册-第七版|高等数学教材 上册（第七版）]]"

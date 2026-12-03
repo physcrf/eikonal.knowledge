@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）") :attributes (list :heading-level 1 :id "chebyshev-polynomials-theodore-j-rivlin-vol-1"))
+  (eikonal.base:block-page :heading (list "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）") :attributes (list :heading-level 1 :id "chebyshev-polynomials-theodore-j-rivlin-vol-1"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/theodore-j-rivlin|Theodore J. Rivlin]]"
   :line
   "Topic page"
   "wiki:topics/math/physics"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "1 Definitions and Some Elementary Properties 1 | 1.1 Definition of the Chebyshev Polynomials, 1 | Exercises 1.1.1–1.1.6, 5 | 1.2 Some Simple Properties, 5 | Exercises 1.2.1–1.2.23, 7 | 1.3 Polynomial Interpolation at the Zeros and Extrema, 10 | Exercises 1.3.1–1.3.24, 23 | 1.4 Hermite Interpolation, 28 | Exercises 1.4.1–1.4.10, 29 | Exercises 1.4.11–1.4.12, 34 | 1.5 Orthogonality, 34 | 1. Second O..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Exercises 1.5.1–1.5.13, 37 2. Three-Term Recurrence Formula, 39 Exercises 1.5.14–1.5.19, 40 3. Generating Function, 41 4. Least Squares, 42 5. Numerical Integration, 43 Exercises 1.5.20–1.5.25, 46 Exercises 1.5.26–1.5.67, 53 2 Extremal Properties 67 A Uniform Approximation of Continuous Functions, 6..."
   :line
 )

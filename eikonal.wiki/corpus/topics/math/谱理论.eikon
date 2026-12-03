@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "谱理论") :attributes (list :heading-level 1 :id "谱理论"))
+  (eikonal.base:block-page :heading (list "谱理论") :attributes (list :heading-level 1 :id "谱理论"))
   "The Theory of Matrices, Vol. 2（F. R; Online Convex Optimization（CNPq）.md"
   :line
   "[[concepts/math/谱理论|Concept page]]"

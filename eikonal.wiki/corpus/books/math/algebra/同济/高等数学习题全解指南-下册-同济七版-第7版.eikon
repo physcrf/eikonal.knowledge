@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "高等数学习题全解指南 下册（同济七版，第7版）") :attributes (list :heading-level 1 :id "高等数学习题全解指南-下册-同济七版-第7版"))
+  (eikonal.base:block-page :heading (list "高等数学习题全解指南 下册（同济七版，第7版）") :attributes (list :heading-level 1 :id "高等数学习题全解指南-下册-同济七版-第7版"))
   "Topic: 同济/"
   "Language: CN"
   "Level: 中级"
@@ -18,10 +18,10 @@
   "Topic page"
   "wiki:topics/math/同济"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《高等数学》(第七版)下册习题全解 | 第八章 向量代数与空间解析几何 ..... 3 | 习题 8-1 向量及其线性运算 ..... 3 | 习题 8-2 数量积 向量积 ‘混合积 ..... 7 | 习题 8-3 平面及其方程 ..... 11 | 习题 8-4 空间直线及其方程 ..... 14 | 习题 8-5 曲面及其方程 ..... 20 | 习题 8-6 空间曲线及其方程 ..... 24 | 总习题八 ..... 27"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "习题 8-1 向量及其线性运算 ..... 3 习题 8-2 数量积 向量积 ‘混合积 ..... 7 习题 8-3 平面及其方程 ..... 11 习题 8-4 空间直线及其方程 ..... 14 习题 8-5 曲面及其方程 ..... 20 习题 8-6 空间曲线及其方程 ..... 24 总习题八 ..... 27 第九章 多元函数微分法及其应用 ..... 37 习题 9-1 多元函数的基本概念 ..... 37 习题 9-2 偏导数 ..... 40..."
   :line
 )

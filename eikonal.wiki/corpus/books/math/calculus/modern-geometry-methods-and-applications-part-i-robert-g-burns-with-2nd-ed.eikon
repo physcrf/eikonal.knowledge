@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）") :attributes (list :heading-level 1 :id "modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed"))
+  (eikonal.base:block-page :heading (list "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）") :attributes (list :heading-level 1 :id "modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -15,17 +15,17 @@
   "Source"
   "[[sources/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/ode|ODE]]"
   "[[authors/math/robert-g-burns|Robert G. Burns]]"
   :line
   "Topic page"
   "wiki:topics/math/calculus"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to the First Edition v | CHAPTER 1 | Geometry in Regions of a Space. Basic Concepts 1 | §1. Co-ordinate systems 1 | 1.1. Cartesian co-ordinates in a space 2 | 1.2. Co-ordinate changes 3 | §2. Euclidean space 9 | 2.1. Curves in Euclidean space 9 | 2.2. Quadratic forms and vectors 14 | §3. Riemannian and pseudo-Riemannian spaces 17 | 3.1. Riemannian metrics 17 | 3.2. The Minkowski metric 20 ..."
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "This book is part of the Springer Series in Soviet Mathematics. Advisors: L. D. Faddeev (Petersburg) and R. V. Gamkrelidze (Moscow). Original Russian edition: Sovremennaja Geometrija: Metody i Priloženija. Moskva: Nauka, 1979. © 1984, 1992 Springer-Verlag New York, Inc. All rights reserved. This wor..."
   :line
 )

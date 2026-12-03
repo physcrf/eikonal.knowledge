@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "线性规划") :attributes (list :heading-level 1 :id "线性规划"))
+  (eikonal.base:block-page :heading (list "线性规划") :attributes (list :heading-level 1 :id "线性规划"))
   "Nonlinear Programming Theory and Al; Convex Optimization（Boyd & Vandenbe"
   :line
   "[[concepts/math/线性规划|Concept page]]"

@@ -16,7 +16,7 @@
   (%form (or string "")))
 
 (defun %heading (title level id)
-  (format nil "(eikonal.base:make-block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
+  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           (or title "") level id))
 
 (defun %truncate (string limit)

@@ -4,7 +4,7 @@
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
-  (eikonal.base:make-block-page :heading (list "Linear Algebra and Its Applications（Peter D. Lax，2nd ed）") :attributes (list :heading-level 1 :id "linear-algebra-and-its-applications-peter-d-lax-2nd-ed"))
+  (eikonal.base:block-page :heading (list "Linear Algebra and Its Applications（Peter D. Lax，2nd ed）") :attributes (list :heading-level 1 :id "linear-algebra-and-its-applications-peter-d-lax-2nd-ed"))
   "Topic: linear/"
   "Language: EN"
   "Level: 中级"
@@ -15,16 +15,16 @@
   "Source"
   "[[sources/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed#p-1|Source]]"
   :line
-  (eikonal.base:make-block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
   "[[authors/math/peter-d-lax|Peter D. Lax]]"
   :line
   "Topic page"
   "wiki:topics/math/linear"
   :line
-  (eikonal.base:make-block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xi | Preface to the First Edition xiii | 1. Fundamentals 1 | Linear Space, Isomorphism 1 | Subspace 4 | Linear Dependence 4 | Basis, Dimension 5 | Quotient Space 8 | 2. Duality 13 | Linear Functions 13 | Dual of a Linear Space 14 | Annihilator 15 | Codimension 16 | Quadrature Formula 17 | 3. Linear Mappings 19"
   :line
-  (eikonal.base:make-block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Linear Space, Isomorphism 1 Linear Dependence 4 Basis, Dimension 5 Quotient Space 8 2. Duality 13 Linear Functions 13 Dual of a Linear Space 14 Annihilator 15 Codimension 16 Quadrature Formula 17..."
   :line
 )
