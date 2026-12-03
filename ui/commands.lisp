@@ -55,13 +55,11 @@ buffer target uses SHOW-BUFFER, exactly like the pre-CB1 path."
          (frame clim:*application-frame*))
     (cond
       (session
-       (editor::main-surface-put-session frame session)
-       (setf (editor::frame-main-surface-session frame) session)
-       (setf (editor::frame-main-surface-line-view-p frame) nil)
+       (eikonal.editor.api:show-session-in-main-surface frame session)
        (refresh-current-pane frame)
        t)
       ((and target (member target (frame:buffers frame) :test #'eq))
-       (editor::show-buffer target)
+       (eikonal.editor.api:show-buffer target)
        t)
       (t nil))))
 
@@ -115,7 +113,7 @@ buffer target uses SHOW-BUFFER, exactly like the pre-CB1 path."
                            :keys (list (core:bib-entry-key entry))
                            :command command))
                  (text (core:format-citation backend request)))
-            (editor::show-buffer target)
+            (eikonal.editor.api:show-buffer target)
             (insert-characters target (point target) text)
             (mini:display-message "已插入：~a" text)
             text))))))
@@ -182,7 +180,7 @@ cursor; the old order had SHOW-BUFFER overwrite the move."
              ;; 条目可能因为 commit/重读被换成新对象：按 key 找，不按对象身份找。
              (index (position (core:bib-entry-key entry) entries
                               :key #'core:bib-entry-key :test #'string=)))
-        (editor::show-buffer buffer)
+        (eikonal.editor.api:show-buffer buffer)
         (when index
           (ebib-move-list-cursor buffer (1+ index)))
         t))))
@@ -378,7 +376,7 @@ object).  In the Ebib list, press c on an entry."
          (target (buffer-local-value buffer :ebib-return-buffer))
          (session (buffer-local-value buffer :ebib-return-session)))
     (handler-case
-        (editor::close-buffer buffer)
+        (eikonal.editor.api:close-buffer buffer)
       (error (condition)
         (mini:display-message "关不掉：~a" condition)
         (return-from com-ebib-quit nil)))
@@ -386,7 +384,7 @@ object).  In the Ebib list, press c on an entry."
       (session (ebib-return-to-target buffer))
       ((and target
             (member target (frame:buffers clim:*application-frame*) :test #'eq))
-       (editor::show-buffer target)))))
+       (eikonal.editor.api:show-buffer target)))))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Entry editor commands

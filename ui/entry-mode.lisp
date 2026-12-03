@@ -103,9 +103,9 @@ survive a round trip through the editor."
             (core:set-entry-type entry type)
             (core:set-entry-fields entry fields)
             (when list-buffer
-              (editor::show-buffer list-buffer)
+              (eikonal.editor.api:show-buffer list-buffer)
               (refresh-ebib-buffer list-buffer))
-            (editor::close-buffer buffer)
+            (eikonal.editor.api:close-buffer buffer)
             (mini:display-message "已提交条目 ~a" key)
             t)
         (error (condition)
@@ -115,15 +115,15 @@ survive a round trip through the editor."
 (defun cancel-entry-buffer (buffer)
   (let ((list-buffer (buffer-local-value buffer :ebib-list-buffer)))
     (when list-buffer
-      (editor::show-buffer list-buffer)
+      (eikonal.editor.api:show-buffer list-buffer)
       (refresh-ebib-buffer list-buffer))
-    (editor::close-buffer buffer)
+    (eikonal.editor.api:close-buffer buffer)
     (mini:display-message "已取消编辑")
     nil))
 
 (defun open-entry-buffer (entry &key list-buffer)
   (let* ((frame clim:*application-frame*)
-         (name (editor::unique-buffer-name
+         (name (eikonal.editor.api:unique-buffer-name
                 frame (format nil "*Ebib Entry: ~a*" (core:bib-entry-key entry))))
          (buffer (make-empty-standard-buffer)))
     (setf (utils:name buffer) name)
@@ -133,7 +133,7 @@ survive a round trip through the editor."
           (and list-buffer
                (buffer-local-value list-buffer :ebib-return-buffer)))
     (editor:set-buffer-mode buffer ebib-entry-mode)
-    (editor::show-buffer buffer)
+    (eikonal.editor.api:show-buffer buffer)
     (set-buffer-text buffer (entry-editor-text entry) :line 3)
     (mini:display-message "编辑 ~a：C-c C-c 提交，C-c C-k 取消"
                           (core:bib-entry-key entry))

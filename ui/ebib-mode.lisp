@@ -139,7 +139,7 @@ NIL when no database could be opened."
                        (let ((buffer (make-empty-standard-buffer)))
                          (setf (utils:name buffer) "*Ebib*")
                          (editor:set-buffer-mode buffer ebib-mode)
-                         (editor::show-buffer buffer)
+                         (eikonal.editor.api:show-buffer buffer)
                          (setf (buffer-local-value buffer :ebib-sort) :file)
                          buffer))))
       (when (and current (not (eq current buffer)))
@@ -151,7 +151,7 @@ NIL when no database could be opened."
         (setf (buffer-local-value buffer :ebib-return-buffer) nil))
       (setf (buffer-local-value buffer :ebib-for-insertion) for-insertion)
       (refresh-ebib-buffer buffer)
-      (editor::show-buffer buffer)
+      (eikonal.editor.api:show-buffer buffer)
       buffer)))
 
 ;;; ---------------------------------------------------------------------------
