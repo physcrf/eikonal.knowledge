@@ -83,3 +83,56 @@
   (if (rag-inverted-index-p index)
       (rag-inverted-index-total index)
       (rag-index-total index)))
+
+;;; ---------------------------------------------------------------------------
+;;; Snapshots
+;;; ---------------------------------------------------------------------------
+
+(defun %sorted-postings (postings)
+  (let ((entries '()))
+    (maphash (lambda (token list)
+               (push (cons token (nreverse list)) entries))
+             postings)
+    (sort entries #'string< :key #'car)))
+
+(defun rag-inverted-index-sexp (index &key (generated (get-universal-time)))
+  "Serialize an inverted INDEX; chunks are the truth, postings are a cache."
+  (list :format 1
+        :kind :inverted
+        :generated generated
+        :total (rag-inverted-index-total index)
+        :avgdl (rag-inverted-index-avgdl index)
+        :lengths (rag-inverted-index-lengths index)
+        :chunks (map 'list #'rag-chunk-sexp (rag-inverted-index-chunks index))
+        :postings (%sorted-postings (rag-inverted-index-postings index))))
+
+(defun rag-save-inverted-index (index path)
+  "Write an inverted INDEX to PATH."
+  (ensure-directories-exist path)
+  (with-open-file (stream path :direction :output
+                               :if-exists :supersede
+                               :if-does-not-exist :create
+                               :external-format :utf-8)
+    (let ((*print-pretty* t)
+          (*print-case* :downcase))
+      (prin1 (rag-inverted-index-sexp index) stream)
+      (terpri stream)))
+  path)
+
+(defun rag-load-inverted-index (path)
+  "Read a snapshot written by `rag-save-inverted-index`."
+  (with-open-file (stream path :direction :input :external-format :utf-8)
+    (let* ((sexp (read stream nil nil))
+           (format (getf sexp :format)))
+      (unless (and (eql format 1) (eq (getf sexp :kind) :inverted))
+        (error 'rag-error :message "not an inverted-index snapshot"))
+      (let ((postings (make-hash-table :test #'equal)))
+        (dolist (entry (getf sexp :postings))
+          (setf (gethash (car entry) postings) (cdr entry)))
+        (make-rag-inverted-index
+         :chunks (coerce (mapcar #'rag-chunk-from-sexp (getf sexp :chunks))
+                         'vector)
+         :postings postings
+         :lengths (getf sexp :lengths)
+         :avgdl (getf sexp :avgdl)
+         :total (getf sexp :total))))))

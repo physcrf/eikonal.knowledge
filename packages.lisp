@@ -52,6 +52,9 @@
    #:rag-inverted-index-vectors
    #:rag-build-inverted-index
    #:rag-search-inverted
+   #:rag-inverted-index-sexp
+   #:rag-save-inverted-index
+   #:rag-load-inverted-index
 
    ;; --- tokenizing and chunking -------------------------------------------
    #:rag-tokenize

@@ -17,6 +17,17 @@
   (with-test ("inverted index exposes the total")
     (check-equal 3 (rag-inverted-index-total inverted))))
 
+(let* ((chunks (list (chunk "a" "alpha beta alpha")
+                     (chunk "b" "beta gamma")))
+       (index (rag-build-inverted-index chunks))
+       (path (merge-pathnames "inv.sexp" (temporary-directory))))
+  (with-test ("inverted snapshot round-trips")
+    (rag-save-inverted-index index path)
+    (let ((loaded (rag-load-inverted-index path)))
+      (check-equal 2 (rag-inverted-index-total loaded))
+      (let ((hits (rag-search loaded "gamma")))
+        (check-equal "b" (rag-chunk-id (rag-hit-chunk (first hits))))))))
+
 (with-test ("inverted search handles CJK bigrams")
   (let* ((chunks (list (chunk "cn" "量子力学与统计物理")
                        (chunk "other" "经典力学")))
