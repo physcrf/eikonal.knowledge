@@ -1,8 +1,8 @@
 # eikonal.wiki
 
-Wiki corpus and navigation layer for [eikonal](../eikonal/).  It owns page
-identity, the link graph, OCR catalog parsing, and the generated navigation
-pages.  It does **not** introduce a new document format: pages are `.eikon`
+Wiki corpus and navigation layer for [eikonal](https://github.com/physcrf/eikonal).
+It owns page identity, the link graph, OCR catalog parsing, and the generated
+navigation pages.  It does **not** introduce a new document format: pages are `.eikon`
 files, and git is the version history.
 
 Status: **core + P0–P6 (offline scope)**.  The current corpus scan is 1,296

@@ -2,8 +2,8 @@
 
 > 状态：current；最后核对：2026-12-02。
 > 来源：2026-12-02 关于 441 个 OCR 文件、18.4 万页的知识库设计。
-> 两个仓库：`../eikonal.wiki/`（语料/导航）与 `../eikonal.rag/`（检索/上下文）。
-> 能力事实以本文和两个仓库的 `make test` 为准；OCR 原始 README 仍是索引的真源。
+> 同一 monorepo（`eikonal.knowledge`）下的两个系统：`eikonal.wiki/`（语料/导航）与 `eikonal.rag/`（检索/上下文）。
+> 能力事实以本文和两个系统的 `make test` 为准；OCR 原始 README 仍是索引的真源。
 
 ## 0. 一句话
 
@@ -166,14 +166,15 @@
 ## 4. 当前验证
 
 ```sh
-cd ../eikonal.wiki && make test        # 128 checks
-cd ../eikonal.rag  && make test        # 35 checks
-cd ../eikonal.rag  && make tei-test    # 5 mock TEI checks
-cd ../eikonal.wiki && make ocr-index   # 408 books
-cd ../eikonal.wiki && make wiki        # 888 navigation pages
-cd ../eikonal.wiki && make quality     # 400 single-source / 8 suspect
-cd ../eikonal.wiki && make dedupe      # 10 related groups
-cd ../eikonal.wiki && make rag-index   # 11,634 chunks
+# 在 monorepo 根目录执行
+cd eikonal.wiki && make test           # 128 checks
+cd eikonal.rag  && make test           # 37 checks
+cd eikonal.rag  && make tei-test       # 5 mock TEI checks
+cd eikonal.wiki && make ocr-index      # 408 books
+cd eikonal.wiki && make wiki           # 888 navigation pages
+cd eikonal.wiki && make quality        # 400 single-source / 8 suspect
+cd eikonal.wiki && make dedupe         # 10 related groups
+cd eikonal.wiki && make rag-index      # 11,634 chunks
 ```
 
 ## 6. 阻塞（2026-12-03）
