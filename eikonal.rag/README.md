@@ -82,7 +82,7 @@ the host GPU stack (`~/.local-models/serve/embed.sh`, `rerank.sh`).
 ## Commands
 
 ```sh
-make test       # 35 checks
+make test       # 39 checks
 make tei-test   # 5 mock-transport checks
 ```
 

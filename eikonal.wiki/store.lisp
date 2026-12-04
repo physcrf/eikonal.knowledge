@@ -9,7 +9,9 @@
   (list :id (wiki-anchor-id anchor)
         :title (wiki-anchor-title anchor)
         :level (wiki-anchor-level anchor)
-        :kind (wiki-anchor-kind anchor)))
+        :kind (wiki-anchor-kind anchor)
+        :start (wiki-anchor-start anchor)
+        :end (wiki-anchor-end anchor)))
 
 (defun wiki-link-sexp (link)
   (list :raw (wiki-link-raw link)
@@ -28,6 +30,7 @@
         :links (mapcar #'wiki-link-sexp (wiki-page-links page))
         :fields (wiki-page-fields page)
         :text (wiki-page-text page)
+        :text-truncated-p (wiki-page-text-truncated-p page)
         :format (wiki-page-format page)))
 
 (defun wiki-index-sexp (index &key (generated (get-universal-time)))
@@ -41,7 +44,9 @@
   (make-wiki-anchor :id (getf sexp :id)
                     :title (getf sexp :title)
                     :level (getf sexp :level)
-                    :kind (or (getf sexp :kind) :heading)))
+                    :kind (or (getf sexp :kind) :heading)
+                    :start (getf sexp :start)
+                    :end (getf sexp :end)))
 
 (defun wiki-link-from-sexp (sexp)
   (make-wiki-link :raw (getf sexp :raw)
@@ -62,6 +67,7 @@
                                  (getf sexp :links))
                   :fields (getf sexp :fields)
                   :text (getf sexp :text)
+                  :text-truncated-p (getf sexp :text-truncated-p)
                   :format (or (getf sexp :format) :eikon)))
 
 (defun wiki-write-index (index path)

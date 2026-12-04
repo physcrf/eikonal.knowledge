@@ -37,8 +37,8 @@ gitignored and must be regenerated locally.
 
 ```sh
 make test        # both headless suites
-make test-wiki   # 128 checks
-make test-rag    # 37 checks
+make test-wiki   # 216 checks
+make test-rag    # 39 checks
 make test-tei    # 5 mock-transport checks
 ```
 

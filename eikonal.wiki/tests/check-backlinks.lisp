@@ -273,3 +273,44 @@
         (check-true (not (null moved)) "id survives the path rename")
         (check-equal "stable-node" (wiki-page-id moved))
         (check-equal 1 (length (wiki-backlink-entries rescanned moved)))))))
+
+;;; ---------------------------------------------------------------------------
+;;; Snapshot round-trip keeps the fields the graph needs
+;;; ---------------------------------------------------------------------------
+
+(let ((directory (temporary-directory)))
+  (write-eikon directory "a.eikon" "A"
+               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                       (heading-form "A" :id "a") "See [[b#anchor-b]]."))
+  (write-eikon directory "b.eikon" "B"
+               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                       (heading-form "B" :id "anchor-b") "B body."))
+  (let* ((index (backlink-index directory))
+         (path (merge-pathnames "index.sexp" directory))
+         (a (wiki-index-page index "a"))
+         (a-anchor (wiki-page-anchor a "a")))
+    (wiki-write-index index path)
+    (let* ((loaded (wiki-read-index path))
+           (loaded-a (wiki-index-page loaded "a"))
+           (loaded-anchor (wiki-page-anchor loaded-a "a"))
+           (entries (wiki-backlink-entries loaded (wiki-index-page loaded "b"))))
+      (with-test ("snapshot keeps anchor offsets and source anchors")
+        (check-equal (wiki-anchor-start a-anchor)
+                     (wiki-anchor-start loaded-anchor))
+        (check-equal (wiki-anchor-end a-anchor)
+                     (wiki-anchor-end loaded-anchor))
+        (check-equal 1 (length entries))
+        (check-equal "a"
+                     (wiki-anchor-id
+                      (wiki-backlink-source-anchor (first entries))))))
+    (with-test ("snapshot keeps the text-truncated flag")
+      (let ((eikonal.wiki::*wiki-page-text-limit* 5))
+        (let* ((truncated (parse-eikon-page
+                           (merge-pathnames "a.eikon" directory)
+                           :root directory))
+               (truncated-index (make-index-from-pages (list truncated)))
+               (truncated-path (merge-pathnames "truncated.sexp" directory)))
+          (wiki-write-index truncated-index truncated-path)
+          (let ((loaded (wiki-read-index truncated-path)))
+            (check-true (wiki-page-text-truncated-p
+                         (wiki-index-page loaded "a")))))))))
