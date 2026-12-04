@@ -1,20 +1,20 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: determinant/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "determinant/") :attributes (list :heading-level 1 :id "determinant"))
-  "[[concepts/math/determinant|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/determinant")
   :line
   "Books: 4"
   :line
-  "[[books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir|A Treatise on the Theory of Determinants（Thomas Muir）]]"
+  (eikonal.hyperlink:hyperlink "A Treatise on the Theory of Determinants（Thomas Muir）" "wiki:books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir")
   :line
-  "[[books/math/algebra/determinant/advanced-combinatorics-the-art-of-finite-and-infinite-expansions-louis-comtet|Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）]]"
+  (eikonal.hyperlink:hyperlink "Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）" "wiki:books/math/algebra/determinant/advanced-combinatorics-the-art-of-finite-and-infinite-expansions-louis-comtet")
   :line
-  "[[books/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar|Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）]]"
+  (eikonal.hyperlink:hyperlink "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）" "wiki:books/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar")
   :line
-  "[[books/math/algebra/determinant/permanents-henryk-minc|Permanents（Henryk Minc）]]"
+  (eikonal.hyperlink:hyperlink "Permanents（Henryk Minc）" "wiki:books/math/algebra/determinant/permanents-henryk-minc")
   :line
 )

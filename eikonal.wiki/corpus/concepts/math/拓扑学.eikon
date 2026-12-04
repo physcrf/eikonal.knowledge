@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 拓扑学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/拓扑学|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/拓扑学")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong|43-基础拓扑学（Armstrong）]]"
+  (eikonal.hyperlink:hyperlink "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
   :line
-  "[[books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗|图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）]]"
+  (eikonal.hyperlink:hyperlink "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗")
   :line
 )

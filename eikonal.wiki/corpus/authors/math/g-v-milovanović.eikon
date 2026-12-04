@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: G. V. Milovanović
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "G. V. Milovanović") :attributes (list :heading-level 1 :id "g-v-milovanović"))
   "Books: 2"
   :line
-  "[[books/math/algebra/polynomial/topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al|Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）]]"
+  (eikonal.hyperlink:hyperlink "Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）" "wiki:books/math/algebra/polynomial/topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al")
   :line
-  "[[books/math/physics/topics-in-polynomials-g-v-milovanović-et-al|Topics in Polynomials（G. V. Milovanović et al.）]]"
+  (eikonal.hyperlink:hyperlink "Topics in Polynomials（G. V. Milovanović et al.）" "wiki:books/math/physics/topics-in-polynomials-g-v-milovanović-et-al")
   :line
 )

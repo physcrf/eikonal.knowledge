@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Mathematical Analysis II（Zorich）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: Die Deutsche B"
   :line
   "Source"
-  "[[sources/math/calculus/mathematical-analysis-ii-zorich#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/mathematical-analysis-ii-zorich#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/zorich|Zorich]]"
+  (eikonal.hyperlink:hyperlink "Zorich" "wiki:authors/math/zorich")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "9 *Continuous Mappings (General Theory) ..... 1 | 9.1 Metric Spaces ..... 1 | 9.1.1 Definition and Examples ..... 1 | 9.1.2 Open and Closed Subsets of a Metric Space ..... 5 | 9.1.3 Subspaces of a Metric space ..... 7 | 9.1.4 The Direct Product of Metric Spaces ..... 7 | 9.1.5 Problems and Exercises ..... 8 | 9.2 Topological Spaces ..... 9 | 9.2.1 Basic Definitions ..... 9 | 9.2.2 Subspaces of a T..."

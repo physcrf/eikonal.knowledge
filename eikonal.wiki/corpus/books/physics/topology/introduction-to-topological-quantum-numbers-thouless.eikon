@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Introduction to Topological Quantum Numbers（Thouless）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 211329 bytes"
   :line
   "Source"
-  "[[sources/physics/topology/introduction-to-topological-quantum-numbers-thouless#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/topology/introduction-to-topological-quantum-numbers-thouless#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/topology"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/topology")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "COURSE 9 D.J. THOULESS Dept. of Physics, Box 351560, University of Washington, Seattle, WA 98195, U.S.A. <｜end▁of▁sentence｜> <--- Page Split --->"

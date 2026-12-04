@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: B. B. 沙巴特
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "B. B. 沙巴特") :attributes (list :heading-level 1 :id "b-b-沙巴特"))
   "Books: 2"
   :line
-  "[[books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版|复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）]]"
+  (eikonal.hyperlink:hyperlink "复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版")
   :line
-  "[[books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版|复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）]]"
+  (eikonal.hyperlink:hyperlink "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
   :line
 )

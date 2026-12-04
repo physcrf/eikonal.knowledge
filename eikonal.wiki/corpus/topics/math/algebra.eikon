@@ -1,22 +1,22 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: algebra
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "algebra") :attributes (list :heading-level 1 :id "algebra"))
-  "[[concepts/math/algebra|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/algebra")
   :line
   "Books: 5"
   :line
-  "[[books/math/algebra/introduction-to-algebra-a-i-kostrikin|Introduction to Algebra（A.I. Kostrikin）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Algebra（A.I. Kostrikin）" "wiki:books/math/algebra/introduction-to-algebra-a-i-kostrikin")
   :line
-  "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"
+  (eikonal.hyperlink:hyperlink "不等式（哈代, 利特尔伍德, 波利亚，第2版）" "wiki:books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版")
   :line
-  "[[books/math/algebra/代数学引论-第1卷-柯斯特利金|代数学引论（第1卷）（柯斯特利金）]]"
+  (eikonal.hyperlink:hyperlink "代数学引论（第1卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第1卷-柯斯特利金")
   :line
-  "[[books/math/algebra/代数学引论-第2卷-柯斯特利金|代数学引论（第2卷）（柯斯特利金）]]"
+  (eikonal.hyperlink:hyperlink "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
   :line
-  "[[books/math/algebra/代数学引论-第3卷-柯斯特利金|代数学引论（第3卷）（柯斯特利金）]]"
+  (eikonal.hyperlink:hyperlink "代数学引论（第3卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第3卷-柯斯特利金")
   :line
 )

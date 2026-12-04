@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,10 +14,9 @@
   "Publisher: Die Deutsche B"
   :line
   "Source"
-  "[[sources/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "I. Introductory Remarks ..... 1 | §1. General Information about the Variety of Solutions ..... 2 | 1. Examples ..... 2 | 2. Differential Equations for Given Families of Functions ..... 8 | §2. Systems of Differential Equations ..... 12 | 1. The Question of Equivalence of a System of Differential Equations and a Single Differential Equation ..... 12 | 2. Elimination from a Linear System with Consta..."

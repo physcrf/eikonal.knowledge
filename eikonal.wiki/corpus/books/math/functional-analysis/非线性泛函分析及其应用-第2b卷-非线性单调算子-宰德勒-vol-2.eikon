@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 非线性泛函分析及其应用 第2B卷 非线性单调算子（宰德勒，Vol.2）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1649050 bytes"
   :line
   "Source"
-  "[[sources/math/functional-analysis/非线性泛函分析及其应用-第2b卷-非线性单调算子-宰德勒-vol-2#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/非线性泛函分析及其应用-第2b卷-非线性单调算子-宰德勒-vol-2#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to Part II/B vii | GENERALIZATION TO NONLINEAR STATIONARY PROBLEMS 469 | Basic Ideas of the Theory of Monotone Operators 471 | CHAPTER 25 | Lipschitz Continuous, Strongly Monotone Operators, the Projection-Iteration Method, and Monotone Potential Operators 495 | §25.1. Sequences of k-Contractive Operators 497 | §25.2. The Projection-Iteration Method for k-Contractive Operators 499 | §25.3...."

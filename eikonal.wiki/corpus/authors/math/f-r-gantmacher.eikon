@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: F. R. Gantmacher
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "F. R. Gantmacher") :attributes (list :heading-level 1 :id "f-r-gantmacher"))
   "Books: 1"
   :line
-  "[[books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher|The Theory of Matrices, Vol. 1（F. R. Gantmacher）]]"
+  (eikonal.hyperlink:hyperlink "The Theory of Matrices, Vol. 1（F. R. Gantmacher）" "wiki:books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1223680 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
+  (eikonal.hyperlink:hyperlink "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
   :line
-  "Topic page"
-  "wiki:topics/math/斯米尔诺夫高等数学"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§2 高阶方程 //63 §3 方程组 //138 第 4 章 边值问题 //165 §1 常微分方程的边值问题 //165 §2 椭圆型方程 //210 §3 抛物型与双曲型方程 //336 附录 俄国大众数学传统——过去..."

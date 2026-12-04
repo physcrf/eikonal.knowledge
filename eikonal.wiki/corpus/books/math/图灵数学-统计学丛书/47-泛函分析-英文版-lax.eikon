@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 47-泛函分析 英文版（Lax）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1319424 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## Foreword | ## 1. Linear Spaces | Axioms for linear spaces—Infinite-dimensional examples—Subspace, linear span—Quotient space—Isomorphism—Convex sets—Extreme subsets | ## 2. Linear Maps | 2.1 Algebra of linear maps, 8 | Axioms for linear maps—Sums and composites—Invertible linear maps—Nullspace and range—Invariant subspaces | 2.2. Index of a linear map, 12 | Degenerate maps—Pseudoinverse—Index—P..."

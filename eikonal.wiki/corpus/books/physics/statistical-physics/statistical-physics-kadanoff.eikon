@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Statistical Physics（Kadanoff）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1477679 bytes"
   :line
   "Source"
-  "[[sources/physics/statistical-physics/statistical-physics-kadanoff#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/statistical-physics/statistical-physics-kadanoff#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/statistical-physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/statistical-physics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Shiva, Dromma and Rehomology<｜end▁of▁sentence｜> <--- Page Split ---> Statics, Dynamics and Renormalization Leo P Kadanoff Departments of Physics & Mathematics University of Chicago<｜end▁of▁sentence｜> <--- Page Split --->"

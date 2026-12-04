@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 算子理论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,7 +7,7 @@
   (eikonal.base:block-page :heading (list "算子理论") :attributes (list :heading-level 1 :id "算子理论"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 泛函分析（Haim Brezis）.md"
   :line
-  "[[concepts/math/算子理论|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/算子理论")
   :line
   "Books: 0"
   :line

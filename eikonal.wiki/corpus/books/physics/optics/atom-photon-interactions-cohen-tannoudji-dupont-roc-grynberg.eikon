@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1545261 bytes"
   :line
   "Source"
-  "[[sources/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/optics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/optics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Atom–Photon Interactions<｜end▁of▁sentence｜> <--- Page Split ---> Interactions Basic Processes and Applications Claude Cohen-Tannoudji Jacques Dupont-Roc Gilbert Grynberg"

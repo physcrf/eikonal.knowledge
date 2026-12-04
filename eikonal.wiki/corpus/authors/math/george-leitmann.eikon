@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: George Leitmann
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "George Leitmann") :attributes (list :heading-level 1 :id "george-leitmann"))
   "Books: 1"
   :line
-  "[[books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann|Optimization Theory, Methods, and Applications in Engineering（George Leitmann）]]"
+  (eikonal.hyperlink:hyperlink "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）" "wiki:books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann")
   :line
 )

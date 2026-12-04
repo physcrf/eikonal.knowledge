@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Jon Rogawski
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Jon Rogawski") :attributes (list :heading-level 1 :id "jon-rogawski"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski|49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）]]"
+  (eikonal.hyperlink:hyperlink "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski")
   :line
 )

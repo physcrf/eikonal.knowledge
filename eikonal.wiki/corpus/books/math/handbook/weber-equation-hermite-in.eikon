@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Weber Equation（Hermite in）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 44544 bytes"
   :line
   "Source"
-  "[[sources/math/handbook/weber-equation-hermite-in#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/handbook/weber-equation-hermite-in#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/weber|Weber]]"
-  "[[authors/math/hermite|Hermite]]"
+  (eikonal.hyperlink:hyperlink "Weber" "wiki:authors/math/weber")
+  (eikonal.hyperlink:hyperlink "Hermite" "wiki:authors/math/hermite")
   :line
-  "Topic page"
-  "wiki:topics/math/handbook"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ U^{\\prime\\prime}(z)-2z U^{\\prime}(z)+2\\kappa U(z)=0, \\] which is satisfied by the Hermite polynomials \\[ U_{\\star}=(-1)^{\\kappa}e^{\\kappa^{2}}\\frac{d^{\\kappa}(e^{-z^{2}})}{d z^{\\kappa}} \\] when the parameter  \\( \\kappa \\)  is a positive integer, has been widely discussed. The forms of its solutio..."

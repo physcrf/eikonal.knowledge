@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: statistical-physics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,18 +7,18 @@
   (eikonal.base:block-page :heading (list "statistical-physics") :attributes (list :heading-level 1 :id "statistical-physics"))
   "Statistical mechanics, exactly solved models"
   :line
-  "[[concepts/physics/statistical-physics|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/statistical-physics")
   :line
   "Books: 5"
   :line
-  "[[books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines|Quantum Statistical Mechanics（Kadanoff, Baym, Pines）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）" "wiki:books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines")
   :line
-  "[[books/physics/statistical-physics/introduction-to-statistical-physics-huang|Introduction to Statistical Physics（Huang）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Statistical Physics（Huang）" "wiki:books/physics/statistical-physics/introduction-to-statistical-physics-huang")
   :line
-  "[[books/physics/statistical-physics/statistical-physics-kadanoff|Statistical Physics（Kadanoff）]]"
+  (eikonal.hyperlink:hyperlink "Statistical Physics（Kadanoff）" "wiki:books/physics/statistical-physics/statistical-physics-kadanoff")
   :line
-  "[[books/physics/statistical-physics/统计力学-黄克孙|统计力学（黄克孙）]]"
+  (eikonal.hyperlink:hyperlink "统计力学（黄克孙）" "wiki:books/physics/statistical-physics/统计力学-黄克孙")
   :line
-  "[[books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter|Exactly Solved Models in Statistical Mechanics（Baxter）]]"
+  (eikonal.hyperlink:hyperlink "Exactly Solved Models in Statistical Mechanics（Baxter）" "wiki:books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter")
   :line
 )

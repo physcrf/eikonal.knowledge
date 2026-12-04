@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 矩阵论（上卷）（甘特马赫尔）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 917197 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/matrix/矩阵论-上卷-甘特马赫尔#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/矩阵论-上卷-甘特马赫尔#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/matrix"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 2 长方矩阵的加法与乘法 //3 § 3 方阵 //12 § 4 相伴矩阵.逆矩阵的子式 //19 § 5 长方矩阵的求逆. 伪逆矩阵 //22 ## 第 2 章 高斯算法及其一些应用 //32 § 1 高斯消去法 //32 § 2 高斯算法的力学解释 //37 § 3 行列式的西尔维斯特恒等式 //39 § 4 方阵化为三角形因子的分解式 //41 § 5 矩阵的分块. 分块矩阵的运算方法. 广义高斯算法 //47<｜end▁of▁sentence｜>..."

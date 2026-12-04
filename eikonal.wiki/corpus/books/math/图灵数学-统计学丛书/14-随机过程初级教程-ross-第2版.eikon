@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 14-随机过程初级教程（Ross, 第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1082368 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/14-随机过程初级教程-ross-第2版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/14-随机过程初级教程-ross-第2版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 随机过程初步 ..... 1 | 1.1 基本术语、随机变量和分布函数性质的复习 ..... 1 | 1.2 随机过程的两个简单例子 ..... 17 | 1.3 一般随机过程的分类 ..... 21 | 1.4 随机过程的确定 ..... 26 | 初等问题 ..... 27 | 问题 ..... 29 | 附记 ..... 36 | 参考书目 ..... 36"

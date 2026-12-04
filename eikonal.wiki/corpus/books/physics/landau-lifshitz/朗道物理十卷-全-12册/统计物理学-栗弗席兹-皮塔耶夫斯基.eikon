@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 998049 bytes"
   :line
   "Source"
-  "[[sources/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/landau-lifshitz"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Е. М. ЛИФШИЛ Л. П. ПИТАЕВСКИЙ СТАТИСТИЧЕСКАЯ ФИЗИКА Часть 2 (ТЕОРИЯ КОНДЕНСИРОВАННОГО СОСТОЯНИЯ) 理论物理学教程 第九卷 统计物理学Ⅱ （凝聚态理论）（第四版） E.M. 栗弗席兹 几.几. 皮塔耶夫斯基 著 王锡绂 译"

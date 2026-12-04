@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: An Introduction to the Thermodynamics of Quantum Information（Goold et al.）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 333862 bytes"
   :line
   "Source"
-  "[[sources/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/quantum-information"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/quantum-information")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Thermodynamics An introduction to the thermodynamics of quantum information Sebastian Deffner Steve Campbell<｜end▁of▁sentence｜> <--- Page Split ---> An introduction to the thermodynamics of quantum information<｜end▁of▁sentence｜> <--- Page Split --->"

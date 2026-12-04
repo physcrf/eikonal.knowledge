@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 广义函数
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "广义函数") :attributes (list :heading-level 1 :id "广义函数"))
   "偏微分方程讲义（奥列尼克，第3版）.md; Methods of Modern Mathematical Phys"
   :line
-  "[[concepts/math/广义函数|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/广义函数")
   :line
   "Books: 1"
   :line
-  "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
+  (eikonal.hyperlink:hyperlink "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
   :line
 )

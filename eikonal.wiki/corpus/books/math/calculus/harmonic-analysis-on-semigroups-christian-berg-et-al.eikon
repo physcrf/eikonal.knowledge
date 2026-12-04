@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Harmonic Analysis on Semigroups（Christian Berg et al.）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,12 +13,11 @@
   "Size: 779878 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/christian-berg|Christian Berg]]"
+  (eikonal.hyperlink:hyperlink "Christian Berg" "wiki:authors/math/christian-berg")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
 )

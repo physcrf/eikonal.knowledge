@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 29-线性代数及其应用 英文版（Lax，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 711885 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/29-线性代数及其应用-英文版-lax-2nd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/29-线性代数及其应用-英文版-lax-2nd-ed#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ___ xi | Preface to the First Edition ___ xiii | 1. Fundamentals ___ 1 | Linear Space, Isomorphism ___ 1 | Subspace ___ 4 | Linear Dependence ___ 4 | Basis, Dimension ___ 5 | Quotient Space ___ 8 | 2. Duality ___ 13 | Linear Functions ___ 13 | Dual of a Linear Space ___ 14 | Annihilator ___ 15 | Codimension ___ 16 | Quadrature Formula ___ 17 | 3. Linear Mappings ___ 19"

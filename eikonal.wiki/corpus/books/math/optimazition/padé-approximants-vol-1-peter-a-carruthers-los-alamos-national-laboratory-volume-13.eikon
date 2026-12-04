@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 658125 bytes"
   :line
   "Source"
-  "[[sources/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/peter-a-carruthers|Peter A. Carruthers]]"
+  (eikonal.hyperlink:hyperlink "Peter A. Carruthers" "wiki:authors/math/peter-a-carruthers")
   :line
-  "Topic page"
-  "wiki:topics/math/optimazition"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/optimazition")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Contents of companion volume | Padé Approximants, Part II: Extensions and Applications | by George A. Baker, Jr. and Peter Graves-Morris | (ENCYCLOPEDIA OF MATHEMATICS AND ITS | APPLICATIONS, Volume 14) ..... xiii | Editor's Statement ..... xv | Section Editor's Foreword ..... xvii | Preface ..... xix | Chapter 1 Introduction and Definitions ..... 1 | 1.1 Introduction and Notational Conventions ....."

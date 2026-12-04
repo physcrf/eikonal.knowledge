@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 单纯形法
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/单纯形法|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/单纯形法")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版|28-运筹学导论 高级篇（第8版）]]"
+  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
 )

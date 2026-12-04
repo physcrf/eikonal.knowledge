@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 变分法
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,14 +7,14 @@
   (eikonal.base:block-page :heading (list "变分法") :attributes (list :heading-level 1 :id "变分法"))
   "Matrix Analysis（Rajendra Bhatia, 2n; Applied Functional Analysis（Eberhar"
   :line
-  "[[concepts/math/变分法|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/变分法")
   :line
   "Books: 3"
   :line
-  "[[books/math/functional-analysis/变分法基础-老大中|变分法基础（老大中）]]"
+  (eikonal.hyperlink:hyperlink "变分法基础（老大中）" "wiki:books/math/functional-analysis/变分法基础-老大中")
   :line
-  "[[books/math/functional-analysis/变分法基础-老大中-第2版|变分法基础（老大中，第2版）]]"
+  (eikonal.hyperlink:hyperlink "变分法基础（老大中，第2版）" "wiki:books/math/functional-analysis/变分法基础-老大中-第2版")
   :line
-  "[[books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed|非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）" "wiki:books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed")
   :line
 )

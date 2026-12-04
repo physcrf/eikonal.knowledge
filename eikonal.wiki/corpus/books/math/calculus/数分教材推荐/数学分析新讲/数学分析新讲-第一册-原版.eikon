@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 数学分析新讲 第一册（原版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 438067 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第一册-原版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第一册-原版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/卓里奇"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 预 篇 准 备 知 识 | § 1 集合与逻辑记号 ..... (3) | § 2 函数与映射 ..... (6) | § 3 连加符号∑与连乘符号∏ ..... (8) | § 4 面积、路程与功的计算 ..... (12) | § 5 切线、速度与变化率 ..... (17) | 第一篇 分析基础 | 第一章 实数 ..... (23) | § 1 实数的无尽小数表示与顺序 ..... (23) | § 2 实数系的连续性 ..... (26) | § 3 实数的四则运算 ..... (31) | § 4 实数系的基本性质综述 ..... (38) | § 5 不等式 ..... (40)"

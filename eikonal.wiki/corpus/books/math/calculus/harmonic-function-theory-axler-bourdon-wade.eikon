@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Harmonic Function Theory（Axler, Bourdon, Wade）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 474419 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/harmonic-function-theory-axler-bourdon-wade#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/harmonic-function-theory-axler-bourdon-wade#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/bourdon|Bourdon]]"
-  "[[authors/math/wade|Wade]]"
+  (eikonal.hyperlink:hyperlink "Bourdon" "wiki:authors/math/bourdon")
+  (eikonal.hyperlink:hyperlink "Wade" "wiki:authors/math/wade")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ix | Acknowledgments xi | CHAPTER 1 | Basic Properties of Harmonic Functions 1 | Definitions and Examples 1 | Invariance Properties 2 | The Mean-Value Property 4 | The Maximum Principle 7 | The Poisson Kernel for the Ball 9 | The Dirichlet Problem for the Ball 12 | Converse of the Mean-Value Property 17 | Real Analyticity and Homogeneous Expansions 19 | Origin of the Term “Harmonic” 25 | E..."

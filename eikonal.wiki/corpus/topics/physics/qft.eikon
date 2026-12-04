@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: qft
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,12 +7,12 @@
   (eikonal.base:block-page :heading (list "qft") :attributes (list :heading-level 1 :id "qft"))
   "Quantum field theory, critical phenomena"
   :line
-  "[[concepts/physics/qft|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/qft")
   :line
   "Books: 2"
   :line
-  "[[books/physics/qft/quantum-field-theory-in-a-nutshell-zee|Quantum Field Theory in a Nutshell（Zee）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Field Theory in a Nutshell（Zee）" "wiki:books/physics/qft/quantum-field-theory-in-a-nutshell-zee")
   :line
-  "[[books/physics/qft/quantum-field-theory-and-critical-phenomena-zinn-justin|Quantum Field Theory and Critical Phenomena（Zinn-Justin）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Field Theory and Critical Phenomena（Zinn-Justin）" "wiki:books/physics/qft/quantum-field-theory-and-critical-phenomena-zinn-justin")
   :line
 )

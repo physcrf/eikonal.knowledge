@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 446669 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/determinant"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/determinant")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## PART I | DETERMINANTS | PRELIMINARY NOTE: NUMBER, NUMBER FIELDS, AND MATRICES . . . . . . . . . . . . . . . . . . . . 1 | I. ELEMENTARY PROPERTIES OF DETERMINANTS . . . . . . . . . . . . . . . . . . . . 5 | II. THE MINORS OF A DETERMINANT . . . . . . . . . . . . . . . . . . . . 28 | III. THE PRODUCT OF TWO DETERMINANTS . . . . . . . . . . . . . . . . . . . . 41 | IV. JACOBI'S THEOREM AND ITS EX..."

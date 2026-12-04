@@ -1,274 +1,407 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: math topics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "math topics") :attributes (list :heading-level 1 :id "index"))
-  "[[topics/math/积分|积分]] (54)"
+  (eikonal.hyperlink:hyperlink "积分" "wiki:topics/math/积分")
+  " (54)"
   :line
-  "[[topics/math/连续性|连续性]] (36)"
+  (eikonal.hyperlink:hyperlink "连续性" "wiki:topics/math/连续性")
+  " (36)"
   :line
-  "[[topics/math/极限|极限]] (33)"
+  (eikonal.hyperlink:hyperlink "极限" "wiki:topics/math/极限")
+  " (33)"
   :line
-  "[[topics/math/多项式|多项式]] (32)"
+  (eikonal.hyperlink:hyperlink "多项式" "wiki:topics/math/多项式")
+  " (32)"
   :line
-  "[[topics/math/微分|微分]] (32)"
+  (eikonal.hyperlink:hyperlink "微分" "wiki:topics/math/微分")
+  " (32)"
   :line
-  "[[topics/math/级数|级数]] (27)"
+  (eikonal.hyperlink:hyperlink "级数" "wiki:topics/math/级数")
+  " (27)"
   :line
-  "[[topics/math/对偶空间|对偶空间]] (23)"
+  (eikonal.hyperlink:hyperlink "对偶空间" "wiki:topics/math/对偶空间")
+  " (23)"
   :line
-  "[[topics/math/概率论|概率论]] (23)"
+  (eikonal.hyperlink:hyperlink "概率论" "wiki:topics/math/概率论")
+  " (23)"
   :line
-  "[[topics/math/特征值|特征值]] (19)"
+  (eikonal.hyperlink:hyperlink "特征值" "wiki:topics/math/特征值")
+  " (19)"
   :line
-  "[[topics/math/常微分方程|常微分方程]] (18)"
+  (eikonal.hyperlink:hyperlink "常微分方程" "wiki:topics/math/常微分方程")
+  " (18)"
   :line
-  "[[topics/math/算子理论|算子理论]] (17)"
+  (eikonal.hyperlink:hyperlink "算子理论" "wiki:topics/math/算子理论")
+  " (17)"
   :line
-  "[[topics/math/行列式|行列式]] (17)"
+  (eikonal.hyperlink:hyperlink "行列式" "wiki:topics/math/行列式")
+  " (17)"
   :line
-  "[[topics/math/向量空间|向量空间]] (16)"
+  (eikonal.hyperlink:hyperlink "向量空间" "wiki:topics/math/向量空间")
+  " (16)"
   :line
-  "[[topics/math/图论|图论]] (15)"
+  (eikonal.hyperlink:hyperlink "图论" "wiki:topics/math/图论")
+  " (15)"
   :line
-  "[[topics/math/统计学|统计学]] (15)"
+  (eikonal.hyperlink:hyperlink "统计学" "wiki:topics/math/统计学")
+  " (15)"
   :line
-  "[[topics/math/表示论|表示论]] (15)"
+  (eikonal.hyperlink:hyperlink "表示论" "wiki:topics/math/表示论")
+  " (15)"
   :line
-  "[[topics/math/内积空间|内积空间]] (14)"
+  (eikonal.hyperlink:hyperlink "内积空间" "wiki:topics/math/内积空间")
+  " (14)"
   :line
-  "[[topics/math/多元分析|多元分析]] (14)"
+  (eikonal.hyperlink:hyperlink "多元分析" "wiki:topics/math/多元分析")
+  " (14)"
   :line
-  "[[topics/math/多元分布|多元分布]] (1)"
+  (eikonal.hyperlink:hyperlink "多元分布" "wiki:topics/math/多元分布")
+  " (1)"
   :line
-  "[[topics/math/banach空间|Banach空间]] (13)"
+  (eikonal.hyperlink:hyperlink "Banach空间" "wiki:topics/math/banach空间")
+  " (13)"
   :line
-  "[[topics/math/变分法|变分法]] (13)"
+  (eikonal.hyperlink:hyperlink "变分法" "wiki:topics/math/变分法")
+  " (13)"
   :line
-  "[[topics/math/最优化|最优化]] (13)"
+  (eikonal.hyperlink:hyperlink "最优化" "wiki:topics/math/最优化")
+  " (13)"
   :line
-  "[[topics/math/测度论|测度论]] (13)"
+  (eikonal.hyperlink:hyperlink "测度论" "wiki:topics/math/测度论")
+  " (13)"
   :line
-  "[[topics/math/谱理论|谱理论]] (12)"
+  (eikonal.hyperlink:hyperlink "谱理论" "wiki:topics/math/谱理论")
+  " (12)"
   :line
-  "[[topics/math/逼近论|逼近论]] (12)"
+  (eikonal.hyperlink:hyperlink "逼近论" "wiki:topics/math/逼近论")
+  " (12)"
   :line
-  "[[topics/math/hilbert空间|Hilbert空间]] (11)"
+  (eikonal.hyperlink:hyperlink "Hilbert空间" "wiki:topics/math/hilbert空间")
+  " (11)"
   :line
-  "[[topics/math/傅里叶分析|傅里叶分析]] (11)"
+  (eikonal.hyperlink:hyperlink "傅里叶分析" "wiki:topics/math/傅里叶分析")
+  " (11)"
   :line
-  "[[topics/math/拓扑学|拓扑学]] (11)"
+  (eikonal.hyperlink:hyperlink "拓扑学" "wiki:topics/math/拓扑学")
+  " (11)"
   :line
-  "[[topics/math/环论|环论]] (11)"
+  (eikonal.hyperlink:hyperlink "环论" "wiki:topics/math/环论")
+  " (11)"
   :line
-  "[[topics/math/对偶理论|对偶理论]] (10)"
+  (eikonal.hyperlink:hyperlink "对偶理论" "wiki:topics/math/对偶理论")
+  " (10)"
   :line
-  "[[topics/math/插值|插值]] (10)"
+  (eikonal.hyperlink:hyperlink "插值" "wiki:topics/math/插值")
+  " (10)"
   :line
-  "[[topics/math/域论|域论]] (9)"
+  (eikonal.hyperlink:hyperlink "域论" "wiki:topics/math/域论")
+  " (9)"
   :line
-  "[[topics/math/参数估计|参数估计]] (8)"
+  (eikonal.hyperlink:hyperlink "参数估计" "wiki:topics/math/参数估计")
+  " (8)"
   :line
-  "[[topics/math/稳定性|稳定性]] (8)"
+  (eikonal.hyperlink:hyperlink "稳定性" "wiki:topics/math/稳定性")
+  " (8)"
   :line
-  "[[topics/math/线性变换|线性变换]] (8)"
+  (eikonal.hyperlink:hyperlink "线性变换" "wiki:topics/math/线性变换")
+  " (8)"
   :line
-  "[[topics/math/连通性|连通性]] (8)"
+  (eikonal.hyperlink:hyperlink "连通性" "wiki:topics/math/连通性")
+  " (8)"
   :line
-  "[[topics/math/hamiltonian系统|Hamiltonian系统]] (7)"
+  (eikonal.hyperlink:hyperlink "Hamiltonian系统" "wiki:topics/math/hamiltonian系统")
+  " (7)"
   :line
-  "[[topics/math/markov链|Markov链]] (7)"
+  (eikonal.hyperlink:hyperlink "Markov链" "wiki:topics/math/markov链")
+  " (7)"
   :line
-  "[[topics/math/紧性|紧性]] (7)"
+  (eikonal.hyperlink:hyperlink "紧性" "wiki:topics/math/紧性")
+  " (7)"
   :line
-  "[[topics/math/lagrange乘子|Lagrange乘子]] (6)"
+  (eikonal.hyperlink:hyperlink "Lagrange乘子" "wiki:topics/math/lagrange乘子")
+  " (6)"
   :line
-  "[[topics/math/广义函数|广义函数]] (6)"
+  (eikonal.hyperlink:hyperlink "广义函数" "wiki:topics/math/广义函数")
+  " (6)"
   :line
-  "[[topics/math/振动理论|振动理论]] (6)"
+  (eikonal.hyperlink:hyperlink "振动理论" "wiki:topics/math/振动理论")
+  " (6)"
   :line
-  "[[topics/math/流形|流形]] (6)"
+  (eikonal.hyperlink:hyperlink "流形" "wiki:topics/math/流形")
+  " (6)"
   :line
-  "[[topics/math/渐近分析|渐近分析]] (6)"
+  (eikonal.hyperlink:hyperlink "渐近分析" "wiki:topics/math/渐近分析")
+  " (6)"
   :line
-  "[[topics/math/线性规划|线性规划]] (6)"
+  (eikonal.hyperlink:hyperlink "线性规划" "wiki:topics/math/线性规划")
+  " (6)"
   :line
-  "[[topics/math/贝叶斯方法|贝叶斯方法]] (6)"
+  (eikonal.hyperlink:hyperlink "贝叶斯方法" "wiki:topics/math/贝叶斯方法")
+  " (6)"
   :line
-  "[[topics/math/迭代法|迭代法]] (6)"
+  (eikonal.hyperlink:hyperlink "迭代法" "wiki:topics/math/迭代法")
+  " (6)"
   :line
-  "[[topics/math/jordan标准型|Jordan标准型]] (5)"
+  (eikonal.hyperlink:hyperlink "Jordan标准型" "wiki:topics/math/jordan标准型")
+  " (5)"
   :line
-  "[[topics/math/svd|SVD]] (5)"
+  (eikonal.hyperlink:hyperlink "SVD" "wiki:topics/math/svd")
+  " (5)"
   :line
-  "[[topics/math/偏微分方程|偏微分方程]] (5)"
+  (eikonal.hyperlink:hyperlink "偏微分方程" "wiki:topics/math/偏微分方程")
+  " (5)"
   :line
-  "[[topics/math/度量空间|度量空间]] (5)"
+  (eikonal.hyperlink:hyperlink "度量空间" "wiki:topics/math/度量空间")
+  " (5)"
   :line
-  "[[topics/math/张量|张量]] (5)"
+  (eikonal.hyperlink:hyperlink "张量" "wiki:topics/math/张量")
+  " (5)"
   :line
-  "[[topics/math/数值分析|数值分析]] (5)"
+  (eikonal.hyperlink:hyperlink "数值分析" "wiki:topics/math/数值分析")
+  " (5)"
   :line
-  "[[topics/math/数论|数论]] (5)"
+  (eikonal.hyperlink:hyperlink "数论" "wiki:topics/math/数论")
+  " (5)"
   :line
-  "[[topics/math/单纯形法|单纯形法]] (4)"
+  (eikonal.hyperlink:hyperlink "单纯形法" "wiki:topics/math/单纯形法")
+  " (4)"
   :line
-  "[[topics/math/在线优化|在线优化]] (4)"
+  (eikonal.hyperlink:hyperlink "在线优化" "wiki:topics/math/在线优化")
+  " (4)"
   :line
-  "[[topics/math/调和分析|调和分析]] (4)"
+  (eikonal.hyperlink:hyperlink "调和分析" "wiki:topics/math/调和分析")
+  " (4)"
   :line
-  "[[topics/math/辛矩阵|辛矩阵]] (4)"
+  (eikonal.hyperlink:hyperlink "辛矩阵" "wiki:topics/math/辛矩阵")
+  " (4)"
   :line
-  "[[topics/math/遍历论|遍历论]] (4)"
+  (eikonal.hyperlink:hyperlink "遍历论" "wiki:topics/math/遍历论")
+  " (4)"
   :line
-  "[[topics/math/量子力学|量子力学]] (4)"
+  (eikonal.hyperlink:hyperlink "量子力学" "wiki:topics/math/量子力学")
+  " (4)"
   :line
-  "[[topics/math/金融数学|金融数学]] (4)"
+  (eikonal.hyperlink:hyperlink "金融数学" "wiki:topics/math/金融数学")
+  " (4)"
   :line
-  "[[topics/math/随机过程|随机过程]] (4)"
+  (eikonal.hyperlink:hyperlink "随机过程" "wiki:topics/math/随机过程")
+  " (4)"
   :line
-  "[[topics/math/hilbert变换|Hilbert变换]] (3)"
+  (eikonal.hyperlink:hyperlink "Hilbert变换" "wiki:topics/math/hilbert变换")
+  " (3)"
   :line
-  "[[topics/math/lu分解|LU分解]] (3)"
+  (eikonal.hyperlink:hyperlink "LU分解" "wiki:topics/math/lu分解")
+  " (3)"
   :line
-  "[[topics/math/lebesgue积分|Lebesgue积分]] (3)"
+  (eikonal.hyperlink:hyperlink "Lebesgue积分" "wiki:topics/math/lebesgue积分")
+  " (3)"
   :line
-  "[[topics/math/凸优化|凸优化]] (3)"
+  (eikonal.hyperlink:hyperlink "凸优化" "wiki:topics/math/凸优化")
+  " (3)"
   :line
-  "[[topics/math/博弈论|博弈论]] (3)"
+  (eikonal.hyperlink:hyperlink "博弈论" "wiki:topics/math/博弈论")
+  " (3)"
   :line
-  "[[topics/math/布朗运动|布朗运动]] (3)"
+  (eikonal.hyperlink:hyperlink "布朗运动" "wiki:topics/math/布朗运动")
+  " (3)"
   :line
-  "[[topics/math/散射理论|散射理论]] (3)"
+  (eikonal.hyperlink:hyperlink "散射理论" "wiki:topics/math/散射理论")
+  " (3)"
   :line
-  "[[topics/math/最小二乘|最小二乘]] (3)"
+  (eikonal.hyperlink:hyperlink "最小二乘" "wiki:topics/math/最小二乘")
+  " (3)"
   :line
-  "[[topics/math/李群李代数|李群李代数]] (3)"
+  (eikonal.hyperlink:hyperlink "李群李代数" "wiki:topics/math/李群李代数")
+  " (3)"
   :line
-  "[[topics/math/波动方程|波动方程]] (3)"
+  (eikonal.hyperlink:hyperlink "波动方程" "wiki:topics/math/波动方程")
+  " (3)"
   :line
-  "[[topics/math/相对论|相对论]] (3)"
+  (eikonal.hyperlink:hyperlink "相对论" "wiki:topics/math/相对论")
+  " (3)"
   :line
-  "[[topics/math/矩阵计算|矩阵计算]] (3)"
+  (eikonal.hyperlink:hyperlink "矩阵计算" "wiki:topics/math/矩阵计算")
+  " (3)"
   :line
-  "[[topics/math/编码理论|编码理论]] (3)"
+  (eikonal.hyperlink:hyperlink "编码理论" "wiki:topics/math/编码理论")
+  " (3)"
   :line
-  "[[topics/math/鞅|鞅]] (3)"
+  (eikonal.hyperlink:hyperlink "鞅" "wiki:topics/math/鞅")
+  " (3)"
   :line
-  "[[topics/math/黎曼几何|黎曼几何]] (3)"
+  (eikonal.hyperlink:hyperlink "黎曼几何" "wiki:topics/math/黎曼几何")
+  " (3)"
   :line
-  "[[topics/math/kalman滤波|Kalman滤波]] (2)"
+  (eikonal.hyperlink:hyperlink "Kalman滤波" "wiki:topics/math/kalman滤波")
+  " (2)"
   :line
-  "[[topics/math/pade逼近|Pade逼近]] (2)"
+  (eikonal.hyperlink:hyperlink "Pade逼近" "wiki:topics/math/pade逼近")
+  " (2)"
   :line
-  "[[topics/math/假设检验|假设检验]] (2)"
+  (eikonal.hyperlink:hyperlink "假设检验" "wiki:topics/math/假设检验")
+  " (2)"
   :line
-  "[[topics/math/全局优化|全局优化]] (2)"
+  (eikonal.hyperlink:hyperlink "全局优化" "wiki:topics/math/全局优化")
+  " (2)"
   :line
-  "[[topics/math/动力系统|动力系统]] (2)"
+  (eikonal.hyperlink:hyperlink "动力系统" "wiki:topics/math/动力系统")
+  " (2)"
   :line
-  "[[topics/math/回归分析|回归分析]] (2)"
+  (eikonal.hyperlink:hyperlink "回归分析" "wiki:topics/math/回归分析")
+  " (2)"
   :line
-  "[[topics/math/弹性力学|弹性力学]] (2)"
+  (eikonal.hyperlink:hyperlink "弹性力学" "wiki:topics/math/弹性力学")
+  " (2)"
   :line
-  "[[topics/math/控制论|控制论]] (2)"
+  (eikonal.hyperlink:hyperlink "控制论" "wiki:topics/math/控制论")
+  " (2)"
   :line
-  "[[topics/math/流体力学|流体力学]] (2)"
+  (eikonal.hyperlink:hyperlink "流体力学" "wiki:topics/math/流体力学")
+  " (2)"
   :line
-  "[[topics/math/热传导方程|热传导方程]] (2)"
+  (eikonal.hyperlink:hyperlink "热传导方程" "wiki:topics/math/热传导方程")
+  " (2)"
   :line
-  "[[topics/math/牛顿法|牛顿法]] (2)"
+  (eikonal.hyperlink:hyperlink "牛顿法" "wiki:topics/math/牛顿法")
+  " (2)"
   :line
-  "[[topics/math/电磁学|电磁学]] (2)"
+  (eikonal.hyperlink:hyperlink "电磁学" "wiki:topics/math/电磁学")
+  " (2)"
   :line
-  "[[topics/math/积分方程|积分方程]] (2)"
+  (eikonal.hyperlink:hyperlink "积分方程" "wiki:topics/math/积分方程")
+  " (2)"
   :line
-  "[[topics/math/群论|群论]] (2)"
+  (eikonal.hyperlink:hyperlink "群论" "wiki:topics/math/群论")
+  " (2)"
   :line
-  "[[topics/math/不定度量空间|不定度量空间]] (1)"
+  (eikonal.hyperlink:hyperlink "不定度量空间" "wiki:topics/math/不定度量空间")
+  " (1)"
   :line
-  "[[topics/math/复分析|复分析]] (1)"
+  (eikonal.hyperlink:hyperlink "复分析" "wiki:topics/math/复分析")
+  " (1)"
   :line
-  "[[topics/math/奇异积分方程|奇异积分方程]] (1)"
+  (eikonal.hyperlink:hyperlink "奇异积分方程" "wiki:topics/math/奇异积分方程")
+  " (1)"
   :line
-  "[[topics/math/数据压缩|数据压缩]] (1)"
+  (eikonal.hyperlink:hyperlink "数据压缩" "wiki:topics/math/数据压缩")
+  " (1)"
   :line
-  "[[topics/math/时间序列|时间序列]] (1)"
+  (eikonal.hyperlink:hyperlink "时间序列" "wiki:topics/math/时间序列")
+  " (1)"
   :line
-  "[[topics/math/有限元|有限元]] (1)"
+  (eikonal.hyperlink:hyperlink "有限元" "wiki:topics/math/有限元")
+  " (1)"
   :line
-  "[[topics/math/有限差分|有限差分]] (1)"
+  (eikonal.hyperlink:hyperlink "有限差分" "wiki:topics/math/有限差分")
+  " (1)"
   :line
-  "[[topics/math/格论|格论]] (1)"
+  (eikonal.hyperlink:hyperlink "格论" "wiki:topics/math/格论")
+  " (1)"
   :line
-  "[[topics/math/模论|模论]] (1)"
+  (eikonal.hyperlink:hyperlink "模论" "wiki:topics/math/模论")
+  " (1)"
   :line
-  "[[topics/math/正则方程-canonical-hamiltonian系统|正则方程(Canonical/Hamiltonian系统)]] (1)"
+  (eikonal.hyperlink:hyperlink "正则方程(Canonical/Hamiltonian系统)" "wiki:topics/math/正则方程-canonical-hamiltonian系统")
+  " (1)"
   :line
-  "[[topics/math/稀疏矩阵|稀疏矩阵]] (1)"
+  (eikonal.hyperlink:hyperlink "稀疏矩阵" "wiki:topics/math/稀疏矩阵")
+  " (1)"
   :line
-  "[[topics/math/统计力学|统计力学]] (1)"
+  (eikonal.hyperlink:hyperlink "统计力学" "wiki:topics/math/统计力学")
+  " (1)"
   :line
-  "[[topics/math/范畴论|范畴论]] (1)"
+  (eikonal.hyperlink:hyperlink "范畴论" "wiki:topics/math/范畴论")
+  " (1)"
   :line
-  "[[topics/math/运筹学|运筹学]] (1)"
+  (eikonal.hyperlink:hyperlink "运筹学" "wiki:topics/math/运筹学")
+  " (1)"
   :line
-  "[[topics/math/随机矩阵|随机矩阵]] (1)"
+  (eikonal.hyperlink:hyperlink "随机矩阵" "wiki:topics/math/随机矩阵")
+  " (1)"
   :line
-  "[[topics/math/非负矩阵|非负矩阵]] (1)"
+  (eikonal.hyperlink:hyperlink "非负矩阵" "wiki:topics/math/非负矩阵")
+  " (1)"
   :line
-  "[[topics/math/鲁棒优化|鲁棒优化]] (1)"
+  (eikonal.hyperlink:hyperlink "鲁棒优化" "wiki:topics/math/鲁棒优化")
+  " (1)"
   :line
-  "[[topics/math/nil|NIL]] (0)"
+  (eikonal.hyperlink:hyperlink "NIL" "wiki:topics/math/nil")
+  " (0)"
   :line
-  "[[topics/math/algebra|algebra]] (0)"
+  (eikonal.hyperlink:hyperlink "algebra" "wiki:topics/math/algebra")
+  " (0)"
   :line
-  "[[topics/math/determinant|determinant/]] (0)"
+  (eikonal.hyperlink:hyperlink "determinant/" "wiki:topics/math/determinant")
+  " (0)"
   :line
-  "[[topics/math/group|group/]] (0)"
+  (eikonal.hyperlink:hyperlink "group/" "wiki:topics/math/group")
+  " (0)"
   :line
-  "[[topics/math/linear|linear/]] (0)"
+  (eikonal.hyperlink:hyperlink "linear/" "wiki:topics/math/linear")
+  " (0)"
   :line
-  "[[topics/math/matrix|matrix/]] (0)"
+  (eikonal.hyperlink:hyperlink "matrix/" "wiki:topics/math/matrix")
+  " (0)"
   :line
-  "[[topics/math/polynomial|polynomial/]] (0)"
+  (eikonal.hyperlink:hyperlink "polynomial/" "wiki:topics/math/polynomial")
+  " (0)"
   :line
-  "[[topics/math/同济|同济/]] (0)"
+  (eikonal.hyperlink:hyperlink "同济/" "wiki:topics/math/同济")
+  " (0)"
   :line
-  "[[topics/math/calculus|calculus]] (0)"
+  (eikonal.hyperlink:hyperlink "calculus" "wiki:topics/math/calculus")
+  " (0)"
   :line
-  "[[topics/math/卓里奇|卓里奇/]] (0)"
+  (eikonal.hyperlink:hyperlink "卓里奇/" "wiki:topics/math/卓里奇")
+  " (0)"
   :line
-  "[[topics/math/斯米尔诺夫高等数学|斯米尔诺夫高等数学/]] (0)"
+  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学/" "wiki:topics/math/斯米尔诺夫高等数学")
+  " (0)"
   :line
-  "[[topics/math/functional|functional]] (0)"
+  (eikonal.hyperlink:hyperlink "functional" "wiki:topics/math/functional")
+  " (0)"
   :line
-  "[[topics/math/handbook|handbook]] (0)"
+  (eikonal.hyperlink:hyperlink "handbook" "wiki:topics/math/handbook")
+  " (0)"
   :line
-  "[[topics/math/optimazition|optimazition]] (0)"
+  (eikonal.hyperlink:hyperlink "optimazition" "wiki:topics/math/optimazition")
+  " (0)"
   :line
-  "[[topics/math/an-introduction-to-optimization|An Introduction to Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "An Introduction to Optimization/" "wiki:topics/math/an-introduction-to-optimization")
+  " (0)"
   :line
-  "[[topics/math/combinatorial-optimization|Combinatorial Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Combinatorial Optimization/" "wiki:topics/math/combinatorial-optimization")
+  " (0)"
   :line
-  "[[topics/math/convex-optimization|Convex Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Convex Optimization/" "wiki:topics/math/convex-optimization")
+  " (0)"
   :line
-  "[[topics/math/introduction-to-linear-optimization|Introduction to Linear Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Introduction to Linear Optimization/" "wiki:topics/math/introduction-to-linear-optimization")
+  " (0)"
   :line
-  "[[topics/math/lectures-on-modern-convex-optimization|Lectures on Modern Convex Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Lectures on Modern Convex Optimization/" "wiki:topics/math/lectures-on-modern-convex-optimization")
+  " (0)"
   :line
-  "[[topics/math/numerical-optimization|Numerical Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Numerical Optimization/" "wiki:topics/math/numerical-optimization")
+  " (0)"
   :line
-  "[[topics/math/online-convex-optimization|Online Convex Optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Online Convex Optimization/" "wiki:topics/math/online-convex-optimization")
+  " (0)"
   :line
-  "[[topics/math/robust-optimization|Robust optimization/]] (0)"
+  (eikonal.hyperlink:hyperlink "Robust optimization/" "wiki:topics/math/robust-optimization")
+  " (0)"
   :line
-  "[[topics/math/physics|physics]] (0)"
+  (eikonal.hyperlink:hyperlink "physics" "wiki:topics/math/physics")
+  " (0)"
   :line
-  "[[topics/math/stochastic|stochastic]] (0)"
+  (eikonal.hyperlink:hyperlink "stochastic" "wiki:topics/math/stochastic")
+  " (0)"
   :line
-  "[[topics/math/图灵数学-统计学丛书|图灵数学·统计学丛书]] (0)"
+  (eikonal.hyperlink:hyperlink "图灵数学·统计学丛书" "wiki:topics/math/图灵数学-统计学丛书")
+  " (0)"
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Understanding Quantum Phase Transitions（Carr）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1819139 bytes"
   :line
   "Source"
-  "[[sources/physics/open-system/understanding-quantum-phase-transitions-carr#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/understanding-quantum-phase-transitions-carr#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/open-system"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QUANTUM PHASE TRANSITIONS LINCOLN D. CARR<｜end▁of▁sentence｜> <--- Page Split ---> Understanding Quantum Phase Transitions<｜end▁of▁sentence｜> <--- Page Split --->"

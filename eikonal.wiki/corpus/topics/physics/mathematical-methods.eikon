@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: mathematical-methods
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,12 +7,12 @@
   (eikonal.base:block-page :heading (list "mathematical-methods") :attributes (list :heading-level 1 :id "mathematical-methods"))
   "Mathematical methods: spectral analysis, tensor analysis"
   :line
-  "[[concepts/physics/mathematical-methods|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/mathematical-methods")
   :line
   "Books: 2"
   :line
-  "[[books/physics/mathematical-methods/张量分析-黄克智|张量分析（黄克智）]]"
+  (eikonal.hyperlink:hyperlink "张量分析（黄克智）" "wiki:books/physics/mathematical-methods/张量分析-黄克智")
   :line
-  "[[books/physics/mathematical-methods/digital-spectral-analysis-marple|Digital Spectral Analysis（Marple）]]"
+  (eikonal.hyperlink:hyperlink "Digital Spectral Analysis（Marple）" "wiki:books/physics/mathematical-methods/digital-spectral-analysis-marple")
   :line
 )

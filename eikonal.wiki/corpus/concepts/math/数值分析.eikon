@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 数值分析
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/数值分析|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/数值分析")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版|39-数值分析导论（Kendall E. Atkinson, 第3版）]]"
+  (eikonal.hyperlink:hyperlink "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
   :line
-  "[[books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版|41-数值分析（Sauer，第1版）]]"
+  (eikonal.hyperlink:hyperlink "41-数值分析（Sauer，第1版）" "wiki:books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版")
   :line
 )

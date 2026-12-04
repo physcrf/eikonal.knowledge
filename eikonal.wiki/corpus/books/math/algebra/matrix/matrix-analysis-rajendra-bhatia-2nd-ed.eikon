@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Matrix Analysis（Rajendra Bhatia, 2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 835379 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/rajendra-bhatia|Rajendra Bhatia]]"
+  (eikonal.hyperlink:hyperlink "Rajendra Bhatia" "wiki:authors/math/rajendra-bhatia")
   :line
-  "Topic page"
-  "wiki:topics/math/matrix"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface v | I A Review of Linear Algebra 1 | I.1 Vector Spaces and Inner Product Spaces 1 | I.2 Linear Operators and Matrices 3 | I.3 Direct Sums 9 | I.4 Tensor Products 12 | I.5 Symmetry Classes 16 | I.6 Problems 20 | I.7 Notes and References 26 | II Majorisation and Doubly Stochastic Matrices 28 | II.1 Basic Notions 28 | II.2 Birkhoff's Theorem 36 | II.3 Convex and Monotone Functions 40 | II.4 B..."

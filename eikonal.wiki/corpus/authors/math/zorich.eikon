@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Zorich
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Zorich") :attributes (list :heading-level 1 :id "zorich"))
   "Books: 2"
   :line
-  "[[books/math/calculus/mathematical-analysis-ii-zorich|Mathematical Analysis II（Zorich）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Analysis II（Zorich）" "wiki:books/math/calculus/mathematical-analysis-ii-zorich")
   :line
-  "[[books/math/calculus/mathematical-analysis-i-zorich|Mathematical Analysis I（Zorich）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
   :line
 )

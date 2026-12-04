@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 数学分析 第二卷（第7版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1711411 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/卓里奇"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "《俄罗斯数学教材选译》序 ..... i | 中文版序言 ..... iii | 再版序言 ..... iv | 第 1 版序言 ..... vi | * 第九章 连续映射（一般理论） ..... 1 | §1. 度量空间 ..... 1 | 1. 定义和实例 (1) 2. 度量空间的开子集和闭子集 (4) 3. 度量空间的子空间 (6) 4. 度量空间的直积 (7) 习题 (7) ..... 8 | §2. 拓扑空间 ..... 8 | 1. 基本定义 (8) 2. 拓扑空间的子空间 (11) 3. 拓扑空间的直积 (11) 习题 (12) ..... 13 | §3. 紧集 ..... 13 | 1. 紧集的定义和一般性质 (13) 2. 度量紧集 (14) 习题 (16) ..... 16 | §4. 连通的拓扑空间 ..... 16 | 习题 (17) ..... 16 | §5...."

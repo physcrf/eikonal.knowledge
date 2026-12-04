@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 模论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,7 +7,7 @@
   (eikonal.base:block-page :heading (list "模论") :attributes (list :heading-level 1 :id "模论"))
   "29-线性代数及其应用 习题解答（Lax）.md"
   :line
-  "[[concepts/math/模论|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/模论")
   :line
   "Books: 0"
   :line

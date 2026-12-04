@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Arkadi Nemirovski
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Arkadi Nemirovski") :attributes (list :heading-level 1 :id "arkadi-nemirovski"))
   "Books: 1"
   :line
-  "[[books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski|Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）]]"
+  (eikonal.hyperlink:hyperlink "Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）" "wiki:books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski")
   :line
 )

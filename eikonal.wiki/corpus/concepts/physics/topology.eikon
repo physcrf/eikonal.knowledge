@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: topology
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/topology|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/topology")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/topology/introduction-to-topological-quantum-numbers-thouless|Introduction to Topological Quantum Numbers（Thouless）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Topological Quantum Numbers（Thouless）" "wiki:books/physics/topology/introduction-to-topological-quantum-numbers-thouless")
   :line
 )

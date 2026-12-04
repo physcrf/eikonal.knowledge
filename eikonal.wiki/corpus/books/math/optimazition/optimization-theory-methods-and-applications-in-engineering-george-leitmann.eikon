@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Optimization Theory, Methods, and Applications in Engineering（George Leitmann）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 2186650 bytes"
   :line
   "Source"
-  "[[sources/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/george-leitmann|George Leitmann]]"
+  (eikonal.hyperlink:hyperlink "George Leitmann" "wiki:authors/math/george-leitmann")
   :line
-  "Topic page"
-  "wiki:topics/math/online-convex-optimization"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/online-convex-optimization")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Optimization Theory, Methods, and Applications in Engineering, Jung-Fa Tsai, John Gunnar Carlsson, Dongdong Ge, Yi-Chung Hu, and Jianming Shi Volume 2012, Article ID 759548, 7 pages | A Stone Resource Assignment Model under the Fuzzy Environment, Liming Yao, Jiuping Xu, and Feng Guo | Volume 2012, Article ID 265837, 26 pages | Dynamic Programming and Heuristic for Stochastic Uncapacitated Lot-Sizi..."

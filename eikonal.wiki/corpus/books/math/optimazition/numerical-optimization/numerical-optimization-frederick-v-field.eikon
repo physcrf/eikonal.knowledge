@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Numerical Optimization（Frederick V. Field）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,12 +14,11 @@
   "Publisher: Department"
   :line
   "Source"
-  "[[sources/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/frederick-v-field|Frederick V. Field]]"
+  (eikonal.hyperlink:hyperlink "Frederick V. Field" "wiki:authors/math/frederick-v-field")
   :line
-  "Topic page"
-  "wiki:topics/math/numerical-optimization"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/numerical-optimization")
   :line
 )

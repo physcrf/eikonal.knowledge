@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 1696154 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/colin-adams|Colin Adams]]"
-  "[[authors/math/jon-rogawski|Jon Rogawski]]"
+  (eikonal.hyperlink:hyperlink "Colin Adams" "wiki:authors/math/colin-adams")
+  (eikonal.hyperlink:hyperlink "Jon Rogawski" "wiki:authors/math/jon-rogawski")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Welcome xviii | How to Use This Book to Study for an Exam xix | Two all-purpose study tips xx | Key sections for exam review (by topic) xx | Acknowledgments xxiii | 1 Functions, Graphs, and Lines 1 | 1.1 Functions 1 | 1.1.1 Interval notation 3 | 1.1.2 Finding the domain 4 | 1.1.3 Finding the range using the graph 5 | 1.1.4 The vertical line test 6 | 1.2 Inverse Functions 7 | 1.2.1 The horizontal l..."

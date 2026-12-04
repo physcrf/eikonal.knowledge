@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 33-金融时间序列分析（Tsay，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1362534 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/tsay|Tsay]]"
+  (eikonal.hyperlink:hyperlink "Tsay" "wiki:authors/math/tsay")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 金融时间序列及其特征 …… 1 | 1.1 资产收益率 …… 2 | 1.2 收益率的分布性质 …… 6 | 1.2.1 统计分布及其矩的回顾 …… 6 | 1.2.2 收益率的分布 …… 11 | 1.2.3 多元收益率 …… 15 | 1.2.4 收益率的似然函数 …… 15 | 1.2.5 收益率的经验性质 …… 16 | 1.3 其他过程 …… 17 | 练习题 …… 20 | 参考文献 …… 20"

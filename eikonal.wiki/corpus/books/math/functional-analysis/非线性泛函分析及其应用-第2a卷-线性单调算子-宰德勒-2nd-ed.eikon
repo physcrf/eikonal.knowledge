@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 非线性泛函分析及其应用 第2A卷 线性单调算子（宰德勒，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1053184 bytes"
   :line
   "Source"
-  "[[sources/math/functional-analysis/非线性泛函分析及其应用-第2a卷-线性单调算子-宰德勒-2nd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/非线性泛函分析及其应用-第2a卷-线性单调算子-宰德勒-2nd-ed#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to Part II/A vii | INTRODUCTION TO THE SUBJECT 1 | CHAPTER 18 | Variational Problems, the Ritz Method, and the Idea of Orthogonality 15 | §18.1. The Space  \\( C_{0}^{\\infty}(G) \\)  and the Variational Lemma 17 | §18.2. Integration by Parts 19 | §18.3. The First Boundary Value Problem and the Ritz Method 21 | §18.4. The Second and Third Boundary Value Problems and the Ritz Method 28 | §18.5..."

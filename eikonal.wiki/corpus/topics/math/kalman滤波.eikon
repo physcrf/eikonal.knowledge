@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Kalman滤波
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,7 +7,7 @@
   (eikonal.base:block-page :heading (list "Kalman滤波") :attributes (list :heading-level 1 :id "kalman滤波"))
   "Lectures on Modern Convex Optimizat; Multidimensional Systems Theory and"
   :line
-  "[[concepts/math/kalman滤波|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/kalman滤波")
   :line
   "Books: 0"
   :line

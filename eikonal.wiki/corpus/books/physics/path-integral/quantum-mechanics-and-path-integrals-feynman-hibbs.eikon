@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Quantum Mechanics and Path Integrals（Feynman, Hibbs）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 831558 bytes"
   :line
   "Source"
-  "[[sources/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/path-integral"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "R. P. Feynman Tolman Professor of Physics California Institute of Technology A. R. Hibbs Jet Propulsion Laboratory California Institute of Technology McGraw-Hill Publishing Company New York St. Louis San Francisco Auckland Bogotá Caracas Hamburg Lisbon London Madrid Mexico Milan Montreal New Delhi O"

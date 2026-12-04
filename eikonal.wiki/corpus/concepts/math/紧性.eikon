@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 紧性
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,17 +14,17 @@
   "1. 初等集合论 …… 1 2. 可数和不可数集 …… 5 4. 实数列 …… 16 5. 广义实数 …… 28 6. 度量空间 …… 37 7. 度量空间中的紧性 …… 43 第2章 拓扑和连续 …… 52 8. 拓扑空间 …… 52 9. 连续的实值函数 …… 59 10. 连续函数的分离性质 …… 73..."
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/紧性|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/紧性")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版|复变函数论基础（沈燮昌，第1版）]]"
+  (eikonal.hyperlink:hyperlink "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
   :line
-  "[[books/math/functional-analysis/泛函分析-peter-d-lax|泛函分析（Peter D. Lax）]]"
+  (eikonal.hyperlink:hyperlink "泛函分析（Peter D. Lax）" "wiki:books/math/functional-analysis/泛函分析-peter-d-lax")
   :line
-  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版|线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）]]"
+  (eikonal.hyperlink:hyperlink "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版")
   :line
-  "[[books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版|16-实分析习题集（Owen Burkinshaw，第2版）]]"
+  (eikonal.hyperlink:hyperlink "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
   :line
-  "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
+  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
 )

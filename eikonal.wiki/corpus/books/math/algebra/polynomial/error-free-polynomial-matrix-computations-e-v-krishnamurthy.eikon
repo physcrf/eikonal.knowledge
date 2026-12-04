@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 343552 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/polynomial/error-free-polynomial-matrix-computations-e-v-krishnamurthy#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/error-free-polynomial-matrix-computations-e-v-krishnamurthy#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/e-v-krishnamurthy|E.V. Krishnamurthy]]"
+  (eikonal.hyperlink:hyperlink "E.V. Krishnamurthy" "wiki:authors/math/e-v-krishnamurthy")
   :line
-  "Topic page"
-  "wiki:topics/math/polynomial"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Glossary xiii | CHAPTER I | Algebraic Concepts 1 | 1 Introduction 1 | 2 Groups, Rings, Integral Domains, and Fields 1 | 2.1 Groups 1 | 2.2 Rings 2 | 2.3 Integral domain 3 | 2.4 Unique factorization domain 4 | 2.5 Euclidean domains 5 | 2.6 Field F 8 | 2.7 Use of EEA to compute multiplicative inverse 8 | 2.8 Additional properties of EEA 9 | 2.9 Ideals, principal ideals, quotient rings 10 | 3 Power S..."

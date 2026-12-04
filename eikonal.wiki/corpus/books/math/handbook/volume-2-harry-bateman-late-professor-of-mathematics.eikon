@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Volume 2（Harry Bateman Late Professor of Mathematics）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,12 +14,11 @@
   "Publisher: Harry Bateman"
   :line
   "Source"
-  "[[sources/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/harry-bateman|Harry Bateman]]"
+  (eikonal.hyperlink:hyperlink "Harry Bateman" "wiki:authors/math/harry-bateman")
   :line
-  "Topic page"
-  "wiki:topics/math/handbook"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
   :line
 )

@@ -1,32 +1,32 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: linear/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "linear/") :attributes (list :heading-level 1 :id "linear"))
-  "[[concepts/math/linear|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/linear")
   :line
   "Books: 10"
   :line
-  "[[books/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang|A Concise Text on Advanced Linear Algebra（Yisong Yang）]]"
+  (eikonal.hyperlink:hyperlink "A Concise Text on Advanced Linear Algebra（Yisong Yang）" "wiki:books/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang")
   :line
-  "[[books/math/algebra/linear/advanced-linear-algebra-with-applications-mohammad-ashraf-et-al|Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）]]"
+  (eikonal.hyperlink:hyperlink "Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）" "wiki:books/math/algebra/linear/advanced-linear-algebra-with-applications-mohammad-ashraf-et-al")
   :line
-  "[[books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe|Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" "wiki:books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe")
   :line
-  "[[books/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler|Linear Algebra Done Right - Solutions Manual（Sheldon Axler）]]"
+  (eikonal.hyperlink:hyperlink "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）" "wiki:books/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler")
   :line
-  "[[books/math/algebra/linear/linear-algebra-done-right-sheldon-axler-2nd-ed|Linear Algebra Done Right（Sheldon Axler, 2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Linear Algebra Done Right（Sheldon Axler, 2nd ed）" "wiki:books/math/algebra/linear/linear-algebra-done-right-sheldon-axler-2nd-ed")
   :line
-  "[[books/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed|Linear Algebra and Its Applications（Peter D. Lax，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Linear Algebra and Its Applications（Peter D. Lax，2nd ed）" "wiki:books/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed")
   :line
-  "[[books/math/algebra/linear/矩阵分析-roger-a-horn|矩阵分析（Roger A. Horn）]]"
+  (eikonal.hyperlink:hyperlink "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
   :line
-  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  (eikonal.hyperlink:hyperlink "线性代数及其应用（Lax，第2版）" "wiki:books/math/algebra/linear/线性代数及其应用-lax-第2版")
   :line
-  "[[books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版|线性代数应该这样学（Sheldon Axler，第2版）]]"
+  (eikonal.hyperlink:hyperlink "线性代数应该这样学（Sheldon Axler，第2版）" "wiki:books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版")
   :line
-  "[[books/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版|线性空间引论（T.E. 希洛夫，第1版）]]"
+  (eikonal.hyperlink:hyperlink "线性空间引论（T.E. 希洛夫，第1版）" "wiki:books/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版")
   :line
 )

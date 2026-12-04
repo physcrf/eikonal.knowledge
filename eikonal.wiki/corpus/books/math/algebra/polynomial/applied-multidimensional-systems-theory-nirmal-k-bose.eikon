@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Applied Multidimensional Systems Theory（Nirmal K. Bose）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: Van Nostrand R"
   :line
   "Source"
-  "[[sources/math/algebra/polynomial/applied-multidimensional-systems-theory-nirmal-k-bose#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/applied-multidimensional-systems-theory-nirmal-k-bose#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/nirmal-k-bose|Nirmal K. Bose]]"
+  (eikonal.hyperlink:hyperlink "Nirmal K. Bose" "wiki:authors/math/nirmal-k-bose")
   :line
-  "Topic page"
-  "wiki:topics/math/polynomial"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "1 Multivariate Polynomial Fundamentals | for Multidimensional Systems ..... 1 | 1.1 Introduction ..... 1 | 1.2 Multivariate Polynomials, Ideals, and Varieties ..... 2 | 1.2.1 Multivariate Polynomial Factorization ..... 7 | 1.3 Multivariate Rational Functions ..... 7 | 1.4 Relative Primeness ..... 8 | 1.4.1 Tests for Relative Primeness ..... 8 | 1.4.2 Primitive Factorization Algorithms for g.c.f. E..."

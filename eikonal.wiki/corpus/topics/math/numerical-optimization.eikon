@@ -1,14 +1,14 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Numerical Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "Numerical Optimization/") :attributes (list :heading-level 1 :id "numerical-optimization"))
-  "[[concepts/math/numerical-optimization|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/numerical-optimization")
   :line
   "Books: 1"
   :line
-  "[[books/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field|Numerical Optimization（Frederick V. Field）]]"
+  (eikonal.hyperlink:hyperlink "Numerical Optimization（Frederick V. Field）" "wiki:books/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field")
   :line
 )

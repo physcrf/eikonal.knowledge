@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 第二卷 第一分册（R. 柯朗 F. 约翰）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 808653 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/卓里奇"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 多元函数及其导数 ..... (1) | 1.1 平面和空间的点和点集 ..... (1) | a. 点的序列：收敛性 (1) b. 平面上的点集 (4) c. 集合的边界. 闭集与开集 (6) d. 闭包作为极限点的集合 (9) e. 空间的点与点集 (10) 练习 1.1 (11) 问题 1.1 (12) | 1.2 几个自变量的函数 ..... (12) | a. 函数及其定义域 (12) b. 最简单的函数 (13) c. 函数的几何表示法 (14) 练习 1.2 (17) | 1.3 连续性 ..... (18) | a. 定义 (18) b. 多元函数的极限概念 (21) c. 无穷小函数的阶 (24) 练习 1.3 (26) 问题 1.3 (28) | 1.4 函数的偏导数 ..... (29) | a. 定义. 几何表示 (29) 练习 1.4 a (33) 问题 ..."

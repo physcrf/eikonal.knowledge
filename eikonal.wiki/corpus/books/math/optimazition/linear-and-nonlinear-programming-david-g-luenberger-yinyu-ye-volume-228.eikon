@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,14 +14,13 @@
   "Publisher: Austin State"
   :line
   "Source"
-  "[[sources/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/david-g-luenberger|David G. Luenberger]]"
-  "[[authors/math/yinyu-ye|Yinyu Ye]]"
+  (eikonal.hyperlink:hyperlink "David G. Luenberger" "wiki:authors/math/david-g-luenberger")
+  (eikonal.hyperlink:hyperlink "Yinyu Ye" "wiki:authors/math/yinyu-ye")
   :line
-  "Topic page"
-  "wiki:topics/math/optimazition"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/optimazition")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "1 Introduction ..... 1 | 1.1 Optimization ..... 1 | 1.2 Types of Problems ..... 2 | 1.3 Size of Problems ..... 5 | 1.4 Iterative Algorithms and Convergence ..... 6 | Part I Linear Programming | 2 Basic Properties of Linear Programs ..... 11 | 2.1 Introduction ..... 11 | 2.2 Examples of Linear Programming Problems ..... 14 | 2.3 Basic Solutions ..... 19 | 2.4 The Fundamental Theorem of Linear Progr..."

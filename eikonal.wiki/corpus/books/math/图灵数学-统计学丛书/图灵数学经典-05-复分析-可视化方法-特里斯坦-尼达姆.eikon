@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1252352 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/特里斯坦-尼达姆|特里斯坦·尼达姆]]"
+  (eikonal.hyperlink:hyperlink "特里斯坦·尼达姆" "wiki:authors/math/特里斯坦-尼达姆")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 几何和复算术 …… 1 | 1.1 引言 …… 1 | 1.1.1 历史的概述 …… 1 | 1.1.2 庞贝利的“奇想” …… 3 | 1.1.3 一些术语和记号 …… 5 | 1.1.4 练习 …… 6 | 1.1.5 符号算术和几何算术的等价性 …… 7 | 1.2 欧拉公式 …… 9 | 1.2.1 引言 …… 9 | 1.2.2 用质点运动来论证 …… 9 | 1.2.3 用幂级数来论证 …… 10 | 1.2.4 用欧拉公式来表示正弦和余弦 …… 12 | 1.3 一些应用 …… 12 | 1.3.1 引言 …… 12 | 1.3.2 三角 …… 13"

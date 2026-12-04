@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: WALTER A. SHEWHART
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "WALTER A. SHEWHART") :attributes (list :heading-level 1 :id "walter-a-shewhart"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed|30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）" "wiki:books/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed")
   :line
 )

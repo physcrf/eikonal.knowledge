@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 对偶理论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,7 +12,7 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/对偶理论|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/对偶理论")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
 )

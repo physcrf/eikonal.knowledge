@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Wade
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Wade") :attributes (list :heading-level 1 :id "wade"))
   "Books: 1"
   :line
-  "[[books/math/calculus/harmonic-function-theory-axler-bourdon-wade|Harmonic Function Theory（Axler, Bourdon, Wade）]]"
+  (eikonal.hyperlink:hyperlink "Harmonic Function Theory（Axler, Bourdon, Wade）" "wiki:books/math/calculus/harmonic-function-theory-axler-bourdon-wade")
   :line
 )

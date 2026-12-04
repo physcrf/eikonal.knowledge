@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: computation
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,18 +7,18 @@
   (eikonal.base:block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
   "Computational physics, LAMMPS, molecular simulation"
   :line
-  "[[concepts/physics/computation|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/computation")
   :line
   "Books: 5"
   :line
-  "[[books/physics/computation/分子模拟的理论与实践-陈正隆|分子模拟的理论与实践（陈正隆）]]"
+  (eikonal.hyperlink:hyperlink "分子模拟的理论与实践（陈正隆）" "wiki:books/physics/computation/分子模拟的理论与实践-陈正隆")
   :line
-  "[[books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton|Extending and Modifying LAMMPS（Mubin, Li, Plimpton）]]"
+  (eikonal.hyperlink:hyperlink "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）" "wiki:books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton")
   :line
-  "[[books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
-  "[[books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang|Quantum Computation and Quantum Information（Nielsen, Chuang）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
   :line
-  "[[books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
 )

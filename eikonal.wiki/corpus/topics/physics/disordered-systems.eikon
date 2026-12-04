@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: disordered-systems
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "disordered-systems") :attributes (list :heading-level 1 :id "disordered-systems"))
   "Disordered systems theory, localization"
   :line
-  "[[concepts/physics/disordered-systems|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/disordered-systems")
   :line
   "Books: 1"
   :line
-  "[[books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul|Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）" "wiki:books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul")
   :line
 )

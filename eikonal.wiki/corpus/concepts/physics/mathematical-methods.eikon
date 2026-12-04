@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: mathematical-methods
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/mathematical-methods|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/mathematical-methods")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/mathematical-methods/张量分析-黄克智|张量分析（黄克智）]]"
+  (eikonal.hyperlink:hyperlink "张量分析（黄克智）" "wiki:books/physics/mathematical-methods/张量分析-黄克智")
   :line
-  "[[books/physics/mathematical-methods/digital-spectral-analysis-marple|Digital Spectral Analysis（Marple）]]"
+  (eikonal.hyperlink:hyperlink "Digital Spectral Analysis（Marple）" "wiki:books/physics/mathematical-methods/digital-spectral-analysis-marple")
   :line
 )

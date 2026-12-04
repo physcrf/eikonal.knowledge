@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 微积分学教程 第三卷（第8版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1264026 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/卓里奇"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第十五章 曲线积分·斯蒂尔切斯积分……1 | §1. 第一型曲线积分……1 | 543. 第一型曲线积分的定义 (1) 544. 约化为普通定积分 (3) 545. 例 (5) | §2. 第二型曲线积分……8 | 546. 第二型曲线积分的定义 (8) 547. 第二型曲线积分的存在与计算 (10) 548. 闭路的情形·平面的定向 (12) 549. 例 (14) 550. 用取在折线上的积分的逼近法 (17) 551. 用曲线积分计算面积 (18) 552. 例 (20) 553. 两不同型曲线积分间的联系 (23) 554. 物理问题 (25) | §3. 曲线积分与道路无关的条件……29 | 555. 与全微分相关问题的提出 (29) 556. 与道路无关积分的微分法 (30) 557. 用原函数来计算曲线积分 (32) 558. 恰当微分的判别与在矩形区域的情况下原函数的求法 ..."

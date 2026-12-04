@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 线性规划
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "线性规划") :attributes (list :heading-level 1 :id "线性规划"))
   "Nonlinear Programming Theory and Al; Convex Optimization（Boyd & Vandenbe"
   :line
-  "[[concepts/math/线性规划|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/线性规划")
   :line
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版|28-运筹学导论 高级篇（第8版）]]"
+  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
 )

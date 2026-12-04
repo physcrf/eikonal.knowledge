@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 942461 bytes"
   :line
   "Source"
-  "[[sources/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/dynamics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "<｜end▁of▁sentence｜> <--- Page Split ---> SOLID-STATE SCIENCES Series Editors: M. Cardona P. Fulde K. von Klitzing R. Merlin H.-J. Queisser H. Störmer The Springer Series in Solid-State Sciences consists of fundamental scientific books prepared by leading researchers in the field. They strive to comm"

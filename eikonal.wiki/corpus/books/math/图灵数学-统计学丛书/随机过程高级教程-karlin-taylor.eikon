@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 随机过程高级教程（Karlin & Taylor）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 1312358 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/karlin|Karlin]]"
-  "[[authors/math/taylor|Taylor]]"
+  (eikonal.hyperlink:hyperlink "Karlin" "wiki:authors/math/karlin")
+  (eikonal.hyperlink:hyperlink "Taylor" "wiki:authors/math/taylor")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## Chapter 1 ELEMENTS OF STOCHASTIC PROCESSES | 1. Review of Basic Terminology and Properties of Random Variables and Distribution Functions 2. Two Simple Examples of Stochastic Processes 3. Classification of General Stochastic Processes 4. Defining a Stochastic Process | ## Chapter 2 MARKOV CHAINS | 1. Definitions 2. Examples of Markov Chains 3. Transition Probability Matrices of a Markov Chain 4..."

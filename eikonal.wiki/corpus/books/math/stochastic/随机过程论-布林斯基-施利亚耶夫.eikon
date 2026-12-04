@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 随机过程论（布林斯基, 施利亚耶夫）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 1054310 bytes"
   :line
   "Source"
-  "[[sources/math/stochastic/随机过程论-布林斯基-施利亚耶夫#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/stochastic/随机过程论-布林斯基-施利亚耶夫#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/施利亚耶夫|施利亚耶夫]]"
-  "[[authors/math/布林斯基|布林斯基]]"
+  (eikonal.hyperlink:hyperlink "施利亚耶夫" "wiki:authors/math/施利亚耶夫")
+  (eikonal.hyperlink:hyperlink "布林斯基" "wiki:authors/math/布林斯基")
   :line
-  "Topic page"
-  "wiki:topics/math/stochastic"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/stochastic")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《俄罗斯数学教材选译》序 | ## 前言 | ## 基本符号 | ## 第一章 随机过程. 随机过程的分布 | 随机过程论的研究对象，一些问题。随机元及其分布，单调类定理，概率空间的完全化，可测映射的极限，构造具有给定分布的独立随机变量族，部分和过程，经验测度，更新过程，克拉默－卢恩伯格保险模型，泊松随机测度，柱集 \\( \\sigma \\) -代数 \\( B_{T} \\) 。随机函数作为随机元族，又可作为一个随机映射，随机函数的有限维分布，关于柯尔莫戈洛夫相容性定理，空间 \\( (\\mathbb{R}^{n},\\mathcal{B}(\\mathbb{R}^{n})) \\) 上测度的特征函数，用特征函数来表述在欧几里得空间（欧氏空间）上测度的相容性条件，对无穷大 \\( T_{1} \\) ， \\( B_{T} \\) 的描述，连续轨道过程，测度投影的相容性，等价的随机函数，可测过程。 | ..."

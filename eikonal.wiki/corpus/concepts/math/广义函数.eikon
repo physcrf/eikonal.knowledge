@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 广义函数
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/广义函数|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/广义函数")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
+  (eikonal.hyperlink:hyperlink "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
   :line
 )

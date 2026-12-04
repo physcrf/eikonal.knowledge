@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 代数学引论（第1卷）（柯斯特利金）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 601190 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/代数学引论-第1卷-柯斯特利金#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/代数学引论-第1卷-柯斯特利金#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/algebra"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/algebra")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "《俄罗斯数学教材选译》序 | 前言 | 给读者的建议 | 第1章 代数的起源……1 | §1 简谈代数……2 | §2 几个典型问题……5 | 1. 方程的根式解问题……5 | 2. 多原子分子的状态问题……6 | 3. 通信编码问题……7 | 4. 平板受热问题……7 | §3 线性方程组初步……8 | 1. 名词……8 | 2. 线性方程组的等价……10 | 3. 化为阶梯型……11 | 4. 对阶梯形线性方程组的研究……12"

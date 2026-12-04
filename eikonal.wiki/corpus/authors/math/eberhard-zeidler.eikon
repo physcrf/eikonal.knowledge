@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Eberhard Zeidler
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Eberhard Zeidler") :attributes (list :heading-level 1 :id "eberhard-zeidler"))
   "Books: 1"
   :line
-  "[[books/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109|Applied Functional Analysis（Eberhard Zeidler，vol. 109）]]"
+  (eikonal.hyperlink:hyperlink "Applied Functional Analysis（Eberhard Zeidler，vol. 109）" "wiki:books/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109")
   :line
 )

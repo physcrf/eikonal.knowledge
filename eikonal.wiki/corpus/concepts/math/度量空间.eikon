@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 度量空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,15 +16,15 @@
   "1.1 度量空间 …… 2 1.2 度量空间的其他例子 …… 7 1.3 开集、闭集和邻域 …… 13 1.4 收敛性、柯西序列和完备性 …… 18 1.5 例子——完备性的证明 …… 24 1.6 度量空间的完备化 …… 30 第2章 赋范空间和巴拿赫空间 …… 35 2.1 向量空间 …… 36 2.2 赋范空间和巴拿赫空间 …… 42 2.3 赋范空间的其他性质 …… 48..."
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/度量空间|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/度量空间")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）]]"
+  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов")
   :line
-  "[[books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版|16-实分析习题集（Owen Burkinshaw，第2版）]]"
+  (eikonal.hyperlink:hyperlink "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
   :line
-  "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
+  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
 )

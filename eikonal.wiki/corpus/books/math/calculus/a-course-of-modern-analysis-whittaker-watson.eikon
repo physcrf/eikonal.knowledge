@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: A Course of Modern Analysis（Whittaker & Watson）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 1872384 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/a-course-of-modern-analysis-whittaker-watson#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/a-course-of-modern-analysis-whittaker-watson#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/watson|Watson]]"
-  "[[authors/math/whittaker|Whittaker]]"
-  "[[authors/math/ode|ODE]]"
+  (eikonal.hyperlink:hyperlink "Watson" "wiki:authors/math/watson")
+  (eikonal.hyperlink:hyperlink "Whittaker" "wiki:authors/math/whittaker")
+  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
 )

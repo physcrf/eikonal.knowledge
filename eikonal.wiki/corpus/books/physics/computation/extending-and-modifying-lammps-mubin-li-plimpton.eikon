@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Extending and Modifying LAMMPS（Mubin, Li, Plimpton）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 692221 bytes"
   :line
   "Source"
-  "[[sources/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/computation"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/computation")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Modifying LAMMPS Writing Your Own Source Code A pragmatic guide to extending LAMMPS as per custom simulation requirements <｜end▁of▁sentence｜> <--- Page Split ---> Modifying LAMMPS Writing Your Own Source Code"

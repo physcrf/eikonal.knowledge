@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 线性代数学习辅导与习题全解（同济六版，第6版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 586240 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/同济"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/同济")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 行列式 ..... 1 | 基本要求 ..... 1 | 内容提要 ..... 1 | 学习要点 ..... 3 | 释疑解难 ..... 4 | 例题剖析与增补 ..... 5 | 习题解答 ..... 11 | 习题1(附答案和提示) ..... 22 | 第2章 矩阵及其运算 ..... 25 | 基本要求 ..... 25 | 内容提要 ..... 25 | 学习要点 ..... 27 | 释疑解难 ..... 28 | 例题剖析与增补 ..... 31 | 习题解答 ..... 36"

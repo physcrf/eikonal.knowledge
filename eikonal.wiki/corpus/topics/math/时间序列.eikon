@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 时间序列
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "时间序列") :attributes (list :heading-level 1 :id "时间序列"))
   "33-金融时间序列分析（Tsay，第2版）.md"
   :line
-  "[[concepts/math/时间序列|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/时间序列")
   :line
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版|33-金融时间序列分析（Tsay，第2版）]]"
+  (eikonal.hyperlink:hyperlink "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
   :line
 )

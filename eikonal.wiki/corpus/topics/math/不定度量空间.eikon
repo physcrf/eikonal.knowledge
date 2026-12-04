@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 不定度量空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,7 +7,7 @@
   (eikonal.base:block-page :heading (list "不定度量空间") :attributes (list :heading-level 1 :id "不定度量空间"))
   "Stability of Solutions of Different"
   :line
-  "[[concepts/math/不定度量空间|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/不定度量空间")
   :line
   "Books: 0"
   :line

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Tucker
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Tucker") :attributes (list :heading-level 1 :id "tucker"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版|32-应用组合数学（Tucker，第5版）]]"
+  (eikonal.hyperlink:hyperlink "32-应用组合数学（Tucker，第5版）" "wiki:books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版")
   :line
 )

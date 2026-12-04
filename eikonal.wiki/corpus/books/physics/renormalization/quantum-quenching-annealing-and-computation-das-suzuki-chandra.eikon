@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 808627 bytes"
   :line
   "Source"
-  "[[sources/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/renormalization"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglböck, J. Ehlers, K. Hepp, H. Weidenmüller"

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 变分法基础（老大中）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,12 +13,11 @@
   "Size: 208282 bytes"
   :line
   "Source"
-  "[[sources/math/functional-analysis/变分法基础-老大中#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/变分法基础-老大中#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/老大中|老大中]]"
+  (eikonal.hyperlink:hyperlink "老大中" "wiki:authors/math/老大中")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
 )

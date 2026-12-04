@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: ODE
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,24 +7,24 @@
   (eikonal.base:block-page :heading (list "ODE") :attributes (list :heading-level 1 :id "ode"))
   "Books: 10"
   :line
-  "[[books/math/calculus/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
+  (eikonal.hyperlink:hyperlink "A Course of Modern Analysis（Whittaker & Watson）" "wiki:books/math/calculus/a-course-of-modern-analysis-whittaker-watson")
   :line
-  "[[books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed|Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）" "wiki:books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed")
   :line
-  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
   :line
-  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-1-functional-analysis-reed-simon|Methods of Modern Mathematical Physics Vol.1 Functional Analysis（Reed & Simon）]]"
+  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.1 Functional Analysis（Reed & Simon）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-1-functional-analysis-reed-simon")
   :line
-  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon|Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）]]"
+  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon")
   :line
-  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-3-scattering-theory-reed-simon-vol-3|Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）]]"
+  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-3-scattering-theory-reed-simon-vol-3")
   :line
-  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4|Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）]]"
+  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4")
   :line
-  "[[books/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1|Methods of Modern Mathematical Physics（合集，Vol. 1）]]"
+  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics（合集，Vol. 1）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1")
   :line
-  "[[books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski|Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）]]"
+  (eikonal.hyperlink:hyperlink "Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）" "wiki:books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski")
   :line
-  "[[books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed|Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）" "wiki:books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed")
   :line
 )

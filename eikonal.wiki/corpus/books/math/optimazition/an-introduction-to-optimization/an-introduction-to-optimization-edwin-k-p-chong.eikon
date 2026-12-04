@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: An Introduction to Optimization（Edwin K. P. Chong）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1297306 bytes"
   :line
   "Source"
-  "[[sources/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/chong|Chong]]"
+  (eikonal.hyperlink:hyperlink "Chong" "wiki:authors/math/chong")
   :line
-  "Topic page"
-  "wiki:topics/math/an-introduction-to-optimization"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/an-introduction-to-optimization")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Cover | Half Title page | Title page | Copyright page | Dedication | Preface | ## Part I: Mathematical Review | Chapter 1: Methods of Proof and Some Notation | 1.1 Methods of Proof | 1.2 Notation | Exercises"

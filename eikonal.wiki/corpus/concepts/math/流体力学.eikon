@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 流体力学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "§1. 复平面 ..... 1 1. 复数 ..... 1 2. 复平面的拓扑 ..... 5 3. 道路与曲线 ..... 8 4. 区域 ..... 10 §2. 单复变函数 ..... 12 5. 函数的概念 ..... 12 6. 可微性 ..... 17 7. 几何的以及流体力学的解释 ..... 24 §3. 分式线性函数的性质 ..... 29..."
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/流体力学|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/流体力学")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版|复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）]]"
+  (eikonal.hyperlink:hyperlink "复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 图论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,12 +7,12 @@
   (eikonal.base:block-page :heading (list "图论") :attributes (list :heading-level 1 :id "图论"))
   "Mathematical Analysis I（Zorich）.md; 泛函分析（Haim Brezis）.md"
   :line
-  "[[concepts/math/图论|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/图论")
   :line
   "Books: 2"
   :line
-  "[[books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang|13-图论导引（Ping Zhang）]]"
+  (eikonal.hyperlink:hyperlink "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
   :line
-  "[[books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版|32-应用组合数学（Tucker，第5版）]]"
+  (eikonal.hyperlink:hyperlink "32-应用组合数学（Tucker，第5版）" "wiki:books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版")
   :line
 )

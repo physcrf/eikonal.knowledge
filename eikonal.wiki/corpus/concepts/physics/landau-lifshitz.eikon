@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: landau-lifshitz
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,27 +12,27 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/landau-lifshitz|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/landau-lifshitz/朗道物理十卷-全-12册/力学-朗道-栗弗席兹|力学（朗道，栗弗席兹）]]"
+  (eikonal.hyperlink:hyperlink "力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/力学-朗道-栗弗席兹")
   :line
-  "[[books/physics/landau-lifshitz/mechanics-landau-lifshitz|Mechanics（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
   :line
-  "[[books/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz|Theory of Elasticity（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "Theory of Elasticity（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz")
   :line
-  "[[books/physics/landau-lifshitz/朗道物理十卷-全-12册/弹性理论-朗道-栗弗席兹|弹性理论（朗道，栗弗席兹）]]"
+  (eikonal.hyperlink:hyperlink "弹性理论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/弹性理论-朗道-栗弗席兹")
   :line
-  "[[books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹|连续介质电动力学 下册（朗道，栗弗席兹）]]"
+  (eikonal.hyperlink:hyperlink "连续介质电动力学 下册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹")
   :line
-  "[[books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-上册-朗道-栗弗席兹|连续介质电动力学 上册（朗道，栗弗席兹）]]"
+  (eikonal.hyperlink:hyperlink "连续介质电动力学 上册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-上册-朗道-栗弗席兹")
   :line
-  "[[books/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz|The Classical Theory of Fields（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "The Classical Theory of Fields（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz")
   :line
-  "[[books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基|统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）]]"
+  (eikonal.hyperlink:hyperlink "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基")
   :line
-  "[[books/physics/landau-lifshitz/statistical-physics-part-2-lifshitz-pitaevskii|Statistical Physics Part 2（Lifshitz, Pitaevskii）]]"
+  (eikonal.hyperlink:hyperlink "Statistical Physics Part 2（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-2-lifshitz-pitaevskii")
   :line
-  "[[books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基|量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）]]"
+  (eikonal.hyperlink:hyperlink "量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 冯承天
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "冯承天") :attributes (list :heading-level 1 :id "冯承天"))
   "Books: 1"
   :line
-  "[[books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天|从一元一次方程到伽罗瓦理论（冯承天）]]"
+  (eikonal.hyperlink:hyperlink "从一元一次方程到伽罗瓦理论（冯承天）" "wiki:books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天")
   :line
 )

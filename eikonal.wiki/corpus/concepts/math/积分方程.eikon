@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 积分方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "第二章 变分学 //165 附录 俄国大众数学传统——过去和现在 //261 ## 1. 积分方程形成的举例 在积分号下含有未知函数的一切方程都称为积分方程. 设求微分方程  \\( y' = f(x, y) \\)  满足初始条件  \\( y(x_{0}) = y_{0} \\)  的解. 我们已在前面 [Ⅱ; 51] 见过这个问题, 归结到求解积分方程 \\[ y(x)=\\int_{x_{0}}^{x…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/积分方程|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/积分方程")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）]]"
+  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
   :line
-  "[[books/math/physics/奇异积分方程-穆斯海里什维里-第1版|奇异积分方程（穆斯海里什维里，第1版）]]"
+  (eikonal.hyperlink:hyperlink "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
   :line
 )

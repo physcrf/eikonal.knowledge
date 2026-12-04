@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1946681 bytes"
   :line
   "Source"
-  "[[sources/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/dynamics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Many-Body Theory of Quantum Systems A Modern Introduction <｜end▁of▁sentence｜> <--- Page Split ---> QUANTUM SYSTEMS The Green’s function method is one of the most powerful and versatile formalisms in physics, and its nonequilibrium version has proved invaluable in many research fields. This book prov"

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: GPAI BEN) (DI-ER CE)
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "GPAI BEN) (DI-ER CE)") :attributes (list :heading-level 1 :id "gpai-ben-di-er-ce"))
   "Books: 1"
   :line
-  "[[books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第二册-gpai-ben-di-er-ce-第1版|数学分析新讲 重排本 第二册（GPAI BEN) (DI-ER CE)，第1版）]]"
+  (eikonal.hyperlink:hyperlink "数学分析新讲 重排本 第二册（GPAI BEN) (DI-ER CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第二册-gpai-ben-di-er-ce-第1版")
   :line
 )

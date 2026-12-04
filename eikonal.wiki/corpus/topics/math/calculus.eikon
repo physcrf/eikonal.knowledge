@@ -1,56 +1,56 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: calculus
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
-  "[[concepts/math/calculus|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/calculus")
   :line
   "Books: 22"
   :line
-  "[[books/math/calculus/a-course-of-modern-analysis-whittaker-watson|A Course of Modern Analysis（Whittaker & Watson）]]"
+  (eikonal.hyperlink:hyperlink "A Course of Modern Analysis（Whittaker & Watson）" "wiki:books/math/calculus/a-course-of-modern-analysis-whittaker-watson")
   :line
-  "[[books/math/calculus/a-treatise-on-differential-equations-forsyth-1888|A Treatise on Differential Equations（Forsyth, 1888）]]"
+  (eikonal.hyperlink:hyperlink "A Treatise on Differential Equations（Forsyth, 1888）" "wiki:books/math/calculus/a-treatise-on-differential-equations-forsyth-1888")
   :line
-  "[[books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60|Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）]]"
+  (eikonal.hyperlink:hyperlink "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）" "wiki:books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60")
   :line
-  "[[books/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al|Harmonic Analysis on Semigroups（Christian Berg et al.）]]"
+  (eikonal.hyperlink:hyperlink "Harmonic Analysis on Semigroups（Christian Berg et al.）" "wiki:books/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al")
   :line
-  "[[books/math/calculus/harmonic-function-theory-axler-bourdon-wade|Harmonic Function Theory（Axler, Bourdon, Wade）]]"
+  (eikonal.hyperlink:hyperlink "Harmonic Function Theory（Axler, Bourdon, Wade）" "wiki:books/math/calculus/harmonic-function-theory-axler-bourdon-wade")
   :line
-  "[[books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2|Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）]]"
+  (eikonal.hyperlink:hyperlink "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）" "wiki:books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2")
   :line
-  "[[books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii|Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）]]"
+  (eikonal.hyperlink:hyperlink "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）" "wiki:books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii")
   :line
-  "[[books/math/calculus/mathematical-analysis-ii-zorich|Mathematical Analysis II（Zorich）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Analysis II（Zorich）" "wiki:books/math/calculus/mathematical-analysis-ii-zorich")
   :line
-  "[[books/math/calculus/mathematical-analysis-i-zorich|Mathematical Analysis I（Zorich）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
   :line
-  "[[books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed|Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）" "wiki:books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed")
   :line
-  "[[books/math/calculus/ordinary-differential-equations-jack-k-hale|Ordinary Differential Equations（Jack K. Hale）]]"
+  (eikonal.hyperlink:hyperlink "Ordinary Differential Equations（Jack K. Hale）" "wiki:books/math/calculus/ordinary-differential-equations-jack-k-hale")
   :line
-  "[[books/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed|Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）]]"
+  (eikonal.hyperlink:hyperlink "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）" "wiki:books/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed")
   :line
-  "[[books/math/calculus/stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43|Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）]]"
+  (eikonal.hyperlink:hyperlink "Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）" "wiki:books/math/calculus/stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43")
   :line
-  "[[books/math/calculus/偏微分方程讲义-奥列尼克-第3版|偏微分方程讲义（奥列尼克，第3版）]]"
+  (eikonal.hyperlink:hyperlink "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
   :line
-  "[[books/math/calculus/傅立叶级数和球面调和函数的几何应用-groemer-2nd-ed|傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）" "wiki:books/math/calculus/傅立叶级数和球面调和函数的几何应用-groemer-2nd-ed")
   :line
-  "[[books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版|复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）]]"
+  (eikonal.hyperlink:hyperlink "复分析导论 第1卷 单复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第1卷-单复变函数-b-b-沙巴特-第4版")
   :line
-  "[[books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版|复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）]]"
+  (eikonal.hyperlink:hyperlink "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
   :line
-  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  (eikonal.hyperlink:hyperlink "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
   :line
-  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
   :line
-  "[[books/math/calculus/常微分方程-庞特里亚金-第6版|常微分方程（庞特里亚金，第6版）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
   :line
-  "[[books/math/calculus/常微分方程-阿诺尔德|常微分方程（阿诺尔德）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
   :line
-  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  (eikonal.hyperlink:hyperlink "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
   :line
 )

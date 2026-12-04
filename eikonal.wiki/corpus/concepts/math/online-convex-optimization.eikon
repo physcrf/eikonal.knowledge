@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Online Convex Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/online-convex-optimization|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/online-convex-optimization")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq|Online Convex Optimization（CNPq）]]"
+  (eikonal.hyperlink:hyperlink "Online Convex Optimization（CNPq）" "wiki:books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq")
   :line
-  "[[books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann|Optimization Theory, Methods, and Applications in Engineering（George Leitmann）]]"
+  (eikonal.hyperlink:hyperlink "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）" "wiki:books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann")
   :line
 )

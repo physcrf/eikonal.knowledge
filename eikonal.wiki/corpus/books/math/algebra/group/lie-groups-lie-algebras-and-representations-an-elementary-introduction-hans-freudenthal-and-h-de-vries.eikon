@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: Francisco State"
   :line
   "Source"
-  "[[sources/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/hans-freudenthal|Hans Freudenthal]]"
+  (eikonal.hyperlink:hyperlink "Hans Freudenthal" "wiki:authors/math/hans-freudenthal")
   :line
-  "Topic page"
-  "wiki:topics/math/group"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/group")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Part I General Theory | 1 Matrix Lie Groups ..... 3 | 1.1 Definition of a Matrix Lie Group ..... 3 | 1.1.1 Counterexamples ..... 4 | 1.2 Examples of Matrix Lie Groups ..... 4 | 1.2.1 The general linear groups  \\( \\mathrm{GL}(n;\\mathbb{R}) \\)  and  \\( \\mathrm{GL}(n;\\mathbb{C}) \\)  ..... 4 | 1.2.2 The special linear groups  \\( \\mathrm{SL}(n;\\mathbb{R}) \\)  and  \\( \\mathrm{SL}(n;\\mathbb{C}) \\)  ........"

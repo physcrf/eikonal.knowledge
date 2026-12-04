@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Sauer
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Sauer") :attributes (list :heading-level 1 :id "sauer"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版|41-数值分析（Sauer，第1版）]]"
+  (eikonal.hyperlink:hyperlink "41-数值分析（Sauer，第1版）" "wiki:books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版")
   :line
 )

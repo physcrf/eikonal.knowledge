@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: John N. Tsitsiklis
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "John N. Tsitsiklis") :attributes (list :heading-level 1 :id "john-n-tsitsiklis"))
   "Books: 1"
   :line
-  "[[books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis|Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）" "wiki:books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis")
   :line
 )

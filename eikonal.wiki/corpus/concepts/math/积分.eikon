@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 积分
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,27 +16,27 @@
   "第一节 不定积分的概念与性质……184 一、原函数与不定积分的概念(184) 二、基本积分表(188) 三、不定积分的性质(189) 习题4-1(192) 第二节 换元积分法……193 一、第一类换元法(194) 二、第二类换元法(200) 习题4-2(207) 第三节 分部积分法……208 第四节 有理函数的积分……213 一、有理函数的积分(213) 二、可化为有理函数的积分举例(216) 习…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/积分|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/积分")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版|不等式（哈代, 利特尔伍德, 波利亚，第2版）]]"
+  (eikonal.hyperlink:hyperlink "不等式（哈代, 利特尔伍德, 波利亚，第2版）" "wiki:books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版")
   :line
-  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  (eikonal.hyperlink:hyperlink "线性代数及其应用（Lax，第2版）" "wiki:books/math/algebra/linear/线性代数及其应用-lax-第2版")
   :line
-  "[[books/math/algebra/同济/高等数学教材-上册-第七版|高等数学教材 上册（第七版）]]"
+  (eikonal.hyperlink:hyperlink "高等数学教材 上册（第七版）" "wiki:books/math/algebra/同济/高等数学教材-上册-第七版")
   :line
-  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  (eikonal.hyperlink:hyperlink "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
   :line
-  "[[books/math/calculus/常微分方程-ode|常微分方程（ODE）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
   :line
-  "[[books/math/calculus/常微分方程-阿诺尔德|常微分方程（阿诺尔德）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
   :line
-  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  (eikonal.hyperlink:hyperlink "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
   :line
-  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会|一元函数积分学（丛书编委会）]]"
+  (eikonal.hyperlink:hyperlink "一元函数积分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会")
   :line
-  "[[books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元|初等微分几何（苏步青, 刘鼎元）]]"
+  (eikonal.hyperlink:hyperlink "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
   :line
 )

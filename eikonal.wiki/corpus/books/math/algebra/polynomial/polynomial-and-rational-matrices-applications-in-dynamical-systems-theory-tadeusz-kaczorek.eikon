@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,12 +14,11 @@
   "Publisher: Feedback"
   :line
   "Source"
-  "[[sources/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/tadeusz-kaczorek|Tadeusz Kaczorek]]"
+  (eikonal.hyperlink:hyperlink "Tadeusz Kaczorek" "wiki:authors/math/tadeusz-kaczorek")
   :line
-  "Topic page"
-  "wiki:topics/math/polynomial"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
   :line
 )

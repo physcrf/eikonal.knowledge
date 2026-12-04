@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 722227 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/birkh|Birkh]]"
+  (eikonal.hyperlink:hyperlink "Birkh" "wiki:authors/math/birkh")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Introduction xi | CHAPTER 1. HOLOMORPHIC FREDHOLM OPERATOR FUNCTIONS 1 | 1.1. Lifting and open mapping theorems 1 | 1.2. Some classes of linear operators 5 | 1.3. Banach vector bundles 21 | 1.4. Fredholm operators that depend continuously on a parameter 28 | 1.5. Some information from complex analysis 32 | A. Interpolation of entire functions of finite order 34 | B. Some information from the compl..."

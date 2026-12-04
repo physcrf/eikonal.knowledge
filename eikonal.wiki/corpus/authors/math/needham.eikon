@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Needham
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Needham") :attributes (list :heading-level 1 :id "needham"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版|36-复分析 可视化方法（Needham，第1版）]]"
+  (eikonal.hyperlink:hyperlink "36-复分析 可视化方法（Needham，第1版）" "wiki:books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版")
   :line
 )

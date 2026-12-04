@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,10 +14,9 @@
   "Publisher: Keterpress Enterprises"
   :line
   "Source"
-  "[[sources/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface . . . . . . . . . . . . . . . . . . . . . | Contents of Volume 2 . . . . . . . . . . . . . . . . . . . . xi | Chapter I. PREREQUISITES FROM LINEAR ALGEBRA AND MATRIX THEORY . . . . . . . . . . . . . . . . . . . . 1 | §1. Finite-Dimensional Complex Linear Spaces and Matrices . . . . . . . . . . . . . . . . . . . . 1 | 1.1. Complex linear n-space (1). 1.2. Matrices and operations on matrices..."

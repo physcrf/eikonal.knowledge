@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Pade逼近
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,7 +7,7 @@
   (eikonal.base:block-page :heading (list "Pade逼近") :attributes (list :heading-level 1 :id "pade逼近"))
   "Padé Approximants Vol. 1（Peter A. C; Padé Approximants Vol. 2（Peter A. C"
   :line
-  "[[concepts/math/pade逼近|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/pade逼近")
   :line
   "Books: 0"
   :line

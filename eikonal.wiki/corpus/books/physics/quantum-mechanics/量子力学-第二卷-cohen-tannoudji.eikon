@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 量子力学 第二卷（Cohen-Tannoudji）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1387028 bytes"
   :line
   "Source"
-  "[[sources/physics/quantum-mechanics/量子力学-第二卷-cohen-tannoudji#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/quantum-mechanics/量子力学-第二卷-cohen-tannoudji#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/quantum-mechanics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/quantum-mechanics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1997年诺贝尔物理学奖获得者 C. COHEN-TANNOUDJI 著作选译 第二辑 MÉCANIQUE QUANTIQUE TOME II 量子力学（第二卷） C. Cohen-Tannoudji B. Diu F. Laloe 著 陈星奎 刘家谟 译 高等教育出版社<｜end▁of▁sentence｜> <--- Page Split --->"

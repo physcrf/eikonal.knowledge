@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Permanents（Henryk Minc）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 428032 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/determinant/permanents-henryk-minc#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/determinant/permanents-henryk-minc#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/henryk-minc|Henryk Minc]]"
+  (eikonal.hyperlink:hyperlink "Henryk Minc" "wiki:authors/math/henryk-minc")
   :line
-  "Topic page"
-  "wiki:topics/math/determinant"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/determinant")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Editor's Statement. . . . . . . . . . . . . . . . . . . . . xi | Section Editor's Foreword. . . . . . . . . . . . . . . . . . . xiii | Preface. . . . . . . . . . . . . . . . . . . . . xvii | Chapter 1. The Theory of Permanents in the Historical Order of Development. . . . . . . . . . . . . . . . . . . . . 1 | 1.1. Introduction. . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . ...."

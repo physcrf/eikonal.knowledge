@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 阎春纲
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "阎春纲") :attributes (list :heading-level 1 :id "阎春纲"))
   "Books: 1"
   :line
-  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
 )

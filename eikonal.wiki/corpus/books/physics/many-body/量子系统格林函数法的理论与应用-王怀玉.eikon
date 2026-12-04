@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 量子系统格林函数法的理论与应用（王怀玉）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1540523 bytes"
   :line
   "Source"
-  "[[sources/physics/many-body/量子系统格林函数法的理论与应用-王怀玉#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/量子系统格林函数法的理论与应用-王怀玉#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/many-body"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "“十三五”国家重点出版物出版规划项目 Theory and Application of Green's Function Method for Quantum Systems 王怀玉 著 格林函数法的 理论与应用 中国科学技术大学出版社<｜end▁of▁sentence｜> <--- Page Split ---> 国家出版基金项目"

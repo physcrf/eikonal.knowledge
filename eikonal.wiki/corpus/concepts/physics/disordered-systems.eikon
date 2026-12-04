@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: disordered-systems
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/disordered-systems|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/disordered-systems")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul|Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）" "wiki:books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul")
   :line
 )

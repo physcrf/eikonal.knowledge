@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 奇异积分方程（穆斯海里什维里，第1版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1373184 bytes"
   :line
   "Source"
-  "[[sources/math/physics/奇异积分方程-穆斯海里什维里-第1版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/奇异积分方程-穆斯海里什维里-第1版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "引言……1 | 第一章 Cauchy 型积分的基本性质 | I. 一些定义和辅助命题……4 | §1. 光滑曲线和逐段光滑曲线……4 | §2. 光滑曲线的某些性质……9 | §3. H 条件(Hölder 条件)……11 | §4. 在光滑曲线上的 H 类函数……13 | §5. 判定给定在光滑曲线上的函数是否属于 H 类的简单准则……15 | §6. 续……20 | §7. 续……24 | §8. 定义在逐段光滑曲线上的 H 类函数、H₀ 类函数、H* 类函数及 H* 类函数……30 | §9. 连续函数的边值……33 | §10. 分区全纯函数……38 | II. Cauchy 型积分……41 | §11. Cauchy 型积分的定义……41"

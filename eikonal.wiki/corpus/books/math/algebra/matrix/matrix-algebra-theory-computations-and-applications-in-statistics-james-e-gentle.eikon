@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: George Mason"
   :line
   "Source"
-  "[[sources/math/algebra/matrix/matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/james-e-gentle|James E. Gentle]]"
+  (eikonal.hyperlink:hyperlink "James E. Gentle" "wiki:authors/math/james-e-gentle")
   :line
-  "Topic page"
-  "wiki:topics/math/matrix"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ..... vii | Part I Linear Algebra | 1 Basic Vector/Matrix Structure and Notation ..... 3 | 1.1 Vectors ..... 4 | 1.2 Arrays ..... 5 | 1.3 Matrices ..... 5 | 1.4 Representation of Data ..... 7 | 2 Vectors and Vector Spaces ..... 9 | 2.1 Operations on Vectors ..... 9 | 2.1.1 Linear Combinations and Linear Independence ..... 10 | 2.1.2 Vector Spaces and Spaces of Vectors ..... 11 | 2.1.3 Basi..."

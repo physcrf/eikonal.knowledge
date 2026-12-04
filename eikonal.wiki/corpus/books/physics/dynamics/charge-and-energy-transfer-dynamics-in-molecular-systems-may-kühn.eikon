@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1606742 bytes"
   :line
   "Source"
-  "[[sources/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/dynamics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Volkhard May and Oliver Kühn Charge and Energy Transfer Dynamics in Molecular Systems<｜end▁of▁sentence｜> <--- Page Split ---> Demtröder, W. Molecular Physics Theoretical Principles and Experimental Methods"

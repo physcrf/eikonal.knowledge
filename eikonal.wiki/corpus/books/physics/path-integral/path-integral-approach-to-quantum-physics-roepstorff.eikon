@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Path Integral Approach to Quantum Physics（Roepstorff）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 134366 bytes"
   :line
   "Source"
-  "[[sources/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/path-integral"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Richard MacKenzie \\( ^{\\dagger} \\) Laboratoire René-J.-A.-Lévesque Université de Montréal Montréal, QC H3C 3J7 Canada UdeM-GPP-TH-00-71 These lectures are intended as an introduction to the technique of path integrals and their applications in physics. The audience is mainly first-year graduate stud"

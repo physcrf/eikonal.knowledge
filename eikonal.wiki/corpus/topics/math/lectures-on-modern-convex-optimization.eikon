@@ -1,14 +1,14 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Lectures on Modern Convex Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "Lectures on Modern Convex Optimization/") :attributes (list :heading-level 1 :id "lectures-on-modern-convex-optimization"))
-  "[[concepts/math/lectures-on-modern-convex-optimization|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/lectures-on-modern-convex-optimization")
   :line
   "Books: 1"
   :line
-  "[[books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski|Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）]]"
+  (eikonal.hyperlink:hyperlink "Lectures on Modern Convex Optimization（Tal Arkadi Nemirovski）" "wiki:books/math/optimazition/lectures-on-modern-convex-optimization/lectures-on-modern-convex-optimization-tal-arkadi-nemirovski")
   :line
 )

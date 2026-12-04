@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Robust optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/robust-optimization|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/robust-optimization")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner|Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）]]"
+  (eikonal.hyperlink:hyperlink "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
   :line
 )

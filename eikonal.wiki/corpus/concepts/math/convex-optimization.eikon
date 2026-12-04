@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Convex Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/convex-optimization|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/convex-optimization")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
+  (eikonal.hyperlink:hyperlink "Convex Optimization（Boyd & Vandenberghe）" "wiki:books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe")
   :line
 )

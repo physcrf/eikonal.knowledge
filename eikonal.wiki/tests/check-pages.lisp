@@ -24,20 +24,26 @@
            (index (wiki-corpus-index corpus))
            (topic-page (wiki-index-page index "topics/math/algebra")))
       (check-true (not (null topic-page)) "topic page is indexed")
-      (check-true (search "books/math/dir/a"
-                          (wiki-page-text topic-page))
-                  "topic page links to the book card")
       (check-true (member "books/math/dir/a"
                           (mapcar (lambda (link)
                                     (wiki-link-target link))
                                   (wiki-page-links topic-page))
                           :test #'string=)
-                  "link target is extracted")
+                  "topic page links to the book card as a link object")
+      (let ((source (uiop:read-file-string
+                     (merge-pathnames "topics/math/algebra.eikon" output))))
+        (check-true (search "eikonal.hyperlink:hyperlink" source)
+                    "generated page stores a hyperlink object")
+        (check-true (not (search "[[" source))
+                    "generated page contains no [[...]] text links"))
       (let ((book-page (wiki-index-page index "books/math/dir/a")))
         (check-true (not (null book-page)) "book card is indexed")
-        (check-true (search "sources/math/dir/a#p-1"
-                            (wiki-page-text book-page))
-                    "book card points at the evidence page")))))
+        (check-true (member "sources/math/dir/a"
+                            (mapcar (lambda (link)
+                                      (wiki-link-target link))
+                                    (wiki-page-links book-page))
+                            :test #'string=)
+                    "book card points at the evidence page as a link object")))))
 
 (let* ((directory (temporary-directory))
        (math (parse-ocr-readme (write-math-readme directory)))

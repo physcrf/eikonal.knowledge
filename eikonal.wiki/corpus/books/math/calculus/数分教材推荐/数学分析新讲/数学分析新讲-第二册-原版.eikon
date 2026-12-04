@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 数学分析新讲 第二册（原版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 544768 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第二册-原版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第二册-原版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/卓里奇"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 第三篇 一元微积分的进一步讨论 | 第八章 利用导数研究函数 ..... (3) | § 1 柯西中值定理与洛必达法则 ..... (3) | § 2 泰勒(Taylor)公式 ..... (17) | § 3 函数的凹凸与拐点 ..... (40) | § 4 不等式的证明 ..... (49) | § 5 函数的作图 ..... (56) | § 6 方程的近似求解 ..... (65) | 第九章 定积分的进一步讨论 ..... (74) | § 1 定积分存在的一般条件 ..... (74) | § 2 可积函数类 ..... (81) | § 3 定积分看作积分上限的函数,牛顿-莱布尼兹公式的再讨论 ..... (87) | § 4 积分中值定理的再讨论 ..... (92) | § 5 定积分的近似计算 ..... (100) | § 6 瓦利斯公式与司特林公式 ......."

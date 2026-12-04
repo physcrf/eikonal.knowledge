@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: open system
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,27 +12,27 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/open-system|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/open-system/states-effects-and-operations-kraus|States, Effects, and Operations（Kraus）]]"
+  (eikonal.hyperlink:hyperlink "States, Effects, and Operations（Kraus）" "wiki:books/physics/open-system/states-effects-and-operations-kraus")
   :line
-  "[[books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig|Nonequilibrium Statistical Mechanics（Zwanzig）]]"
+  (eikonal.hyperlink:hyperlink "Nonequilibrium Statistical Mechanics（Zwanzig）" "wiki:books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig")
   :line
-  "[[books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
-  "[[books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael|Statistical Methods in Quantum Optics 1（Carmichael）]]"
+  (eikonal.hyperlink:hyperlink "Statistical Methods in Quantum Optics 1（Carmichael）" "wiki:books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael")
   :line
-  "[[books/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer|Decoherence and the Quantum-to-Classical Transition（Schlosshauer）]]"
+  (eikonal.hyperlink:hyperlink "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）" "wiki:books/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer")
   :line
-  "[[books/physics/open-system/quantum-noise-gardiner-zoller|Quantum Noise（Gardiner, Zoller）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Noise（Gardiner, Zoller）" "wiki:books/physics/open-system/quantum-noise-gardiner-zoller")
   :line
-  "[[books/physics/open-system/quantum-dissipative-systems-weiss|Quantum Dissipative Systems（Weiss）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Dissipative Systems（Weiss）" "wiki:books/physics/open-system/quantum-dissipative-systems-weiss")
   :line
-  "[[books/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov|Quantum Noise in Mesoscopic Physics（Nazarov）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Noise in Mesoscopic Physics（Nazarov）" "wiki:books/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov")
   :line
-  "[[books/physics/open-system/the-theory-of-open-quantum-systems-breuer-petruccione|The Theory of Open Quantum Systems（Breuer, Petruccione）]]"
+  (eikonal.hyperlink:hyperlink "The Theory of Open Quantum Systems（Breuer, Petruccione）" "wiki:books/physics/open-system/the-theory-of-open-quantum-systems-breuer-petruccione")
   :line
-  "[[books/physics/open-system/understanding-quantum-phase-transitions-carr|Understanding Quantum Phase Transitions（Carr）]]"
+  (eikonal.hyperlink:hyperlink "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/open-system/understanding-quantum-phase-transitions-carr")
   :line
 )

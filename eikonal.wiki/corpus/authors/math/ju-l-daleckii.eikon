@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Ju. L. Daleckii
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation

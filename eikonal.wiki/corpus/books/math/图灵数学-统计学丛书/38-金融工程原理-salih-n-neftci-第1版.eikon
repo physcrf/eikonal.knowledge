@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 38-金融工程原理（Salih N. Neftci，第1版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1119130 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/salih-n-neftci|Salih N. Neftci]]"
+  (eikonal.hyperlink:hyperlink "Salih N. Neftci" "wiki:authors/math/salih-n-neftci")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第 1 章 引言 …… 1 | 1.1 货币市场问题 …… 1 | 1.2 税收例子 …… 4 | 1.3 一些忠告 …… 7 | 1.4 结论 …… 8 | 参考文献 …… 8 | 案例分析 …… 9 | 第 2 章 市场、参与者以及市场惯例 …… 11 | 2.1 引言 …… 11 | 2.2 市场 …… 11 | 2.3 参与者 …… 14 | 2.4 交易机制 …… 15 | 2.5 市场惯例 …… 18 | 2.6 工具 …… 24 | 2.7 头寸 …… 25"

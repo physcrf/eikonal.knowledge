@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 对偶空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "对偶空间") :attributes (list :heading-level 1 :id "对偶空间"))
   "代数学引论（第2卷）（柯斯特利金）.md; 非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）"
   :line
-  "[[concepts/math/对偶空间|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/对偶空间")
   :line
   "Books: 1"
   :line
-  "[[books/math/algebra/代数学引论-第2卷-柯斯特利金|代数学引论（第2卷）（柯斯特利金）]]"
+  (eikonal.hyperlink:hyperlink "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
   :line
 )

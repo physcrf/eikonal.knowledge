@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Notes on Dynamical Systems（Moser & Zehnder）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,14 +14,13 @@
   "Publisher: New York"
   :line
   "Source"
-  "[[sources/math/physics/notes-on-dynamical-systems-moser-zehnder#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/notes-on-dynamical-systems-moser-zehnder#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/moser|Moser]]"
-  "[[authors/math/zehnder|Zehnder]]"
+  (eikonal.hyperlink:hyperlink "Moser" "wiki:authors/math/moser")
+  (eikonal.hyperlink:hyperlink "Zehnder" "wiki:authors/math/zehnder")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface vii | Chapter 1. Transformation Theory 1 | 1.1. Differential Equations and Vector Fields 1 | 1.2. Variational Principles. Hamiltonian Systems 11 | 1.3. Canonical Transformations 19 | 1.4. Hamilton-Jacobi Equations 29 | 1.5. Integrals and Group Actions 41 | 1.6. The SO(4) Symmetry of the Kepler Problem 52 | 1.7. Symplectic Manifolds 62 | 1.8. Hamiltonian Vector Fields on Symplectic Manifold..."

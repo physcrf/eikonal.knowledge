@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: optimazition
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,15 +12,15 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/optimazition|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/optimazition")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228|Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）]]"
+  (eikonal.hyperlink:hyperlink "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" "wiki:books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228")
   :line
-  "[[books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al|Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）]]"
+  (eikonal.hyperlink:hyperlink "Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）" "wiki:books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al")
   :line
-  "[[books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13|Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）]]"
+  (eikonal.hyperlink:hyperlink "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）" "wiki:books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13")
   :line
-  "[[books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui|Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）]]"
+  (eikonal.hyperlink:hyperlink "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）" "wiki:books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui")
   :line
 )

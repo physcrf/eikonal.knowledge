@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 范畴论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,7 +7,7 @@
   (eikonal.base:block-page :heading (list "范畴论") :attributes (list :heading-level 1 :id "范畴论"))
   "泛函分析（Haim Brezis）.md"
   :line
-  "[[concepts/math/范畴论|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/范畴论")
   :line
   "Books: 0"
   :line

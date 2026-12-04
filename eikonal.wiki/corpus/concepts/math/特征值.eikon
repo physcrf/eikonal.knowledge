@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 特征值
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/特征值|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/特征值")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/matrix/矩阵计算讲义-潘建瑜|矩阵计算讲义（潘建瑜）]]"
+  (eikonal.hyperlink:hyperlink "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
   :line
-  "[[books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版|19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）]]"
+  (eikonal.hyperlink:hyperlink "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 不等式（哈代, 利特尔伍德, 波利亚，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 666010 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/利特尔伍德|利特尔伍德]]"
-  "[[authors/math/波利亚|波利亚]]"
+  (eikonal.hyperlink:hyperlink "利特尔伍德" "wiki:authors/math/利特尔伍德")
+  (eikonal.hyperlink:hyperlink "波利亚" "wiki:authors/math/波利亚")
   :line
-  "Topic page"
-  "wiki:topics/math/algebra"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/algebra")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 导论 ..... 1 | 1.1 有限的、无限的、积分的 | 不等式 ..... 1 | 1.2 记号 ..... 2 | 1.3 正不等式 ..... 2 | 1.4 齐次不等式 ..... 3 | 1.5 代数不等式的公理基础 ..... 4 | 1.6 可比较的函数 ..... 5 | 1.7 证明的选择 ..... 5 | 1.8 主题的选择 ..... 7"

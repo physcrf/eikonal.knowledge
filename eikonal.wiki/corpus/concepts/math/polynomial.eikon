@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: polynomial/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,27 +12,27 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/polynomial|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/polynomial/applied-multidimensional-systems-theory-nirmal-k-bose|Applied Multidimensional Systems Theory（Nirmal K. Bose）]]"
+  (eikonal.hyperlink:hyperlink "Applied Multidimensional Systems Theory（Nirmal K. Bose）" "wiki:books/math/algebra/polynomial/applied-multidimensional-systems-theory-nirmal-k-bose")
   :line
-  "[[books/math/algebra/polynomial/error-free-polynomial-matrix-computations-e-v-krishnamurthy|Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）]]"
+  (eikonal.hyperlink:hyperlink "Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）" "wiki:books/math/algebra/polynomial/error-free-polynomial-matrix-computations-e-v-krishnamurthy")
   :line
-  "[[books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman|Matrix Polynomials（Gohberg, Lancaster, Rodman）]]"
+  (eikonal.hyperlink:hyperlink "Matrix Polynomials（Gohberg, Lancaster, Rodman）" "wiki:books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman")
   :line
-  "[[books/math/algebra/polynomial/multidimensional-systems-theory-and-applications-n-k-bose|Multidimensional Systems Theory and Applications（N. K. Bose）]]"
+  (eikonal.hyperlink:hyperlink "Multidimensional Systems Theory and Applications（N. K. Bose）" "wiki:books/math/algebra/polynomial/multidimensional-systems-theory-and-applications-n-k-bose")
   :line
-  "[[books/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek|Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）]]"
+  (eikonal.hyperlink:hyperlink "Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）" "wiki:books/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek")
   :line
-  "[[books/math/algebra/polynomial/topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al|Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）]]"
+  (eikonal.hyperlink:hyperlink "Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）" "wiki:books/math/algebra/polynomial/topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al")
   :line
-  "[[books/math/algebra/polynomial/多项式与多项式矩阵-王恩平|多项式与多项式矩阵（王恩平）]]"
+  (eikonal.hyperlink:hyperlink "多项式与多项式矩阵（王恩平）" "wiki:books/math/algebra/polynomial/多项式与多项式矩阵-王恩平")
   :line
-  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  (eikonal.hyperlink:hyperlink "多项式代数（王东明 等，第1版）" "wiki:books/math/algebra/polynomial/多项式代数-王东明-等-第1版")
   :line
-  "[[books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版|整数与多项式（冯克勤, 余红兵，第1版）]]"
+  (eikonal.hyperlink:hyperlink "整数与多项式（冯克勤, 余红兵，第1版）" "wiki:books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版")
   :line
-  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
 )

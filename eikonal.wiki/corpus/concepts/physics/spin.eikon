@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: spin
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,19 +16,19 @@
   "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/spin|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/spin")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/dynamics/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"
+  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
   :line
-  "[[books/physics/spin/spin-glasses-and-complexity-stein-newman|Spin Glasses and Complexity（Stein, Newman）]]"
+  (eikonal.hyperlink:hyperlink "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
   :line
-  "[[books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2|The Two-Dimensional Ising Model（McCoy, Wu）2]]"
+  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
   :line
-  "[[books/physics/spin/the-two-dimensional-ising-model-mccoy-wu|The Two-Dimensional Ising Model（McCoy, Wu）]]"
+  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
   :line
-  "[[books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck|Angular Momentum in Quantum Physics（Biedenharn, Louck）]]"
+  (eikonal.hyperlink:hyperlink "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
   :line
-  "[[books/physics/spin/spin-dynamics-levitt|Spin Dynamics（Levitt）]]"
+  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
   :line
 )

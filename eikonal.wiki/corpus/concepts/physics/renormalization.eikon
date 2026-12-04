@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: renormalization
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,27 +16,27 @@
   "An introduction to renormalization, the renormalization group, and the operator-product expansion JOHN C. COLLINS Illinois Institute of Technology CAMBRIDGE UNIVERSITY PRESS CAMBRIDGE LONDON NEW YORK …"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/renormalization|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky|The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）]]"
+  (eikonal.hyperlink:hyperlink "The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）" "wiki:books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky")
   :line
-  "[[books/physics/renormalization/renormalization-group-benfatto-gallavotti|Renormalization Group（Benfatto, Gallavotti）]]"
+  (eikonal.hyperlink:hyperlink "Renormalization Group（Benfatto, Gallavotti）" "wiki:books/physics/renormalization/renormalization-group-benfatto-gallavotti")
   :line
-  "[[books/physics/renormalization/the-nature-of-critical-points-fisher|The Nature of Critical Points（Fisher）]]"
+  (eikonal.hyperlink:hyperlink "The Nature of Critical Points（Fisher）" "wiki:books/physics/renormalization/the-nature-of-critical-points-fisher")
   :line
-  "[[books/physics/renormalization/introduction-to-tensor-network-methods-montangero|Introduction to Tensor Network Methods（Montangero）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Tensor Network Methods（Montangero）" "wiki:books/physics/renormalization/introduction-to-tensor-network-methods-montangero")
   :line
-  "[[books/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский|Флуктуационная теория фазовых переходов（Паташинский, Покровский）]]"
+  (eikonal.hyperlink:hyperlink "Флуктуационная теория фазовых переходов（Паташинский, Покровский）" "wiki:books/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский")
   :line
-  "[[books/physics/renormalization/相变和临界现象-于渌-郝柏林|相变和临界现象（于渌，郝柏林）]]"
+  (eikonal.hyperlink:hyperlink "相变和临界现象（于渌，郝柏林）" "wiki:books/physics/renormalization/相变和临界现象-于渌-郝柏林")
   :line
-  "[[books/physics/renormalization/introduction-to-renormalization-group-creswick-farach-poole|Introduction to Renormalization Group（Creswick, Farach, Poole）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Renormalization Group（Creswick, Farach, Poole）" "wiki:books/physics/renormalization/introduction-to-renormalization-group-creswick-farach-poole")
   :line
-  "[[books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra|Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
-  "[[books/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky|Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）]]"
+  (eikonal.hyperlink:hyperlink "Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）" "wiki:books/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky")
   :line
-  "[[books/physics/renormalization/renormalization-collins|Renormalization（Collins）]]"
+  (eikonal.hyperlink:hyperlink "Renormalization（Collins）" "wiki:books/physics/renormalization/renormalization-collins")
   :line
 )

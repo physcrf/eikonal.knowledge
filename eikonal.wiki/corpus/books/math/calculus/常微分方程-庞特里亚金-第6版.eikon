@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 常微分方程（庞特里亚金，第6版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 636518 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/常微分方程-庞特里亚金-第6版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/常微分方程-庞特里亚金-第6版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/庞特里亚金|庞特里亚金]]"
+  (eikonal.hyperlink:hyperlink "庞特里亚金" "wiki:authors/math/庞特里亚金")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《俄罗斯数学教材选译》序 | ## 原书的序 | 第一章 引论 ..... 1 | §1. 一阶微分方程式 ..... 1 | §2. 一些初等的求积方法 ..... 5 | §3. 存在和唯一性定理的叙述 ..... 11 | §4. 化一般微分方程组到标准方程组的知识 ..... 15 | §5. 复值微分方程 ..... 21 | §6. 关于线性微分方程的一些知识 ..... 25"

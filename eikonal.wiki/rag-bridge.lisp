@@ -147,9 +147,9 @@ FULL-TEXT disables the navigation text limit; KIND is :flat or :inverted."
 (defun rag-answer-elements (answer)
   "Build `.eikon` page elements for ANSWER (a `rag-ask` plist).
 
-The result is a read-only virtual page: query, hits with snippets, and a
-`source#anchor` link per citation.  It contains no generated prose, so it can be
-shown before/without a model answer."
+The result is a read-only virtual page: query, hits with snippets, and one
+hyperlink object per citation (`wiki:source#anchor`).  It contains no generated
+prose, so it can be shown before/without a model answer."
   (let ((elements (list (%answer-heading "RAG answer" 1 "answer")
                         (%form (format nil "Query: ~a" (getf answer :query)))
                         :line)))
@@ -161,8 +161,8 @@ shown before/without a model answer."
         (push (%answer-heading (format nil "[~d] ~a" index title)
                                2 (format nil "hit-~d" index))
               elements)
-        (push (%form (format nil "~a#~a" source anchor)) elements)
-        (push (%form (format nil "[[~a#~a|Source]]" source anchor))
+        (push (format nil "(eikonal.hyperlink:hyperlink ~s ~s)"
+                      "Source" (format nil "wiki:~a#~a" source anchor))
               elements)
         (push :line elements)))
     (nreverse elements)))
@@ -171,7 +171,7 @@ shown before/without a model answer."
   "Render ANSWER as a complete v1 `.eikon` page string."
   (with-output-to-string (out)
     (format out ";;; eikonal-version: 1~%")
-    (format out ";;; eikonal-requires: ~%")
+    (format out ";;; eikonal-requires: eikonal.hyperlink~%")
     (format out ";;; eikonal-title: RAG: ~a~%" (getf answer :query))
     (format out ";;; eikonal-style: generic~%")
     (format out ";;; eikonal-read-only: t~%")

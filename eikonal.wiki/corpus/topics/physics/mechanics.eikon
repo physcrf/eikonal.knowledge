@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: mechanics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,40 +7,40 @@
   (eikonal.base:block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
   "Classical mechanics problem collections"
   :line
-  "[[concepts/physics/mechanics|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/mechanics")
   :line
   "Books: 16"
   :line
-  "[[books/physics/landau-lifshitz/mechanics-landau-lifshitz|Mechanics（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
   :line
-  "[[books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz|Electrodynamics of Continuous Media（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
   :line
-  "[[books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz|Fluid Mechanics（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "Fluid Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz")
   :line
-  "[[books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz|Quantum Mechanics（Landau, Lifshitz）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz")
   :line
-  "[[books/physics/many-body/advanced-statistical-mechanics-wang|Advanced Statistical Mechanics（Wang）]]"
+  (eikonal.hyperlink:hyperlink "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
   :line
-  "[[books/physics/many-body/mathematical-statistical-mechanics-thompson|Mathematical Statistical Mechanics（Thompson）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
   :line
-  "[[books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume|Statistical Physics II（Kubo, Toda, Hashitsume）]]"
+  (eikonal.hyperlink:hyperlink "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
   :line
-  "[[books/physics/mechanics/力学-上下册-强元棨-程稼夫|力学（上下册）（强元棨，程稼夫）]]"
+  (eikonal.hyperlink:hyperlink "力学（上下册）（强元棨，程稼夫）" "wiki:books/physics/mechanics/力学-上下册-强元棨-程稼夫")
   :line
-  "[[books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig|Nonequilibrium Statistical Mechanics（Zwanzig）]]"
+  (eikonal.hyperlink:hyperlink "Nonequilibrium Statistical Mechanics（Zwanzig）" "wiki:books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig")
   :line
-  "[[books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev|Path Integrals in Physics Vol 1（Chaichian, Demichev）]]"
+  (eikonal.hyperlink:hyperlink "Path Integrals in Physics Vol 1（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev")
   :line
-  "[[books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs|Quantum Mechanics and Path Integrals（Feynman, Hibbs）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Mechanics and Path Integrals（Feynman, Hibbs）" "wiki:books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs")
   :line
-  "[[books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai|Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）]]"
+  (eikonal.hyperlink:hyperlink "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）" "wiki:books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai")
   :line
-  "[[books/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert|Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）]]"
+  (eikonal.hyperlink:hyperlink "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）" "wiki:books/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert")
   :line
-  "[[books/physics/quantum-mechanics/高等量子力学-喀兴林|高等量子力学（喀兴林）]]"
+  (eikonal.hyperlink:hyperlink "高等量子力学（喀兴林）" "wiki:books/physics/quantum-mechanics/高等量子力学-喀兴林")
   :line
-  "[[books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines|Quantum Statistical Mechanics（Kadanoff, Baym, Pines）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）" "wiki:books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines")
   :line
-  "[[books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter|Exactly Solved Models in Statistical Mechanics（Baxter）]]"
+  (eikonal.hyperlink:hyperlink "Exactly Solved Models in Statistical Mechanics（Baxter）" "wiki:books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter")
   :line
 )

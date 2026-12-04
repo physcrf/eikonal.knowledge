@@ -290,9 +290,30 @@ keep their meaning."
 (defun %symbol-name-is (form name)
   (and (symbolp form) (string-equal (symbol-name form) name)))
 
+(defun %hyperlink-form-p (form)
+  "True when FORM is a `.eikon` hyperlink object constructor.
+
+The page generator writes `(eikonal.hyperlink:hyperlink LABEL URL)`; the
+package prefix is stripped before READ, so the symbol name is enough here."
+  (and (consp form)
+       (symbolp (first form))
+       (member (string-upcase (symbol-name (first form)))
+               '("HYPERLINK" "MAKE-HYPERLINK") :test #'string=)))
+
+(defun %wiki-url-target (url)
+  "Return the page#anchor part of a `wiki:` URL, or NIL for another scheme."
+  (when (and (stringp url)
+             (>= (length url) 5)
+             (string-equal "wiki:" url :end2 5))
+    (subseq url 5)))
+
 (defun %collect-strings (form)
-  "Concatenate the string leaves of FORM; used for heading titles."
+  "Concatenate the string leaves of FORM; used for heading titles.
+
+A hyperlink object contributes its label, never its URL: the URL is link
+metadata (and may contain `#`/punctuation), not page text."
   (cond ((stringp form) form)
+        ((%hyperlink-form-p form) (%collect-strings (second form)))
         ((consp form) (format nil "~{~a~}" (mapcar #'%collect-strings form)))
         (t "")))
 
@@ -319,6 +340,17 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
     ((symbolp form) nil)
     ((consp form)
      (cond
+       ((%hyperlink-form-p form)
+        (let* ((label (%collect-strings (second form)))
+               (url (third form))
+               (offset (builder-length builder)))
+          (%emit builder label)
+          (let ((target (%wiki-url-target url)))
+            (when target
+              (let ((link (%parse-link-target target (or url "")
+                                              offset (+ offset (length label))
+                                              label)))
+                (when link (push link (state-links state))))))))
        ((%block-page-form-p form)
         (let* ((kind (second form))
                (children (third form))

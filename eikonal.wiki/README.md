@@ -43,9 +43,20 @@ over the OCR corpus without starting the editor.
   (eikonal.wiki:convert-ocr-index library "corpus/sources/"))
 ```
 
-Links are written as `wiki:Page#anchor` or `[[Page#anchor|label]]`.  The scanner
-extracts both forms; `eikon-mode` owns rendering, and a scheme handler is the
-UI seam.
+`.eikon` navigation pages store links as hyperlink objects:
+
+```lisp
+(eikonal.hyperlink:hyperlink "All books" "wiki:books/math/index")
+```
+
+The scanner reads those objects directly, so the link graph does not depend on
+the display syntax and the URL never becomes page text.  Legacy Markdown and
+old text pages may still contain `wiki:Page#anchor` or
+`[[Page#anchor|label]]`; the scanner extracts both for migration/evidence.
+`eikonal.wiki.ui` registers the `wiki:` scheme handler (exact page id/alias +
+anchor); the core stays UIOP-only.  Load `(asdf:load-system "eikonal.wiki/ui")`
+in the editor session to make the links clickable; without it the hyperlink
+objects still render, but their `wiki:` target has no opener.
 
 ## Corpus layout
 

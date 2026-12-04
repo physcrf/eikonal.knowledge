@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Statistical Physics Part 1（Landau, Lifshitz）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1413267 bytes"
   :line
   "Source"
-  "[[sources/physics/landau-lifshitz/statistical-physics-part-1-landau-lifshitz#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/statistical-physics-part-1-landau-lifshitz#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/landau-lifshitz"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "PERGAMON INTERNATIONAL LIBRARY of Science, Technology, Engineering and Social Studies The 1000-volume original paperback library in aid of education, Industrial training and the enjoyment of leisure Publisher: Robert Maxwell, M.C. Volume 5 STATISTICAL PHYSICS Part 1 Third edition, revised and enlarg"

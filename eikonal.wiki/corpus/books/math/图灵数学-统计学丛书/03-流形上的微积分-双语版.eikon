@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 03-流形上的微积分（双语版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,10 +14,9 @@
   "Publisher: Professor Stokes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/03-流形上的微积分-双语版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/03-流形上的微积分-双语版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 欧几里得空间上的函数 ..... 1 | 1.1 范数与内积 ..... 1 | 1.2 欧几里得空间的子集 ..... 5 | 1.3 函数与连续性 ..... 10 | 第2章 微分 ..... 15 | 2.1 基本定义 ..... 15 | 2.2 基本定理 ..... 18 | 2.3 偏导数 ..... 25 | 2.4 导数 ..... 30 | 2.5 反函数 ..... 34 | 2.6 隐函数 ..... 39 | 2.7 记号 ..... 43"

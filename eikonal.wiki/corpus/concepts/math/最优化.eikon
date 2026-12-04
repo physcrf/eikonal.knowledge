@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 最优化
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,11 +12,11 @@
   "（待补充）"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/最优化|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/最优化")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed|非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）" "wiki:books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed")
   :line
-  "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
+  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

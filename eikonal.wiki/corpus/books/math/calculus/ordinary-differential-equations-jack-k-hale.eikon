@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Ordinary Differential Equations（Jack K. Hale）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 970854 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/ordinary-differential-equations-jack-k-hale#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/ordinary-differential-equations-jack-k-hale#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/jack-k-hale|Jack K. Hale]]"
+  (eikonal.hyperlink:hyperlink "Jack K. Hale" "wiki:authors/math/jack-k-hale")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "CHAPTER 0. | Mathematical preliminaries 1 | 0.1. Banach spaces and examples 1 | 0.2. Linear transformations 3 | 0.3. Fixed point theorems 4 | CHAPTER 1. | General properties of differential equations 12 | I.1. Existence 12 | I.2. Continuation of solutions 16 | I.3. Uniqueness and continuity properties 18 | I.4. Continuous dependence and stability 25 | I.5. Extension of the concept of a differentia..."

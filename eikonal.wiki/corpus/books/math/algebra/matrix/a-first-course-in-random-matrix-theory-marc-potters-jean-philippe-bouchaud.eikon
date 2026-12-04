@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 892826 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/jean-philippe-bouchaud|Jean-Philippe Bouchaud]]"
-  "[[authors/math/marc-potters|Marc Potters]]"
+  (eikonal.hyperlink:hyperlink "Jean-Philippe Bouchaud" "wiki:authors/math/jean-philippe-bouchaud")
+  (eikonal.hyperlink:hyperlink "Marc Potters" "wiki:authors/math/marc-potters")
   :line
-  "Topic page"
-  "wiki:topics/math/matrix"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface page ix | List of Symbols xiv | Part I Classical Random Matrix Theory 1 | Deterministic Matrices 3 | 1.1 Matrices, Eigenvalues and Singular Values 3 | 1.2 Some Useful Theorems and Identities 9 | Wigner Ensemble and Semi-Circle Law 15 | 2.1 Normalized Trace and Sample Averages 16 | 2.2 The Wigner Ensemble 17 | 2.3 Resolvent and Stieltjes Transform 19 | More on Gaussian Matrices* 30 | 3.1 Ot..."

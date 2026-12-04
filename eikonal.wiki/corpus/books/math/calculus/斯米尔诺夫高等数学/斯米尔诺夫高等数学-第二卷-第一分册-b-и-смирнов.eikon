@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 斯米尔诺夫高等数学 第二卷 第一分册（B. И. Смирнов）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 447386 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第一分册-b-и-смирнов#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第一分册-b-и-смирнов#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
+  (eikonal.hyperlink:hyperlink "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
   :line
-  "Topic page"
-  "wiki:topics/math/斯米尔诺夫高等数学"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1 一级方程 //1 1. 一般概念 //1 2. 可分离变量的方程 //2 3. 齐次方程 //4 4. 线性方程及伯努利方程 //8 5. 依照初始条件确定微分方程的解 //14 6. 欧拉—柯西方法 //17 7. 一般积分 //19 8. 克列罗方程 //23 9. 拉格朗日方程 //25..."

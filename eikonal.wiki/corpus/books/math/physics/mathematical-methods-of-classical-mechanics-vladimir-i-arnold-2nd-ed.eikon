@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1238323 bytes"
   :line
   "Source"
-  "[[sources/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/vladimir-i-arnold|Vladimir I. Arnold]]"
+  (eikonal.hyperlink:hyperlink "Vladimir I. Arnold" "wiki:authors/math/vladimir-i-arnold")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface v | Preface to the second edition vii | Part I | NEWTONIAN MECHANICS 1 | Chapter 1 | Experimental facts 3 | 1. The principles of relativity and determinacy 3 | 2. The galilean group and Newton's equations 4 | 3. Examples of mechanical systems 11"

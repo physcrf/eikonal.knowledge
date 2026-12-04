@@ -1,14 +1,14 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Introduction to Linear Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "Introduction to Linear Optimization/") :attributes (list :heading-level 1 :id "introduction-to-linear-optimization"))
-  "[[concepts/math/introduction-to-linear-optimization|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/introduction-to-linear-optimization")
   :line
   "Books: 1"
   :line
-  "[[books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis|Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）" "wiki:books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis")
   :line
 )

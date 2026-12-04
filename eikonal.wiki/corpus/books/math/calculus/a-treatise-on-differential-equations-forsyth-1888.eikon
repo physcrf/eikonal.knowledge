@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: A Treatise on Differential Equations（Forsyth, 1888）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1054208 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/a-treatise-on-differential-equations-forsyth-1888#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/a-treatise-on-differential-equations-forsyth-1888#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/forsyth|Forsyth]]"
+  (eikonal.hyperlink:hyperlink "Forsyth" "wiki:authors/math/forsyth")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "ABT. PAGE | 266. Modification of the subsidiary equations 407 | 267. Equations to be satisfied by a function W 408 | 268. When this function W is known, a solution of the equation is given 409 | 269. General form of W 410 | 270, 271. Generalisation of an integral containing a number of arbitrary constants by the method of variation of parameters 410 | Miscellaneous Examples 417<｜end▁of▁sentence｜> ..."

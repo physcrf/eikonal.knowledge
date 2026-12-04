@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Applied Functional Analysis（Eberhard Zeidler，vol. 109）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,13 +12,12 @@
   "Size: 803635 bytes"
   :line
   "Source"
-  "[[sources/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/eberhard-zeidler|Eberhard Zeidler]]"
+  (eikonal.hyperlink:hyperlink "Eberhard Zeidler" "wiki:authors/math/eberhard-zeidler")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface vii | Contents of AMS Volume 108 xii | 1 The Hahn–Banach Theorem Optimization Problems 1 | 1.1 The Hahn–Banach Theorem 2 | 1.2 Applications to the Separation of Convex Sets 6 | 1.3 The Dual Space  \\( C[a,b]^{*} \\)  10 | 1.4 Applications to the Moment Problem 13 | 1.5 Minimum Norm Problems and Duality Theory 15 | 1.6 Applications to Čebyšev Approximation 19 | 1.7 Applications to the Optimal..."

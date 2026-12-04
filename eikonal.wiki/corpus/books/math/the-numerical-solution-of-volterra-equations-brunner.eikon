@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: The Numerical Solution of Volterra Equations（Brunner）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,9 +10,8 @@
   "Lines: 17255"
   :line
   "Source"
-  "[[sources/math/the-numerical-solution-of-volterra-equations-brunner#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/the-numerical-solution-of-volterra-equations-brunner#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/nil"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/nil")
   :line
 )

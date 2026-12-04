@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 常微分方程（ODE）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 658944 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/常微分方程-ode#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/常微分方程-ode#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/ode|ODE]]"
+  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 基本概念 ..... 1 | § 1. 微分方程及其解的定义 ..... 1 | § 2. 微分方程及其解的几何解释 ..... 11 | 第二章 初等积分法 ..... 18 | § 1. 恰当方程 ..... 18 | § 2. 变量分离的方程 ..... 24 | § 3. 一阶线性方程 ..... 30 | § 4. 初等变换法 ..... 37 | 4.1 齐次方程 ..... 37 | 4.2 伯努里方程 ..... 40 | 4.3 黎卡提方程 ..... 40 | § 5. 积分因子法 ..... 44 | § 6. 应用举例 ..... 50"

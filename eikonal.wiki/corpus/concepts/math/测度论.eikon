@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 测度论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,11 +14,11 @@
   "直观的背景 ..... 1 §2 概率分布 ..... 3 §3 测度论观点下的概率论 (2) 逻辑的构成 ..... 7 §4 分布函数、特征函数、均值和方差 ..... 9 §5 随机过程 ..... 16 第 2 章 可加过程 ..... 17 §6 可加过程的定义 ..... 17 §7 可加过程的例子 ..... 18 §8 关于独立随机变量之和的不等式 ..... 20..."
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/测度论|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/测度论")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第五卷 第一分册（B. И. Смирнов）]]"
+  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第五卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第一分册-b-и-смирнов")
   :line
-  "[[books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版|44-随机过程（伊藤清，第9版）]]"
+  (eikonal.hyperlink:hyperlink "44-随机过程（伊藤清，第9版）" "wiki:books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版")
   :line
 )

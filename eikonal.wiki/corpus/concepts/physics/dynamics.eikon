@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: dynamics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,27 +16,27 @@
   "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/dynamics|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta|Electron Transport in Mesoscopic Systems（Datta）]]"
+  (eikonal.hyperlink:hyperlink "Electron Transport in Mesoscopic Systems（Datta）" "wiki:books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta")
   :line
-  "[[books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers|Semiclassical Dynamics and Relaxation（Crothers）]]"
+  (eikonal.hyperlink:hyperlink "Semiclassical Dynamics and Relaxation（Crothers）" "wiki:books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers")
   :line
-  "[[books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom|Near-Equilibrium Transport（Jeong, Lundstrom）]]"
+  (eikonal.hyperlink:hyperlink "Near-Equilibrium Transport（Jeong, Lundstrom）" "wiki:books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom")
   :line
-  "[[books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk|Theory of Quantum Transport at Nanoscale（Ryndyk）]]"
+  (eikonal.hyperlink:hyperlink "Theory of Quantum Transport at Nanoscale（Ryndyk）" "wiki:books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk")
   :line
-  "[[books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng|Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）" "wiki:books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng")
   :line
-  "[[books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho|Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
   :line
-  "[[books/physics/dynamics/entropy-in-dynamical-systems-downarowicz|Entropy in Dynamical Systems（Downarowicz）]]"
+  (eikonal.hyperlink:hyperlink "Entropy in Dynamical Systems（Downarowicz）" "wiki:books/physics/dynamics/entropy-in-dynamical-systems-downarowicz")
   :line
-  "[[books/physics/dynamics/transport-in-multilayered-nanostructures-freericks|Transport in Multilayered Nanostructures（Freericks）]]"
+  (eikonal.hyperlink:hyperlink "Transport in Multilayered Nanostructures（Freericks）" "wiki:books/physics/dynamics/transport-in-multilayered-nanostructures-freericks")
   :line
-  "[[books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn|Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）]]"
+  (eikonal.hyperlink:hyperlink "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）" "wiki:books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn")
   :line
-  "[[books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen|Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）]]"
+  (eikonal.hyperlink:hyperlink "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
   :line
 )

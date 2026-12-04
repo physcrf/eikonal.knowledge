@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 16-实分析习题集（Owen Burkinshaw，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 929690 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/owen-burkinshaw|Owen Burkinshaw]]"
+  (eikonal.hyperlink:hyperlink "Owen Burkinshaw" "wiki:authors/math/owen-burkinshaw")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 实分析基础 …… 1 | 1. 初等集合论 …… 1 | 2. 可数和不可数集 …… 5 | 3. 实数 …… 9 | 4. 实数列 …… 16 | 5. 广义实数 …… 28 | 6. 度量空间 …… 37 | 7. 度量空间中的紧性 …… 43 | 第2章 拓扑和连续 …… 52 | 8. 拓扑空间 …… 52 | 9. 连续的实值函数 …… 59 | 10. 连续函数的分离性质 …… 73 | 11. Stone-Weierstrass逼近定理 …… 78"

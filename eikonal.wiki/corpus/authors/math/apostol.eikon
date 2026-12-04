@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Apostol
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Apostol") :attributes (list :heading-level 1 :id "apostol"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版|50-线性代数及其应用导论（Apostol，第1版）]]"
+  (eikonal.hyperlink:hyperlink "50-线性代数及其应用导论（Apostol，第1版）" "wiki:books/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版")
   :line
 )

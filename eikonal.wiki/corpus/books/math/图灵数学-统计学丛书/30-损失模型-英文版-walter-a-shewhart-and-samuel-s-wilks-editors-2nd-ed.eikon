@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 1477939 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/samuel-s-wilks|SAMUEL S. WILKS]]"
-  "[[authors/math/walter-a-shewhart|WALTER A. SHEWHART]]"
+  (eikonal.hyperlink:hyperlink "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
+  (eikonal.hyperlink:hyperlink "WALTER A. SHEWHART" "wiki:authors/math/walter-a-shewhart")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xvii | Acknowledgments xvi | Part I Introduction | 1 Modeling 3 | 1.1 The model-based approach 3 | 1.1.1 The modeling process 3 | 1.1.2 The modeling advantage 5 | 1.2 Organization of this book 6 | Part II Actuarial models | 2 Random variables 11 | 2.1 Introduction 11 | 2.2 Key functions and four models 13 | 2.2.1 Exercises 23"

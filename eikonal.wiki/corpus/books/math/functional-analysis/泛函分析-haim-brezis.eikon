@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 泛函分析（Haim Brezis）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,12 +14,11 @@
   "Publisher: Brezis"
   :line
   "Source"
-  "[[sources/math/functional-analysis/泛函分析-haim-brezis#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/泛函分析-haim-brezis#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/haim-brezis|Haim Brezis]]"
+  (eikonal.hyperlink:hyperlink "Haim Brezis" "wiki:authors/math/haim-brezis")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
 )

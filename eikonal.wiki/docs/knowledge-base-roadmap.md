@@ -198,5 +198,7 @@ cd eikonal.wiki && make rag-index      # 11,634 chunks
   由 P3 处理，不在 P0 里硬凑数。
 - Math 的少量条目元数据在行内（`` `[EN] 17,255L` ``），解析器两种形状都吃。
 - 作者索引里的“第8版/Vol. N”等不是作者，生成作者页时过滤。
-- 导航页里的 `wiki:` / `[[...]]` 目前是文本链接；UI scheme handler 是后续工作。
+- 导航页里的链接是 `eikonal.hyperlink` 对象（target 为 `wiki:Page#anchor`）；
+  `eikonal.wiki.ui` 注册 `wiki:` scheme handler。Markdown/旧页面里的
+  `[[...]]` / `wiki:` 文本仍由扫描器读取，供证据层/迁移使用。
 - 证据页公式是 LaTeX 文本；要变成 formula 对象是 P5/后续，不在 P1 里偷偷改。

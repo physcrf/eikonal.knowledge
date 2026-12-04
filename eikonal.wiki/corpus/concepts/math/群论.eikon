@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 群论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,13 @@
   "第 11 章对布尔代数和格论的介绍完全重写了，后面第 12 章，是有关超限数的简短讨论。最后的三章介绍了一般交换代数和算术：理想和商环、域的扩张、代数数及其因子分解以及伽罗瓦理论。 许多章是相互独立的.例如,群论一章可以紧接第1章之后介绍,而关于理想和 域的内容 (13.1 节和 14.1 节) 可以直接在向量空间后来研究. 这种独立性是为了使这本书既适用于只具备中学代数知识的学生的全年课程，又适…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/群论|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/群论")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/代数学引论-第3卷-柯斯特利金|代数学引论（第3卷）（柯斯特利金）]]"
+  (eikonal.hyperlink:hyperlink "代数学引论（第3卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第3卷-柯斯特利金")
   :line
-  "[[books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов|斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）]]"
+  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
   :line
-  "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"
+  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
 )

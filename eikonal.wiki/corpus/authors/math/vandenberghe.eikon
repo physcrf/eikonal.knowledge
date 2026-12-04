@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Vandenberghe
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Vandenberghe") :attributes (list :heading-level 1 :id "vandenberghe"))
   "Books: 2"
   :line
-  "[[books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe|Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）]]"
+  (eikonal.hyperlink:hyperlink "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" "wiki:books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe")
   :line
-  "[[books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe|Convex Optimization（Boyd & Vandenberghe）]]"
+  (eikonal.hyperlink:hyperlink "Convex Optimization（Boyd & Vandenberghe）" "wiki:books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe")
   :line
 )

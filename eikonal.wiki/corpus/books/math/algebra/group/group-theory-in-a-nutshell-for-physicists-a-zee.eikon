@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Group Theory in a Nutshell for Physicists（A. Zee）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: Princeton University P"
   :line
   "Source"
-  "[[sources/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/a-zee|A. Zee]]"
+  (eikonal.hyperlink:hyperlink "A. Zee" "wiki:authors/math/a-zee")
   :line
-  "Topic page"
-  "wiki:topics/math/group"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/group")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xi | A Brief Review of Linear Algebra 1 | ## Part I: Groups: Discrete or Continuous, Finite or Infinite | I.1 Symmetry and Groups 37 | I.2 Finite Groups 55 | I.3 Rotations and the Notion of Lie Algebra 70 | ## Part II: Representing Group Elements by Matrices | II.1 Representation Theory 89 | II.2 Schur's Lemma and the Great Orthogonality Theorem 101 | II.3 Character Is a Function of Class ..."

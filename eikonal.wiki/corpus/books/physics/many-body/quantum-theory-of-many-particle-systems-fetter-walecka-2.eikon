@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Quantum Theory of Many-Particle Systems（Fetter, Walecka）2
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1579007 bytes"
   :line
   "Source"
-  "[[sources/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/many-body"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "THEORY OF MANY-PARTICLE SYSTEMS ALEXANDER L. FETTER JOHN DIRK WALECKA<｜end▁of▁sentence｜> <--- Page Split ---> Fetter and Waldeck MANY-PARTICLE SYSTEMS QUANTUM THEORY OF<｜end▁of▁sentence｜> <--- Page Split --->"

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Convex Optimization（Boyd & Vandenberghe）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,14 +14,13 @@
   "Publisher: Cambridge University P"
   :line
   "Source"
-  "[[sources/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/vandenberghe|Vandenberghe]]"
-  "[[authors/math/boyd|Boyd]]"
+  (eikonal.hyperlink:hyperlink "Vandenberghe" "wiki:authors/math/vandenberghe")
+  (eikonal.hyperlink:hyperlink "Boyd" "wiki:authors/math/boyd")
   :line
-  "Topic page"
-  "wiki:topics/math/convex-optimization"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/convex-optimization")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xi | 1 Introduction 1 | 1.1 Mathematical optimization 1 | 1.2 Least-squares and linear programming 4 | 1.3 Convex optimization 7 | 1.4 Nonlinear optimization 9 | 1.5 Outline 11 | 1.6 Notation 14 | Bibliography 16 | I Theory 19 | 2 Convex sets 21 | 2.1 Affine and convex sets 21 | 2.2 Some important examples 27 | 2.3 Operations that preserve convexity 35 | 2.4 Generalized inequalities 43"

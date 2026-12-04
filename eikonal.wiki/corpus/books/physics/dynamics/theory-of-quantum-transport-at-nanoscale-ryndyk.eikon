@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Theory of Quantum Transport at Nanoscale（Ryndyk）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 574677 bytes"
   :line
   "Source"
-  "[[sources/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/dynamics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Dmitry A. Ryndyk Quantum Transport at Nanoscale An Introduction<｜end▁of▁sentence｜> <--- Page Split ---> Volume 184"

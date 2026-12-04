@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: The Theory of Matrices, Vol. 1（F. R. Gantmacher）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1040998 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/f-r-gantmacher|F. R. Gantmacher]]"
+  (eikonal.hyperlink:hyperlink "F. R. Gantmacher" "wiki:authors/math/f-r-gantmacher")
   :line
-  "Topic page"
-  "wiki:topics/math/matrix"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "PREFACE ..... iii | PUBLISHERS' PREFACE ..... vi | I. MATRICES AND OPERATIONS ON MATRICES ..... 1 | § 1. Matrices. Basic notation ..... 1 | § 2. Addition and multiplication of rectangular matrices ..... 3 | § 3. Square matrices ..... 12 | § 4. Compound matrices. Minors of the inverse matrix ..... 19 | II. THE ALGORITHM OF GAUSS AND SOME OF ITS APPLICATIONS ..... 23 | § 1. Gauss's elimination metho..."

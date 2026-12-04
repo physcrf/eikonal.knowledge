@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Electrodynamics of Continuous Media（Landau, Lifshitz）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1496579 bytes"
   :line
   "Source"
-  "[[sources/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/landau-lifshitz"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Other Titles in the COURSE OF THEORETICAL PHYSICS by L. D. Landau and E. M. Lifshitz Vol. 1 Mechanics, 3rd edition Vol. 2 The Classical Theory of Fields, 4th edition Vol. 3 Quantum Mechanics – Non-relativistic Theory, 3rd edition Vol. 4 Quantum Electrodynamics, 2nd edition Vol. 5 Statistical Physics"

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,14 +14,13 @@
   "Publisher: Mathematics"
   :line
   "Source"
-  "[[sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/reed|Reed]]"
-  "[[authors/math/simon|Simon]]"
-  "[[authors/math/ode|ODE]]"
+  (eikonal.hyperlink:hyperlink "Reed" "wiki:authors/math/reed")
+  (eikonal.hyperlink:hyperlink "Simon" "wiki:authors/math/simon")
+  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 代数学引论（第2卷）（柯斯特利金）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 894976 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/代数学引论-第2卷-柯斯特利金#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/代数学引论-第2卷-柯斯特利金#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/algebra"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/algebra")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 空间与形式 | §1 抽象向量空间 | 1. 论据与公理系统 | 2. 线性包络. 子空间 | 3. 关于几何解释的说明 | 习题 | §2 维数与基底 | 1. 线性相关性 | 2. 向量空间的维数与它的基底 | 3. 坐标. 空间的同构 | 4. 子空间的交集与和 | 5. 直和 | 6. 商空间 | 习题 | §3 对偶空间"

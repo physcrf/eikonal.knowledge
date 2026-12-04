@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Dennis S. Bernstein
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Dennis S. Bernstein") :attributes (list :heading-level 1 :id "dennis-s-bernstein"))
   "Books: 1"
   :line
-  "[[books/math/algebra/matrix/matrix-mathematics-theory-facts-and-formulas-dennis-s-bernstein-2nd-ed|Matrix Mathematics Theory, Facts, and Formulas（Dennis S. Bernstein，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Matrix Mathematics Theory, Facts, and Formulas（Dennis S. Bernstein，2nd ed）" "wiki:books/math/algebra/matrix/matrix-mathematics-theory-facts-and-formulas-dennis-s-bernstein-2nd-ed")
   :line
 )

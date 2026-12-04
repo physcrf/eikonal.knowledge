@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 763494 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/b-и-смирнов|B. И. Смирнов]]"
+  (eikonal.hyperlink:hyperlink "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
   :line
-  "Topic page"
-  "wiki:topics/math/斯米尔诺夫高等数学"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第二章 变分学 //165 附录 俄国大众数学传统——过去和现在 //261 ## 1. 积分方程形成的举例 在积分号下含有未知函数的一切方程都称为积分方程. 设求微分方程  \\( y' = f(x, y) \\)  满足初始条件  \\( y(x_{0}) = y_{0} \\)  的解. 我们已在前面 [Ⅱ; 51] 见过这个问题, 归结到求解积分方程 \\[ y(x)=\\int_{x_{0}}^{x}f(x,y)\\mathrm{d}x+y_{0} \\] 十分相似地也可把已给初始值  \\( y(x_{0})=y_{0}, y'(x_{0})=y_{0}' \\)  的二阶微分方程  \\( y''=f..."

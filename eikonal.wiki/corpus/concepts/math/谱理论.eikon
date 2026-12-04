@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 谱理论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,11 +14,11 @@
   "线性空间和同构 \\( ^{①} \\) ……1 线性空间的对偶……11 第3章 线性空间……17 域空间与目标空间……17 线性方程亚定组……19 线性映射的代数……21 零空间与值域的维数……24 第5章 行列式和迹……38 第6章 谱理论……50 线性映射的迭代……50..."
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/谱理论|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/谱理论")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/linear/线性代数及其应用-lax-第2版|线性代数及其应用（Lax，第2版）]]"
+  (eikonal.hyperlink:hyperlink "线性代数及其应用（Lax，第2版）" "wiki:books/math/algebra/linear/线性代数及其应用-lax-第2版")
   :line
-  "[[books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版|29-线性代数及其应用（Lax，第2版）]]"
+  (eikonal.hyperlink:hyperlink "29-线性代数及其应用（Lax，第2版）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版")
   :line
 )

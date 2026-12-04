@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 1026048 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "AUTHORS' PREFACE TO ENGLISH EDITION VI | PREFACE ..... 1 | INTRODUCTION ..... 5 | CHAPTER I. SOME INFORMATION FROM THE THEORY OF BOUNDED OPERATORS IN BANACH SPACES ..... 9 | 1. General propositions on the geometry of Banach spaces and their linear mappings ..... 10 | 2. Functions of bounded linear operators ..... 15 | 3. Solution of some linear operator equations ..... 21 | 4. Exponential operator..."

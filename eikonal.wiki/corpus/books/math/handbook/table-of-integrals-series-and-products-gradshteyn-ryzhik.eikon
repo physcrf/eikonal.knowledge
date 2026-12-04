@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 2752307 bytes"
   :line
   "Source"
-  "[[sources/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/gradshteyn|Gradshteyn]]"
-  "[[authors/math/ryzhik|Ryzhik]]"
+  (eikonal.hyperlink:hyperlink "Gradshteyn" "wiki:authors/math/gradshteyn")
+  (eikonal.hyperlink:hyperlink "Ryzhik" "wiki:authors/math/ryzhik")
   :line
-  "Topic page"
-  "wiki:topics/math/handbook"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. The exponential function. 3. The hyperbolic functions. 4. The trigonometric functions. 5. The logarithmic function. 6. The inverse hyperbolic functions. (These are replaced with the corresponding logarithms in the formulas containing definite<｜end▁of▁sentence｜> integrals.) 7. The inverse trigonom..."

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Lancaster
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Lancaster") :attributes (list :heading-level 1 :id "lancaster"))
   "Books: 2"
   :line
-  "[[books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster|Matrices and Indefinite Scalar Products（Gohberg, Lancaster）]]"
+  (eikonal.hyperlink:hyperlink "Matrices and Indefinite Scalar Products（Gohberg, Lancaster）" "wiki:books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster")
   :line
-  "[[books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman|Matrix Polynomials（Gohberg, Lancaster, Rodman）]]"
+  (eikonal.hyperlink:hyperlink "Matrix Polynomials（Gohberg, Lancaster, Rodman）" "wiki:books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman")
   :line
 )

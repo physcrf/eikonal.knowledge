@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 整数与多项式（冯克勤, 余红兵，第1版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,14 +13,13 @@
   "Size: 325120 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/余红兵|余红兵]]"
-  "[[authors/math/冯克勤|冯克勤]]"
+  (eikonal.hyperlink:hyperlink "余红兵" "wiki:authors/math/余红兵")
+  (eikonal.hyperlink:hyperlink "冯克勤" "wiki:authors/math/冯克勤")
   :line
-  "Topic page"
-  "wiki:topics/math/polynomial"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "引言 …… (1) | ## 第一部分 整 数 | 第一章 数的整除性 ..... (11) | § 1. 整除 ..... (11) | § 2. 最大公约数与最小公倍数 ..... (15) | § 3. 唯一分解定理 ..... (22) | 第二章 同 余 ..... (30) | § 4. 同余式与同余类 ..... (30) | § 5. 同余类的运算 ..... (37) | § 6. 欧拉—费马定理 ..... (41) | § 7. 同余方程(组) ..... (47)"

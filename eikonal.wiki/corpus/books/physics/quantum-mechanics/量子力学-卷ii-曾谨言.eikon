@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 量子力学 卷II（曾谨言）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1454952 bytes"
   :line
   "Source"
-  "[[sources/physics/quantum-mechanics/量子力学-卷ii-曾谨言#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/quantum-mechanics/量子力学-卷ii-曾谨言#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/quantum-mechanics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/quantum-mechanics")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "现代物理学丛书 卷Ⅱ (第四版) 曾谨言 著 科学出版社 北 京<｜end▁of▁sentence｜> <--- Page Split --->"

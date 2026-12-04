@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: path integral
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,27 +16,27 @@
   "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets<｜end▁of▁sentence｜> <--- Page Split ---> in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/path-integral|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff|Path Integral Approach to Quantum Physics（Roepstorff）]]"
+  (eikonal.hyperlink:hyperlink "Path Integral Approach to Quantum Physics（Roepstorff）" "wiki:books/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff")
   :line
-  "[[books/physics/path-integral/modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn|Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）]]"
+  (eikonal.hyperlink:hyperlink "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）" "wiki:books/physics/path-integral/modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn")
   :line
-  "[[books/physics/path-integral/the-method-of-second-quantization-berezin|The Method of Second Quantization（Berezin）]]"
+  (eikonal.hyperlink:hyperlink "The Method of Second Quantization（Berezin）" "wiki:books/physics/path-integral/the-method-of-second-quantization-berezin")
   :line
-  "[[books/physics/path-integral/path-integrals-in-physics-vol-2-chaichian-demichev|Path Integrals in Physics Vol 2（Chaichian, Demichev）]]"
+  (eikonal.hyperlink:hyperlink "Path Integrals in Physics Vol 2（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-2-chaichian-demichev")
   :line
-  "[[books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev|Path Integrals in Physics Vol 1（Chaichian, Demichev）]]"
+  (eikonal.hyperlink:hyperlink "Path Integrals in Physics Vol 1（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev")
   :line
-  "[[books/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner|Open Quantum Systems and Feynman Integrals（Exner）]]"
+  (eikonal.hyperlink:hyperlink "Open Quantum Systems and Feynman Integrals（Exner）" "wiki:books/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner")
   :line
-  "[[books/physics/path-integral/techniques-and-applications-of-path-integration-schulman|Techniques and Applications of Path Integration（Schulman）]]"
+  (eikonal.hyperlink:hyperlink "Techniques and Applications of Path Integration（Schulman）" "wiki:books/physics/path-integral/techniques-and-applications-of-path-integration-schulman")
   :line
-  "[[books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs|Quantum Mechanics and Path Integrals（Feynman, Hibbs）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Mechanics and Path Integrals（Feynman, Hibbs）" "wiki:books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs")
   :line
-  "[[books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai|Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）]]"
+  (eikonal.hyperlink:hyperlink "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）" "wiki:books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai")
   :line
-  "[[books/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner|Handbook of Feynman Path Integrals（Grosche, Steiner）]]"
+  (eikonal.hyperlink:hyperlink "Handbook of Feynman Path Integrals（Grosche, Steiner）" "wiki:books/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner")
   :line
 )

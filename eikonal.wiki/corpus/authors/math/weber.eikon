@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Weber
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Weber") :attributes (list :heading-level 1 :id "weber"))
   "Books: 2"
   :line
-  "[[books/math/handbook/weber-equation-hermite-in|Weber Equation（Hermite in）]]"
+  (eikonal.hyperlink:hyperlink "Weber Equation（Hermite in）" "wiki:books/math/handbook/weber-equation-hermite-in")
   :line
-  "[[books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed|Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed")
   :line
 )

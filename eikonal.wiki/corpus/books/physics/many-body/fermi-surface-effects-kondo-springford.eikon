@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Fermi Surface Effects（Kondo, Springford）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 419975 bytes"
   :line
   "Source"
-  "[[sources/physics/many-body/fermi-surface-effects-kondo-springford#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/fermi-surface-effects-kondo-springford#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/many-body"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Edited by Peter Fulde<｜end▁of▁sentence｜> <--- Page Split ---> Editors: M. Cardona P. Fulde K. von Klitzing H.-J. Queisser Volumes 1–39 are listed on the back inside cover 40 Semiconductor Physics An Introduction 3rd Edition By K. Seeger 41 The LMTO Method"

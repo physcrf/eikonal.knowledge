@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 28-运筹学导论 高级篇（第8版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 888218 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第 13 章 高级线性规划 ..... 517 | 13.1 单纯形法的基本原理 ..... 517 | 13.1.1 从极点到基本解 ..... 519 | 13.1.2 广义单纯形表的矩阵表示形式 ..... 523 | 13.2 修正单纯形法 ..... 525 | 13.2.1 最优性条件与可行性条件的建立 ..... 526 | 13.2.2 修正单纯形算法 ..... 528 | 13.3 有界变量算法 ..... 533 | 13.4 对偶 ..... 539 | 13.4.1 对偶问题的矩阵定义 ..... 539 | 13.4.2 最优对偶解 ..... 540 | 13.5 参数线性规划 ..... 544 | 13.5.1 C 中的参数变化 ..... 544 | 13.5.2 b 中的参数变化 ..... 547 | 参考文献 ..... 550"

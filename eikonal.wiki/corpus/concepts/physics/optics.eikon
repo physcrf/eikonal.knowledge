@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: optics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,17 +16,17 @@
   "of Quantum Optics 4th Edition Springer<｜end▁of▁sentence｜> <--- Page Split ---> Elements of Quantum Optics<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/physics/optics|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/optics")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho|Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
   :line
-  "[[books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael|Statistical Methods in Quantum Optics 1（Carmichael）]]"
+  (eikonal.hyperlink:hyperlink "Statistical Methods in Quantum Optics 1（Carmichael）" "wiki:books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael")
   :line
-  "[[books/physics/open-system/quantum-noise-gardiner-zoller|Quantum Noise（Gardiner, Zoller）]]"
+  (eikonal.hyperlink:hyperlink "Quantum Noise（Gardiner, Zoller）" "wiki:books/physics/open-system/quantum-noise-gardiner-zoller")
   :line
-  "[[books/physics/optics/elements-of-quantum-optics-meystre-sargent|Elements of Quantum Optics（Meystre, Sargent）]]"
+  (eikonal.hyperlink:hyperlink "Elements of Quantum Optics（Meystre, Sargent）" "wiki:books/physics/optics/elements-of-quantum-optics-meystre-sargent")
   :line
-  "[[books/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg|Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）]]"
+  (eikonal.hyperlink:hyperlink "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）" "wiki:books/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg")
   :line
 )

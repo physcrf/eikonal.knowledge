@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Symplectic Matrices First Order Systems and Special Relativity（Kauderer）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 773530 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/kauderer|Kauderer]]"
+  (eikonal.hyperlink:hyperlink "Kauderer" "wiki:authors/math/kauderer")
   :line
-  "Topic page"
-  "wiki:topics/math/matrix"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ..... v | Acknowledgements ..... ix | 1. Complex Symmetric Matrices and the Theory of First Order Systems ..... 1 | I. Introduction ..... 2 | II. The connection between symplectic matrices and the Heisenberg commutation relations ..... 2 | III. The connection between the matrix and integral representations of the symplectic group ..... 9 | IV. The symplectic embedding theorem and reflectio..."

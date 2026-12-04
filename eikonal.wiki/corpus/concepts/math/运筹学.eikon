@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 运筹学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,11 +14,11 @@
   "4. 本书中，TORA 仍然充当教学软件的重要角色. - 所有与计算机相关的材料都相对独立，有的作为单独的章节，有的按照标题 AMPL/Excel/Solver/TORA 程序作为一小节，以尽量不影响本书的主要内容的介绍. 为了限制本书的页数, 我们把一些小节、一部分整章以及两个附录都放在了附带的光盘里. 作者根据运筹学导论课程中不太经常用到的内容藏选下来, 放在光盘里. \\( ^{①} \\) 我…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/运筹学|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/运筹学")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版|22-运筹学导论 初级篇（第8版）]]"
+  (eikonal.hyperlink:hyperlink "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
   :line
-  "[[books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版|28-运筹学导论 高级篇（第8版）]]"
+  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
 )

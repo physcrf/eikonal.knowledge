@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: A Concise Text on Advanced Linear Algebra（Yisong Yang）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: New York"
   :line
   "Source"
-  "[[sources/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/yisong-yang|Yisong Yang]]"
+  (eikonal.hyperlink:hyperlink "Yisong Yang" "wiki:authors/math/yisong-yang")
   :line
-  "Topic page"
-  "wiki:topics/math/linear"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/linear")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface page ix | Notation and convention xiii | 1 Vector spaces 1 | 1.1 Vector spaces 1 | 1.2 Subspaces, span, and linear dependence 8 | 1.3 Bases, dimensionality, and coordinates 13 | 1.4 Dual spaces 16 | 1.5 Constructions of vector spaces 20 | 1.6 Quotient spaces 25 | 1.7 Normed spaces 28 | 2 Linear mappings 34 | 2.1 Linear mappings 34 | 2.2 Change of basis 45 | 2.3 Adjoint mappings 50 | 2.4 Qu..."

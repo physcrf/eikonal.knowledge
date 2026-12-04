@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Electron Spectrum in Gapless Semiconductors（Tsidilkovski）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 728194 bytes"
   :line
   "Source"
-  "[[sources/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/semiconductor"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/semiconductor")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Isaak M. Tsidilkovski of Gapless Semiconductors<｜end▁of▁sentence｜> <--- Page Split ---> Springer Berlin Heidelberg New York Barcelona Budapest Hong Kong"

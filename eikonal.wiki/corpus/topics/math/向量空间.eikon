@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 向量空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,24 +7,24 @@
   (eikonal.base:block-page :heading (list "向量空间") :attributes (list :heading-level 1 :id "向量空间"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 线性代数应该这样学（Sheldon Axler，第2版）.md"
   :line
-  "[[concepts/math/向量空间|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/向量空间")
   :line
   "Books: 8"
   :line
-  "[[books/math/algebra/代数学引论-第2卷-柯斯特利金|代数学引论（第2卷）（柯斯特利金）]]"
+  (eikonal.hyperlink:hyperlink "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
   :line
-  "[[books/math/algebra/linear/矩阵分析-roger-a-horn|矩阵分析（Roger A. Horn）]]"
+  (eikonal.hyperlink:hyperlink "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
   :line
-  "[[books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版|线性代数应该这样学（Sheldon Axler，第2版）]]"
+  (eikonal.hyperlink:hyperlink "线性代数应该这样学（Sheldon Axler，第2版）" "wiki:books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版")
   :line
-  "[[books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet|线性与非线性泛函分析及其应用 下册（Ciarlet）]]"
+  (eikonal.hyperlink:hyperlink "线性与非线性泛函分析及其应用 下册（Ciarlet）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet")
   :line
-  "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
+  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
-  "[[books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版|24-近世代数概论（Birkhoff & MacLane，第5版）]]"
+  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
-  "[[books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版|34-线性代数应该这样学（Axler，第2版）]]"
+  (eikonal.hyperlink:hyperlink "34-线性代数应该这样学（Axler，第2版）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版")
   :line
-  "[[books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版|图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）]]"
+  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Chong
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Chong") :attributes (list :heading-level 1 :id "chong"))
   "Books: 2"
   :line
-  "[[books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong|An Introduction to Optimization（Edwin K. P. Chong）]]"
+  (eikonal.hyperlink:hyperlink "An Introduction to Optimization（Edwin K. P. Chong）" "wiki:books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong")
   :line
-  "[[books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版|最优化导论（Chong & Zak，第4版）]]"
+  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

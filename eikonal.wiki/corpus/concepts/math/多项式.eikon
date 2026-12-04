@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 多项式
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,27 +16,27 @@
   "1.1 多项式基础 ..... 1 1.2 域论初步 ..... 10 1.3 根式求解 ..... 23 1.4 结式与子结式 ..... 27 1.5 最大公因子的计算 ..... 39 1.6 多项式因子分解 ..... 50 第二章 多项式消元与方程求解 ..... 65 2.1 多项式代数概述 ..... 65 2.2 三角化方法 ..... 69 2.3 Gröbner 基理论 ...…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/多项式|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/多项式")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天|从一元一次方程到伽罗瓦理论（冯承天）]]"
+  (eikonal.hyperlink:hyperlink "从一元一次方程到伽罗瓦理论（冯承天）" "wiki:books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天")
   :line
-  "[[books/math/algebra/polynomial/多项式与多项式矩阵-王恩平|多项式与多项式矩阵（王恩平）]]"
+  (eikonal.hyperlink:hyperlink "多项式与多项式矩阵（王恩平）" "wiki:books/math/algebra/polynomial/多项式与多项式矩阵-王恩平")
   :line
-  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  (eikonal.hyperlink:hyperlink "多项式代数（王东明 等，第1版）" "wiki:books/math/algebra/polynomial/多项式代数-王东明-等-第1版")
   :line
-  "[[books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版|整数与多项式（冯克勤, 余红兵，第1版）]]"
+  (eikonal.hyperlink:hyperlink "整数与多项式（冯克勤, 余红兵，第1版）" "wiki:books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版")
   :line
-  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
-  "[[books/math/calculus/常微分方程-庞特里亚金-第6版|常微分方程（庞特里亚金，第6版）]]"
+  (eikonal.hyperlink:hyperlink "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
   :line
-  "[[books/math/calculus/特殊函数概论-王竹溪-郭敦仁|特殊函数概论（王竹溪, 郭敦仁）]]"
+  (eikonal.hyperlink:hyperlink "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
   :line
-  "[[books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版|08-概率论基础教程（第7版）]]"
+  (eikonal.hyperlink:hyperlink "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
   :line
-  "[[books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版|09-概率统计（DeGroot，第3版）]]"
+  (eikonal.hyperlink:hyperlink "09-概率统计（DeGroot，第3版）" "wiki:books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版")
   :line
-  "[[books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel|10-应用数值线性代数（Demmel）]]"
+  (eikonal.hyperlink:hyperlink "10-应用数值线性代数（Demmel）" "wiki:books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Ryzhik
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Ryzhik") :attributes (list :heading-level 1 :id "ryzhik"))
   "Books: 1"
   :line
-  "[[books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik|Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）]]"
+  (eikonal.hyperlink:hyperlink "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）" "wiki:books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik")
   :line
 )

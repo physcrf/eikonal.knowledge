@@ -19,6 +19,14 @@
   (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           (or title "") level id))
 
+(defun %link (label target)
+  "A `.eikon` hyperlink object, not a `[[...]]` string.
+
+The page stores the link as an inline object; `eikonal.hyperlink` renders the
+label and owns the target.  The scanner reads the object back through
+`%walk-form`, so the link graph no longer depends on rendering syntax."
+  (format nil "(eikonal.hyperlink:hyperlink ~s ~s)" label target))
+
 (defun %truncate (string limit)
   (cond ((null string) "")
         ((<= (length string) limit) string)
@@ -30,7 +38,7 @@
                             :if-does-not-exist :create
                             :external-format :utf-8)
     (format out ";;; eikonal-version: 1~%")
-    (format out ";;; eikonal-requires: ~%")
+    (format out ";;; eikonal-requires: eikonal.hyperlink~%")
     (format out ";;; eikonal-title: ~a~%" title)
     (format out ";;; eikonal-style: generic~%")
     (format out ";;; eikonal-wiki-generated: navigation~%")
@@ -65,12 +73,12 @@
 (defun %source-link (library book)
   (let ((relative (format nil "sources/~a/~a"
                           library (wiki-strip-extension (ocr-book-path book)))))
-    (format nil "[[~a#p-1|Source]]" (wiki-path-id relative))))
+    (%link "Source" (format nil "wiki:~a#p-1" (wiki-path-id relative)))))
 
 (defun %topic-link (library book)
   (when (and (ocr-book-topic book) (plusp (length (ocr-book-topic book))))
-    (format nil "wiki:topics/~a/~a" library
-            (wiki-slug (ocr-book-topic book)))))
+    (%link "Topic page" (format nil "wiki:topics/~a/~a" library
+                               (wiki-slug (ocr-book-topic book))))))
 
 (defun %edition-name-p (name)
   (or (null name)
@@ -94,6 +102,7 @@
   (let ((elements (list (%heading (ocr-book-title book) 1
                                   (wiki-slug (ocr-book-title book))))))
     (labels ((add (string) (push (%text string) elements))
+             (add-form (form) (push form elements))
              (line () (push ":line" elements)))
       (add (format nil "Topic: ~a" (or (ocr-book-topic book) "—")))
       (when (ocr-book-language book)
@@ -110,7 +119,7 @@
         (add (format nil "Publisher: ~a" (ocr-book-publisher book))))
       (line)
       (add "Source")
-      (add (%source-link library book))
+      (add-form (%source-link library book))
       (line)
       (let ((book-authors (remove-if-not
                             (lambda (author)
@@ -121,14 +130,13 @@
         (when book-authors
           (push (%heading "Authors" 2 "authors") elements)
           (dolist (author book-authors)
-            (add (format nil "[[authors/~a/~a|~a]]"
-                         library (wiki-slug (ocr-author-name author))
-                         (ocr-author-name author))))
+            (add-form (%link (ocr-author-name author)
+                             (format nil "wiki:authors/~a/~a"
+                                     library (wiki-slug (ocr-author-name author))))))
           (line)))
       (let ((topic-link (%topic-link library book)))
         (when topic-link
-          (add "Topic page")
-          (add topic-link)
+          (add-form topic-link)
           (line)))
       (when (ocr-book-toc book)
         (push (%heading "TOC" 2 "toc") elements)
@@ -188,19 +196,20 @@
                            books))
              (elements (list (%heading (ocr-topic-name topic) 1 slug))))
         (labels ((add (string) (push (%text string) elements))
+                 (add-form (form) (push form elements))
                  (line () (push ":line" elements)))
           (when (ocr-topic-description topic)
             (add (ocr-topic-description topic))
             (line))
-          (add (format nil "[[concepts/~a/~a|Concept page]]"
-                       library slug))
+          (add-form (%link "Concept page"
+                           (format nil "wiki:concepts/~a/~a" library slug)))
           (line)
           (add (format nil "Books: ~d" (length topic-books)))
           (line)
           (dolist (book topic-books)
-            (add (format nil "[[books/~a/~a|~a]]"
-                         library (ocr-book-id book)
-                         (ocr-book-title book)))
+            (add-form (%link (ocr-book-title book)
+                             (format nil "wiki:books/~a/~a"
+                                     library (ocr-book-id book))))
             (line)))
         (push (%write-page (%topic-page-path output-root library topic)
                            (ocr-topic-name topic)
@@ -216,13 +225,14 @@
                (elements (list (%heading (ocr-author-name author) 1
                                          (wiki-slug (ocr-author-name author))))))
           (labels ((add (string) (push (%text string) elements))
+                   (add-form (form) (push form elements))
                    (line () (push ":line" elements)))
             (add (format nil "Books: ~d" (length author-books)))
             (line)
             (dolist (book author-books)
-              (add (format nil "[[books/~a/~a|~a]]"
-                           library (ocr-book-id book)
-                           (ocr-book-title book)))
+              (add-form (%link (ocr-book-title book)
+                               (format nil "wiki:books/~a/~a"
+                                       library (ocr-book-id book))))
               (line)))
           (push (%write-page (%author-page-path output-root library author)
                              (ocr-author-name author)
@@ -259,6 +269,7 @@ page and a citation skeleton, which a local model and the author can fill in.
                            books))
              (elements (list (%heading (ocr-topic-name topic) 1 slug))))
         (labels ((add (string) (push (%text string) elements))
+                 (add-form (form) (push form elements))
                  (line () (push ":line" elements)))
           (push (%heading "定义" 2 "definition") elements)
           (multiple-value-bind (excerpt source-book)
@@ -266,9 +277,10 @@ page and a citation skeleton, which a local model and the author can fill in.
             (add (or (ocr-topic-description topic) excerpt "（待补充）"))
             (line)
             (when (and excerpt (null (ocr-topic-description topic)) source-book)
-              (add (format nil "摘录自 [[books/~a/~a|~a]]"
-                           library (ocr-book-id source-book)
-                           (ocr-book-title source-book)))
+              (add "摘录自 ")
+              (add-form (%link (ocr-book-title source-book)
+                               (format nil "wiki:books/~a/~a"
+                                       library (ocr-book-id source-book))))
               (line)))
           (push (%heading "性质" 2 "properties") elements)
           (let ((used 0))
@@ -285,12 +297,14 @@ page and a citation skeleton, which a local model and the author can fill in.
               (add "（待补充）")
               (line)))
           (push (%heading "相关" 2 "related") elements)
-          (add (format nil "[[topics/~a/~a|Topic page]]" library slug))
+          (add-form (%link "Topic page"
+                           (format nil "wiki:topics/~a/~a" library slug)))
           (line)
           (push (%heading "出处" 2 "sources") elements)
           (dolist (book (subseq topic-books 0 (min 10 (length topic-books))))
-            (add (format nil "[[books/~a/~a|~a]]"
-                         library (ocr-book-id book) (ocr-book-title book)))
+            (add-form (%link (ocr-book-title book)
+                             (format nil "wiki:books/~a/~a"
+                                     library (ocr-book-id book))))
             (line)))
         (push (%write-page (%concept-page-path output-root library topic)
                            (ocr-topic-name topic)
@@ -303,13 +317,14 @@ page and a citation skeleton, which a local model and the author can fill in.
                                output-root))
         (elements (list (%heading (format nil "~a authors" library) 1 "index"))))
     (labels ((add (string) (push (%text string) elements))
+             (add-form (form) (push form elements))
              (line () (push ":line" elements)))
       (dolist (author authors)
         (unless (%edition-name-p (ocr-author-name author))
-          (add (format nil "[[authors/~a/~a|~a]] (~d)"
-                       library (wiki-slug (ocr-author-name author))
-                       (ocr-author-name author)
-                       (or (ocr-author-count author) 0)))
+          (add-form (%link (ocr-author-name author)
+                           (format nil "wiki:authors/~a/~a"
+                                   library (wiki-slug (ocr-author-name author)))))
+          (add (format nil " (~d)" (or (ocr-author-count author) 0)))
           (line))))
     (%write-page path (format nil "~a authors" library) (nreverse elements))))
 
@@ -318,12 +333,14 @@ page and a citation skeleton, which a local model and the author can fill in.
                                output-root))
         (elements (list (%heading (format nil "~a books" library) 1 "index"))))
     (labels ((add (string) (push (%text string) elements))
+             (add-form (form) (push form elements))
              (line () (push ":line" elements)))
       (add (format nil "Total: ~d" (length books)))
       (line)
       (dolist (book books)
-        (add (format nil "[[books/~a/~a|~a]]"
-                     library (ocr-book-id book) (ocr-book-title book)))
+        (add-form (%link (ocr-book-title book)
+                         (format nil "wiki:books/~a/~a"
+                                 library (ocr-book-id book))))
         (line)))
     (%write-page path (format nil "~a books" library) (nreverse elements))))
 
@@ -332,12 +349,13 @@ page and a citation skeleton, which a local model and the author can fill in.
                                output-root))
         (elements (list (%heading (format nil "~a topics" library) 1 "index"))))
     (labels ((add (string) (push (%text string) elements))
+             (add-form (form) (push form elements))
              (line () (push ":line" elements)))
       (dolist (topic topics)
-        (add (format nil "[[topics/~a/~a|~a]] (~d)"
-                     library (wiki-slug (ocr-topic-name topic))
-                     (ocr-topic-name topic)
-                     (or (ocr-topic-count topic) 0)))
+        (add-form (%link (ocr-topic-name topic)
+                         (format nil "wiki:topics/~a/~a"
+                                 library (wiki-slug (ocr-topic-name topic)))))
+        (add (format nil " (~d)" (or (ocr-topic-count topic) 0)))
         (line)))
     (%write-page path (format nil "~a topics" library) (nreverse elements))))
 
@@ -384,6 +402,7 @@ Returns a plist of the generated path lists."
     (let ((index-path (merge-pathnames "index.eikon" output-root))
           (elements (list (%heading "Eikonal knowledge base" 1 "index"))))
       (labels ((add (string) (push (%text string) elements))
+               (add-form (form) (push form elements))
                (line () (push ":line" elements)))
         (dolist (section (nreverse library-sections))
           (push (%heading (getf section :library) 2 (getf section :library))
@@ -393,15 +412,15 @@ Returns a plist of the generated path lists."
                        (getf section :topics)
                        (getf section :authors)))
           (line)
-          (add (format nil "[[books/~a/index|All books]]"
-                       (getf section :library)))
+          (add-form (%link "All books"
+                           (format nil "wiki:books/~a/index" (getf section :library))))
           (line)
-          (add (format nil "[[topics/~a/index|All topics]]"
-                       (getf section :library)))
+          (add-form (%link "All topics"
+                           (format nil "wiki:topics/~a/index" (getf section :library))))
           (line)
           (when (plusp (getf section :authors))
-            (add (format nil "[[authors/~a/index|All authors]]"
-                         (getf section :library)))
+            (add-form (%link "All authors"
+                             (format nil "wiki:authors/~a/index" (getf section :library))))
             (line)))
         (add "Generated from the OCR README catalogs.")
         (line))

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 相对论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "4.1 平面曲线理论 ..... (349) a. 参数表示 (349) b. 参数变换 (351) c. 沿曲线的运动. 时间作为参量. 摆线的例子 (352). d. 曲线的分类. 定向 (357). e. 导数. 切线和法线的参数表示 (367) f. 曲线的长度 (371) g. 弧长作为参数 (376) h. 曲率 (378) i. 坐标轴变换. 不变量 (384) j. 狭义相对论中的…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/相对论|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/相对论")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰|第一卷 第二分册（R.柯朗 F.约翰）]]"
+  (eikonal.hyperlink:hyperlink "第一卷 第二分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰")
   :line
 )

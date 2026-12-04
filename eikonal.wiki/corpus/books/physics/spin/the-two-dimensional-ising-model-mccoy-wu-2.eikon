@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: The Two-Dimensional Ising Model（McCoy, Wu）2
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1034036 bytes"
   :line
   "Source"
-  "[[sources/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/spin"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/spin")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "THE TWO-DIMENSIONAL ISING MODEL Harvard University Press Cambridge, Massachusetts 1973<｜end▁of▁sentence｜> <--- Page Split ---> © 1973 by the President and Fellows of Harvard College All rights reserved Distributed in Great Britain by Oxford University Press, London Library of Congress Catalog Card N"

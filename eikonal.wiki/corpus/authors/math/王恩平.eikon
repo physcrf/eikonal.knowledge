@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 王恩平
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "王恩平") :attributes (list :heading-level 1 :id "王恩平"))
   "Books: 1"
   :line
-  "[[books/math/algebra/polynomial/多项式与多项式矩阵-王恩平|多项式与多项式矩阵（王恩平）]]"
+  (eikonal.hyperlink:hyperlink "多项式与多项式矩阵（王恩平）" "wiki:books/math/algebra/polynomial/多项式与多项式矩阵-王恩平")
   :line
 )

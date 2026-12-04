@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 从一元一次方程到伽罗瓦理论（冯承天）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 327987 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/冯承天|冯承天]]"
+  (eikonal.hyperlink:hyperlink "冯承天" "wiki:authors/math/冯承天")
   :line
-  "Topic page"
-  "wiki:topics/math/group"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/group")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 第一部分 解三次和四次多项式方程的故事 | 第一章 一次和二次方程的求解……3 | § 1.1 一次方程的求解与数集的扩张……3 | § 1.2 二次方程的求解与根式可解……3 | 第二章 求解三次方程的故事……5 | § 2.1 波洛那的费尔洛……5 | § 2.2 菲俄与塔尔塔里亚……6 | § 2.3 卡丹与费拉里……7 | 第三章 三次方程和四次方程的根式求解……9 | § 3.1 三次方程的根式求解……9 | § 3.2 赫德方法的数学背景……10 | § 3.3 四次方程的根式求解……11 | 第二部分 向五次方程进军 | 第四章 有关方程的一些理论……15 | § 4.1 韦达与根和系数的关系……15 | § 4.2 牛顿与牛顿定理……16 | § 4.3 欧拉与复数……18 | § 4.4 1 的根……18"

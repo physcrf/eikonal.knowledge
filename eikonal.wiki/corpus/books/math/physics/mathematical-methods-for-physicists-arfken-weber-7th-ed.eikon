@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,13 +14,12 @@
   "Publisher: Arfken"
   :line
   "Source"
-  "[[sources/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/weber|Weber]]"
-  "[[authors/math/arfken|Arfken]]"
+  (eikonal.hyperlink:hyperlink "Weber" "wiki:authors/math/weber")
+  (eikonal.hyperlink:hyperlink "Arfken" "wiki:authors/math/arfken")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
 )

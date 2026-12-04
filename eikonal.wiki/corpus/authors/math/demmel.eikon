@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Demmel
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Demmel") :attributes (list :heading-level 1 :id "demmel"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel|10-应用数值线性代数（Demmel）]]"
+  (eikonal.hyperlink:hyperlink "10-应用数值线性代数（Demmel）" "wiki:books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel")
   :line
 )

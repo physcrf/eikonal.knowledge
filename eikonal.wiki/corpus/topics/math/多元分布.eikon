@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 多元分布
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "多元分布") :attributes (list :heading-level 1 :id "多元分布"))
   "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）.md"
   :line
-  "[[concepts/math/多元分布|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/多元分布")
   :line
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版|51-多元统计分析导论（Anderson，第3版）]]"
+  (eikonal.hyperlink:hyperlink "51-多元统计分析导论（Anderson，第3版）" "wiki:books/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版")
   :line
 )

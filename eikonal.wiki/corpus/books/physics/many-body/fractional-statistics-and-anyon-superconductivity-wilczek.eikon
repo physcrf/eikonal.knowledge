@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Fractional Statistics and Anyon Superconductivity（Wilczek）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1316482 bytes"
   :line
   "Source"
-  "[[sources/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/many-body"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "物理所 550172 AND ANYON SUPERCONDUCTIVITY<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> AND ANYON SUPERCONDUCTIVITY"

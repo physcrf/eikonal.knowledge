@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Matrix Cookbook（The Matrix Cookbook）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 161280 bytes"
   :line
   "Source"
-  "[[sources/math/handbook/matrix-cookbook-the-matrix-cookbook#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/handbook/matrix-cookbook-the-matrix-cookbook#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/the-matrix-cookbook|The Matrix Cookbook]]"
+  (eikonal.hyperlink:hyperlink "The Matrix Cookbook" "wiki:authors/math/the-matrix-cookbook")
   :line
-  "Topic page"
-  "wiki:topics/math/handbook"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "1 Basics 5 | 1.1 Trace and Determinants 5 | 1.2 The Special Case 2x2 5 | 2 Derivatives 7 | 2.1 Derivatives of a Determinant 7 | 2.2 Derivatives of an Inverse 8 | 2.3 Derivatives of Eigenvalues 9 | 2.4 Derivatives of Matrices, Vectors and Scalar Forms 9 | 2.5 Derivatives of Traces 11 | 2.6 Derivatives of vector norms 13 | 2.7 Derivatives of matrix norms 13 | 2.8 Derivatives of Structured Matrices 1..."

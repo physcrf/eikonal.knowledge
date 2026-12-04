@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 高等数学引论（第2册）（华罗庚）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 737894 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第2册-华罗庚#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第2册-华罗庚#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/华罗庚|华罗庚]]"
+  (eikonal.hyperlink:hyperlink "华罗庚" "wiki:authors/math/华罗庚")
   :line
-  "Topic page"
-  "wiki:topics/math/卓里奇"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第十一章 积分学的应用……1 | § 1. 曲线的长度……1 | § 2. 面积……5 | § 3. 利用横断面算体积法……7 | § 4. 旋转面的侧面积……10 | § 5. 柱面的侧面积……12 | § 6. 求重心……13 | § 7. 转动惯量(或平方矩)……16 | § 8. 流体压力……18 | § 9. 功……19"

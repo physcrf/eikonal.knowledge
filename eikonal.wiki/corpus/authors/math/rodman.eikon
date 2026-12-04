@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Rodman
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Rodman") :attributes (list :heading-level 1 :id "rodman"))
   "Books: 1"
   :line
-  "[[books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman|Matrix Polynomials（Gohberg, Lancaster, Rodman）]]"
+  (eikonal.hyperlink:hyperlink "Matrix Polynomials（Gohberg, Lancaster, Rodman）" "wiki:books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: The Matrix Cookbook
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "The Matrix Cookbook") :attributes (list :heading-level 1 :id "the-matrix-cookbook"))
   "Books: 1"
   :line
-  "[[books/math/handbook/matrix-cookbook-the-matrix-cookbook|Matrix Cookbook（The Matrix Cookbook）]]"
+  (eikonal.hyperlink:hyperlink "Matrix Cookbook（The Matrix Cookbook）" "wiki:books/math/handbook/matrix-cookbook-the-matrix-cookbook")
   :line
 )

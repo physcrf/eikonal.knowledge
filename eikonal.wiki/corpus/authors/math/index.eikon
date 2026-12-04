@@ -1,372 +1,554 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: math authors
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "math authors") :attributes (list :heading-level 1 :id "index"))
-  "[[authors/math/v-i-smirnov|V. I. Smirnov]] (11)"
+  (eikonal.hyperlink:hyperlink "V. I. Smirnov" "wiki:authors/math/v-i-smirnov")
+  " (11)"
   :line
-  "[[authors/math/b-и-смирнов|B. И. Смирнов]] (10)"
+  (eikonal.hyperlink:hyperlink "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
+  " (10)"
   :line
-  "[[authors/math/christian-berg|Christian Berg]] (8)"
+  (eikonal.hyperlink:hyperlink "Christian Berg" "wiki:authors/math/christian-berg")
+  " (8)"
   :line
-  "[[authors/math/peter-d-lax|Peter D. Lax]] (8)"
+  (eikonal.hyperlink:hyperlink "Peter D. Lax" "wiki:authors/math/peter-d-lax")
+  " (8)"
   :line
-  "[[authors/math/r-courant|R. Courant]] (8)"
+  (eikonal.hyperlink:hyperlink "R. Courant" "wiki:authors/math/r-courant")
+  " (8)"
   :line
-  "[[authors/math/john-p-boyd|John P. Boyd]] (6)"
+  (eikonal.hyperlink:hyperlink "John P. Boyd" "wiki:authors/math/john-p-boyd")
+  " (6)"
   :line
-  "[[authors/math/sheldon-axler|Sheldon Axler]] (6)"
+  (eikonal.hyperlink:hyperlink "Sheldon Axler" "wiki:authors/math/sheldon-axler")
+  " (6)"
   :line
-  "[[authors/math/eberhard-zeidler|Eberhard Zeidler]] (5)"
+  (eikonal.hyperlink:hyperlink "Eberhard Zeidler" "wiki:authors/math/eberhard-zeidler")
+  " (5)"
   :line
-  "[[authors/math/f-r-gantmacher|F. R. Gantmacher]] (5)"
+  (eikonal.hyperlink:hyperlink "F. R. Gantmacher" "wiki:authors/math/f-r-gantmacher")
+  " (5)"
   :line
-  "[[authors/math/g-h-hardy|G. H. Hardy]] (5)"
+  (eikonal.hyperlink:hyperlink "G. H. Hardy" "wiki:authors/math/g-h-hardy")
+  " (5)"
   :line
-  "[[authors/math/sheldon-ross|Sheldon Ross]] (5)"
+  (eikonal.hyperlink:hyperlink "Sheldon Ross" "wiki:authors/math/sheldon-ross")
+  " (5)"
   :line
-  "[[authors/math/华罗庚|华罗庚]] (5)"
+  (eikonal.hyperlink:hyperlink "华罗庚" "wiki:authors/math/华罗庚")
+  " (5)"
   :line
-  "[[authors/math/a-i-kostrikin|A. I. Kostrikin]] (4)"
+  (eikonal.hyperlink:hyperlink "A. I. Kostrikin" "wiki:authors/math/a-i-kostrikin")
+  " (4)"
   :line
-  "[[authors/math/d-hilbert|D. Hilbert]] (4)"
+  (eikonal.hyperlink:hyperlink "D. Hilbert" "wiki:authors/math/d-hilbert")
+  " (4)"
   :line
-  "[[authors/math/kiyoshi-itô|Kiyoshi Itô]] (4)"
+  (eikonal.hyperlink:hyperlink "Kiyoshi Itô" "wiki:authors/math/kiyoshi-itô")
+  " (4)"
   :line
-  "[[authors/math/reed|Reed]] (4)"
+  (eikonal.hyperlink:hyperlink "Reed" "wiki:authors/math/reed")
+  " (4)"
   :line
-  "[[authors/math/simon|Simon]] (4)"
+  (eikonal.hyperlink:hyperlink "Simon" "wiki:authors/math/simon")
+  " (4)"
   :line
-  "[[authors/math/vandenberghe|Vandenberghe]] (4)"
+  (eikonal.hyperlink:hyperlink "Vandenberghe" "wiki:authors/math/vandenberghe")
+  " (4)"
   :line
-  "[[authors/math/vladimir-i-arnold|Vladimir I. Arnold]] (4)"
+  (eikonal.hyperlink:hyperlink "Vladimir I. Arnold" "wiki:authors/math/vladimir-i-arnold")
+  " (4)"
   :line
-  "[[authors/math/施利亚耶夫|施利亚耶夫]] (4)"
+  (eikonal.hyperlink:hyperlink "施利亚耶夫" "wiki:authors/math/施利亚耶夫")
+  " (4)"
   :line
-  "[[authors/math/boyd|Boyd]] (3)"
+  (eikonal.hyperlink:hyperlink "Boyd" "wiki:authors/math/boyd")
+  " (3)"
   :line
-  "[[authors/math/harry-bateman|Harry Bateman]] (3)"
+  (eikonal.hyperlink:hyperlink "Harry Bateman" "wiki:authors/math/harry-bateman")
+  " (3)"
   :line
-  "[[authors/math/alison-etheridge|Alison Etheridge]] (2)"
+  (eikonal.hyperlink:hyperlink "Alison Etheridge" "wiki:authors/math/alison-etheridge")
+  " (2)"
   :line
-  "[[authors/math/armstrong|Armstrong]] (2)"
+  (eikonal.hyperlink:hyperlink "Armstrong" "wiki:authors/math/armstrong")
+  " (2)"
   :line
-  "[[authors/math/b-b-沙巴特|B. B. 沙巴特]] (2)"
+  (eikonal.hyperlink:hyperlink "B. B. 沙巴特" "wiki:authors/math/b-b-沙巴特")
+  " (2)"
   :line
-  "[[authors/math/birkh|Birkh]] (2)"
+  (eikonal.hyperlink:hyperlink "Birkh" "wiki:authors/math/birkh")
+  " (2)"
   :line
-  "[[authors/math/chong|Chong]] (2)"
+  (eikonal.hyperlink:hyperlink "Chong" "wiki:authors/math/chong")
+  " (2)"
   :line
-  "[[authors/math/ciarlet|Ciarlet]] (2)"
+  (eikonal.hyperlink:hyperlink "Ciarlet" "wiki:authors/math/ciarlet")
+  " (2)"
   :line
-  "[[authors/math/dimitri-p-bertsekas|Dimitri P. Bertsekas]] (2)"
+  (eikonal.hyperlink:hyperlink "Dimitri P. Bertsekas" "wiki:authors/math/dimitri-p-bertsekas")
+  " (2)"
   :line
-  "[[authors/math/feller|Feller]] (2)"
+  (eikonal.hyperlink:hyperlink "Feller" "wiki:authors/math/feller")
+  " (2)"
   :line
-  "[[authors/math/g-v-milovanović|G. V. Milovanović]] (2)"
+  (eikonal.hyperlink:hyperlink "G. V. Milovanović" "wiki:authors/math/g-v-milovanović")
+  " (2)"
   :line
-  "[[authors/math/geoff-h-givens|Geoff H. Givens]] (2)"
+  (eikonal.hyperlink:hyperlink "Geoff H. Givens" "wiki:authors/math/geoff-h-givens")
+  " (2)"
   :line
-  "[[authors/math/gohberg|Gohberg]] (2)"
+  (eikonal.hyperlink:hyperlink "Gohberg" "wiki:authors/math/gohberg")
+  " (2)"
   :line
-  "[[authors/math/golub|Golub]] (2)"
+  (eikonal.hyperlink:hyperlink "Golub" "wiki:authors/math/golub")
+  " (2)"
   :line
-  "[[authors/math/johnson|Johnson]] (2)"
+  (eikonal.hyperlink:hyperlink "Johnson" "wiki:authors/math/johnson")
+  " (2)"
   :line
-  "[[authors/math/lancaster|Lancaster]] (2)"
+  (eikonal.hyperlink:hyperlink "Lancaster" "wiki:authors/math/lancaster")
+  " (2)"
   :line
-  "[[authors/math/m-g-krein|M. G. Krein]] (2)"
+  (eikonal.hyperlink:hyperlink "M. G. Krein" "wiki:authors/math/m-g-krein")
+  " (2)"
   :line
-  "[[authors/math/morris-h-degroot|Morris H. DeGroot]] (2)"
+  (eikonal.hyperlink:hyperlink "Morris H. DeGroot" "wiki:authors/math/morris-h-degroot")
+  " (2)"
   :line
-  "[[authors/math/muskhelishvili|Muskhelishvili]] (2)"
+  (eikonal.hyperlink:hyperlink "Muskhelishvili" "wiki:authors/math/muskhelishvili")
+  " (2)"
   :line
-  "[[authors/math/nirmal-k-bose|Nirmal K. Bose]] (2)"
+  (eikonal.hyperlink:hyperlink "Nirmal K. Bose" "wiki:authors/math/nirmal-k-bose")
+  " (2)"
   :line
-  "[[authors/math/peter-a-carruthers|Peter A. Carruthers]] (2)"
+  (eikonal.hyperlink:hyperlink "Peter A. Carruthers" "wiki:authors/math/peter-a-carruthers")
+  " (2)"
   :line
-  "[[authors/math/roger-a-horn|Roger A. Horn]] (2)"
+  (eikonal.hyperlink:hyperlink "Roger A. Horn" "wiki:authors/math/roger-a-horn")
+  " (2)"
   :line
-  "[[authors/math/samuel-s-wilks|SAMUEL S. WILKS]] (2)"
+  (eikonal.hyperlink:hyperlink "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
+  " (2)"
   :line
-  "[[authors/math/terence-tao|Terence Tao]] (3)"
+  (eikonal.hyperlink:hyperlink "Terence Tao" "wiki:authors/math/terence-tao")
+  " (3)"
   :line
-  "[[authors/math/v-a-yakubovich|V. A. Yakubovich]] (2)"
+  (eikonal.hyperlink:hyperlink "V. A. Yakubovich" "wiki:authors/math/v-a-yakubovich")
+  " (2)"
   :line
-  "[[authors/math/v-m-starzhinskii|V. M. Starzhinskii]] (2)"
+  (eikonal.hyperlink:hyperlink "V. M. Starzhinskii" "wiki:authors/math/v-m-starzhinskii")
+  " (2)"
   :line
-  "[[authors/math/watson|Watson]] (2)"
+  (eikonal.hyperlink:hyperlink "Watson" "wiki:authors/math/watson")
+  " (2)"
   :line
-  "[[authors/math/weber|Weber]] (2)"
+  (eikonal.hyperlink:hyperlink "Weber" "wiki:authors/math/weber")
+  " (2)"
   :line
-  "[[authors/math/whittaker|Whittaker]] (2)"
+  (eikonal.hyperlink:hyperlink "Whittaker" "wiki:authors/math/whittaker")
+  " (2)"
   :line
-  "[[authors/math/zorich|Zorich]] (2)"
+  (eikonal.hyperlink:hyperlink "Zorich" "wiki:authors/math/zorich")
+  " (2)"
   :line
-  "[[authors/math/丛书编委会|丛书编委会]] (2)"
+  (eikonal.hyperlink:hyperlink "丛书编委会" "wiki:authors/math/丛书编委会")
+  " (2)"
   :line
-  "[[authors/math/史都华|史都华]] (2)"
+  (eikonal.hyperlink:hyperlink "史都华" "wiki:authors/math/史都华")
+  " (2)"
   :line
-  "[[authors/math/小平邦彦|小平邦彦]] (2)"
+  (eikonal.hyperlink:hyperlink "小平邦彦" "wiki:authors/math/小平邦彦")
+  " (2)"
   :line
-  "[[authors/math/施尔尼科夫|施尔尼科夫]] (2)"
+  (eikonal.hyperlink:hyperlink "施尔尼科夫" "wiki:authors/math/施尔尼科夫")
+  " (2)"
   :line
-  "[[authors/math/梁昆淼|梁昆淼]] (2)"
+  (eikonal.hyperlink:hyperlink "梁昆淼" "wiki:authors/math/梁昆淼")
+  " (2)"
   :line
-  "[[authors/math/王竹溪|王竹溪]] (2)"
+  (eikonal.hyperlink:hyperlink "王竹溪" "wiki:authors/math/王竹溪")
+  " (2)"
   :line
-  "[[authors/math/老大中|老大中]] (2)"
+  (eikonal.hyperlink:hyperlink "老大中" "wiki:authors/math/老大中")
+  " (2)"
   :line
-  "[[authors/math/郭敦仁|郭敦仁]] (2)"
+  (eikonal.hyperlink:hyperlink "郭敦仁" "wiki:authors/math/郭敦仁")
+  " (2)"
   :line
-  "[[authors/math/a-zee|A. Zee]] (1)"
+  (eikonal.hyperlink:hyperlink "A. Zee" "wiki:authors/math/a-zee")
+  " (1)"
   :line
-  "[[authors/math/abramowitz|Abramowitz]] (1)"
+  (eikonal.hyperlink:hyperlink "Abramowitz" "wiki:authors/math/abramowitz")
+  " (1)"
   :line
-  "[[authors/math/aharon-ben-tal|Aharon Ben-Tal]] (1)"
+  (eikonal.hyperlink:hyperlink "Aharon Ben-Tal" "wiki:authors/math/aharon-ben-tal")
+  " (1)"
   :line
-  "[[authors/math/anderson|Anderson]] (1)"
+  (eikonal.hyperlink:hyperlink "Anderson" "wiki:authors/math/anderson")
+  " (1)"
   :line
-  "[[authors/math/apostol|Apostol]] (1)"
+  (eikonal.hyperlink:hyperlink "Apostol" "wiki:authors/math/apostol")
+  " (1)"
   :line
-  "[[authors/math/arfken|Arfken]] (1)"
+  (eikonal.hyperlink:hyperlink "Arfken" "wiki:authors/math/arfken")
+  " (1)"
   :line
-  "[[authors/math/arkadi-nemirovski|Arkadi Nemirovski]] (1)"
+  (eikonal.hyperlink:hyperlink "Arkadi Nemirovski" "wiki:authors/math/arkadi-nemirovski")
+  " (1)"
   :line
-  "[[authors/math/b-h-смирнов|B. H. Смирнов]] (1)"
+  (eikonal.hyperlink:hyperlink "B. H. Смирнов" "wiki:authors/math/b-h-смирнов")
+  " (1)"
   :line
-  "[[authors/math/birkhoff|Birkhoff]] (1)"
+  (eikonal.hyperlink:hyperlink "Birkhoff" "wiki:authors/math/birkhoff")
+  " (1)"
   :line
-  "[[authors/math/bourdon|Bourdon]] (1)"
+  (eikonal.hyperlink:hyperlink "Bourdon" "wiki:authors/math/bourdon")
+  " (1)"
   :line
-  "[[authors/math/cnpq|CNPq]] (1)"
+  (eikonal.hyperlink:hyperlink "CNPq" "wiki:authors/math/cnpq")
+  " (1)"
   :line
-  "[[authors/math/christos-h-papadimitriou|Christos H. Papadimitriou]] (1)"
+  (eikonal.hyperlink:hyperlink "Christos H. Papadimitriou" "wiki:authors/math/christos-h-papadimitriou")
+  " (1)"
   :line
-  "[[authors/math/colin-adams|Colin Adams]] (1)"
+  (eikonal.hyperlink:hyperlink "Colin Adams" "wiki:authors/math/colin-adams")
+  " (1)"
   :line
-  "[[authors/math/david-g-luenberger|David G. Luenberger]] (1)"
+  (eikonal.hyperlink:hyperlink "David G. Luenberger" "wiki:authors/math/david-g-luenberger")
+  " (1)"
   :line
-  "[[authors/math/demmel|Demmel]] (1)"
+  (eikonal.hyperlink:hyperlink "Demmel" "wiki:authors/math/demmel")
+  " (1)"
   :line
-  "[[authors/math/dennis-s-bernstein|Dennis S. Bernstein]] (1)"
+  (eikonal.hyperlink:hyperlink "Dennis S. Bernstein" "wiki:authors/math/dennis-s-bernstein")
+  " (1)"
   :line
-  "[[authors/math/douglas-c-montgomery|Douglas C. Montgomery]] (1)"
+  (eikonal.hyperlink:hyperlink "Douglas C. Montgomery" "wiki:authors/math/douglas-c-montgomery")
+  " (1)"
   :line
-  "[[authors/math/dynamical-systems-an-introduction|Dynamical Systems An Introduction]] (1)"
+  (eikonal.hyperlink:hyperlink "Dynamical Systems An Introduction" "wiki:authors/math/dynamical-systems-an-introduction")
+  " (1)"
   :line
-  "[[authors/math/e-v-krishnamurthy|E.V. Krishnamurthy]] (1)"
+  (eikonal.hyperlink:hyperlink "E.V. Krishnamurthy" "wiki:authors/math/e-v-krishnamurthy")
+  " (1)"
   :line
-  "[[authors/math/forsyth|Forsyth]] (1)"
+  (eikonal.hyperlink:hyperlink "Forsyth" "wiki:authors/math/forsyth")
+  " (1)"
   :line
-  "[[authors/math/frederick-v-field|Frederick V. Field]] (1)"
+  (eikonal.hyperlink:hyperlink "Frederick V. Field" "wiki:authors/math/frederick-v-field")
+  " (1)"
   :line
-  "[[authors/math/frederick-w-king|Frederick W. King]] (1)"
+  (eikonal.hyperlink:hyperlink "Frederick W. King" "wiki:authors/math/frederick-w-king")
+  " (1)"
   :line
-  "[[authors/math/g-beylkin|G. Beylkin]] (1)"
+  (eikonal.hyperlink:hyperlink "G. Beylkin" "wiki:authors/math/g-beylkin")
+  " (1)"
   :line
-  "[[authors/math/gpai-ben-di-er-ce|GPAI BEN) (DI-ER CE)]] (1)"
+  (eikonal.hyperlink:hyperlink "GPAI BEN) (DI-ER CE)" "wiki:authors/math/gpai-ben-di-er-ce")
+  " (1)"
   :line
-  "[[authors/math/gpai-ben-di-yi-ce|GPAI BEN)( DI-YI CE)]] (1)"
+  (eikonal.hyperlink:hyperlink "GPAI BEN)( DI-YI CE)" "wiki:authors/math/gpai-ben-di-yi-ce")
+  " (1)"
   :line
-  "[[authors/math/gpai-ben-di-san-ce|GPAI BEN)(DI-SAN CE)]] (1)"
+  (eikonal.hyperlink:hyperlink "GPAI BEN)(DI-SAN CE)" "wiki:authors/math/gpai-ben-di-san-ce")
+  " (1)"
   :line
-  "[[authors/math/george-leitmann|George Leitmann]] (1)"
+  (eikonal.hyperlink:hyperlink "George Leitmann" "wiki:authors/math/george-leitmann")
+  " (1)"
   :line
-  "[[authors/math/gerhard-p-hochschild|Gerhard P. Hochschild]] (1)"
+  (eikonal.hyperlink:hyperlink "Gerhard P. Hochschild" "wiki:authors/math/gerhard-p-hochschild")
+  " (1)"
   :line
-  "[[authors/math/gradshteyn|Gradshteyn]] (1)"
+  (eikonal.hyperlink:hyperlink "Gradshteyn" "wiki:authors/math/gradshteyn")
+  " (1)"
   :line
-  "[[authors/math/groemer|Groemer]] (1)"
+  (eikonal.hyperlink:hyperlink "Groemer" "wiki:authors/math/groemer")
+  " (1)"
   :line
-  "[[authors/math/h-brunner|H. Brunner]] (1)"
+  (eikonal.hyperlink:hyperlink "H. Brunner" "wiki:authors/math/h-brunner")
+  " (1)"
   :line
-  "[[authors/math/h-j-kushner|H. J. Kushner]] (1)"
+  (eikonal.hyperlink:hyperlink "H. J. Kushner" "wiki:authors/math/h-j-kushner")
+  " (1)"
   :line
-  "[[authors/math/haim-brezis|Haim Brezis]] (1)"
+  (eikonal.hyperlink:hyperlink "Haim Brezis" "wiki:authors/math/haim-brezis")
+  " (1)"
   :line
-  "[[authors/math/handscomb|Handscomb]] (1)"
+  (eikonal.hyperlink:hyperlink "Handscomb" "wiki:authors/math/handscomb")
+  " (1)"
   :line
-  "[[authors/math/hans-freudenthal|Hans Freudenthal]] (1)"
+  (eikonal.hyperlink:hyperlink "Hans Freudenthal" "wiki:authors/math/hans-freudenthal")
+  " (1)"
   :line
-  "[[authors/math/harry-h-panjer|Harry H. Panjer]] (1)"
+  (eikonal.hyperlink:hyperlink "Harry H. Panjer" "wiki:authors/math/harry-h-panjer")
+  " (1)"
   :line
-  "[[authors/math/henryk-minc|Henryk Minc]] (1)"
+  (eikonal.hyperlink:hyperlink "Henryk Minc" "wiki:authors/math/henryk-minc")
+  " (1)"
   :line
-  "[[authors/math/hermite|Hermite]] (1)"
+  (eikonal.hyperlink:hyperlink "Hermite" "wiki:authors/math/hermite")
+  " (1)"
   :line
-  "[[authors/math/jack-k-hale|Jack K. Hale]] (1)"
+  (eikonal.hyperlink:hyperlink "Jack K. Hale" "wiki:authors/math/jack-k-hale")
+  " (1)"
   :line
-  "[[authors/math/james-e-gentle|James E. Gentle]] (1)"
+  (eikonal.hyperlink:hyperlink "James E. Gentle" "wiki:authors/math/james-e-gentle")
+  " (1)"
   :line
-  "[[authors/math/james-s-walker|James S. Walker]] (1)"
+  (eikonal.hyperlink:hyperlink "James S. Walker" "wiki:authors/math/james-s-walker")
+  " (1)"
   :line
-  "[[authors/math/jean-walrand|Jean Walrand]] (1)"
+  (eikonal.hyperlink:hyperlink "Jean Walrand" "wiki:authors/math/jean-walrand")
+  " (1)"
   :line
-  "[[authors/math/jean-philippe-bouchaud|Jean-Philippe Bouchaud]] (1)"
+  (eikonal.hyperlink:hyperlink "Jean-Philippe Bouchaud" "wiki:authors/math/jean-philippe-bouchaud")
+  " (1)"
   :line
-  "[[authors/math/jennifer-a-hoeting|Jennifer A. Hoeting]] (1)"
+  (eikonal.hyperlink:hyperlink "Jennifer A. Hoeting" "wiki:authors/math/jennifer-a-hoeting")
+  " (1)"
   :line
-  "[[authors/math/john-n-tsitsiklis|John N. Tsitsiklis]] (1)"
+  (eikonal.hyperlink:hyperlink "John N. Tsitsiklis" "wiki:authors/math/john-n-tsitsiklis")
+  " (1)"
   :line
-  "[[authors/math/jon-rogawski|Jon Rogawski]] (1)"
+  (eikonal.hyperlink:hyperlink "Jon Rogawski" "wiki:authors/math/jon-rogawski")
+  " (1)"
   :line
-  "[[authors/math/ju-l-daleckii|Ju. L. Daleckii]] (1)"
+  (eikonal.hyperlink:hyperlink "Ju. L. Daleckii" "wiki:authors/math/ju-l-daleckii")
+  " (1)"
   :line
-  "[[authors/math/k-a-ari-rama-mohan|K. A. Ari Rama Mohan]] (1)"
+  (eikonal.hyperlink:hyperlink "K. A. Ari Rama Mohan" "wiki:authors/math/k-a-ari-rama-mohan")
+  " (1)"
   :line
-  "[[authors/math/karlin|Karlin]] (1)"
+  (eikonal.hyperlink:hyperlink "Karlin" "wiki:authors/math/karlin")
+  " (1)"
   :line
-  "[[authors/math/kauderer|Kauderer]] (1)"
+  (eikonal.hyperlink:hyperlink "Kauderer" "wiki:authors/math/kauderer")
+  " (1)"
   :line
-  "[[authors/math/kendall-e-atkinson|Kendall E. Atkinson]] (1)"
+  (eikonal.hyperlink:hyperlink "Kendall E. Atkinson" "wiki:authors/math/kendall-e-atkinson")
+  " (1)"
   :line
-  "[[authors/math/khinchin|Khinchin]] (1)"
+  (eikonal.hyperlink:hyperlink "Khinchin" "wiki:authors/math/khinchin")
+  " (1)"
   :line
-  "[[authors/math/kreyszig|Kreyszig]] (1)"
+  (eikonal.hyperlink:hyperlink "Kreyszig" "wiki:authors/math/kreyszig")
+  " (1)"
   :line
-  "[[authors/math/laurent-el-ghaoui|Laurent El Ghaoui]] (1)"
+  (eikonal.hyperlink:hyperlink "Laurent El Ghaoui" "wiki:authors/math/laurent-el-ghaoui")
+  " (1)"
   :line
-  "[[authors/math/lay|Lay]] (1)"
+  (eikonal.hyperlink:hyperlink "Lay" "wiki:authors/math/lay")
+  " (1)"
   :line
-  "[[authors/math/louis-comtet|Louis Comtet]] (1)"
+  (eikonal.hyperlink:hyperlink "Louis Comtet" "wiki:authors/math/louis-comtet")
+  " (1)"
   :line
-  "[[authors/math/maclane|MacLane]] (1)"
+  (eikonal.hyperlink:hyperlink "MacLane" "wiki:authors/math/maclane")
+  " (1)"
   :line
-  "[[authors/math/marc-potters|Marc Potters]] (1)"
+  (eikonal.hyperlink:hyperlink "Marc Potters" "wiki:authors/math/marc-potters")
+  " (1)"
   :line
-  "[[authors/math/mark-j-schervish|Mark J. Schervish]] (1)"
+  (eikonal.hyperlink:hyperlink "Mark J. Schervish" "wiki:authors/math/mark-j-schervish")
+  " (1)"
   :line
-  "[[authors/math/mason|Mason]] (1)"
+  (eikonal.hyperlink:hyperlink "Mason" "wiki:authors/math/mason")
+  " (1)"
   :line
-  "[[authors/math/milnor|Milnor]] (1)"
+  (eikonal.hyperlink:hyperlink "Milnor" "wiki:authors/math/milnor")
+  " (1)"
   :line
-  "[[authors/math/mohammad-ashraf-et-al|Mohammad Ashraf et al.]] (1)"
+  (eikonal.hyperlink:hyperlink "Mohammad Ashraf et al." "wiki:authors/math/mohammad-ashraf-et-al")
+  " (1)"
   :line
-  "[[authors/math/mokhtar-s-bazaraa|Mokhtar S. Bazaraa]] (1)"
+  (eikonal.hyperlink:hyperlink "Mokhtar S. Bazaraa" "wiki:authors/math/mokhtar-s-bazaraa")
+  " (1)"
   :line
-  "[[authors/math/moser|Moser]] (1)"
+  (eikonal.hyperlink:hyperlink "Moser" "wiki:authors/math/moser")
+  " (1)"
   :line
-  "[[authors/math/n-balakrishnan|N. Balakrishnan]] (1)"
+  (eikonal.hyperlink:hyperlink "N. Balakrishnan" "wiki:authors/math/n-balakrishnan")
+  " (1)"
   :line
-  "[[authors/math/nathan-carter|Nathan Carter]] (1)"
+  (eikonal.hyperlink:hyperlink "Nathan Carter" "wiki:authors/math/nathan-carter")
+  " (1)"
   :line
-  "[[authors/math/needham|Needham]] (1)"
+  (eikonal.hyperlink:hyperlink "Needham" "wiki:authors/math/needham")
+  " (1)"
   :line
-  "[[authors/math/n-l-johnson|N. L. Johnson]] (1)"
+  (eikonal.hyperlink:hyperlink "N. L. Johnson" "wiki:authors/math/n-l-johnson")
+  " (1)"
   :line
-  "[[authors/math/norden-e-huang|Norden E. Huang]] (1)"
+  (eikonal.hyperlink:hyperlink "Norden E. Huang" "wiki:authors/math/norden-e-huang")
+  " (1)"
   :line
-  "[[authors/math/ode|ODE]] (1)"
+  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
+  " (1)"
   :line
-  "[[authors/math/owen-burkinshaw|Owen Burkinshaw]] (1)"
+  (eikonal.hyperlink:hyperlink "Owen Burkinshaw" "wiki:authors/math/owen-burkinshaw")
+  " (1)"
   :line
-  "[[authors/math/ping-zhang|Ping Zhang]] (1)"
+  (eikonal.hyperlink:hyperlink "Ping Zhang" "wiki:authors/math/ping-zhang")
+  " (1)"
   :line
-  "[[authors/math/rajendra-bhatia|Rajendra Bhatia]] (1)"
+  (eikonal.hyperlink:hyperlink "Rajendra Bhatia" "wiki:authors/math/rajendra-bhatia")
+  " (1)"
   :line
-  "[[authors/math/robert-g-burns|Robert G. Burns]] (1)"
+  (eikonal.hyperlink:hyperlink "Robert G. Burns" "wiki:authors/math/robert-g-burns")
+  " (1)"
   :line
-  "[[authors/math/rodman|Rodman]] (1)"
+  (eikonal.hyperlink:hyperlink "Rodman" "wiki:authors/math/rodman")
+  " (1)"
   :line
-  "[[authors/math/ryzhik|Ryzhik]] (1)"
+  (eikonal.hyperlink:hyperlink "Ryzhik" "wiki:authors/math/ryzhik")
+  " (1)"
   :line
-  "[[authors/math/salih-n-neftci|Salih N. Neftci]] (1)"
+  (eikonal.hyperlink:hyperlink "Salih N. Neftci" "wiki:authors/math/salih-n-neftci")
+  " (1)"
   :line
-  "[[authors/math/samuel-kotz|Samuel Kotz]] (1)"
+  (eikonal.hyperlink:hyperlink "Samuel Kotz" "wiki:authors/math/samuel-kotz")
+  " (1)"
   :line
-  "[[authors/math/sauer|Sauer]] (1)"
+  (eikonal.hyperlink:hyperlink "Sauer" "wiki:authors/math/sauer")
+  " (1)"
   :line
-  "[[authors/math/spivak|Spivak]] (1)"
+  (eikonal.hyperlink:hyperlink "Spivak" "wiki:authors/math/spivak")
+  " (1)"
   :line
-  "[[authors/math/stegun|Stegun]] (1)"
+  (eikonal.hyperlink:hyperlink "Stegun" "wiki:authors/math/stegun")
+  " (1)"
   :line
-  "[[authors/math/stephen-boyd|Stephen Boyd]] (1)"
+  (eikonal.hyperlink:hyperlink "Stephen Boyd" "wiki:authors/math/stephen-boyd")
+  " (1)"
   :line
-  "[[authors/math/stephen-smale|Stephen Smale]] (1)"
+  (eikonal.hyperlink:hyperlink "Stephen Smale" "wiki:authors/math/stephen-smale")
+  " (1)"
   :line
-  "[[authors/math/t-e-希洛夫|T.E. 希洛夫]] (1)"
+  (eikonal.hyperlink:hyperlink "T.E. 希洛夫" "wiki:authors/math/t-e-希洛夫")
+  " (1)"
   :line
-  "[[authors/math/tadeusz-kaczorek|Tadeusz Kaczorek]] (1)"
+  (eikonal.hyperlink:hyperlink "Tadeusz Kaczorek" "wiki:authors/math/tadeusz-kaczorek")
+  " (1)"
   :line
-  "[[authors/math/taylor|Taylor]] (1)"
+  (eikonal.hyperlink:hyperlink "Taylor" "wiki:authors/math/taylor")
+  " (1)"
   :line
-  "[[authors/math/the-matrix-cookbook|The Matrix Cookbook]] (1)"
+  (eikonal.hyperlink:hyperlink "The Matrix Cookbook" "wiki:authors/math/the-matrix-cookbook")
+  " (1)"
   :line
-  "[[authors/math/theodore-j-rivlin|Theodore J. Rivlin]] (1)"
+  (eikonal.hyperlink:hyperlink "Theodore J. Rivlin" "wiki:authors/math/theodore-j-rivlin")
+  " (1)"
   :line
-  "[[authors/math/thomas-muir|Thomas Muir]] (1)"
+  (eikonal.hyperlink:hyperlink "Thomas Muir" "wiki:authors/math/thomas-muir")
+  " (1)"
   :line
-  "[[authors/math/tsay|Tsay]] (1)"
+  (eikonal.hyperlink:hyperlink "Tsay" "wiki:authors/math/tsay")
+  " (1)"
   :line
-  "[[authors/math/tucker|Tucker]] (1)"
+  (eikonal.hyperlink:hyperlink "Tucker" "wiki:authors/math/tucker")
+  " (1)"
   :line
-  "[[authors/math/w-l-ferrar|W. L. Ferrar]] (1)"
+  (eikonal.hyperlink:hyperlink "W. L. Ferrar" "wiki:authors/math/w-l-ferrar")
+  " (1)"
   :line
-  "[[authors/math/walter-a-shewhart|WALTER A. SHEWHART]] (1)"
+  (eikonal.hyperlink:hyperlink "WALTER A. SHEWHART" "wiki:authors/math/walter-a-shewhart")
+  " (1)"
   :line
-  "[[authors/math/wade|Wade]] (1)"
+  (eikonal.hyperlink:hyperlink "Wade" "wiki:authors/math/wade")
+  " (1)"
   :line
-  "[[authors/math/walter-rudin|Walter Rudin]] (1)"
+  (eikonal.hyperlink:hyperlink "Walter Rudin" "wiki:authors/math/walter-rudin")
+  " (1)"
   :line
-  "[[authors/math/wichern|Wichern]] (1)"
+  (eikonal.hyperlink:hyperlink "Wichern" "wiki:authors/math/wichern")
+  " (1)"
   :line
-  "[[authors/math/yinyu-ye|Yinyu Ye]] (1)"
+  (eikonal.hyperlink:hyperlink "Yinyu Ye" "wiki:authors/math/yinyu-ye")
+  " (1)"
   :line
-  "[[authors/math/yisong-yang|Yisong Yang]] (1)"
+  (eikonal.hyperlink:hyperlink "Yisong Yang" "wiki:authors/math/yisong-yang")
+  " (1)"
   :line
-  "[[authors/math/zak|Zak]] (1)"
+  (eikonal.hyperlink:hyperlink "Zak" "wiki:authors/math/zak")
+  " (1)"
   :line
-  "[[authors/math/zehnder|Zehnder]] (1)"
+  (eikonal.hyperlink:hyperlink "Zehnder" "wiki:authors/math/zehnder")
+  " (1)"
   :line
-  "[[authors/math/严士健|严士健]] (1)"
+  (eikonal.hyperlink:hyperlink "严士健" "wiki:authors/math/严士健")
+  " (1)"
   :line
-  "[[authors/math/井竹君|井竹君]] (1)"
+  (eikonal.hyperlink:hyperlink "井竹君" "wiki:authors/math/井竹君")
+  " (1)"
   :line
-  "[[authors/math/余红兵|余红兵]] (1)"
+  (eikonal.hyperlink:hyperlink "余红兵" "wiki:authors/math/余红兵")
+  " (1)"
   :line
-  "[[authors/math/冯克勤|冯克勤]] (1)"
+  (eikonal.hyperlink:hyperlink "冯克勤" "wiki:authors/math/冯克勤")
+  " (1)"
   :line
-  "[[authors/math/冯承天|冯承天]] (1)"
+  (eikonal.hyperlink:hyperlink "冯承天" "wiki:authors/math/冯承天")
+  " (1)"
   :line
-  "[[authors/math/刘鼎元|刘鼎元]] (1)"
+  (eikonal.hyperlink:hyperlink "刘鼎元" "wiki:authors/math/刘鼎元")
+  " (1)"
   :line
-  "[[authors/math/利特尔伍德|利特尔伍德]] (1)"
+  (eikonal.hyperlink:hyperlink "利特尔伍德" "wiki:authors/math/利特尔伍德")
+  " (1)"
   :line
-  "[[authors/math/奥列尼克|奥列尼克]] (1)"
+  (eikonal.hyperlink:hyperlink "奥列尼克" "wiki:authors/math/奥列尼克")
+  " (1)"
   :line
-  "[[authors/math/布林斯基|布林斯基]] (1)"
+  (eikonal.hyperlink:hyperlink "布林斯基" "wiki:authors/math/布林斯基")
+  " (1)"
   :line
-  "[[authors/math/庞特里亚金|庞特里亚金]] (1)"
+  (eikonal.hyperlink:hyperlink "庞特里亚金" "wiki:authors/math/庞特里亚金")
+  " (1)"
   :line
-  "[[authors/math/徐诚浩|徐诚浩]] (1)"
+  (eikonal.hyperlink:hyperlink "徐诚浩" "wiki:authors/math/徐诚浩")
+  " (1)"
   :line
-  "[[authors/math/方企勤|方企勤]] (1)"
+  (eikonal.hyperlink:hyperlink "方企勤" "wiki:authors/math/方企勤")
+  " (1)"
   :line
-  "[[authors/math/林源渠|林源渠]] (1)"
+  (eikonal.hyperlink:hyperlink "林源渠" "wiki:authors/math/林源渠")
+  " (1)"
   :line
-  "[[authors/math/柯尔莫哥洛夫|柯尔莫哥洛夫]] (1)"
+  (eikonal.hyperlink:hyperlink "柯尔莫哥洛夫" "wiki:authors/math/柯尔莫哥洛夫")
+  " (1)"
   :line
-  "[[authors/math/柯尔莫戈洛夫|柯尔莫戈洛夫]] (1)"
+  (eikonal.hyperlink:hyperlink "柯尔莫戈洛夫" "wiki:authors/math/柯尔莫戈洛夫")
+  " (1)"
   :line
-  "[[authors/math/沈燮昌|沈燮昌]] (1)"
+  (eikonal.hyperlink:hyperlink "沈燮昌" "wiki:authors/math/沈燮昌")
+  " (1)"
   :line
-  "[[authors/math/波利亚|波利亚]] (1)"
+  (eikonal.hyperlink:hyperlink "波利亚" "wiki:authors/math/波利亚")
+  " (1)"
   :line
-  "[[authors/math/潘建瑜|潘建瑜]] (1)"
+  (eikonal.hyperlink:hyperlink "潘建瑜" "wiki:authors/math/潘建瑜")
+  " (1)"
   :line
-  "[[authors/math/特里斯坦-尼达姆|特里斯坦·尼达姆]] (1)"
+  (eikonal.hyperlink:hyperlink "特里斯坦·尼达姆" "wiki:authors/math/特里斯坦-尼达姆")
+  " (1)"
   :line
-  "[[authors/math/王东明|王东明]] (1)"
+  (eikonal.hyperlink:hyperlink "王东明" "wiki:authors/math/王东明")
+  " (1)"
   :line
-  "[[authors/math/王恩平|王恩平]] (1)"
+  (eikonal.hyperlink:hyperlink "王恩平" "wiki:authors/math/王恩平")
+  " (1)"
   :line
-  "[[authors/math/苏步青|苏步青]] (1)"
+  (eikonal.hyperlink:hyperlink "苏步青" "wiki:authors/math/苏步青")
+  " (1)"
   :line
-  "[[authors/math/蒋昌俊|蒋昌俊]] (1)"
+  (eikonal.hyperlink:hyperlink "蒋昌俊" "wiki:authors/math/蒋昌俊")
+  " (1)"
   :line
-  "[[authors/math/阎春纲|阎春纲]] (1)"
+  (eikonal.hyperlink:hyperlink "阎春纲" "wiki:authors/math/阎春纲")
+  " (1)"
   :line
 )

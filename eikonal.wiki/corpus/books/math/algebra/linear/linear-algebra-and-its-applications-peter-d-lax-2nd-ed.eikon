@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Linear Algebra and Its Applications（Peter D. Lax，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 705434 bytes"
   :line
   "Source"
-  "[[sources/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/peter-d-lax|Peter D. Lax]]"
+  (eikonal.hyperlink:hyperlink "Peter D. Lax" "wiki:authors/math/peter-d-lax")
   :line
-  "Topic page"
-  "wiki:topics/math/linear"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/linear")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xi | Preface to the First Edition xiii | 1. Fundamentals 1 | Linear Space, Isomorphism 1 | Subspace 4 | Linear Dependence 4 | Basis, Dimension 5 | Quotient Space 8 | 2. Duality 13 | Linear Functions 13 | Dual of a Linear Space 14 | Annihilator 15 | Codimension 16 | Quadrature Formula 17 | 3. Linear Mappings 19"

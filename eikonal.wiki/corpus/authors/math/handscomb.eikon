@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Handscomb
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Handscomb") :attributes (list :heading-level 1 :id "handscomb"))
   "Books: 1"
   :line
-  "[[books/math/physics/chebyshev-polynomials-mason-handscomb|Chebyshev Polynomials（Mason & Handscomb）]]"
+  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
   :line
 )

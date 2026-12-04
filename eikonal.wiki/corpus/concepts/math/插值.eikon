@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 插值
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "§1 群、环、整区和域 ..... 1 §2 幂级数与多项式 ..... 14 §3 中国剩余定理和插值 ..... 31 §4 多元多项式 ..... 39 练习一 ..... 47 第二章 多项式矩阵的计值、插值和求逆 ..... 49 §1 矩阵理论概述 ..... 50 §2 矩阵方法——一元多项式的计值和插值 ..... 60 §3 张量积方法——多元多项式的计值和插值 ..... 67…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/插值|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/插值")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲|无误差多项式矩阵计算（蒋昌俊, 阎春纲）]]"
+  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
 )

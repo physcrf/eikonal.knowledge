@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Methods of Modern Mathematical Physics（合集，Vol. 1）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -14,12 +14,11 @@
   "Publisher: Mathematics"
   :line
   "Source"
-  "[[sources/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/ode|ODE]]"
+  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
   :line
-  "Topic page"
-  "wiki:topics/math/functional"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
   :line
 )

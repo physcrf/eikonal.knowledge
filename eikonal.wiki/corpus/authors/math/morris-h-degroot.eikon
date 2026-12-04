@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Morris H. DeGroot
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Morris H. DeGroot") :attributes (list :heading-level 1 :id "morris-h-degroot"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed|09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）]]"
+  (eikonal.hyperlink:hyperlink "09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）" "wiki:books/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 流形
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -16,21 +16,21 @@
   "本卷关于多元函数积分学的新内容主要始自第十一章. 其实, 在本教程第一卷之后可以从这一章开始阅读第二卷, 而不会影响理解的连贯性. 在介绍曲线积分和曲面积分理论时阐述并使用了微分形式的语言．首先基于初等材料引入全部基本的几何概念和解析结构，然后由它们构成一系列抽象定义，从而得到一般的斯托克斯公式. 第十五章也这样总结了流形上的微分形式积分理论. 我认为, 这是对必学的第十一章至第十四章中的理论叙述…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/流形|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/流形")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版|复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）]]"
+  (eikonal.hyperlink:hyperlink "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
   :line
-  "[[books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚|多复变数函数论中的典型域的调和分析（华罗庚）]]"
+  (eikonal.hyperlink:hyperlink "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
   :line
-  "[[books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版|数学分析 第二卷（第7版）]]"
+  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  "[[books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版|非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）]]"
+  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
   :line
-  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak|03-流形上的微积分 英文版（Spivak）]]"
+  (eikonal.hyperlink:hyperlink "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
   :line
-  "[[books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版|03-流形上的微积分（双语版）]]"
+  (eikonal.hyperlink:hyperlink "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
   :line
-  "[[books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版|25-从微分观点看拓扑（Milnor，第4版）]]"
+  (eikonal.hyperlink:hyperlink "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
   :line
 )

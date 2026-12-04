@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 傅里叶分析
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,10 +7,10 @@
   (eikonal.base:block-page :heading (list "傅里叶分析") :attributes (list :heading-level 1 :id "傅里叶分析"))
   "Floquet Theory for Partial Differen; Methods of Modern Mathematical Phys"
   :line
-  "[[concepts/math/傅里叶分析|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/傅里叶分析")
   :line
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版|02-偏微分方程数值解（第2版）]]"
+  (eikonal.hyperlink:hyperlink "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
   :line
 )

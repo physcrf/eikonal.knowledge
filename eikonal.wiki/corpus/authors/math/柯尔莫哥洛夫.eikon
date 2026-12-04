@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 柯尔莫哥洛夫
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "柯尔莫哥洛夫") :attributes (list :heading-level 1 :id "柯尔莫哥洛夫"))
   "Books: 1"
   :line
-  "[[books/math/stochastic/概率论基本概念-柯尔莫哥洛夫|概率论基本概念（柯尔莫哥洛夫）]]"
+  (eikonal.hyperlink:hyperlink "概率论基本概念（柯尔莫哥洛夫）" "wiki:books/math/stochastic/概率论基本概念-柯尔莫哥洛夫")
   :line
 )

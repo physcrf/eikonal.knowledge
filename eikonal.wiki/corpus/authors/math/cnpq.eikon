@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: CNPq
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "CNPq") :attributes (list :heading-level 1 :id "cnpq"))
   "Books: 1"
   :line
-  "[[books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq|Online Convex Optimization（CNPq）]]"
+  (eikonal.hyperlink:hyperlink "Online Convex Optimization（CNPq）" "wiki:books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq")
   :line
 )

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Quantum Dissipative Systems（Weiss）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1402372 bytes"
   :line
   "Source"
-  "[[sources/physics/path-integral/quantum-dissipative-systems-weiss#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/quantum-dissipative-systems-weiss#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/path-integral"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Vol. 10 SYSTEMS Second Edition Ulrich Weiss Institute for Theoretical Physics University of Stuttgart<｜end▁of▁sentence｜> <--- Page Split --->"

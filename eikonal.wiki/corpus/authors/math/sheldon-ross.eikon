@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Sheldon Ross
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation

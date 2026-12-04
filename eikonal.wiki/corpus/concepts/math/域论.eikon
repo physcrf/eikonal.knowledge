@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 域论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -12,9 +12,9 @@
   "1.1 多项式基础 ..... 1 1.2 域论初步 ..... 10 1.3 根式求解 ..... 23 1.4 结式与子结式 ..... 27 1.5 最大公因子的计算 ..... 39 1.6 多项式因子分解 ..... 50 第二章 多项式消元与方程求解 ..... 65 2.1 多项式代数概述 ..... 65 2.2 三角化方法 ..... 69 2.3 Gröbner 基理论 ...…"
   :line
   (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  "[[topics/math/域论|Topic page]]"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/域论")
   :line
   (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  "[[books/math/algebra/polynomial/多项式代数-王东明-等-第1版|多项式代数（王东明 等，第1版）]]"
+  (eikonal.hyperlink:hyperlink "多项式代数（王东明 等，第1版）" "wiki:books/math/algebra/polynomial/多项式代数-王东明-等-第1版")
   :line
 )

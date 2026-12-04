@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Hilbert Transforms（Frederick W. King，Volume 1）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 2011648 bytes"
   :line
   "Source"
-  "[[sources/math/physics/hilbert-transforms-frederick-w-king-volume-1#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/hilbert-transforms-frederick-w-king-volume-1#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/frederick-w-king|Frederick W. King]]"
+  (eikonal.hyperlink:hyperlink "Frederick W. King" "wiki:authors/math/frederick-w-king")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Notes | Exercises | 23 Some further applications of Hilbert transforms | 23.1 Introduction | 23.2 Hilbert transform spectroscopy | 23.2.1 The Josephson junction | 23.2.2 Absorption enhancement | 23.3 The phase retrieval problem | 23.4 X-ray crystallography | 23.5 Electron-atom scattering | 23.5.1 Potential scattering | 23.5.2 Dispersion relations for potential scattering | 23.5.3 Dispersion relati..."

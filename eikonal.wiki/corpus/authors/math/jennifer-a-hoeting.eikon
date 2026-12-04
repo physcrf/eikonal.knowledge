@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Jennifer A. Hoeting
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "Jennifer A. Hoeting") :attributes (list :heading-level 1 :id "jennifer-a-hoeting"))
   "Books: 1"
   :line
-  "[[books/math/图灵数学-统计学丛书/37-计算统计-英文版-geoff-h-givens-jennifer-a-hoeting-2nd-ed|37-计算统计 英文版（Geoff H. Givens, Jennifer A. Hoeting, 2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "37-计算统计 英文版（Geoff H. Givens, Jennifer A. Hoeting, 2nd ed）" "wiki:books/math/图灵数学-统计学丛书/37-计算统计-英文版-geoff-h-givens-jennifer-a-hoeting-2nd-ed")
   :line
 )

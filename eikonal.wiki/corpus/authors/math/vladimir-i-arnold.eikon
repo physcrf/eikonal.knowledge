@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Vladimir I. Arnold
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Vladimir I. Arnold") :attributes (list :heading-level 1 :id "vladimir-i-arnold"))
   "Books: 2"
   :line
-  "[[books/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed|Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）]]"
+  (eikonal.hyperlink:hyperlink "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）" "wiki:books/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed")
   :line
-  "[[books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed|Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）" "wiki:books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed")
   :line
 )

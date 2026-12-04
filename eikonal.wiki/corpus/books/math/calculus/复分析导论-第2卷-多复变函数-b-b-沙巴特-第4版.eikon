@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1005875 bytes"
   :line
   "Source"
-  "[[sources/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/b-b-沙巴特|B. B. 沙巴特]]"
+  (eikonal.hyperlink:hyperlink "B. B. 沙巴特" "wiki:authors/math/b-b-沙巴特")
   :line
-  "Topic page"
-  "wiki:topics/math/calculus"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第Ⅰ章 多变量全纯函数 ..... 1 | §1. 复空间 ..... 1 | 1. 空间  \\( C^{n} \\)  (1) 2. 最简单的区域 (6) | §2. 全纯函数 ..... 11 | 3. 全纯的概念 (11) 4. 多重调和函数 (14) 5. 全纯函数的最简单的性质 (17) 6. 哈托格斯基本定理 (23) | §3. 展开为幂级数 ..... 27 | 7. 幂级数 (28) 8. 其他的级数 (32) | §4. 全纯映射 ..... 37 | 9. 全纯映射的性质 (37) 10. 双全纯映射 (41) 11. 法图 (Fatou) 的例子 (51) | 问题 ..... 55 | 第Ⅱ章 基本的几何概念 ..... 57 | §5. 流形和斯托克斯公式 ..... 57 | 12. 流形的概念 (57) 13. 闵可夫斯基 (Minkowski) 空间的复化 ..."

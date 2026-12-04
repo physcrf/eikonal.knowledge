@@ -1,14 +1,14 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: NIL
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
 (eikonal.base:document
   (eikonal.base:block-page :heading (list "NIL") :attributes (list :heading-level 1 :id "nil"))
-  "[[concepts/math/nil|Concept page]]"
+  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/nil")
   :line
   "Books: 1"
   :line
-  "[[books/math/the-numerical-solution-of-volterra-equations-brunner|The Numerical Solution of Volterra Equations（Brunner）]]"
+  (eikonal.hyperlink:hyperlink "The Numerical Solution of Volterra Equations（Brunner）" "wiki:books/math/the-numerical-solution-of-volterra-equations-brunner")
   :line
 )

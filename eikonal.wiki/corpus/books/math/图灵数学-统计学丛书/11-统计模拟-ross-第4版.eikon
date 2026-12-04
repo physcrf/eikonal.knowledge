@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 11-统计模拟（Ross，第4版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 564531 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/11-统计模拟-ross-第4版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/11-统计模拟-ross-第4版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 绪言……1 | 习题……2 | 第2章 概率基础……4 | 2.1 样本空间和事件……4 | 2.2 概率公理……4 | 2.3 条件概率和独立性……5 | 2.4 随机变量……7 | 2.5 期望……9 | 2.6 方差……11 | 2.7 切比雪夫不等式和大数定律……13 | 2.8 某些离散随机变量……15 | 2.9 连续随机变量……20 | 2.10 条件期望与条件方差……27 | 习题……29 | 参考文献……32"

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 02-偏微分方程数值解（第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 526643 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 引言 1 | 第2章 一维抛物型方程 5 | 2.1 引论 5 | 2.2 模型问题 5 | 2.3 级数逼近 6 | 2.4 模型问题的显式格式 7 | 2.5 差分格式和截断误差 10 | 2.6 显式格式的收敛性 12 | 2.7 误差的傅里叶分析 15 | 2.8 隐式方法 17 | 2.9 Thomas 算法 18 | 2.10 加权平均和θ-方法 20 | 2.11 最大值原理和μ(1-θ)≤ \\( \\frac{1}{2} \\) 时的收敛性 25 | 2.12 三时间层格式 30 | 2.13 更一般的边界条件 30"

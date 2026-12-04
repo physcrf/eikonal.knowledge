@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Peter D. Lax
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,8 +7,8 @@
   (eikonal.base:block-page :heading (list "Peter D. Lax") :attributes (list :heading-level 1 :id "peter-d-lax"))
   "Books: 2"
   :line
-  "[[books/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed|Linear Algebra and Its Applications（Peter D. Lax，2nd ed）]]"
+  (eikonal.hyperlink:hyperlink "Linear Algebra and Its Applications（Peter D. Lax，2nd ed）" "wiki:books/math/algebra/linear/linear-algebra-and-its-applications-peter-d-lax-2nd-ed")
   :line
-  "[[books/math/functional-analysis/泛函分析-peter-d-lax|泛函分析（Peter D. Lax）]]"
+  (eikonal.hyperlink:hyperlink "泛函分析（Peter D. Lax）" "wiki:books/math/functional-analysis/泛函分析-peter-d-lax")
   :line
 )

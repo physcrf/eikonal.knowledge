@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1952256 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/samuel-s-wilks|SAMUEL S. WILKS]]"
+  (eikonal.hyperlink:hyperlink "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to the Third Edition xv | Preface to the Second Edition xvii | Preface to the First Edition xix | 1 Introduction 1 | 1.1 Multivariate Statistical Analysis, 1 | 1.2 The Multivariate Normal Distribution, 3 | 2 The Multivariate Normal Distribution 6 | 2.1 Introduction, 6 | 2.2 Notions of Multivariate Distributions, 7 | 2.3 The Multivariate Normal Distribution, 13 | 2.4 The Distribution of Lin..."

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,10 +13,9 @@
   "Size: 929690 bytes"
   :line
   "Source"
-  "[[sources/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein#p-1")
   :line
-  "Topic page"
-  "wiki:topics/math/physics"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to the Revised English Edition v | Foreword to the Second Edition vii | Introduction 1 | Chapter I. Review of Matrices and Quadratic Forms 9 | 1. Matrices and operations on matrices 9 | 2. Sylvester's identity 12 | 3. Eigenvalues and eigenvectors of a matrix 14 | 4. Real symmetric matrices 21 | 5. Reduction of a quadratic form to the principal axes 23 | 6. Reduction of a quadratic form to ..."

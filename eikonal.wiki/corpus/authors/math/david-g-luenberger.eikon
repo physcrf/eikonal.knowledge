@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: David G. Luenberger
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -7,6 +7,6 @@
   (eikonal.base:block-page :heading (list "David G. Luenberger") :attributes (list :heading-level 1 :id "david-g-luenberger"))
   "Books: 1"
   :line
-  "[[books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228|Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）]]"
+  (eikonal.hyperlink:hyperlink "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" "wiki:books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228")
   :line
 )

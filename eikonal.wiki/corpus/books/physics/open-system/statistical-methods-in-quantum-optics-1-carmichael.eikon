@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: Statistical Methods in Quantum Optics 1（Carmichael）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -10,10 +10,9 @@
   "Size: 1013138 bytes"
   :line
   "Source"
-  "[[sources/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael#p-1")
   :line
-  "Topic page"
-  "wiki:topics/physics/open-system"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
   :line
   (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "H.J. Carmichael in Quantum Optics 1 Master Equations and Fokker–Planck Equations<｜end▁of▁sentence｜> <--- Page Split ---> Series Editors: R. Balian W. Beiglböck H. Grosse E. H. Lieb N. Reshetikhin H. Spohn W. Thirring Springer"

@@ -1,5 +1,5 @@
 ;;; eikonal-version: 1
-;;; eikonal-requires: 
+;;; eikonal-requires: eikonal.hyperlink
 ;;; eikonal-title: 30-损失模型 从数据到决策（Harry H. Panjer，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
@@ -13,13 +13,12 @@
   "Size: 1310925 bytes"
   :line
   "Source"
-  "[[sources/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版#p-1|Source]]"
+  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版#p-1")
   :line
   (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  "[[authors/math/harry-h-panjer|Harry H. Panjer]]"
+  (eikonal.hyperlink:hyperlink "Harry H. Panjer" "wiki:authors/math/harry-h-panjer")
   :line
-  "Topic page"
-  "wiki:topics/math/图灵数学-统计学丛书"
+  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
   (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一部分 引言 | 第1章 建模……3 | 1.1 模型化方法……3 | 1.1.1 建模流程……3 | 1.1.2 建模方法的优势……4 | 1.2 本书的结构……5 | 第二部分 精算模型 | 第2章 随机变量……9 | 2.1 引言……9 | 2.2 重要函数和4个模型……10 | 习题……18"
