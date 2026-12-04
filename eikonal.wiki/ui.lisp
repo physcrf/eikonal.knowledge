@@ -6,7 +6,11 @@
 (cl:defpackage #:eikonal.wiki.ui
   (:use #:common-lisp)
   (:export #:open-rag-answer
-           #:rag-ask-page))
+           #:rag-ask-page
+           #:open-wiki-backlinks
+           #:wiki-show-backlinks
+           #:backlink-nodes
+           #:current-wiki-page))
 
 (cl:in-package #:eikonal.wiki.ui)
 
@@ -207,3 +211,107 @@ Returns the frame, or NIL when QUERY is empty.  INDEX defaults to the saved
             (eikonal.editor.api:display-message "查询为空。")))
     (error (condition)
       (eikonal.editor.api:display-message "RAG 失败：~a" condition))))
+
+;;; ---------------------------------------------------------------------------
+;;; K B6：backlinks 面板（页面级，先做列表；anchor 过滤留给命令参数）
+;;; ---------------------------------------------------------------------------
+
+(defun backlink-nodes (index page)
+  "Build the read-only document nodes for PAGE's incoming links.
+
+Rows come from `WIKI-BACKLINK-SUMMARY`; each row is a temporary hyperlink to
+`wiki:source#anchor`, so clicking reuses the same scheme handler.  The target
+page is never modified."
+  (let* ((rows (eikonal.wiki:wiki-backlink-summary index page))
+         (nodes (list (%heading-node
+                       (format nil "Backlinks: ~a" (eikonal.wiki:wiki-page-title page))
+                       1 "backlinks")
+                      (%text-node
+                       (format nil "~d 条入链（每次 occurrence 一行）。" (length rows)))
+                      (eikonal.api:make-line-break))))
+    (if (null rows)
+        (nconc nodes (list (%text-node "没有入链。")))
+        (dolist (row rows nodes)
+          (let* ((source-id (getf row :source-id))
+                 (source-anchor (getf row :source-anchor))
+                 (url (format nil "wiki:~a~@[#~a~]" source-id source-anchor))
+                 (label (format nil "~a~@[ · ~a~]"
+                                (getf row :source-title) source-id)))
+            (setf nodes
+                  (nconc nodes
+                         (list (eikonal.hyperlink:make-hyperlink-node label url)
+                               (%text-node (or (getf row :snippet) ""))
+                               (eikonal.api:make-line-break)))))))))
+
+(defun current-wiki-page (index)
+  "The indexed page for the editor's current tree document, or NIL.
+
+Matches by relative path first (explicit `eikonal-id` pages have a non-path id),
+then by path-derived id."
+  (let* ((session (ignore-errors (eikonal.editor.api:current-document-session)))
+         (document (and session (eikonal.editor.api:session-document session)))
+         (path (and document (ignore-errors
+                              (eikonal.base:tree-document-path document)))))
+    (when path
+      (let* ((root (%corpus-root))
+             (relative (ignore-errors
+                        (eikonal.wiki:wiki-relative-path root path))))
+        (when relative
+          (or (find relative (eikonal.wiki:wiki-index-pages index)
+                    :key #'eikonal.wiki:wiki-page-path :test #'string=)
+              (eikonal.wiki:wiki-index-page
+               index (eikonal.wiki:wiki-path-id relative))))))))
+
+(defun open-wiki-backlinks (&key index (anchor nil))
+  "Open a read-only backlinks page for the current wiki page.
+
+Returns the frame, or NIL with a message when the current document is not a
+corpus page.  ANCHOR filters to one target anchor when given."
+  (let* ((index (or index (wiki-link-index)))
+         (page (current-wiki-page index)))
+    (if (null page)
+        (progn
+          (eikonal.editor.api:display-message
+           "当前文档不是 corpus 页面（或不在 eikonal.wiki/corpus 下），没有 backlinks。")
+          nil)
+        (let* ((document (eikonal.eikon:make-eikon-document
+                          :nodes (backlink-nodes index page)
+                          :path nil
+                          :read-only t
+                          :style (eikonal.eikon:find-eikon-style "generic")
+                          :style-name "generic"))
+               (session (eikonal.editor.api:make-document-session
+                         document
+                         :mode (eikonal.api:find-mode "eikon-mode")
+                         :backend :tree
+                         :read-only t)))
+          (eikonal.editor.api:open-document-session
+           session
+           :title (format nil "Backlinks: ~a" (eikonal.wiki:wiki-page-title page)))))))
+
+(eikonal.editor.api:define-user-command
+    (wiki-show-backlinks :name "Wiki show backlinks"
+                         :command-table eikonal.editor.api:global-table
+                         :safety :read
+                         :approval :never
+                         :agent-callable :yes)
+    ()
+  "Show incoming links for the current corpus page (read-only panel)."
+  (handler-case
+      (if (open-wiki-backlinks)
+          (eikonal.editor.api:display-message "Backlinks 面板已打开。")
+          nil)
+    (error (condition)
+      (eikonal.editor.api:display-message "Backlinks 失败：~a" condition))))
+
+;; B5：编辑器保存成功后只重索引这一页；保存失败不会走到这里。
+(defun wiki-after-save (buffer path)
+  (declare (ignore buffer))
+  (when (and path *wiki-link-index*
+             (ignore-errors (uiop:subpathp path (%corpus-root))))
+    (handler-case
+        (eikonal.wiki:wiki-note-page-saved (third *wiki-link-index*) path
+                                          :root (%corpus-root))
+      (error () nil))))
+
+(eikonal.base:add-hook 'eikonal.base:after-save-hook #'wiki-after-save)

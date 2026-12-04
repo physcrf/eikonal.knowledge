@@ -149,9 +149,13 @@
       (check-true (eq status :ok) "case-insensitive alias resolves")
       (check-equal "alpha" (wiki-page-id page)))
     (multiple-value-bind (page status)
-        (wiki-resolve-link index "Alph")
-      (check-true (eq status :ok) "unique prefix resolves")
+        (wiki-resolve-reference index "Alph" :fuzzy t)
+      (check-true (eq status :fuzzy) "unique prefix is a fuzzy match")
       (check-equal "alpha" (wiki-page-id page)))
+    (multiple-value-bind (page status)
+        (wiki-resolve-link index "Alph")
+      (check-true (null page) "exact-only resolution does not fuzzy-match")
+      (check-true (eq status :missing) "typo reports :missing"))
     (multiple-value-bind (page status)
         (wiki-resolve-link index "Missing")
       (check-true (null page) "missing target has no page")
@@ -233,7 +237,7 @@
   (write-eikon directory "alpha.eikon" "Alpha"
                (heading-form "Alpha"))
   (write-eikon directory "object.eikon" "Object"
-               (format nil "(eikonal.base:document ~a \"See \" (eikonal.hyperlink:hyperlink \"Alpha\" \"wiki:alpha#p-1\") \" now\")"
+               (format nil "(eikonal.base:document ~a \"See \" (eikonal.hyperlink:hyperlink \"Alpha\" \"wiki:alpha#alpha\") \" now\")"
                        (heading-form "Object")))
   (let* ((corpus (scan-corpus directory))
          (index (wiki-corpus-index corpus))
@@ -242,9 +246,9 @@
     (with-test ("eikon hyperlink objects become link records, not page text")
       (check-true (not (null link)) "object link is extracted")
       (check-equal "alpha" (wiki-link-target link))
-      (check-equal "p-1" (wiki-link-anchor link))
+      (check-equal "alpha" (wiki-link-anchor link))
       (check-equal "Alpha" (wiki-link-label link))
-      (check-equal "alpha#p-1"
+      (check-equal "alpha#alpha"
                    (format nil "~a#~a"
                            (wiki-link-target link)
                            (wiki-link-anchor link)))

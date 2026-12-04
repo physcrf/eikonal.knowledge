@@ -92,11 +92,13 @@ string values, in file order.  BODY is TEXT after the header."
             unless (find candidate anchors :key #'wiki-anchor-id :test #'string=)
               return candidate)))
 
-(defun %add-anchor (anchors id title level kind)
+(defun %add-anchor (anchors id title level kind start &optional end)
   (let ((anchor (make-wiki-anchor :id (%unique-anchor-id id anchors)
                                   :title title
                                   :level level
-                                  :kind kind)))
+                                  :kind kind
+                                  :start start
+                                  :end end)))
     (cons anchor anchors)))
 
 ;;; ---------------------------------------------------------------------------
@@ -116,12 +118,20 @@ string values, in file order.  BODY is TEXT after the header."
                target))
 
 (defun %parse-link-target (target raw start end label)
-  "Build a WIKI-LINK from TARGET (possibly with `#anchor`)."
+  "Build a WIKI-LINK from TARGET (possibly with `#anchor`).
+
+A leading `wiki:` scheme is accepted (bracket syntax may write it); a target
+that is only `#anchor` keeps an empty page so the graph can resolve it against
+the source page."
   (let* ((target (%trim-link-target target))
+         (target (if (and (>= (length target) 5)
+                          (string-equal "wiki:" target :end2 5))
+                     (subseq target 5)
+                     target))
          (hash (position #\# target))
          (page (if hash (subseq target 0 hash) target))
          (anchor (and hash (subseq target (1+ hash)))))
-    (when (plusp (length page))
+    (when (or (plusp (length page)) (plusp (length (or anchor ""))))
       (make-wiki-link :raw raw
                       :target page
                       :anchor (and anchor (plusp (length anchor)) anchor)
@@ -130,34 +140,34 @@ string values, in file order.  BODY is TEXT after the header."
                       :end end))))
 
 (defun %wiki-uri-links (text offset)
-  "Find `wiki:Page#anchor` URIs in TEXT; return WIKI-LINK records."
+  "Find `wiki:Page#anchor` URIs in TEXT; return WIKI-LINK records.
+
+The link END excludes trailing punctuation: the target is trimmed first and the
+end is recomputed from the trimmed length, so `wiki:Alpha.` does not make the
+period clickable."
   (let ((links '())
         (position 0)
         (needle "wiki:"))
     (loop
       for found = (search needle text :start2 position :test #'char-equal)
       while found
-      do (let* ((start (+ offset found))
-                (target-start (+ found (length needle)))
-                (end (loop for index from target-start
-                           while (and (< index (length text))
-                                      (%link-target-char-p (char text index)))
-                           finally (return index))))
-           (let* ((target (subseq text target-start end))
-                  (open (and (> found 2)
-                             (char= (char text (- found 2)) #\()))
-                  (close (and open
-                              (position #\] text :end found :from-end t)))
-                  (label (and close
-                              (> close 1)
-                              (char= (char text (1- close)) #\[)
-                              (subseq text (1+ close) (- found 2))))
-                  (link (%parse-link-target target
-                                            (subseq text found end)
-                                            start (+ offset end)
-                                            label)))
-             (when link (push link links)))
-           (setf position end)))
+      do (let* ((target-start (+ found (length needle)))
+                (raw-end (loop for index from target-start
+                               while (and (< index (length text))
+                                          (%link-target-char-p (char text index)))
+                               finally (return index)))
+                (raw-target (subseq text target-start raw-end))
+                (target (%trim-link-target raw-target))
+                (end (+ target-start (length target))))
+           (when (and (plusp (length target))
+                      (> end target-start))
+             (let ((link (%parse-link-target target
+                                             (subseq text found end)
+                                             (+ offset found)
+                                             (+ offset end)
+                                             nil)))
+               (when link (push link links))))
+           (setf position (max (1+ found) raw-end))))
     (nreverse links)))
 
 (defun %bracket-links (text offset)
@@ -190,9 +200,20 @@ string values, in file order.  BODY is TEXT after the header."
 Offsets in the returned records are relative to the page, so OFFSET shifts them.
 `[[Page]]` and `wiki:Page` are both accepted; duplicates created by overlapping
 syntax are removed."
-  (let* ((links (append (%bracket-links text offset)
-                        (%wiki-uri-links text offset)))
-         (sorted (sort links #'< :key #'wiki-link-start))
+  (let* ((brackets (%bracket-links text offset))
+         ;; A `wiki:` inside `[[...]]` (target or label) is display text of the
+         ;; bracket link, not a second link.  Drop URI records that fall inside a
+         ;; bracket span before deduping.
+         (uris (remove-if
+                (lambda (uri)
+                  (some (lambda (bracket)
+                          (and (<= (wiki-link-start bracket)
+                                   (wiki-link-start uri))
+                               (< (wiki-link-start uri)
+                                  (wiki-link-end bracket))))
+                        brackets))
+                (%wiki-uri-links text offset)))
+         (sorted (sort (append brackets uris) #'< :key #'wiki-link-start))
          (unique '()))
     (dolist (link sorted)
       (unless (some (lambda (previous)
@@ -365,8 +386,10 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
                     (id (or explicit
                             (wiki-slug (if (plusp (length title))
                                            title "heading")))))
-               (setf (state-anchors state) (%add-anchor (state-anchors state) id title level :heading))
                (let ((offset (builder-length builder)))
+                 (setf (state-anchors state)
+                       (%add-anchor (state-anchors state) id title level :heading
+                                    offset (+ offset (length title))))
                  (%emit builder title)
                  (%emit-newline builder)
                  (dolist (link (wiki-extract-links title :offset offset))
@@ -432,15 +455,19 @@ make a full scan need several gigabytes of heap for no navigation benefit.")
                          (%field-value fields "eikonal-title")
                          (%field-value fields "title")
                          (wiki-path-title relative-path))))
-    (make-wiki-page :id id
-                    :path relative-path
-                    :title page-title
-                    :aliases (%page-aliases fields page-title relative-path)
-                    :anchors anchors
-                    :links links
-                    :fields fields
-                    :text (%limit-text text)
-                    :format format)))
+    (let* ((limited (%limit-text text))
+           (truncated-p (and (stringp text) (stringp limited)
+                             (/= (length text) (length limited)))))
+      (make-wiki-page :id id
+                      :path relative-path
+                      :title page-title
+                      :aliases (%page-aliases fields page-title relative-path)
+                      :anchors anchors
+                      :links links
+                      :fields fields
+                      :text limited
+                      :text-truncated-p truncated-p
+                      :format format))))
 
 (defun parse-eikon-page (path &key root)
   "Parse a `.eikon` file at PATH.
@@ -505,6 +532,16 @@ treated as text into headings."
                                     (subseq line level)))
         (values nil nil))))
 
+(defun %markdown-fence-marker (line)
+  "Return the ```` ``` ```` / `~~~` fence marker on LINE, or NIL.
+
+Used to skip headings/links inside fenced code blocks."
+  (let ((trimmed (string-trim '(#\Space #\Tab) line)))
+    (when (and (>= (length trimmed) 3)
+               (or (string= "```" trimmed :end2 3)
+                   (string= "~~~" trimmed :end2 3)))
+      (subseq trimmed 0 3))))
+
 (defun parse-markdown-page (path &key root)
   "Parse a Markdown page (the OCR evidence layer) into a WIKI-PAGE.
 
@@ -518,39 +555,55 @@ anchors; OCR sentence artifacts are removed.  Links use the same `wiki:` and
          (builder (%make-builder))
          (anchors '())
          (links '())
-         (page-number 0))
+         (page-number 0)
+         (fence nil))
     (dolist (line lines)
       (setf line (string-replace-all "<｜end▁of▁sentence｜>" "" line))
-      (cond
-        ((search "<--- Page Split --->" line)
-         (incf page-number)
-         (setf anchors (cons (make-wiki-anchor :id (format nil "p-~d" page-number)
-                                               :title (format nil "page ~d"
-                                                              page-number)
-                                               :level nil
-                                               :kind :page)
-                             anchors))
-         (%emit-newline builder))
-        (t
-         (multiple-value-bind (level title) (%markdown-heading line)
-           (if level
-               (let* ((id (wiki-slug title))
-                      (unique (%unique-anchor-id id anchors)))
-                 (setf anchors (cons (make-wiki-anchor :id unique
-                                                       :title title
-                                                       :level level
-                                                       :kind :heading)
-                                     anchors))
-                 (let ((offset (builder-length builder)))
+      (let ((marker (%markdown-fence-marker line)))
+        (cond
+          ;; Code fences are display text: headings/links inside them are not
+          ;; graph edges (`##` in a shell snippet used to become a heading).
+          (marker
+           (setf fence (if fence nil marker))
+           (%emit builder line)
+           (%emit-newline builder))
+          (fence
+           (%emit builder line)
+           (%emit-newline builder))
+          ((search "<--- Page Split --->" line)
+           (incf page-number)
+           (let ((offset (builder-length builder)))
+             (setf anchors (cons (make-wiki-anchor :id (format nil "p-~d" page-number)
+                                                   :title (format nil "page ~d"
+                                                                  page-number)
+                                                   :level nil
+                                                   :kind :page
+                                                   :start offset
+                                                   :end offset)
+                                 anchors)))
+           (%emit-newline builder))
+          (t
+           (multiple-value-bind (level title) (%markdown-heading line)
+             (if level
+                 (let* ((id (wiki-slug title))
+                        (unique (%unique-anchor-id id anchors))
+                        (offset (builder-length builder)))
+                   (setf anchors (cons (make-wiki-anchor :id unique
+                                                         :title title
+                                                         :level level
+                                                         :kind :heading
+                                                         :start offset
+                                                         :end (+ offset (length title)))
+                                       anchors))
                    (%emit builder title)
                    (%emit-newline builder)
                    (dolist (link (wiki-extract-links title :offset offset))
-                     (push link links))))
-               (let ((offset (builder-length builder)))
-                 (%emit builder line)
-                 (%emit-newline builder)
-                 (dolist (link (wiki-extract-links line :offset offset))
-                   (push link links))))))))
+                     (push link links)))
+                 (let ((offset (builder-length builder)))
+                   (%emit builder line)
+                   (%emit-newline builder)
+                   (dolist (link (wiki-extract-links line :offset offset))
+                     (push link links)))))))))
     (let* ((anchors (nreverse anchors))
            (first-heading (find :heading anchors :key #'wiki-anchor-kind)))
       (%make-page relative nil

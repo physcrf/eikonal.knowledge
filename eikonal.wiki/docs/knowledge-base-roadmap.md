@@ -202,3 +202,10 @@ cd eikonal.wiki && make rag-index      # 11,634 chunks
   `eikonal.wiki.ui` 注册 `wiki:` scheme handler。Markdown/旧页面里的
   `[[...]]` / `wiki:` 文本仍由扫描器读取，供证据层/迁移使用。
 - 证据页公式是 LaTeX 文本；要变成 formula 对象是 P5/后续，不在 P1 里偷偷改。
+- 双向链接（2026-12-04）：页面只写正向 hyperlink；backlinks 是 `eikonal.wiki`
+  从页面派生的 graph（forward/reverse/reverse-anchor/unresolved），不写回目标页。
+  `wiki-backlinks` 按 source 去重保持兼容，`wiki-backlink-entries` 保留每次
+  occurrence，`wiki-backlinks-at` 给 anchor 级，`wiki-broken-links` 同时报缺失页
+  与缺失 anchor，fuzzy 只由 `wiki-fuzzy-links` 诊断。`M-x wiki-show-backlinks`
+  打开只读面板。当前 checkout 里 `corpus/sources/` 不在，396 条证据页链接是
+  真实 unresolved；有 sources 时会转成反向边。

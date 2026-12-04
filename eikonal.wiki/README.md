@@ -5,11 +5,14 @@ It owns page identity, the link graph, OCR catalog parsing, and the generated
 navigation pages.  It does **not** introduce a new document format: pages are `.eikon`
 files, and git is the version history.
 
-Status: **core + P0–P6 (offline scope)**.  The current corpus scan is 1,296
-pages (396 book cards, 888 navigation pages, 408 source pages, 152 concept
-seeds) with 0 broken links; the flat RAG index has 11,634 chunks and the full
-inverted index covers the 408 books.  The roadmap and numbers are in
-[`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
+Status: **core + P0–P6 (offline scope) + link graph/backlinks (2026-12-04)**.
+The checkout contains **888** pages (183 authors, 398 book cards, 152 concept
+seeds, 154 topics, 1 index) and **3,434** link occurrences.  `corpus/sources/`
+is gitignored, so 396 links to evidence pages are reported as **unresolved**
+instead of being hidden by a fuzzy match; with the sources present they become
+reverse edges.  Scanning + building the graph takes ~208ms, and a
+`wiki-backlinks` query is O(k) (p95 0ms over 200 sampled pages).  The roadmap
+and numbers are in [`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
 
 ## Systems
 
@@ -18,7 +21,7 @@ inverted index covers the 408 books.  The roadmap and numbers are in
 | `eikonal.wiki` | headless corpus: page identity, anchors, links, backlinks, OCR catalog parser, Markdown → `.eikon` converter, navigation generator |
 | `eikonal.wiki/tests` | headless tests; no editor/CLIM dependency |
 | `eikonal.wiki/rag` | optional bridge to `eikonal.rag` chunks and snapshots |
-| `eikonal.wiki/ui` | optional editor command `M-x rag-ask-page`; opens a read-only virtual answer page |
+| `eikonal.wiki/ui` | optional editor commands `M-x rag-ask-page` and `M-x wiki-show-backlinks`; both open read-only virtual pages |
 
 The core depends only on UIOP, so it can be loaded in a plain SBCL image and run
 over the OCR corpus without starting the editor.
@@ -32,8 +35,12 @@ over the OCR corpus without starting the editor.
 (let* ((corpus (eikonal.wiki:scan-corpus "corpus/"))
        (index  (eikonal.wiki:wiki-corpus-index corpus)))
   (eikonal.wiki:wiki-index-page index "topics/math/algebra")
-  (eikonal.wiki:wiki-backlinks index page)
-  (eikonal.wiki:wiki-broken-links index)
+  (eikonal.wiki:wiki-backlinks index page)              ; one entry per source
+  (eikonal.wiki:wiki-backlink-entries index page)       ; every occurrence
+  (eikonal.wiki:wiki-backlinks-at index page "p-3")     ; anchor-level
+  (eikonal.wiki:wiki-unresolved-links index)
+  (eikonal.wiki:wiki-broken-links index)                ; missing page or anchor
+  (eikonal.wiki:wiki-fuzzy-links index)                 ; diagnostics only
   (eikonal.wiki:wiki-search-pages index "integral"))
 
 ;; Parse an OCR README and build navigation pages.

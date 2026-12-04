@@ -22,6 +22,8 @@
    #:wiki-anchor-title
    #:wiki-anchor-level
    #:wiki-anchor-kind
+   #:wiki-anchor-start
+   #:wiki-anchor-end
 
    #:wiki-link
    #:make-wiki-link
@@ -43,7 +45,10 @@
    #:wiki-page-fields
    #:wiki-page-text
    #:wiki-page-format
+   #:wiki-page-text-truncated-p
    #:wiki-page-anchor
+   #:wiki-anchor-at-offset
+   #:wiki-anchor-before
 
    #:wiki-corpus
    #:make-wiki-corpus
@@ -57,6 +62,23 @@
    #:wiki-index-pages
    #:wiki-index-by-id
    #:wiki-index-by-alias
+   #:wiki-index-graph
+   #:wiki-index-remove-page
+   #:wiki-index-replace-page
+
+   #:wiki-backlink
+   #:make-wiki-backlink
+   #:wiki-backlink-source-page
+   #:wiki-backlink-source-anchor
+   #:wiki-backlink-target-page
+   #:wiki-backlink-target-anchor
+   #:wiki-backlink-link
+
+   #:wiki-link-graph
+   #:wiki-link-graph-forward
+   #:wiki-link-graph-reverse
+   #:wiki-link-graph-reverse-anchor
+   #:wiki-link-graph-unresolved
 
    ;; --- scanning -----------------------------------------------------------
    #:scan-corpus
@@ -74,10 +96,23 @@
    #:wiki-index-add-page
    #:make-index-from-pages
    #:wiki-resolve-link
+   #:wiki-resolve-reference
    #:wiki-extract-links
+   #:make-wiki-link-graph
+   #:wiki-link-graph-reindex-page
+   #:wiki-link-graph-remove-page
+   #:wiki-note-page-saved
 
    ;; --- graph queries ------------------------------------------------------
    #:wiki-backlinks
+   #:wiki-backlink-entries
+   #:wiki-backlinks-at
+   #:wiki-backlink-count
+   #:wiki-backlink-snippet
+   #:wiki-backlink-summary
+   #:wiki-outgoing-links
+   #:wiki-unresolved-links
+   #:wiki-fuzzy-links
    #:wiki-orphans
    #:wiki-broken-links
    #:wiki-search-pages
