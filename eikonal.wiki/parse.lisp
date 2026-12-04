@@ -395,8 +395,23 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
                  (dolist (link (wiki-extract-links title :offset offset))
                    (push link (state-links state))))))
             (t
-             (%walk-form children builder state)
-             (%emit-newline builder)))))
+             (let ((start (builder-length builder))
+                   (explicit (%plist-value attrs :id nil)))
+               (%walk-form children builder state)
+               (let ((end (builder-length builder)))
+                 (%emit-newline builder)
+                 ;; N4：非 heading 块上的 `:id` 也是可寻址 anchor（kind
+                 ;; :explicit，范围覆盖块文字）。以前文档说有、解析器不产，
+                 ;; 链接会静默变成 missing-anchor。
+                 (when explicit
+                   (let ((title (%collect-strings children)))
+                     (setf (state-anchors state)
+                           (%add-anchor (state-anchors state)
+                                        (princ-to-string explicit)
+                                        (if (plusp (length title))
+                                            title
+                                            (princ-to-string explicit))
+                                        nil :explicit start end))))))))))
        ((%symbol-name-is (first form) "DOCUMENT")
         (dolist (child (rest form))
           (%walk-form child builder state)))

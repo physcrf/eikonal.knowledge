@@ -9,7 +9,8 @@
        (destination (merge-pathnames "book.eikon" directory))
        (result (convert-markdown-page source destination
                                       :title "Book"
-                                      :source-label "book.md")))
+                                      :source-label "book.md"
+                                      :id "sources/math/book")))
   (with-test ("conversion writes a valid-looking page")
     (check-equal :ok (conversion-result-status result))
     (check-true (probe-file destination) "destination exists")
@@ -17,12 +18,16 @@
     (let ((text (uiop:read-file-string destination)))
       (check-true (search ";;; eikonal-version: 1" text) "header version")
       (check-true (search ";;; eikonal-wiki-pages: 3" text) "page count")
-      (check-true (search "eikonal-wiki-source: book.md" text) "source label")))
+      (check-true (search "eikonal-wiki-source: book.md" text) "source label")
+      (check-true (search ";;; eikonal-id: sources/math/book" text)
+                  "generator writes a stable eikonal-id (N3)")))
 
   (with-test ("converted page exposes page and section anchors")
     (let* ((page (parse-eikon-page destination))
            (anchors (mapcar #'wiki-anchor-id (wiki-page-anchors page))))
       (check-equal "Chapter One" (wiki-page-title page))
+      (check-equal "sources/math/book" (wiki-page-id page)
+                   "explicit id wins over the path id")
       (check-true (member "p-1" anchors :test #'string=) "first page anchor")
       (check-true (member "p-2" anchors :test #'string=) "second page anchor")
       (check-true (member "p-3" anchors :test #'string=) "third page anchor")

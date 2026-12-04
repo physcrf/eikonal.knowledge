@@ -15,22 +15,43 @@
 (cl:in-package #:eikonal.wiki.ui)
 
 (defvar *answer-index* nil
-  "Cached (path . mtime . index) for the default snapshot.")
+  "Cached (path-name mtime index) for the default snapshot; the mtime is enough
+to notice a rebuilt index without parsing 18MB on every query.")
 
 (defun default-index-path ()
-  (merge-pathnames "corpus/rag-index.sexp"
-                   (asdf:system-source-directory "eikonal.wiki")))
+  (eikonal.wiki.rag:default-rag-index-path))
 
 (defun load-default-index ()
-  (let ((path (default-index-path)))
-    (unless (probe-file path)
-      (error "RAG 索引不存在：~a（先跑 make rag-index）。" path))
-    (let ((mtime (file-write-date path)))
-      (if (and *answer-index*
-               (equal (first *answer-index*) (namestring path))
-               (eql (second *answer-index*) mtime))
-          (third *answer-index*)
-          (let ((index (eikonal.rag:rag-load-index path)))
+  "Load the saved corpus index, refusing with a precise reason when it cannot.
+
+N2: a missing index, a stale index (older than corpus/) and a navigation-only
+index are reported as preconditions; the caller never gets silent empty hits.
+The default index scope is the 888 committed navigation pages — sources/ is
+gitignored generated evidence and must be indexed explicitly with
+EIKONAL_RAG_SOURCES=1 (and ideally EIKONAL_RAG_INDEX=... to keep the main index).
+"
+  (let* ((path (default-index-path))
+         (mtime (and (probe-file path) (file-write-date path))))
+    (if (and mtime *answer-index*
+             (equal (first *answer-index*) (namestring path))
+             (eql (second *answer-index*) mtime))
+        (third *answer-index*)
+        (let ((status (eikonal.wiki.rag:rag-index-status :load-p t)))
+          (unless (getf status :exists-p)
+            (error "RAG 索引不存在：~a。先跑 `make rag-index`（在 eikonal.wiki/ 下）；默认索引范围是 corpus/ 的 888 张导航页，证据页要 EIKONAL_RAG_SOURCES=1。"
+                   path))
+          (when (getf status :stale-p)
+            (eikonal.editor.api:display-message
+             "RAG 索引比 corpus/ 旧（~a）；外部改动后请重跑 make rag-index。" path))
+          (when (and (eq (getf status :scope) :navigation)
+                     (probe-file (merge-pathnames
+                                  "corpus/sources/"
+                                  (asdf:system-source-directory "eikonal.wiki"))))
+            (eikonal.editor.api:display-message
+             "提示：当前 RAG 索引只含 888 张导航页（~d chunks），没有 sources/ 证据页；证据层检索要 EIKONAL_RAG_SOURCES=1 另建索引。"
+             (getf status :chunks)))
+          (let ((index (or (getf status :index)
+                           (error "RAG 索引无法读取：~a" path))))
             (setf *answer-index* (list (namestring path) mtime index))
             index)))))
 
@@ -41,6 +62,8 @@
 
 The corpus root's directory write date is enough for add/remove invalidation;
 editing a page keeps the same page id/path, which is all the opener needs.
+External edits do not change the directory mtime: run `M-x wiki-reindex`
+(WIKI-REINDEX-CORPUS) instead of pretending the cache is live.
 ")
 
 (defun wiki-link-index (&key force)
@@ -61,6 +84,42 @@ with the target."
                       (eikonal.wiki:scan-corpus root))))
           (setf *wiki-link-index* (list root stamp index))
           index))))
+
+(defun wiki-reindex-corpus ()
+  "Force a full rescan of `corpus/` and replace the cached click index.
+
+External edits do not change the corpus directory mtime, so `wiki-link-index`
+deliberately does not pretend to be live; this is the explicit reindex path
+(N6).  Returns a plist with :pages :links :unresolved and the fresh :index.
+"
+  (let* ((start (get-internal-real-time))
+         (index (wiki-link-index :force t))
+         (pages (eikonal.wiki:wiki-index-pages index)))
+    (list :index index
+          :pages (length pages)
+          :links (loop for page in pages
+                       sum (length (eikonal.wiki:wiki-page-links page)))
+          :unresolved (length (eikonal.wiki:wiki-unresolved-links index))
+          :scan-ms (round (* 1000.0 (- (get-internal-real-time) start))
+                          internal-time-units-per-second))))
+
+(eikonal.editor.api:define-user-command
+    (wiki-reindex :name "Wiki reindex"
+                  :command-table eikonal.editor.api:global-table
+                  :safety :read
+                  :approval :never
+                  :agent-callable :yes)
+    ()
+  "Rescan corpus/ and rebuild the wiki link index (after external edits)."
+  (handler-case
+      (let ((result (wiki-reindex-corpus)))
+        (eikonal.editor.api:display-message
+         "wiki 索引重扫：~d 页、~d 条链接、~d 条 unresolved（~dms）。"
+         (getf result :pages) (getf result :links)
+         (getf result :unresolved) (getf result :scan-ms)))
+    (error (condition)
+      (eikonal.editor.api:display-message "wiki reindex 失败：~a" condition))))
+
 
 (defun %wiki-url-page-and-anchor (url)
   "Split `wiki:Page#anchor` into (values PAGE ANCHOR); non-wiki URL -> NIL."
@@ -251,7 +310,7 @@ then by path-derived id."
   (let* ((session (ignore-errors (eikonal.editor.api:current-document-session)))
          (document (and session (eikonal.editor.api:session-document session)))
          (path (and document (ignore-errors
-                              (eikonal.base:tree-document-path document)))))
+                              (eikonal.editor.api:tree-document-path document)))))
     (when path
       (let* ((root (%corpus-root))
              (relative (ignore-errors
@@ -314,4 +373,4 @@ corpus page.  ANCHOR filters to one target anchor when given."
                                           :root (%corpus-root))
       (error () nil))))
 
-(eikonal.base:add-hook 'eikonal.base:after-save-hook #'wiki-after-save)
+(eikonal.editor.api:add-hook 'eikonal.editor.api:after-save-hook #'wiki-after-save)

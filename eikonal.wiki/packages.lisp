@@ -63,6 +63,7 @@
    #:wiki-index-by-id
    #:wiki-index-by-alias
    #:wiki-index-graph
+   #:wiki-index-issues
    #:wiki-index-remove-page
    #:wiki-index-replace-page
 
@@ -176,6 +177,7 @@
    #:conversion-result-message
    #:convert-markdown-page
    #:convert-book
+   #:wiki-rename-page
    #:convert-ocr-index
    #:conversion-summary
    #:generate-navigation

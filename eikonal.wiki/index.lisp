@@ -277,7 +277,8 @@ The link graph is built once after all pages are indexed, so targets that come
 later in the list already resolve."
   (let ((index (make-wiki-index :pages '()
                                 :by-id (make-hash-table :test #'equal)
-                                :by-alias (make-hash-table :test #'equal))))
+                                :by-alias (make-hash-table :test #'equal)
+                                :issues '())))
     (dolist (page pages)
       (wiki-index-add-page index page))
     (setf (wiki-index-pages index) (nreverse (wiki-index-pages index)))
@@ -291,10 +292,16 @@ A path-slug collision gets a `-2` suffix; the original id stays available as an
 alias, so old links still resolve when the collision is resolved later."
   (let* ((by-id (wiki-index-by-id index))
          (by-alias (wiki-index-by-alias index))
-         (id (%unique-page-id (wiki-page-id page) by-id)))
-    (unless (string= id (wiki-page-id page))
-      (pushnew (wiki-page-id page) (wiki-page-aliases page)
-               :test #'string-equal)
+         (requested (wiki-page-id page))
+         (id (%unique-page-id requested by-id)))
+    (unless (string= id requested)
+      ;; N3：slug 冲突不再静默 -2；记一条 issue，原 id 仍作 alias 保留。
+      (push (list :kind :slug-collision
+                  :requested requested
+                  :assigned id
+                  :path (wiki-page-path page))
+            (wiki-index-issues index))
+      (pushnew requested (wiki-page-aliases page) :test #'string-equal)
       (setf (wiki-page-id page) id))
     (setf (gethash id by-id) page)
     (push page (wiki-index-pages index))

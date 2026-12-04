@@ -1,0 +1,13 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Epsilon
+;;; eikonal-id: sources/math/epsilon-stable
+;;; eikonal-alias: epsilon
+;;; eikonal-style: generic
+;;; eikonal-wiki-source: math/epsilon.md
+;;; eikonal-wiki-pages: 1
+;;; eikonal-wiki-trust: single-source
+(eikonal.base:document
+  (eikonal.base:block-page :heading (list "p. 1") :attributes (list :heading-level 6 :id "p-1"))
+  "Epsilon has a stable eikonal-id and an alias."
+  :line)

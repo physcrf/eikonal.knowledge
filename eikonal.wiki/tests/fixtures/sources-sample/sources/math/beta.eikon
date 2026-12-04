@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Beta
+;;; eikonal-style: generic
+;;; eikonal-wiki-source: math/beta.md
+;;; eikonal-wiki-pages: 2
+;;; eikonal-wiki-trust: single-source
+(eikonal.base:document
+  (eikonal.base:block-page :heading (list "p. 1") :attributes (list :heading-level 6 :id "p-1"))
+  "Beta cites [[sources/math/alpha#p-2|Alpha page two]]."
+  :line
+  (eikonal.base:block-page :heading (list "p. 2") :attributes (list :heading-level 6 :id "p-2"))
+  "Beta also cites a bad anchor [[sources/math/alpha#no-such-anchor]]."
+  :line)

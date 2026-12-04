@@ -71,14 +71,17 @@ limit (and snippets there) must not be trusted."
   root pages index formats)
 
 (defstruct (wiki-index (:constructor make-wiki-index
-                                     (&key pages by-id by-alias graph)))
+                                     (&key pages by-id by-alias graph issues)))
   "Lookup tables over PAGES plus the derived link graph.
 
 BY-ID maps canonical ids to pages.  BY-ALIAS maps a lower-cased alias to either
 one page or a list of pages (ambiguous aliases are kept, not silently won).
 GRAPH is a WIKI-LINK-GRAPH derived from the pages; it is a cache and can be
-rebuilt from PAGES at any time."
-  pages by-id by-alias graph)
+rebuilt from PAGES at any time.  ISSUES records indexing problems that used to
+be silent: currently `(:kind :slug-collision :requested ID :assigned ID :path
+PATH)` when two pages slug to the same id and the later one gets a `-2` suffix.
+N3: a collision is reported, not quietly renamed."
+  pages by-id by-alias graph issues)
 
 (defstruct (wiki-backlink (:constructor make-wiki-backlink
                                         (&key source-page source-anchor

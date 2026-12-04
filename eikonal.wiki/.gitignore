@@ -5,3 +5,4 @@ _test-state/
 corpus/sources/
 .probe/
 corpus/rag-index.sexp
+tests/*.out

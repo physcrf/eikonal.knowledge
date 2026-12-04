@@ -10,9 +10,12 @@ The checkout contains **888** pages (183 authors, 398 book cards, 152 concept
 seeds, 154 topics, 1 index) and **3,434** link occurrences.  `corpus/sources/`
 is gitignored, so 396 links to evidence pages are reported as **unresolved**
 instead of being hidden by a fuzzy match; with the sources present they become
-reverse edges.  Scanning + building the graph takes ~208ms, and a
-`wiki-backlinks` query is O(k) (p95 0ms over 200 sampled pages).  The roadmap
-and numbers are in [`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
+reverse edges.  Scanning + building the graph takes ~199ms / 101MB RSS, and a
+`wiki-backlinks` query is O(k) (p95 <1µs over all 888 pages).
+`tools/corpus-baseline.sexp` records 888 pages / 3,434 link occurrences /
+396 unresolved / 2,245 anchors / 1 orphan; `make corpus-check` reports drift
+against it (a probe, not a gate).  The roadmap and numbers are in
+[`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
 
 ## Systems
 
@@ -78,12 +81,23 @@ corpus/
 ```
 
 `corpus/sources/` is generated data and is gitignored; the navigation pages are
-small enough to keep in the repository.
+small enough to keep in the repository.  Regenerate the evidence layer from the
+local OCR trees with:
+
+```sh
+EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki
+# 2026-12-04 本机：408 本 / 504MB / 33s（Windows 路径外的两棵 README）
+```
+
+The generator writes a stable `eikonal-id` (`sources/<library>/<path-slug>`) on
+every generated page, so a later file move keeps the id and old links resolve.
 
 ## Commands
 
 ```sh
-make test        # headless tests
+make test        # headless tests (304 checks, incl. real corpus + sources fixture)
+make corpus-check   # scan corpus/, compare tools/corpus-baseline.sexp, report drift
+make corpus-baseline # rewrite the baseline (only after a deliberate corpus change)
 make ocr-index   # parse both OCR READMEs → documentation/ocr-index.sexp
 make wiki        # generate corpus/ navigation
 EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki   # also convert every book
@@ -92,8 +106,8 @@ EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1 \
 EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"
 make quality     # P2 structural report
 make dedupe      # P3 related-group map
-make rag-index   # P4 flat index (nav + truncated sources)
-make test        # citation validation is part of the 128 checks
+make rag-index   # P4 flat index: 888 nav pages → 910 chunks / ~0.9 MB
+make test        # citation validation is part of the 304 checks
 M-x rag-ask-page # inside eikonal: retrieve and open a read-only answer page
 ```
 

@@ -1,0 +1,11 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Delta
+;;; eikonal-style: generic
+;;; eikonal-wiki-source: physics/delta.md
+;;; eikonal-wiki-pages: 1
+;;; eikonal-wiki-trust: suspect
+(eikonal.base:document
+  (eikonal.base:block-page :heading (list "p. 1") :attributes (list :heading-level 6 :id "p-1"))
+  "Delta links with wiki:books/math/index and to the explicit [[sources/math/alpha#fig-1|figure]]."
+  :line)

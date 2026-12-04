@@ -1,6 +1,6 @@
 # 知识库路线图（wiki + RAG）
 
-> 状态：current；最后核对：2026-12-02。
+> 状态：current；最后核对：2026-12-04。
 > 来源：2026-12-02 关于 441 个 OCR 文件、18.4 万页的知识库设计。
 > 同一 monorepo（`eikonal.knowledge`）下的两个系统：`eikonal.wiki/`（语料/导航）与 `eikonal.rag/`（检索/上下文）。
 > 能力事实以本文和两个系统的 `make test` 为准；OCR 原始 README 仍是索引的真源。
@@ -28,7 +28,18 @@
 `documentation/ocr-index.sexp` 是两棵 README 的解析快照（408 条书目），
 `corpus/` 是生成的导航骨架（888 个 `.eikon` 页面，含 396 张书卡、152 个概念
 种子），`corpus/sources/` 是 P1 证据页（408 本，生成数据，gitignore）。全量扫描
-**1,296 页、0 断链、13 孤儿页**（12 个 alias 源页 + 顶层 index）。
+**1,296 页、0 断链**（有 `corpus/sources/` 时）。**当前 checkout 只有导航层**：
+888 页、3,434 link occurrences（3,038 解析 / **396 unresolved**，全部指向
+`corpus/sources/`）、2,245 anchors、1 个孤儿（顶层 index）；扫描+建图约 199ms、
+RSS 101MB。这 396 条不是解析 bug，是证据层缺失的预期基线
+（`tools/corpus-baseline.sexp`）。
+
+**带证据层的复现（2026-12-04）**：本地 OCR 树用
+`EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki` 重建 408 本 / 504MB / 33s；再扫全量
+**1,296 页、3,434 link、0 unresolved / 0 missing-anchor、13 孤儿（12 个 alias
+源页 + index）、289,624 anchors**，扫描 41.8s、RSS 314MB（页面正文按 20k 截断，
+所以 408 页标 truncated）。证据页是 `eikonal-wiki-links: none`，只做出链目标，
+不产生出链；所以 total link 数与导航层相同。
 
 ## 2. 分层
 
@@ -110,7 +121,9 @@
   可选向量 + RRF、快照、context/citations；`eikonal.rag` 测试 32 项。
 - 桥：`eikonal.wiki/rag` 把页面按 `#p-N` 切成 section，chunk 带 page/anchor。
 - **已完成（2026-12-02）**：
-  - 小索引：`make rag-index` → 11,634 chunks / 18MB，已按 dedupe 跳过 alias；
+  - 小索引：`make rag-index` → 11,634 chunks / 18MB（**含 `corpus/sources/`
+    截断正文**；当前 checkout 只有导航层，实测 910 chunks / ~0.9MB，见 §1/§4），
+    已按 dedupe 跳过 alias；
     正文按导航需要截到 20k。
   - **全量索引**：`EIKONAL_RAG_CORPUS=corpus/sources/ EIKONAL_RAG_FULL=1
     EIKONAL_RAG_INVERTED=1 make rag-index SBCL_FLAGS="--dynamic-space-size 32768"`
@@ -167,15 +180,22 @@
 
 ```sh
 # 在 monorepo 根目录执行
-cd eikonal.wiki && make test           # 128 checks
-cd eikonal.rag  && make test           # 37 checks
+cd eikonal.wiki && make test           # 304 checks（含 888 页真实语料与 sources 夹具）
+cd eikonal.rag  && make test           # 39 checks
 cd eikonal.rag  && make tei-test       # 5 mock TEI checks
+cd eikonal.wiki && make corpus-check   # 对照 tools/corpus-baseline.sexp，报告漂移
 cd eikonal.wiki && make ocr-index      # 408 books
 cd eikonal.wiki && make wiki           # 888 navigation pages
 cd eikonal.wiki && make quality        # 400 single-source / 8 suspect
 cd eikonal.wiki && make dedupe         # 10 related groups
-cd eikonal.wiki && make rag-index      # 11,634 chunks
+cd eikonal.wiki && make rag-index      # 当前 checkout（导航层）：910 chunks / ~0.9MB
 ```
+
+11,634 chunks 是 roadmap 早期记录的**含 `corpus/sources/` 截断正文**规模；2026-12-04
+用本轮 408 本语料复现为 **10,993 chunks / 18.3MB / 46s**（4GB 堆，dedupe 已跳过
+alias，页面正文 20k 截断）。当前 checkout 没有 sources，`make rag-index` 只索引
+888 张导航页（910 chunks / 0.9MB，<1s）。全量 408 本不截断约 41 万 chunks、需要
+外部 OCR 树与 32GB 级堆。
 
 ## 6. 阻塞（2026-12-03）
 

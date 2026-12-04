@@ -18,9 +18,12 @@
   (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           title level id))
 
-(defun %write-eikon-header (out title source pages trust)
+(defun %write-eikon-header (out title source pages trust &optional id)
   (format out ";;; eikonal-version: 1~%")
   (format out ";;; eikonal-requires: ~%")
+  ;; N3：生成页写稳定 `eikonal-id`；文件改名/移动后 id 不变，反链不断。
+  (when id
+    (format out ";;; eikonal-id: ~a~%" id))
   (format out ";;; eikonal-title: ~a~%" title)
   (format out ";;; eikonal-style: generic~%")
   (format out ";;; eikonal-wiki-source: ~a~%" source)
@@ -48,11 +51,13 @@
             do (setf start (+ found 18)))))
 
 (defun convert-markdown-page (source destination
-                              &key title trust (source-label nil))
+                              &key title trust (source-label nil) id)
   "Convert one OCR Markdown file to a `.eikon` page at DESTINATION.
 
 Returns a CONVERSION-RESULT.  The source file is read as UTF-8; the destination
-is written atomically through a temporary file in the same directory."
+is written atomically through a temporary file in the same directory.  ID, when
+given, is written as the stable `eikonal-id` header (N3), so moving the file
+later does not change page identity."
   (let* ((text (uiop:read-file-string source :external-format :utf-8))
          (page-count (%count-pages text))
          (title (or title (file-namestring source)))
@@ -66,7 +71,7 @@ is written atomically through a temporary file in the same directory."
                                    :if-exists :supersede
                                    :if-does-not-exist :create
                                    :external-format :utf-8)
-      (%write-eikon-header out title source-label page-count trust)
+      (%write-eikon-header out title source-label page-count trust id)
       (write-string "(eikonal.base:document" out)
       (terpri out)
       (let ((page 1)
@@ -103,10 +108,12 @@ is written atomically through a temporary file in the same directory."
                             :bytes bytes
                             :status :ok)))
 
-(defun convert-book (book readme-root output-root &key trust)
+(defun convert-book (book readme-root output-root &key trust library)
   "Convert one OCR-BOOK from README-ROOT into OUTPUT-ROOT.
 
-The destination mirrors the source path with an `.eikon` extension."
+The destination mirrors the source path with an `.eikon` extension.  LIBRARY
+(`"math"` / `"physics"`) is prefixed to the generated stable id because the OCR
+book path usually omits it."
   (let* ((source (merge-pathnames (ocr-book-path book) readme-root))
          (relative (wiki-strip-extension (ocr-book-path book)))
          (destination (merge-pathnames (format nil "~a.eikon" relative)
@@ -116,7 +123,17 @@ The destination mirrors the source path with an `.eikon` extension."
             (convert-markdown-page source destination
                                    :title (ocr-book-title book)
                                    :trust (or trust "single-source")
-                                   :source-label (ocr-book-path book))
+                                   :source-label (ocr-book-path book)
+                                   ;; id 与「在 corpus/sources/<library>/ 下的
+                                   ;; path id」一致（OCR 的 book-path 通常不带
+                                   ;; library 段，必须自己补）；之后移动文件仍按
+                                   ;; 这个 id 解析旧链接。
+                                   :id (if library
+                                           (format nil "sources/~a/~a"
+                                                   library
+                                                   (wiki-path-id relative))
+                                           (format nil "sources/~a"
+                                                   (wiki-path-id relative))))
           (error (condition)
             (make-conversion-result :source source
                                     :destination destination
@@ -132,10 +149,12 @@ The destination mirrors the source path with an `.eikon` extension."
 
 LIMIT is useful for a sample run; NIL means all books."
   (let ((books (ocr-index-books index))
+        (library (string-downcase (symbol-name (ocr-index-format index))))
         (results '()))
     (when limit (setf books (subseq books 0 (min limit (length books)))))
     (dolist (book books)
-      (push (convert-book book (ocr-index-root index) output-root :trust trust)
+      (push (convert-book book (ocr-index-root index) output-root
+                          :trust trust :library library)
             results))
     (nreverse results)))
 

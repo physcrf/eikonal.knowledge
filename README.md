@@ -31,13 +31,16 @@ eikonal.knowledge/
 Each subdirectory keeps its own `README.md`, `Makefile`, `.asd` files,
 `.gitignore`, and test suite.  Generated data such as
 `eikonal.wiki/corpus/sources/` (about 500 MB, produced from the OCR trees) is
-gitignored and must be regenerated locally.
+gitignored and must be regenerated locally.  Without it the committed corpus has
+**396 links to evidence pages that are expected unresolved** (see
+`eikonal.wiki/tools/corpus-baseline.sexp`); the `corpus-check` target reports that
+number instead of hiding it behind a fuzzy match.
 
 ## Quick start
 
 ```sh
 make test        # both headless suites
-make test-wiki   # 216 checks
+make test-wiki   # 304 checks (incl. the committed 888-page corpus smoke)
 make test-rag    # 39 checks
 make test-tei    # 5 mock-transport checks
 ```
@@ -49,7 +52,8 @@ cd eikonal.wiki && make ocr-index   # parse both OCR READMEs
 cd eikonal.wiki && make wiki        # generate the navigation pages
 cd eikonal.wiki && make quality
 cd eikonal.wiki && make dedupe
-cd eikonal.wiki && make rag-index
+cd eikonal.wiki && make rag-index      # 888 nav pages → 910 chunks / ~0.9 MB
+cd eikonal.wiki && make corpus-check   # real-corpus baseline report (not a gate)
 ```
 
 See `eikonal.wiki/README.md` and `eikonal.rag/README.md` for the APIs, the

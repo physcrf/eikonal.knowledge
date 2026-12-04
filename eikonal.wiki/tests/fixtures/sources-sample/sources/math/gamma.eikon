@@ -1,0 +1,14 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: 
+;;; eikonal-title: Gamma
+;;; eikonal-style: generic
+;;; eikonal-wiki-source: math/gamma.md
+;;; eikonal-wiki-pages: 1
+;;; eikonal-wiki-trust: single-source
+;;; eikonal-wiki-links: none
+(eikonal.base:document
+  (eikonal.base:block-page :heading (list "p. 1") :attributes (list :heading-level 6 :id "p-1"))
+  "Gamma opts out of link extraction: [[not/a/link]] is evidence text."
+  :line
+  "Display formula $$\\sum_{n=1}^{\\infty} \\frac{1}{n^2} = \\frac{\\pi^2}{6}$$ stays text."
+  :line)

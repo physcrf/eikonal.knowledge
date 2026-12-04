@@ -15,7 +15,9 @@
    #:rag-answer-metrics
    #:citation-file
    #:validate-citation
-   #:validate-answer-citations))
+   #:validate-answer-citations
+   #:default-rag-index-path
+   #:rag-index-status))
 
 (cl:in-package #:eikonal.wiki.rag)
 
@@ -195,6 +197,59 @@ prose, so it can be shown before/without a model answer."
           :context-chars (length (or (getf answer :context) ""))
           :has-context-p (plusp (length (or (getf answer :context) ""))))))
 
+
+;;; ---------------------------------------------------------------------------
+;;; N2: default index precondition / scope
+;;; ---------------------------------------------------------------------------
+
+(defun default-rag-index-path ()
+  "The saved index `M-x rag-ask-page` loads: `<wiki>/corpus/rag-index.sexp`."
+  (merge-pathnames "corpus/rag-index.sexp"
+                   (asdf:system-source-directory "eikonal.wiki")))
+
+(defun rag-index-status (&key path (load-p nil))
+  "Describe the saved index at PATH (default: CORPUS/RAG-INDEX.SEXP).
+
+Answers a plist with :PATH :EXISTS-P :SIZE :CHUNKS :SOURCE-CHUNKS :SCOPE
+(:navigation / :sources / :mixed), :STALE-P (index older than the corpus
+directory), :INDEX-MTIME and, when LOAD-P is true, :INDEX.  The UI uses it to
+report *why* a query cannot run (no index vs stale navigation-only index)
+instead of returning empty hits."
+  (let* ((path (or path (default-rag-index-path)))
+         (corpus-root (merge-pathnames
+                       "corpus/"
+                       (asdf:system-source-directory "eikonal.wiki")))
+         (exists-p (and (probe-file path) t))
+         (index-mtime (and exists-p (ignore-errors (file-write-date path))))
+         (corpus-mtime (and (probe-file corpus-root)
+                            (ignore-errors (file-write-date corpus-root))))
+         (size (and exists-p
+                    (with-open-file (in path :element-type '(unsigned-byte 8))
+                      (file-length in))))
+         (index (and exists-p (ignore-errors (rag-load-index path))))
+         (chunks (and index (rag-index-count index)))
+         (source-chunks
+           (and index
+                (count-if (lambda (chunk)
+                            (let ((source (rag-chunk-source chunk)))
+                              (and source
+                                   (>= (length source) 8)
+                                   (string-equal "sources/" source :end2 8))))
+                          (rag-index-chunks index)))))
+    (list :path path
+          :exists-p exists-p
+          :size size
+          :index-mtime index-mtime
+          :corpus-mtime corpus-mtime
+          :stale-p (and exists-p index-mtime corpus-mtime
+                        (< index-mtime corpus-mtime))
+          :chunks chunks
+          :source-chunks source-chunks
+          :scope (cond ((null index) nil)
+                       ((zerop (or source-chunks 0)) :navigation)
+                       ((= source-chunks chunks) :sources)
+                       (t :mixed))
+          :index (and load-p index))))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Citation validation

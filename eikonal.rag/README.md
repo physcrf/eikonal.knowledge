@@ -67,6 +67,13 @@ dispatches on the index type, so callers do not need two query APIs.
 page anchors; `eikonal.wiki/tools/build-rag-index.lisp` builds the first index.
 The bridge is optional: the RAG core does not depend on the wiki.
 
+Index sizes are scope-dependent: the committed checkout has only the 888
+navigation pages (910 chunks, ~0.9 MB after the `rag-index` target); the 11,634-chunk
+small index and the ~419,617-chunk full index include the gitignored
+`corpus/sources/` evidence layer.  Set `EIKONAL_RAG_CORPUS`,
+`EIKONAL_RAG_SOURCES=1`, `EIKONAL_RAG_FULL=1`, and `EIKONAL_RAG_INDEX` (point a
+sources build at a separate file) to avoid overwriting `corpus/rag-index.sexp`.
+
 ## TEI / local model stack
 
 `eikonal.rag/tei` is an optional system for the local model stack:

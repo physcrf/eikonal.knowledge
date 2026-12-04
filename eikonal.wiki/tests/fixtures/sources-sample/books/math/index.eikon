@@ -1,0 +1,12 @@
+;;; eikonal-version: 1
+;;; eikonal-requires: eikonal.hyperlink
+;;; eikonal-title: sample math books
+;;; eikonal-style: generic
+;;; eikonal-wiki-generated: navigation
+(eikonal.base:document
+  (eikonal.base:block-page :heading (list "sample math books")
+                           :attributes (list :heading-level 1 :id "index"))
+  "Total: 1"
+  :line
+  (eikonal.hyperlink:hyperlink "Alpha" "wiki:sources/math/alpha")
+  :line)
