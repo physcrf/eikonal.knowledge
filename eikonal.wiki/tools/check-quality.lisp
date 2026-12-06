@@ -40,7 +40,7 @@
                (library-reports (wiki-call "CHECK-OCR-INDEX" index)))
           (format t "~&~a: ~d reports~%" path (length library-reports))
           (setf reports (nconc reports library-reports)))))
-    (let ((output (merge-pathnames "documentation/ocr-quality.sexp" root)))
+    (let ((output (merge-pathnames "documentation/catalog-quality.sexp" root)))
       (wiki-call "WRITE-QUALITY-REPORT" reports output)
       (format t "~&wrote ~a~%" output))
     (let ((summary (wiki-call "QUALITY-SUMMARY" reports)))

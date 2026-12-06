@@ -50,6 +50,6 @@
                     (length (wiki-call "OCR-INDEX-GROUPS" index))))
           (format t "~&~a: not found, skipped~%" path)))
     (when indexes
-      (let ((output (merge-pathnames "documentation/ocr-index.sexp" root)))
+      (let ((output (merge-pathnames "documentation/catalog-index.sexp" root)))
         (wiki-call "OCR-LIBRARY-WRITE" (nreverse indexes) output)
         (format t "~&wrote ~a~%" output)))))

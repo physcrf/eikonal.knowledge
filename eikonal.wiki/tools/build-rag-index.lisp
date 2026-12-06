@@ -44,7 +44,7 @@
                                             "corpus/rag-index.sexp")
                                   wiki-root))
          (kind (if (env-flag "EIKONAL_RAG_INVERTED" nil) :inverted :flat))
-         (dedupe-path (merge-pathnames "documentation/ocr-dedup.sexp" wiki-root))
+         (dedupe-path (merge-pathnames "documentation/catalog-dedup.sexp" wiki-root))
          (dedupe-map (and (probe-file dedupe-path)
                           (call "EIKONAL.WIKI" "READ-DEDUPE-MAP" dedupe-path)))
          (index (call "EIKONAL.WIKI.RAG" "BUILD-RAG-INDEX-FROM-DIRECTORY"

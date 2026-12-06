@@ -2,8 +2,8 @@
 (cl:in-package #:eikonal.wiki.tests)
 
 (let* ((directory (temporary-directory))
-       (math (parse-ocr-readme (write-math-readme directory)))
-       (physics (parse-ocr-readme (write-physics-readme directory)))
+       (math (parse-catalog-readme (write-math-readme directory)))
+       (physics (parse-catalog-readme (write-physics-readme directory)))
        (output (merge-pathnames "corpus/" directory))
        (paths (generate-navigation (list math physics) output)))
   (with-test ("navigation writes index, book cards, and topic pages")
@@ -46,7 +46,7 @@
                     "book card points at the evidence page as a link object")))))
 
 (let* ((directory (temporary-directory))
-       (math (parse-ocr-readme (write-math-readme directory)))
+       (math (parse-catalog-readme (write-math-readme directory)))
        (output (merge-pathnames "deduped/" directory))
        (map (dedupe-index math)))
   (generate-navigation (list math) output :dedupe-map map)

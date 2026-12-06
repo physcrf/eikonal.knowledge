@@ -15,8 +15,8 @@
   groups by-path)
 
 (defun %book-size-score (book)
-  (+ (* 1000000 (or (ocr-book-pages book) 0))
-     (or (ocr-book-lines book) 0)))
+  (+ (* 1000000 (or (catalog-book-pages book) 0))
+     (or (catalog-book-lines book) 0)))
 
 (defun %better-primary-p (candidate current)
   (> (%book-size-score candidate) (%book-size-score current)))
@@ -28,11 +28,11 @@ Books not present in a group are not touched.  A group whose paths do not
 match any parsed book is ignored."
   (let* ((by-path (make-hash-table :test #'equal))
          (groups '()))
-    (dolist (group (ocr-index-groups index))
+    (dolist (group (catalog-index-groups index))
       (let ((books '()))
-        (dolist (path (ocr-group-paths group))
-          (let ((book (find path (ocr-index-books index)
-                            :key #'ocr-book-path :test #'string=)))
+        (dolist (path (catalog-group-paths group))
+          (let ((book (find path (catalog-index-books index)
+                            :key #'catalog-book-path :test #'string=)))
             (when book (push book books))))
         (when books
           (setf books (nreverse books))
@@ -41,13 +41,13 @@ match any parsed book is ignored."
               (when (%better-primary-p book primary)
                 (setf primary book)))
             (let ((record (make-dedupe-group
-                           :name (ocr-group-name group)
+                           :name (catalog-group-name group)
                            :primary primary
                            :aliases (remove primary books :test #'eq))))
               (push record groups)
               (dolist (book books)
-                (setf (gethash (ocr-book-path book) by-path)
-                      (ocr-book-path primary))))))))
+                (setf (gethash (catalog-book-path book) by-path)
+                      (catalog-book-path primary))))))))
     (make-dedupe-map :groups (nreverse groups) :by-path by-path)))
 
 (defun dedupe-primary-path (map path)
@@ -63,9 +63,9 @@ match any parsed book is ignored."
         :generated generated
         :groups (mapcar (lambda (group)
                           (list :name (dedupe-group-name group)
-                                :primary (ocr-book-path
+                                :primary (catalog-book-path
                                           (dedupe-group-primary group))
-                                :aliases (mapcar #'ocr-book-path
+                                :aliases (mapcar #'catalog-book-path
                                                  (dedupe-group-aliases group))))
                         (dedupe-map-groups map))))
 
@@ -94,10 +94,10 @@ match any parsed book is ignored."
         (dolist (entry (getf sexp :groups))
           (let* ((primary-path (getf entry :primary))
                  (alias-paths (getf entry :aliases))
-                 (primary (make-ocr-book :id primary-path :title primary-path
+                 (primary (make-catalog-book :id primary-path :title primary-path
                                          :path primary-path))
                  (aliases (mapcar (lambda (path)
-                                    (make-ocr-book :id path :title path
+                                    (make-catalog-book :id path :title path
                                                    :path path))
                                   alias-paths)))
             (push (make-dedupe-group :name (getf entry :name)
@@ -105,5 +105,5 @@ match any parsed book is ignored."
                                      :aliases aliases)
                   groups)
             (dolist (alias aliases)
-              (setf (gethash (ocr-book-path alias) by-path) primary-path))))
+              (setf (gethash (catalog-book-path alias) by-path) primary-path))))
         (make-dedupe-map :groups (nreverse groups) :by-path by-path)))))

@@ -121,52 +121,52 @@
 
 
    ;; --- OCR catalog --------------------------------------------------------
-   #:ocr-book
-   #:make-ocr-book
-   #:ocr-book-id
-   #:ocr-book-title
-   #:ocr-book-path
-   #:ocr-book-topic
-   #:ocr-book-pages
-   #:ocr-book-size
-   #:ocr-book-language
-   #:ocr-book-level
-   #:ocr-book-lines
-   #:ocr-book-toc
-   #:ocr-book-preview
-   #:ocr-book-publisher
-   #:ocr-book-metadata
-   #:ocr-book-kind
+   #:catalog-book
+   #:make-catalog-book
+   #:catalog-book-id
+   #:catalog-book-title
+   #:catalog-book-path
+   #:catalog-book-topic
+   #:catalog-book-pages
+   #:catalog-book-size
+   #:catalog-book-language
+   #:catalog-book-level
+   #:catalog-book-lines
+   #:catalog-book-toc
+   #:catalog-book-preview
+   #:catalog-book-publisher
+   #:catalog-book-metadata
+   #:catalog-book-kind
 
-   #:ocr-author
-   #:make-ocr-author
-   #:ocr-author-name
-   #:ocr-author-count
-   #:ocr-author-paths
+   #:catalog-author
+   #:make-catalog-author
+   #:catalog-author-name
+   #:catalog-author-count
+   #:catalog-author-paths
 
-   #:ocr-topic
-   #:make-ocr-topic
-   #:ocr-topic-name
-   #:ocr-topic-count
-   #:ocr-topic-description
+   #:catalog-topic
+   #:make-catalog-topic
+   #:catalog-topic-name
+   #:catalog-topic-count
+   #:catalog-topic-description
 
-   #:ocr-group
-   #:make-ocr-group
-   #:ocr-group-name
-   #:ocr-group-paths
+   #:catalog-group
+   #:make-catalog-group
+   #:catalog-group-name
+   #:catalog-group-paths
 
-   #:ocr-index
-   #:make-ocr-index
-   #:ocr-index-format
-   #:ocr-index-readme
-   #:ocr-index-root
-   #:ocr-index-books
-   #:ocr-index-authors
-   #:ocr-index-topics
-   #:ocr-index-groups
-   #:ocr-index-metadata
+   #:catalog-index
+   #:make-catalog-index
+   #:catalog-index-format
+   #:catalog-index-readme
+   #:catalog-index-root
+   #:catalog-index-books
+   #:catalog-index-authors
+   #:catalog-index-topics
+   #:catalog-index-groups
+   #:catalog-index-metadata
 
-   #:parse-ocr-readme
+   #:parse-catalog-readme
    #:conversion-result
    #:make-conversion-result
    #:conversion-result-source
@@ -178,7 +178,7 @@
    #:convert-markdown-page
    #:convert-book
    #:wiki-rename-page
-   #:convert-ocr-index
+   #:convert-catalog-index
    #:conversion-summary
    #:generate-navigation
 
@@ -200,7 +200,7 @@
    #:quality-report-trust
    #:check-markdown-quality
    #:check-book-quality
-   #:check-ocr-index
+   #:check-catalog-index
    #:quality-summary
    #:quality-report-sexp
    #:write-quality-report
@@ -221,13 +221,13 @@
    #:dedupe-map-sexp
    #:write-dedupe-map
    #:read-dedupe-map
-   #:ocr-index-sexp
-   #:ocr-index-write
-   #:ocr-index-read
-   #:ocr-index-from-sexp
-   #:ocr-library-sexp
-   #:ocr-library-write
-   #:ocr-library-read
+   #:catalog-index-sexp
+   #:catalog-index-write
+   #:catalog-index-read
+   #:catalog-index-from-sexp
+   #:catalog-library-sexp
+   #:catalog-library-write
+   #:catalog-library-read
 
    ;; --- snapshots ----------------------------------------------------------
    #:wiki-write-index

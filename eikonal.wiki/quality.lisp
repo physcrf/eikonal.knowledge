@@ -155,25 +155,25 @@ conversion.
 
 (defun check-book-quality (book readme-root)
   "Check one OCR-BOOK against its source file and README page count."
-  (let ((source (merge-pathnames (ocr-book-path book) readme-root)))
+  (let ((source (merge-pathnames (catalog-book-path book) readme-root)))
     (if (probe-file source)
         (check-markdown-quality source
-                                :title (ocr-book-title book)
-                                :expected-pages (ocr-book-pages book))
+                                :title (catalog-book-title book)
+                                :expected-pages (catalog-book-pages book))
         (make-quality-report :source source
-                             :title (ocr-book-title book)
+                             :title (catalog-book-title book)
                              :pages 0
-                             :expected-pages (ocr-book-pages book)
+                             :expected-pages (catalog-book-pages book)
                              :trust :broken
                              :issues (list "source file is missing")))))
 
-(defun check-ocr-index (index &key (limit nil))
+(defun check-catalog-index (index &key (limit nil))
   "Check every book in INDEX; return the reports."
-  (let ((books (ocr-index-books index))
+  (let ((books (catalog-index-books index))
         (reports '()))
     (when limit (setf books (subseq books 0 (min limit (length books)))))
     (dolist (book books)
-      (push (check-book-quality book (ocr-index-root index)) reports))
+      (push (check-book-quality book (catalog-index-root index)) reports))
     (nreverse reports)))
 
 (defun quality-summary (reports)

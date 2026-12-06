@@ -12,7 +12,7 @@
                                                   status message)))
   source destination pages bytes status message)
 
-(defparameter *ocr-sentence-artifact* "<｜end▁of▁sentence｜>"
+(defparameter *catalog-sentence-artifact* "<｜end▁of▁sentence｜>"
   "DeepSeek-OCR sentence separator; it is noise in a page.")
 
 (defun %eikon-heading (title level id)
@@ -33,7 +33,7 @@
   (format out ";;; eikonal-wiki-links: none~%"))
 
 (defun %clean-line (line)
-  (string-replace-all *ocr-sentence-artifact* "" line))
+  (string-replace-all *catalog-sentence-artifact* "" line))
 
 (defun %unique-heading-id (base used)
   (if (null (gethash base used))
@@ -113,16 +113,16 @@ later does not change page identity."
 The destination mirrors the source path with an `.eikon` extension.  LIBRARY
 (`"math"` / `"physics"`) is prefixed to the generated stable id because the OCR
 book path usually omits it."
-  (let* ((source (merge-pathnames (ocr-book-path book) readme-root))
-         (relative (wiki-strip-extension (ocr-book-path book)))
+  (let* ((source (merge-pathnames (catalog-book-path book) readme-root))
+         (relative (wiki-strip-extension (catalog-book-path book)))
          (destination (merge-pathnames (format nil "~a.eikon" relative)
                                        output-root)))
     (if (probe-file source)
         (handler-case
             (convert-markdown-page source destination
-                                   :title (ocr-book-title book)
+                                   :title (catalog-book-title book)
                                    :trust (or trust "single-source")
-                                   :source-label (ocr-book-path book)
+                                   :source-label (catalog-book-path book)
                                    ;; id 与「在 corpus/sources/<library>/ 下的
                                    ;; path id」一致（OCR 的 book-path 通常不带
                                    ;; library 段，必须自己补）；之后移动文件仍按
@@ -143,16 +143,16 @@ book path usually omits it."
                                 :status :missing
                                 :message "source file is not present"))))
 
-(defun convert-ocr-index (index output-root &key (limit nil) (trust nil))
+(defun convert-catalog-index (index output-root &key (limit nil) (trust nil))
   "Convert every book in INDEX; return the list of results.
 
 LIMIT is useful for a sample run; NIL means all books."
-  (let ((books (ocr-index-books index))
-        (library (string-downcase (symbol-name (ocr-index-format index))))
+  (let ((books (catalog-index-books index))
+        (library (string-downcase (symbol-name (catalog-index-format index))))
         (results '()))
     (when limit (setf books (subseq books 0 (min limit (length books)))))
     (dolist (book books)
-      (push (convert-book book (ocr-index-root index) output-root
+      (push (convert-book book (catalog-index-root index) output-root
                           :trust trust :library library)
             results))
     (nreverse results)))

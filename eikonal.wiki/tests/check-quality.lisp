@@ -27,7 +27,7 @@
                 "issues are reported"))
 
   (with-test ("missing book source is broken")
-    (let ((book (make-ocr-book :id "missing" :title "Missing"
+    (let ((book (make-catalog-book :id "missing" :title "Missing"
                                :path "nope.md" :pages 10)))
       (let ((report (check-book-quality book directory)))
         (check-equal :broken (quality-report-trust report))

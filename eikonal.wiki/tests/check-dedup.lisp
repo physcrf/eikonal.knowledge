@@ -2,14 +2,14 @@
 (cl:in-package #:eikonal.wiki.tests)
 
 (let* ((directory (temporary-directory))
-       (math (parse-ocr-readme (write-math-readme directory)))
+       (math (parse-catalog-readme (write-math-readme directory)))
        (map (dedupe-index math)))
   (with-test ("dedupe picks the larger book as primary")
     (check-equal 1 (length (dedupe-map-groups map)))
     (let ((group (first (dedupe-map-groups map))))
-      (check-equal "dir/b.md" (ocr-book-path (dedupe-group-primary group)))
+      (check-equal "dir/b.md" (catalog-book-path (dedupe-group-primary group)))
       (check-equal '("dir/a.md")
-                   (mapcar #'ocr-book-path (dedupe-group-aliases group)))))
+                   (mapcar #'catalog-book-path (dedupe-group-aliases group)))))
   (with-test ("dedupe maps aliases to the primary")
     (check-equal "dir/b.md" (dedupe-primary-path map "dir/a.md"))
     (check-equal "dir/b.md" (dedupe-primary-path map "dir/b.md"))
@@ -18,7 +18,7 @@
 
 (with-test ("dedupe snapshot is writable")
   (let* ((directory (temporary-directory))
-         (math (parse-ocr-readme (write-math-readme directory)))
+         (math (parse-catalog-readme (write-math-readme directory)))
          (map (dedupe-index math))
          (path (write-dedupe-map map
                                  (merge-pathnames "dedup.sexp" directory))))

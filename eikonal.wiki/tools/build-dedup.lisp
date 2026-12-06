@@ -26,7 +26,7 @@
                           (expand-home (env-path "EIKONAL_OCR_MATH_README"
                                                  "~/Nutstore/Math/OCR/README.md"))))
          (map (wiki-call "DEDUPE-INDEX" math))
-         (output (merge-pathnames "documentation/ocr-dedup.sexp" root)))
+         (output (merge-pathnames "documentation/catalog-dedup.sexp" root)))
     (wiki-call "WRITE-DEDUPE-MAP" map output)
     (format t "~&~d groups -> ~a~%"
             (length (wiki-call "DEDUPE-MAP-GROUPS" map)) output)))
