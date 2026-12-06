@@ -1,7 +1,7 @@
 # eikonal.wiki — independent package tests and corpus snapshots.
 #
-# The core is headless (only UIOP), so `make test` runs the ASDF test-op without
-# loading the editor or CLIM.  `make ocr-index` reads the two OCR READMEs and
+# Q-D3: wiki now depends on eikonal.markdown + eikonal.math, so `make test` goes
+# through the eikonal bootstrap (editor/CLIM) instead of being UIOP-only.  `make ocr-index` reads the two OCR READMEs and
 # writes the catalog snapshot; the paths can be overridden by environment vars.
 SBCL ?= sbcl
 SBCL_FLAGS ?=

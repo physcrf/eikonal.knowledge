@@ -1,12 +1,12 @@
 ;;;; eikonal.wiki — system definition.
 ;;;;
-;;;; The core is headless: `uiop` is the only dependency.  A UI/editor system can
-;;;; be added later without changing the corpus layer.
+;;;; Q-D3: wiki now depends on eikonal.markdown + eikonal.math for the common
+;;;; Markdown→.eikon conversion (and formula objects); it is no longer UIOP-only.
 (defsystem "eikonal.wiki"
   :license "BSD"
   :version "0.1.0"
   :description "Corpus, page identity, and link graph for the eikonal wiki"
-  :depends-on ("uiop")
+  :depends-on ("uiop" "eikonal.markdown" "eikonal.math")
   :serial t
   :components ((:file "packages")
                (:file "model")
@@ -23,7 +23,7 @@
   :in-order-to ((test-op (test-op "eikonal.wiki/tests"))))
 
 (defsystem "eikonal.wiki/tests"
-  :description "Headless tests for eikonal.wiki"
+  :description "Tests for eikonal.wiki (via eikonal bootstrap; not UIOP-only)"
   :depends-on ("eikonal.wiki" "eikonal.wiki/rag")
   :components ((:file "tests/check-wiki")
                (:file "tests/check-corpus")

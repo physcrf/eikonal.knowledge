@@ -2,8 +2,9 @@
 ;;;;
 ;;;; The OCR layer stays the evidence: each source page becomes a `#p-N` anchor
 ;;;; in one `.eikon` page, headings keep their hierarchy, and OCR sentence
-;;;; artifacts are removed.  Formulas are kept as LaTeX text on purpose; the
-;;;; evidence layer must not silently rewrite math.
+;;;; artifacts are removed.  Structure/inline conversion is delegated to
+;;;; `eikonal.markdown:markdown->eikon` (Q1/Q2); formulas become math objects
+;;;; through `eikonal.math:latex-string->node` (Q-D2/Q-D8).
 (cl:in-package #:eikonal.wiki)
 
 (defstruct (conversion-result (:constructor make-conversion-result
@@ -75,29 +76,27 @@ later does not change page identity."
       (write-string "(eikonal.base:document" out)
       (terpri out)
       (let ((page 1)
-            (used (make-hash-table :test #'equal)))
-        (format out "  ~a~%" (%eikon-heading (format nil "p. ~d" page)
-                                             6 (format nil "p-~d" page)))
-        (loop for line in (uiop:split-string text :separator '(#\Newline))
-              do (let ((line (%clean-line line)))
-                   (cond
-                     ((search "<--- Page Split --->" line)
-                      (incf page)
-                      (format out "  ~a~%"
-                              (%eikon-heading (format nil "p. ~d" page)
-                                              6 (format nil "p-~d" page))))
-                     (t
-                      (multiple-value-bind (level heading) (%markdown-heading line)
-                        (cond
-                          (level
-                           (let ((id (%unique-heading-id (wiki-slug heading)
-                                                         used)))
-                             (format out "  ~a~%"
-                                     (%eikon-heading heading level id))))
-                          ((zerop (length (string-trim '(#\Space #\Tab) line)))
-                           (format out "  :line~%"))
-                          (t
-                           (format out "  ~s~%" line))))))))
+            (used (make-hash-table :test #'equal))
+            (chunks '())
+            (current '()))
+        ;; 先按 Page Split 切块；每块过一遍 OCR artifact 清洗，再交给 markdown 转换器。
+        (dolist (line (uiop:split-string text :separator '(#\Newline)))
+          (if (search "<--- Page Split --->" line)
+              (progn (push (format nil "~{~a~^~%~}" (nreverse current)) chunks)
+                     (setf current '()))
+              (push (%clean-line line) current)))
+        (push (format nil "~{~a~^~%~}" (nreverse current)) chunks)
+        (dolist (chunk (nreverse chunks))
+          (format out "  ~a~%" (%eikon-heading (format nil "p. ~d" page)
+                                               6 (format nil "p-~d" page)))
+          (incf page)
+          (write-string
+           (eikonal.markdown:markdown->eikon
+            chunk
+            :math-formatter #'eikonal.math:latex-string->node
+            :slug-function (lambda (heading)
+                             (%unique-heading-id (wiki-slug heading) used)))
+           out))
         (format out ")~%"))
       (setf bytes (with-open-file (in temporary :element-type '(unsigned-byte 8))
                     (file-length in))))
