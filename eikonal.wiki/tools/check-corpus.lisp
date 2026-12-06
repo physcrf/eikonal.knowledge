@@ -149,6 +149,7 @@ links) is not drift, but a missing chunk of the tree or a parser regression is."
   (asdf:initialize-output-translations
    `(:output-translations (t (,(merge-pathnames "**/*.*" fasl)))
      :ignore-inherited-configuration))
+  (load (merge-pathnames "../../eikonal/dev/bootstrap.lisp" root))
   (asdf:load-asd (merge-pathnames "eikonal.wiki.asd" root))
   (asdf:load-system "eikonal.wiki")
   (let* ((corpus-root (merge-pathnames
