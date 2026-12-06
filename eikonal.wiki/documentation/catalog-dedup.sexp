@@ -1,4 +1,4 @@
-(:format 1 :generated 4005215282 :groups
+(:format 1 :generated 4005510367 :groups
  ((:name "convex optimization（boyd & vandenberghe）" :primary
    "optimazition/Convex Optimization/Convex Optimization（Boyd & Vandenberghe）.md"
    :aliases

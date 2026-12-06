@@ -38,6 +38,7 @@
   (asdf:initialize-output-translations
    `(:output-translations (t (,(merge-pathnames "**/*.*" fasl)))
      :ignore-inherited-configuration))
+  (load (merge-pathnames "../../eikonal/dev/bootstrap.lisp" root))
   (asdf:load-asd (merge-pathnames "eikonal.wiki.asd" root))
   (asdf:load-system "eikonal.wiki")
   (asdf:load-asd (merge-pathnames "../ingest/eikonal.ingest.asd" root))

@@ -1,4 +1,4 @@
-(:format 1 :generated 4005215411 :reports
+(:format 1 :generated 4005510426 :reports
  ((:source
    "/home/crf/Nutstore/Math/OCR/The Numerical Solution of Volterra Equations（Brunner）.md"
    :title "The Numerical Solution of Volterra Equations（Brunner）" :pages 613

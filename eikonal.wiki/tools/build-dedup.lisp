@@ -3,6 +3,9 @@
 (require :asdf)
 (defun wiki-call (name &rest arguments)
   (apply (symbol-function (find-symbol name "EIKONAL.WIKI")) arguments))
+
+(defun ingest-call (name &rest arguments)
+  (apply (symbol-function (find-symbol name "EIKONAL.INGEST")) arguments))
 (defun expand-home (path)
   (if (and (>= (length path) 2) (string= "~/" path :end2 2))
       (namestring (merge-pathnames (subseq path 2) (user-homedir-pathname)))
@@ -20,9 +23,12 @@
   (asdf:initialize-output-translations
    `(:output-translations (t (,(merge-pathnames "**/*.*" fasl)))
      :ignore-inherited-configuration))
+  (load (merge-pathnames "../../eikonal/dev/bootstrap.lisp" root))
   (asdf:load-asd (merge-pathnames "eikonal.wiki.asd" root))
   (asdf:load-system "eikonal.wiki")
-  (let* ((math (wiki-call "PARSE-OCR-README"
+  (asdf:load-asd (merge-pathnames "../ingest/eikonal.ingest.asd" root))
+  (asdf:load-system "eikonal.ingest")
+  (let* ((math (ingest-call "PARSE-CATALOG-README"
                           (expand-home (env-path "EIKONAL_OCR_MATH_README"
                                                  "~/Nutstore/Math/OCR/README.md"))))
          (map (wiki-call "DEDUPE-INDEX" math))
