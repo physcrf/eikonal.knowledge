@@ -10,6 +10,9 @@
 (defun wiki-call (name &rest arguments)
   (apply (symbol-function (find-symbol name "EIKONAL.WIKI")) arguments))
 
+(defun ingest-call (name &rest arguments)
+  (apply (symbol-function (find-symbol name "EIKONAL.INGEST")) arguments))
+
 (defun expand-home (path)
   (if (and (>= (length path) 2) (string= "~/" path :end2 2))
       (namestring (merge-pathnames (subseq path 2) (user-homedir-pathname)))
@@ -37,6 +40,8 @@
      :ignore-inherited-configuration))
   (asdf:load-asd (merge-pathnames "eikonal.wiki.asd" root))
   (asdf:load-system "eikonal.wiki")
+  (asdf:load-asd (merge-pathnames "../ingest/eikonal.ingest.asd" root))
+  (asdf:load-system "eikonal.ingest")
   (let* ((math-path (expand-home
                      (env-path "EIKONAL_OCR_MATH_README"
                                "~/Nutstore/Math/OCR/README.md")))
@@ -49,14 +54,14 @@
          (indexes '()))
     (dolist (path (list math-path physics-path))
       (when (probe-file path)
-        (push (wiki-call "PARSE-OCR-README" path) indexes)))
+        (push (ingest-call "PARSE-CATALOG-README" path) indexes)))
     (setf indexes (nreverse indexes))
     (when (null indexes)
       (error "no OCR README found"))
     (ensure-directories-exist output)
     (let* ((dedupe (find "MATH" indexes
                          :key (lambda (index)
-                                (symbol-name (wiki-call "OCR-INDEX-FORMAT" index)))
+                                (symbol-name (wiki-call "CATALOG-INDEX-FORMAT" index)))
                          :test #'string=))
            (dedupe-map (and dedupe (wiki-call "DEDUPE-INDEX" dedupe)))
            (paths (wiki-call "GENERATE-NAVIGATION" indexes output
@@ -69,10 +74,10 @@
                           (parse-integer value :junk-allowed t)))))
         (dolist (index indexes)
           (let* ((library (string-downcase
-                           (symbol-name (wiki-call "OCR-INDEX-FORMAT" index))))
+                           (symbol-name (wiki-call "CATALOG-INDEX-FORMAT" index))))
                  (sources (merge-pathnames
                            (format nil "sources/~a/" library) output))
-                 (results (wiki-call "CONVERT-OCR-INDEX" index sources
+                 (results (ingest-call "CONVERT-CATALOG-INDEX" index sources
                                      :limit limit)))
             (format t "~&sources ~a: ~d books~%"
                     library (length results))))))))

@@ -15,6 +15,9 @@
 (defun wiki-call (name &rest arguments)
   (apply (symbol-function (find-symbol name "EIKONAL.WIKI")) arguments))
 
+(defun ingest-call (name &rest arguments)
+  (apply (symbol-function (find-symbol name "EIKONAL.INGEST")) arguments))
+
 (defun env-path (name default)
   (let ((value (funcall (intern "GETENV" "UIOP") name)))
     (if (and value (plusp (length (string-trim '(#\Space #\Tab) value))))
@@ -31,6 +34,8 @@
      :ignore-inherited-configuration))
   (asdf:load-asd (merge-pathnames "eikonal.wiki.asd" root))
   (asdf:load-system "eikonal.wiki")
+  (asdf:load-asd (merge-pathnames "../ingest/eikonal.ingest.asd" root))
+  (asdf:load-system "eikonal.ingest")
   (let* ((math-path (expand-home
                      (env-path "EIKONAL_OCR_MATH_README"
                                "~/Nutstore/Math/OCR/README.md")))
@@ -40,16 +45,16 @@
          (indexes '()))
     (dolist (path (list math-path physics-path))
       (if (probe-file path)
-          (let ((index (wiki-call "PARSE-OCR-README" path)))
+          (let ((index (ingest-call "PARSE-CATALOG-README" path)))
             (push index indexes)
             (format t "~&~a: ~d books, ~d authors, ~d topics, ~d groups~%"
                     path
-                    (length (wiki-call "OCR-INDEX-BOOKS" index))
-                    (length (wiki-call "OCR-INDEX-AUTHORS" index))
-                    (length (wiki-call "OCR-INDEX-TOPICS" index))
-                    (length (wiki-call "OCR-INDEX-GROUPS" index))))
+                    (length (wiki-call "CATALOG-INDEX-BOOKS" index))
+                    (length (wiki-call "CATALOG-INDEX-AUTHORS" index))
+                    (length (wiki-call "CATALOG-INDEX-TOPICS" index))
+                    (length (wiki-call "CATALOG-INDEX-GROUPS" index))))
           (format t "~&~a: not found, skipped~%" path)))
     (when indexes
       (let ((output (merge-pathnames "documentation/catalog-index.sexp" root)))
-        (wiki-call "OCR-LIBRARY-WRITE" (nreverse indexes) output)
+        (ingest-call "CATALOG-LIBRARY-WRITE" (nreverse indexes) output)
         (format t "~&wrote ~a~%" output)))))

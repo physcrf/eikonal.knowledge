@@ -24,10 +24,10 @@
 
 (defsystem "eikonal.wiki/tests"
   :description "Tests for eikonal.wiki (via eikonal bootstrap; not UIOP-only)"
-  :depends-on ("eikonal.wiki" "eikonal.wiki/rag")
+  :depends-on ("eikonal.wiki" "eikonal.wiki/rag" "eikonal.ingest")
   :components ((:file "tests/check-wiki")
-               (:file "tests/check-corpus")
                (:file "tests/check-convert")
+               (:file "tests/fixture-readme")
                (:file "tests/check-pages")
                (:file "tests/check-quality")
                (:file "tests/check-dedup")

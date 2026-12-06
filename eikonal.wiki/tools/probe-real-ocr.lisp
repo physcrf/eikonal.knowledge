@@ -10,7 +10,7 @@
   (asdf:load-system "eikonal.wiki"))
 (dolist (path '("/home/crf/Nutstore/Math/OCR/README.md"
                 "/home/crf/Nutstore/Physics/OCR/README.md"))
-  (let ((index (eikonal.wiki:parse-catalog-readme path)))
+  (let ((index (eikonal.ingest:parse-catalog-readme path)))
     (format t "~&== ~a~%format ~a books ~d authors ~d topics ~d groups ~d metadata ~s~%"
             path
             (eikonal.wiki:catalog-index-format index)

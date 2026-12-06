@@ -5,7 +5,7 @@
 ;;;; or through ASDF:
 ;;;;   (asdf:test-system "eikonal.wiki")
 (cl:defpackage #:eikonal.wiki.tests
-  (:use #:common-lisp #:eikonal.wiki)
+  (:use #:common-lisp #:eikonal.wiki #:eikonal.ingest)
   (:export #:run-tests))
 
 (cl:in-package #:eikonal.wiki.tests)

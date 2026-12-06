@@ -92,6 +92,7 @@
    ;; --- identity and links -------------------------------------------------
    #:wiki-slug
    #:wiki-path-id
+   #:wiki-path-title
    #:wiki-strip-extension
    #:wiki-index-page
    #:wiki-index-add-page
@@ -176,10 +177,7 @@
    #:conversion-result-status
    #:conversion-result-message
    #:convert-markdown-page
-   #:convert-book
    #:wiki-rename-page
-   #:convert-catalog-index
-   #:conversion-summary
    #:generate-navigation
 
    ;; --- quality ------------------------------------------------------------
