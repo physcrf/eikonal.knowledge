@@ -6,7 +6,7 @@
 
 SBCL ?= sbcl
 
-.PHONY: test test-wiki test-rag test-tei docs clean
+.PHONY: test test-wiki test-rag test-tei clean
 
 test: test-wiki test-rag
 
@@ -18,11 +18,6 @@ test-rag:
 
 test-tei:
 	$(MAKE) -C eikonal.rag tei-test SBCL=$(SBCL)
-
-docs:
-	@test -f ../eikonal/tools/check-doc-links.py || \
-	  { echo 'docs 需要同级 eikonal checkout'; exit 2; }
-	python3 ../eikonal/tools/check-doc-links.py --root .
 
 clean:
 	$(MAKE) -C eikonal.wiki clean
