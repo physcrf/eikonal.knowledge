@@ -125,7 +125,7 @@ survive a round trip through the editor."
   (let* ((frame clim:*application-frame*)
          (name (eikonal.editor.api:unique-buffer-name
                 frame (format nil "*Ebib Entry: ~a*" (core:bib-entry-key entry))))
-         (buffer (make-empty-standard-buffer)))
+         (buffer (eikonal.base:make-empty-text-buffer)))
     (setf (utils:name buffer) name)
     (setf (buffer-local-value buffer :ebib-entry) entry
           (buffer-local-value buffer :ebib-list-buffer) list-buffer

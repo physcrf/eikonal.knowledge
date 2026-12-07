@@ -136,7 +136,7 @@ NIL when no database could be opened."
            (session (and (null current)
                          (ignore-errors (current-document-session))))
            (buffer (or (find-ebib-buffer)
-                       (let ((buffer (make-empty-standard-buffer)))
+                       (let ((buffer (eikonal.base:make-empty-text-buffer)))
                          (setf (utils:name buffer) "*Ebib*")
                          (editor:set-buffer-mode buffer ebib-mode)
                          (eikonal.editor.api:show-buffer buffer)
