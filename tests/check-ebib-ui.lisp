@@ -113,8 +113,8 @@
 (defun write-test-page (path &optional (body "Hello "))
   (with-open-file (out path :direction :output :if-exists :supersede
                             :if-does-not-exist :create)
-    (format out ";;; eikonal-version: 1~%;;; eikonal-requires: ~
-                 ~%(eikonal.base:document ~s)~%" body))
+    ;; RF1.5：PF1 四段格式，不再是 `;;;` 头。
+    (format out "(preamble :version 1 :requires ())~%(document ~s)~%" body))
   path)
 
 (defun frame-page-session (path)
@@ -166,8 +166,11 @@
              (with-open-file (in path)
                (let ((text (make-string (file-length in))))
                  (read-sequence text in)
-                 (and (search "eikonal.ebib.page:citation" text)
-                      (search "eikonal.ebib.page" text)))))
+                 ;; PF1：provider 在 preamble 的 :requires 里，正文可能写短名。
+                 (and (search "(preamble :version 1" text)
+                      (search ":requires (\"eikonal.ebib.page\")" text)
+                      (or (search "(citation " text)
+                          (search "(eikonal.ebib.page:citation" text))))))
       (let* ((reopened (eikonal.eikon:eikon-document-load path))
              (citations (eikonal.ebib.page:citations-in-document reopened)))
         (check "citation: reopen keeps keys/pre"

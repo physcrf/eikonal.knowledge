@@ -184,11 +184,17 @@
        (text (write-document-text document))
        (loaded (read-document-text text))
        (citations (eikonal.ebib.page:citations-in-document loaded)))
-  (check "写出的头部声明 eikonal.ebib.page"
-         (and (search ";;; eikonal-requires:" text)
-              (search "eikonal.ebib.page" text)))
-  (check "正文写出 citation 短构造名"
-         (search "eikonal.ebib.page:citation" text))
+  ;; RF1.5：PF1 写端不再产 `;;;` 头；provider 声明在 (preamble … :requires …) 里。
+  (check "写出的导言声明 eikonal.ebib.page"
+         (and (eql 0 (search "(preamble" text))
+              (search ":requires (\"eikonal.ebib.page\")" text)))
+  ;; PF1 正文在页面命名空间里打印：登记过的构造器写短名（`citation'），
+  ;; 非操作符仍写全名。两种都算「写了构造名」，只要不是 #<…> 打印形式。
+  (check "正文写出 citation 构造名（不是对象打印形式）"
+         (and (or (search "(citation " text)
+                  (search "(eikonal.ebib.page:citation" text))
+              (not (search "#<" text)))
+         (format nil "~a" text))
   (check "重开后引用数量不变" (= (length citations) 2))
   (check "重开后 key 不变"
          (equal (getf (first citations) :keys) '("knuth1984"))
@@ -219,8 +225,8 @@
          (equal (getf (first citations) :path) '(0 1))))
 
 ;;; 缺 provider 的页面：登记过但头部没声明 -> placeholder，保存逐字保留。
-(let* ((text (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~
-                          ~%(eikonal.base:document ~
+(let* ((text (format nil "(preamble :version 1 :requires ())~%
+                          (document ~
                           (eikonal.ebib.page:citation ~
                           :keys (list \"knuth1984\")))~%"))
        (loaded (read-document-text text))
