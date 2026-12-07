@@ -29,3 +29,8 @@ test-ui:
 
 clean:
 	rm -rf dist _fasl _test-tmp _test-state
+
+dist:
+	rm -rf dist/$(NAME)-$(VERSION)
+	mkdir -p dist/$(NAME)-$(VERSION)
+	cp -R eikonal-package.sexp *.asd *.lisp README.md docs tests page ui dist/$(NAME)-$(VERSION)/
