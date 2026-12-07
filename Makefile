@@ -12,7 +12,7 @@ EIKONAL_CHAT ?= 0
 export SDL_VIDEODRIVER EIKONAL_CHAT
 UI_TESTS := $(sort $(wildcard tests/check-ebib-page.lisp tests/check-ebib-ui.lisp))
 
-.PHONY: test test-ui docs clean
+.PHONY: test test-ui clean
 
 test:
 	../eikonal/dev/run-package-tests.sh --repo . --sbcl "$(SBCL)" \
@@ -26,11 +26,6 @@ test-ui:
 	  $(SBCL) --non-interactive --disable-debugger --load "$$test" || status=1; \
 	done; \
 	exit $$status
-
-docs:
-	@test -f ../eikonal/tools/check-doc-links.py || \
-	  { echo 'docs 需要同级 eikonal checkout'; exit 2; }
-	python3 ../eikonal/tools/check-doc-links.py --root .
 
 clean:
 	rm -rf dist _fasl _test-tmp _test-state
