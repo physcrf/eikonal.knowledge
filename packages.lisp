@@ -47,6 +47,7 @@
    #:bib-file-path
    #:bib-file-source
    #:bib-file-entries
+   #:bib-file-native-library
    #:bib-file-strings
    #:bib-file-preamble
    #:bib-file-comments

@@ -363,5 +363,7 @@
       (incf *failures*))
     (unless (ebib.bib.tests:run-migrate-tests)
       (incf *failures*))
+    (unless (ebib.compat-tests:run-compat-tests)
+      (incf *failures*))
     (format t "~&~d checks, ~d failure~:p~%" *checks* *failures*)
     (zerop *failures*)))

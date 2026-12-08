@@ -1,0 +1,72 @@
+;;;; check-compat.lisp — NL1.6 v1 API bridge for native .ebib libraries.
+(cl:defpackage #:ebib.compat-tests
+  (:use #:common-lisp)
+  (:export #:run-compat-tests))
+
+(cl:in-package #:ebib.compat-tests)
+
+(defvar *checks* 0)
+(defvar *failures* 0)
+
+(defun check-true (value control &rest arguments)
+  (incf *checks*)
+  (unless value
+    (incf *failures*)
+    (format t "~&FAIL [compat] ")
+    (apply #'format t control arguments)
+    (terpri))
+  value)
+
+(defun check-equal (expected actual control &rest arguments)
+  (check-true (equal expected actual) control arguments))
+
+(defun fixture (name)
+  (merge-pathnames (format nil "tests/fixtures/native/~a" name)
+                   (asdf:system-source-directory "eikonal.ebib")))
+
+(defun test-native-load ()
+  (let ((ebib:*default-database* nil))
+    (let* ((path (fixture "normal.ebib"))
+           (database (ebib:load-database (list path)))
+           (entries (ebib:all-entries database)))
+      (check-equal 2 (length entries) "v1 API sees both native entries")
+      (let ((entry (ebib:find-entry database "knuth1984")))
+        (check-true entry "v1 find-entry finds a native key")
+        (check-equal "article" (ebib:bib-entry-type entry)
+                     "v1 bib-entry-type")
+        (check-equal "Knuth, Donald E." (ebib:entry-author entry)
+                     "v1 entry-author")
+        (check-equal "1984" (ebib:entry-year entry) "v1 entry-year")
+        (check-equal "Literate Programming" (ebib:entry-title entry)
+                     "v1 entry-title")
+        (check-equal "The Computer Journal"
+                     (ebib:entry-field entry "journal")
+                     "v1 entry-field"))
+      (check-equal 2 (length (ebib:all-entries database))
+                   "all-entries on the bridge")
+      (let ((file (first (ebib:database-files database))))
+        (check-true (ebib:bib-file-native-library file)
+                    "bridge marks the native library")
+        (check-true (handler-case (progn (ebib:save-file database file) nil)
+                      (ebib:bib-error () t))
+                    "v1 save-file refuses to overwrite .ebib")))))
+
+(defun test-mixed-database ()
+  (let ((ebib:*default-database* nil))
+    (let* ((database (ebib:make-bib-database))
+           (bib (merge-pathnames "tests/fixtures/simple.bib"
+                                 (asdf:system-source-directory "eikonal.ebib"))))
+      (ebib:load-file database bib)
+      (ebib:load-file database (fixture "empty.ebib"))
+      (check-equal 3 (length (ebib:all-entries database))
+                   ".bib and .ebib coexist in one v1 database")
+      (check-equal 2 (length (ebib:database-files database))
+                   "two files loaded"))))
+
+(defun run-compat-tests ()
+  (let ((*checks* 0) (*failures* 0))
+    (format t "~&eikonal.ebib v1/native bridge tests~%")
+    (test-native-load)
+    (test-mixed-database)
+    (format t "~&~d checks, ~d failure~:p~%" *checks* *failures*)
+    (zerop *failures*)))

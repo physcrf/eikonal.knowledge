@@ -71,11 +71,59 @@ EIKONAL_BIB_FILE，读的时候先看这个变量、再看本变量。文件不�
        (or (bib-database-dirty-p database)
            (some #'file-dirty-p (bib-database-files database)))))
 
+(defun %native-field-value (field)
+  (ebib.native:field-value field))
+
+(defun %bib-entry-from-native (native-entry file)
+  "Project a native entry into a v1 BIB-ENTRY for the v1 API/LaTeX bridge."
+  (let* ((now (or (ebib.native:entry-modified native-entry) ""))
+         (entry
+           (make-bib-entry
+            :key (ebib.native:entry-key native-entry)
+            :type (ebib.native:entry-type native-entry)
+            :fields (loop for field in (ebib.native:entry-fields native-entry)
+                          collect (make-bib-field
+                                   :name (ebib.native:field-name field)
+                                   :value (%native-field-value field)
+                                   :raw (format nil "{~a}" (%native-field-value field))
+                                   :style :braced))
+            :file file)))
+    (declare (ignore now))
+    entry))
+
+(defun %native-library->bib-file (database library canonical)
+  "A read-only BIB-FILE view of LIBRARY, registered in DATABASE.
+
+latex/eikon keep calling the v1 API; the bridge keeps `.ebib` and `.bib` on the
+same code path.  SAVE-FILE refuses these files (native saves go through
+EBIB.NATIVE / the UI)."
+  (let* ((file (make-bib-file
+                :path canonical
+                :source ""
+                :entries nil
+                :strings (make-hash-table :test #'equalp)
+                :preamble (let ((preamble (ebib.native:library-preamble library)))
+                            (when preamble (list preamble)))
+                :native-library library)))
+    (setf (bib-file-entries file)
+          (loop for native-entry in (ebib.native:library-entries library)
+                unless (ebib.native:entry-deleted-p native-entry)
+                  collect (%bib-entry-from-native native-entry file)))
+    (setf (bib-file-database file) database)
+    (push file (bib-database-files database))
+    (setf (bib-database-files database)
+          (nreverse (bib-database-files database)))
+    (setf (gethash (%path-key canonical) (bib-database-file-index database)) file)
+    (reindex-database database)
+    file))
+
 (defun load-file (database path &key (if-loaded :reuse))
   "Load PATH into DATABASE and return its BIB-FILE.
 
-IF-LOADED is :REUSE (default) or :RELOAD.  A reload replaces the file object and
-therefore invalidates entry references; SAVE-FILE keeps entry identity."
+`.ebib` libraries are exposed through a read-only v1 BIB-FILE bridge (NL1.6);
+`.bib` keeps the original reader.  IF-LOADED is :REUSE (default) or :RELOAD.
+A reload replaces the file object and therefore invalidates entry references;
+SAVE-FILE keeps entry identity."
   (let* ((canonical (%canonical-path path))
          (key (%path-key canonical))
          (existing (gethash key (bib-database-file-index database))))
@@ -85,15 +133,19 @@ therefore invalidates entry references; SAVE-FILE keeps entry identity."
       ((and existing (eq if-loaded :reload))
        (reload-file database existing :force t))
       (t
-       (let ((file (read-bib-file canonical)))
-         (setf (bib-file-path file) canonical
-               (bib-file-database file) database)
-         (push file (bib-database-files database))
-         (setf (bib-database-files database)
-               (nreverse (bib-database-files database)))
-         (setf (gethash key (bib-database-file-index database)) file)
-         (reindex-database database)
-         file)))))
+       (if (string-equal (or (pathname-type canonical) "") "ebib")
+           (%native-library->bib-file database
+                                      (ebib.native:load-library canonical)
+                                      canonical)
+           (let ((file (read-bib-file canonical)))
+             (setf (bib-file-path file) canonical
+                   (bib-file-database file) database)
+             (push file (bib-database-files database))
+             (setf (bib-database-files database)
+                   (nreverse (bib-database-files database)))
+             (setf (gethash key (bib-database-file-index database)) file)
+             (reindex-database database)
+             file))))))
 
 (defun load-files (database paths)
   (mapcar (lambda (path) (load-file database path)) paths))
@@ -198,6 +250,10 @@ source offsets.  Entry object identity is preserved."
       (error 'bib-undefined-file-error
              :message "File is not loaded in this database"
              :path (namestring target)))
+    (when (bib-file-native-library file)
+      (error 'bib-error
+             :message (format nil "~a 是原生 .ebib 库；用原生 API/UI 保存"
+                              (namestring target))))
     (write-bib-file file target)
     (let* ((old-path (bib-file-path file))
            (canonical (%canonical-path target))

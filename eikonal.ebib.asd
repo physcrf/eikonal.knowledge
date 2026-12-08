@@ -34,6 +34,7 @@
   :depends-on ("eikonal.ebib" "eikonal.ebib.bib/tests")
   :components ((:file "tests/check-native")
                (:file "tests/check-query")
+               (:file "tests/check-compat")
                (:file "tests/check-ebib"))
   :perform (test-op (operation component)
              (declare (ignore operation component))

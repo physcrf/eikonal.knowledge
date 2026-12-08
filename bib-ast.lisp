@@ -140,7 +140,7 @@
 (defstruct (bib-file
             (:constructor make-bib-file
                 (&key path source entries strings preamble comments diagnostics
-                      dirty-p items database)))
+                      dirty-p items database native-library)))
   path
   (source "" :type string)
   (entries nil :type list)
@@ -150,7 +150,10 @@
   (diagnostics nil :type list)
   (dirty-p nil)
   (items nil :type list)                ; ordered BIB-SOURCE-ITEM list
-  database)
+  database
+  ;; NL1.6: set when this BIB-FILE is a read-only view of a native .ebib
+  ;; library; the v1 writer must never overwrite a native file.
+  native-library)
 
 (defun add-diagnostic (file severity code message
                        &key entry-key (start 0) (end start))
