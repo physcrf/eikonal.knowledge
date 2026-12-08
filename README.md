@@ -8,11 +8,12 @@ Status: **Phase 1–3 implemented** — the core parser/database/citation protoc
 and the editor UI are loadable and tested.  Reference formatting (BibTeX styles,
 `.bbl` generation) is deliberately out of scope; `eikonal.latex` owns it.
 
-Native library redesign (v2): NL1.0 has frozen the `.ebib` format, the core API
-and the fixtures — see [docs/native-format.md](docs/native-format.md) and
-[docs/native-api.md](docs/native-api.md).  The model/codec/query/UI slices still
-run on the v1 `.bib` core; the plan is in
-[docs/native-library-plan.md](docs/native-library-plan.md).
+Native library redesign (v2): NL1.0 froze the `.ebib` format, API and fixtures
+([docs/native-format.md](docs/native-format.md),
+[docs/native-api.md](docs/native-api.md)); NL1.1 added the native model, the
+format-1 codec (read/validate/write) and atomic save with `.bak`/revision checks
+in the transitional `EBIB.NATIVE` package.  The v1 `EBIB` API still reads
+`.bib`; query/index/database and the UI switch are NL1.2+.
 
 ## Systems
 

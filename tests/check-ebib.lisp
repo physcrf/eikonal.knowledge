@@ -356,5 +356,8 @@
     (test-citations)
     (test-diagnostic-locations)
     (test-save-two-files)
+    ;; NL1.1 native codec/model/save suite (separate counters).
+    (unless (ebib.native.tests:run-native-tests)
+      (incf *failures*))
     (format t "~&~d checks, ~d failure~:p~%" *checks* *failures*)
     (zerop *failures*)))

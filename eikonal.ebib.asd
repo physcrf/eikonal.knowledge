@@ -9,6 +9,12 @@
   :depends-on ("uiop")
   :serial t
   :components ((:file "packages")
+               ;; NL1: native .ebib library (model/codec/atomic save).  It lives
+               ;; in its own package until NL1.6 flips the public EBIB API.
+               (:file "native-packages")
+               (:file "sexp")
+               (:file "library")
+               (:file "entry")
                (:file "bib-ast")
                (:file "bib-reader")
                (:file "bib-writer")
@@ -21,7 +27,8 @@
 (defsystem "eikonal.ebib/tests"
   :description "Headless tests for eikonal.ebib"
   :depends-on ("eikonal.ebib")
-  :components ((:file "tests/check-ebib"))
+  :components ((:file "tests/check-native")
+               (:file "tests/check-ebib"))
   :perform (test-op (operation component)
              (declare (ignore operation component))
              (unless (uiop:symbol-call :ebib.tests :run-tests)

@@ -4,6 +4,10 @@
 > 规划与取舍见 [native-library-plan.md](native-library-plan.md) §3/§5/§6。
 > 所有函数在 `EBIB` 包；`.bib` 导入/导出在可选系统 `eikonal.ebib.bib`
 > （`EBIB.BIB` 包），核心不依赖它。
+>
+> **过渡期包名（NL1.1–NL1.5）**：实现先放在 `EBIB.NATIVE` 包，v1 的 `EBIB`
+> 保持 `.bib` 语义不变；NL1.6 把公开 API/兼容别名切到 `EBIB`（函数名/签名不变，
+> 只是导出位置变）。测试暂时用 `ebib.native:`。
 
 ## 1. 对象
 
