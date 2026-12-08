@@ -14,7 +14,9 @@
 > `open-library`，`.bib` 经 `eikonal.ebib.bib` 导入成 transient 库（保存时另存
 > `.ebib`）。引用的 author-year 标签通过
 > `eikonal.ebib.page:*citation-entry-resolver*` 查原生库，不需要 v1 的
-> `*default-database*`。
+> `*default-database*`。NL1.5 在列表里加了标记（`m`）与批量元数据
+> （tags/status/rating/notes/attachments）、虚拟库（保存的 filter/sort，
+> `v`/`V`）和可配置列（`C`，写回 library 的 `:columns` 设置）。
 
 ## 1. 对象
 

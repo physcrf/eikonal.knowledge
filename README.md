@@ -19,8 +19,11 @@ protocol (10k: open 281ms, save 163ms, substring 9ms).  NL1.3 added the optional
 keywords/file), export and idempotent `.bib` directory migration.  NL1.4 moved
 the Ebib UI (list, entry editor, filter/sort, save, citation insertion) onto
 the native model: `.ebib` opens directly, `.bib` opens as a transient library
-that saves as `.ebib`.  The v1 `EBIB` API still backs LaTeX/Eikon; moving the
-reader into the bib system and the upstream switch (NL1.5–NL1.6) follow.
+that saves as `.ebib`.  NL1.5 added metadata/batch commands (tags, status,
+rating, notes, attachments on marked entries), virtual libraries (saved
+filters) and configurable list columns.  The v1 `EBIB` API still backs
+LaTeX/Eikon; moving the reader into the bib system and the upstream switch
+(NL1.6) follow.
 
 ## Systems
 
