@@ -34,10 +34,18 @@
   (read-only-p nil)
   (transient-p nil)
   extra
+  database
   disk-revision
   disk-mtime
   (entry-index (make-hash-table :test #'equal))
-  (key-index (make-hash-table :test #'equal)))
+  (key-index (make-hash-table :test #'equal))
+  (alias-index (make-hash-table :test #'equal))
+  (type-index (make-hash-table :test #'equal))
+  (year-index (make-hash-table :test #'equal))
+  (tag-index (make-hash-table :test #'equal))
+  (collection-index (make-hash-table :test #'equal))
+  (status-index (make-hash-table :test #'equal))
+  (text-cache (make-hash-table :test #'equal)))
 
 ;;; ---------------------------------------------------------------------------
 ;;; 时间 / id
@@ -184,17 +192,6 @@
                   diagnostics)))))
     (nreverse diagnostics)))
 
-(defun %index-library (library)
-  (clrhash (library-entry-index library))
-  (clrhash (library-key-index library))
-  (dolist (entry (library-entries library))
-    (setf (gethash (entry-id entry) (library-entry-index library)) entry)
-    (setf (gethash (entry-key entry) (library-key-index library)) entry)
-    (dolist (alias (entry-aliases entry))
-      (unless (gethash alias (library-key-index library))
-        (setf (gethash alias (library-key-index library)) entry))))
-  library)
-
 (defun %plist->library (plist path)
   (let ((library
           (%make-library
@@ -328,7 +325,7 @@
   (let ((plist (read-library-data path)))
     (%plist->library plist path)))
 
-(defun create-library (path &key name (id (generate-entry-id)))
+(defun %create-library (path &key name (id (generate-entry-id)))
   (let ((path (pathname path)))
     (when (probe-file path)
       (error 'native-error :message (format nil "文件已存在：~a" path)))
@@ -432,9 +429,6 @@ NATIVE-READ-ONLY-ERROR。返回 LIBRARY。"
       (setf (library-disk-revision library) (library-revision library)
             (library-disk-mtime library) (ignore-errors (file-write-date target)))
       library)))
-
-(defun %mtime (path)
-  (ignore-errors (file-write-date path)))
 
 (defun reload-library (library &key force)
   (declare (ignore force))

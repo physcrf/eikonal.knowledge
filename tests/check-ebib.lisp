@@ -359,5 +359,7 @@
     ;; NL1.1 native codec/model/save suite (separate counters).
     (unless (ebib.native.tests:run-native-tests)
       (incf *failures*))
+    (unless (ebib.native.query-tests:run-query-tests)
+      (incf *failures*))
     (format t "~&~d checks, ~d failure~:p~%" *checks* *failures*)
     (zerop *failures*)))

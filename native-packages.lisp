@@ -36,10 +36,18 @@
    #:library-collections #:library-saved-searches #:library-entries
    #:library-diagnostics #:library-dirty-p #:library-read-only-p
    #:library-transient-p #:library-extra #:library-disk-revision
-   #:library-disk-mtime
+   #:library-disk-mtime #:library-database
    #:make-library #:load-library #:create-library #:save-library
    #:reload-library #:validate-library
-   #:library-entry-index #:library-key-index
+
+   ;; database
+   #:database #:database-p #:make-database #:open-library #:close-library
+   #:save-all #:database-libraries #:database-find-library
+   #:database-default-library #:default-library #:database-diagnostics
+   #:library-entry-index #:library-key-index #:library-alias-index
+   #:library-type-index #:library-year-index #:library-tag-index
+   #:library-collection-index #:library-status-index #:library-text-cache
+   #:rebuild-indexes
 
    ;; entry
    #:entry #:entry-p
@@ -56,6 +64,10 @@
    #:add-attachment #:add-relation #:find-entry #:find-entry-by-id
    #:all-entries #:add-entry #:delete-entry
 
+   ;; query / sort
+   #:find-entries #:parse-query #:run-query #:sort-entries
+   #:saved-searches #:save-search #:delete-search
+
    ;; collection / attachment / relation / field
    #:collection #:collection-p
    #:collection-id #:collection-name #:collection-parent #:collection-order
@@ -64,6 +76,10 @@
    #:attachment-sha256 #:attachment-added
    #:relation #:relation-p #:relation-type #:relation-target
    #:field #:field-p #:field-name #:field-value
+
+   ;; store
+   #:store-load #:store-save-library #:store-save-entry #:store-delete-entry
+   #:sexp-file-store #:*default-store* #:library-store
 
    ;; helpers
    #:normalize-key #:valid-entry-key-p #:generate-entry-id

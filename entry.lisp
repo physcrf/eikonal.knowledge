@@ -4,7 +4,9 @@
 (defun %touch-entry (entry)
   (setf (entry-modified entry) (%now-iso))
   (let ((library (entry-library entry)))
-    (when library (setf (library-dirty-p library) t)))
+    (when library
+      (setf (library-dirty-p library) t)
+      (%reindex-entry entry)))
   entry)
 
 (defun make-entry (&key id key type (fields nil) tags collections status rating
@@ -218,11 +220,7 @@ DATABASE 用于继承目标跨库查找（NIL 时只在 entry 自己的库里找
                            :extra extra :library library)))
     (setf (library-entries library) (append (library-entries library)
                                             (list entry)))
-    (setf (gethash (entry-id entry) (library-entry-index library)) entry)
-    (setf (gethash (entry-key entry) (library-key-index library)) entry)
-    (dolist (alias (entry-aliases entry))
-      (unless (gethash alias (library-key-index library))
-        (setf (gethash alias (library-key-index library)) entry)))
+    (%index-entry library entry)
     (setf (library-dirty-p library) t)
     entry))
 
