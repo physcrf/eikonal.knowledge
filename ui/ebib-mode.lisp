@@ -32,6 +32,72 @@
         (concatenate 'string (subseq text 0 (max 0 (- limit 3))) "...")
         text)))
 
+(defvar *ebib-columns*
+  '(:key :type :year :author :title)
+  "默认列表列；缓冲区/库设置可覆盖。")
+
+(defparameter *ebib-column-widths*
+  '((:key . 28) (:type . 12) (:year . 6) (:author . 24) (:title . 50)
+    (:journal . 24) (:tags . 20) (:status . 10) (:rating . 6) (:notes . 30)))
+
+(defun %column-width (column)
+  (or (cdr (assoc column *ebib-column-widths*)) 20))
+
+(defun %column-title (column)
+  (string-capitalize (string-downcase (symbol-name column))))
+
+(defun %column-value (entry column)
+  (case column
+    (:key (native:entry-key entry))
+    (:type (native:entry-type entry))
+    (:year (native:entry-year entry))
+    (:author (native:entry-author entry))
+    (:title (native:entry-title entry))
+    (:journal (native:entry-field-value entry "journal"))
+    (:booktitle (native:entry-field-value entry "booktitle"))
+    (:tags (format nil "~{~a~^,~}" (native:entry-tags entry)))
+    (:status (native:entry-status entry))
+    (:rating (let ((rating (native:entry-rating entry)))
+               (and rating (princ-to-string rating))))
+    (:notes (native:entry-notes entry))
+    (otherwise (native:entry-field-value entry
+                                         (string-downcase (symbol-name column))))))
+
+(defun %normalize-columns (columns)
+  (when columns
+    (let ((normalized
+            (remove-duplicates
+             (loop for column in columns
+                   for keyword = (etypecase column
+                                   (keyword column)
+                                   (symbol (intern (string-upcase (symbol-name column))
+                                                   :keyword))
+                                   (string (intern (string-upcase column) :keyword)))
+                   when (assoc keyword *ebib-column-widths*)
+                     collect keyword)
+             :test #'eq :from-end t)))
+      (when normalized normalized))))
+
+(defun %library-columns (library)
+  (and library (%normalize-columns (getf (native:library-settings library)
+                                         :columns))))
+
+(defun %effective-columns (buffer)
+  (or (buffer-local-value buffer :ebib-columns)
+      (%library-columns (ebib-current-library))
+      *ebib-columns*))
+
+(defun %tab-join (items)
+  (with-output-to-string (out)
+    (loop for item in items
+          for first = t then nil
+          unless first do (write-char #\Tab out)
+          do (princ item out))))
+
+(defun %entry-marked-p (buffer entry)
+  (let ((marks (buffer-local-value buffer :ebib-marks)))
+    (and marks (gethash (native:entry-id entry) marks) t)))
+
 (defun %sort-entries (entries order)
   (if (eq order :file)
       entries
@@ -51,25 +117,24 @@
                (t (native:all-entries database :all t))))
            (entries (%sort-entries entries order)))
       (setf (buffer-local-value buffer :ebib-entries) entries)
-      (let ((text
-              (with-output-to-string (out)
-                (format out "Key~cType~cYear~cAuthor~cTitle~%"
-                        #\Tab #\Tab #\Tab #\Tab)
-                (dolist (entry entries)
-                  (format out "~a~c~a~c~a~c~a~c~a~%"
-                          (%one-line (native:entry-key entry) 28)
-                          #\Tab
-                          (%one-line (native:entry-type entry) 12)
-                          #\Tab
-                          (%one-line (native:entry-year entry) 6)
-                          #\Tab
-                          (%one-line (native:entry-author entry) 24)
-                          #\Tab
-                          (%one-line (native:entry-title entry) 50))))))
+      (let* ((columns (%effective-columns buffer))
+             (text
+               (with-output-to-string (out)
+                 (format out " ~a~%" (%tab-join (mapcar #'%column-title columns)))
+                 (dolist (entry entries)
+                   (format out "~c~a~%"
+                           (if (%entry-marked-p buffer entry) #\* #\Space)
+                           (%tab-join
+                            (mapcar (lambda (column)
+                                      (%one-line (%column-value entry column)
+                                                 (%column-width column)))
+                                    columns)))))))
         (set-buffer-text buffer text :line (if entries 1 0)))
       (setf (base:buffer-read-only-p buffer) t)
-      (mini:display-message "Ebib：~d 条~@[（过滤：~a）~]"
-                            (length entries) filter)
+      (let ((marked (buffer-local-value buffer :ebib-marks)))
+        (mini:display-message "Ebib：~d 条~@[（过滤：~a）~]~@[（标记 ~d）~]"
+                              (length entries) filter
+                              (and marked (hash-table-count marked))))
       entries)))
 
 (defun ebib-refresh-buffer (&optional (buffer (find-ebib-buffer)))

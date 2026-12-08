@@ -76,6 +76,139 @@
            (mini:display-message "保存失败：~a" condition)
            nil))))))
 
+;;; ---------------------------------------------------------------------------
+;;; NL1.5：标记、元数据、批量、虚拟库、列
+;;; ---------------------------------------------------------------------------
+
+(defun ebib-marks (buffer)
+  (or (buffer-local-value buffer :ebib-marks)
+      (setf (buffer-local-value buffer :ebib-marks)
+            (make-hash-table :test #'equal))))
+
+(defun ebib-marked-entries (&optional (buffer (find-ebib-buffer)))
+  "标记的条目；没有标记时退回当前条目（批量命令对单条也适用）。"
+  (when buffer
+    (let* ((entries (buffer-local-value buffer :ebib-entries))
+           (marks (buffer-local-value buffer :ebib-marks))
+           (marked (and marks
+                        (remove-if-not
+                         (lambda (entry) (gethash (native:entry-id entry) marks))
+                         entries))))
+      (or (and marked (plusp (length marked)) marked)
+          (let ((current (current-ebib-entry buffer)))
+            (and current (list current)))))))
+
+(defun ebib-toggle-mark (&optional (buffer (current-buffer)))
+  (let ((entry (and buffer (current-ebib-entry buffer))))
+    (unless entry
+      (mini:display-message "光标下没有条目")
+      (return-from ebib-toggle-mark nil))
+    (let* ((marks (ebib-marks buffer))
+           (id (native:entry-id entry)))
+      (if (gethash id marks)
+          (remhash id marks)
+          (setf (gethash id marks) entry))
+      (refresh-ebib-buffer buffer)
+      (mini:display-message "~a ~a"
+                            (if (gethash id (ebib-marks buffer)) "已标记" "取消标记")
+                            (native:entry-key entry))
+      t)))
+
+(defun ebib-clear-marks (&optional (buffer (find-ebib-buffer)))
+  (when (and buffer (buffer-local-value buffer :ebib-marks))
+    (clrhash (buffer-local-value buffer :ebib-marks))
+    (refresh-ebib-buffer buffer)
+    (mini:display-message "已清除标记")
+    t))
+
+(defun ebib-batch-apply (function label)
+  (let ((entries (ebib-marked-entries)))
+    (unless entries
+      (mini:display-message "没有条目")
+      (return-from ebib-batch-apply nil))
+    (dolist (entry entries)
+      (funcall function entry))
+    (refresh-ebib-buffer)
+    (mini:display-message "~a：~d 条（s 保存库）" label (length entries))
+    (length entries)))
+
+(defun ebib-batch-add-tag (tag)
+  (ebib-batch-apply (lambda (entry) (native:add-entry-tag entry tag))
+                    (format nil "加标签 ~a" tag)))
+
+(defun ebib-batch-remove-tag (tag)
+  (ebib-batch-apply (lambda (entry) (native:remove-entry-tag entry tag))
+                    (format nil "去标签 ~a" tag)))
+
+(defun ebib-batch-set-status (status)
+  (ebib-batch-apply (lambda (entry) (native:set-entry-status entry status))
+                    (format nil "状态 ~a" status)))
+
+(defun ebib-batch-set-rating (rating)
+  (ebib-batch-apply (lambda (entry) (native:set-entry-rating entry rating))
+                    (format nil "评分 ~a" rating)))
+
+(defun ebib-batch-set-notes (text)
+  (ebib-batch-apply (lambda (entry) (native:set-entry-notes entry text))
+                    "改 notes"))
+
+(defun ebib-batch-add-attachment (path)
+  (ebib-batch-apply (lambda (entry)
+                      (native:add-attachment entry path
+                                             :kind (or (pathname-type path) "file")))
+                    (format nil "附件 ~a" (file-namestring path))))
+
+(defun ebib-save-virtual-library (name query &key sort)
+  (let ((library (ebib-current-library)))
+    (unless library
+      (mini:display-message "没有库")
+      (return-from ebib-save-virtual-library nil))
+    (native:save-search library name query :sort sort)
+    (mini:display-message "虚拟库 ~a = ~a（s 保存）" name query)
+    name))
+
+(defun ebib-apply-virtual-library (name &optional (buffer (find-ebib-buffer)))
+  (let* ((library (ebib-current-library))
+         (search (and library
+                      (find name (native:saved-searches library)
+                            :key (lambda (item) (getf item :name))
+                            :test #'string=))))
+    (cond
+      ((null search)
+       (mini:display-message "没有虚拟库：~a" name)
+       nil)
+      ((null buffer) nil)
+      (t
+       (setf (buffer-local-value buffer :ebib-filter) (getf search :query))
+       (let ((sort (first (getf search :sort))))
+         (when sort
+           (setf (buffer-local-value buffer :ebib-sort)
+                 (intern (string-upcase (string sort)) :keyword))))
+       (refresh-ebib-buffer buffer)
+       (mini:display-message "虚拟库 ~a：~a" name (getf search :query))
+       t))))
+
+(defun ebib-virtual-libraries (&optional (library (ebib-current-library)))
+  (and library (mapcar (lambda (item) (getf item :name))
+                       (native:saved-searches library))))
+
+(defun ebib-set-columns (columns &optional (buffer (find-ebib-buffer)))
+  "设置列表列（列关键字列表）；同时写进库设置，下次打开沿用。"
+  (let ((normalized (%normalize-columns columns)))
+    (unless normalized
+      (mini:display-message "没有有效列")
+      (return-from ebib-set-columns nil))
+    (when buffer
+      (setf (buffer-local-value buffer :ebib-columns) normalized))
+    (let ((library (ebib-current-library)))
+      (when library
+        (setf (getf (native:library-settings library) :columns)
+              (mapcar (lambda (column) (string-downcase (symbol-name column)))
+                      normalized))
+        (setf (native:library-dirty-p library) t)))
+    (when buffer (refresh-ebib-buffer buffer))
+    normalized))
+
 (defun ebib-insertion-target ()
   "The *Ebib* buffer's insertion target: (values buffer session)."
   (let ((buffer (find-ebib-buffer)))
@@ -411,6 +544,136 @@
        (eikonal.editor.api:show-buffer target)))))
 
 ;;; ---------------------------------------------------------------------------
+;;; NL1.5 list commands: marks / metadata / batch / virtual libraries / columns
+;;; ---------------------------------------------------------------------------
+
+(define-command (com-ebib-mark :name "Ebib mark entry" :command-table ebib-table) ()
+  (ebib-toggle-mark (current-buffer)))
+
+(define-command (com-ebib-unmark-all :name "Ebib clear marks" :command-table ebib-table) ()
+  (ebib-clear-marks (current-buffer)))
+
+(define-command (com-ebib-add-tag :name "Ebib add tag" :command-table ebib-table) ()
+  (let ((buffer (current-buffer)))
+    (multiple-value-bind (tag cancelled-p)
+        (read-minibuffer-line
+         (clim:frame-standard-input clim:*application-frame*)
+         "标签：" :completions
+         (let ((tags '()))
+           (dolist (entry (ebib-marked-entries buffer))
+             (dolist (tag (native:entry-tags entry))
+               (pushnew tag tags :test #'string-equal)))
+           tags))
+      (unless cancelled-p
+        (let ((tag (and tag (string-trim '(#\Space #\Tab) tag))))
+          (when (and tag (plusp (length tag)))
+            (ebib-batch-add-tag tag)))))))
+
+(define-command (com-ebib-remove-tag :name "Ebib remove tag" :command-table ebib-table) ()
+  (let ((buffer (current-buffer)))
+    (multiple-value-bind (tag cancelled-p)
+        (read-minibuffer-line
+         (clim:frame-standard-input clim:*application-frame*)
+         "去掉标签：" :completions
+         (let ((tags '()))
+           (dolist (entry (ebib-marked-entries buffer))
+             (dolist (tag (native:entry-tags entry))
+               (pushnew tag tags :test #'string-equal)))
+           tags))
+      (unless cancelled-p
+        (let ((tag (and tag (string-trim '(#\Space #\Tab) tag))))
+          (when (and tag (plusp (length tag)))
+            (ebib-batch-remove-tag tag)))))))
+
+(define-command (com-ebib-set-status :name "Ebib set status" :command-table ebib-table) ()
+  (multiple-value-bind (status cancelled-p)
+      (read-minibuffer-line
+       (clim:frame-standard-input clim:*application-frame*)
+       "状态（unread/reading/read/skimmed）：" :default "read"
+       :completions '("unread" "reading" "read" "skimmed"))
+    (unless cancelled-p
+      (let ((status (and status (string-trim '(#\Space #\Tab) status))))
+        (when (and status (plusp (length status)))
+          (ebib-batch-set-status (string-downcase status)))))))
+
+(define-command (com-ebib-set-rating :name "Ebib set rating" :command-table ebib-table) ()
+  (multiple-value-bind (rating cancelled-p)
+      (read-minibuffer-line
+       (clim:frame-standard-input clim:*application-frame*)
+       "评分（1–5，0 清除）：" :default "5"
+       :completions '("1" "2" "3" "4" "5" "0"))
+    (unless cancelled-p
+      (let ((rating (ignore-errors (parse-integer (or rating "") :junk-allowed t))))
+        (if (and rating (<= 0 rating 5))
+            (ebib-batch-set-rating rating)
+            (mini:display-message "评分要是 0–5"))))))
+
+(define-command (com-ebib-notes :name "Ebib set notes" :command-table ebib-table) ()
+  (multiple-value-bind (text cancelled-p)
+      (read-minibuffer-line
+       (clim:frame-standard-input clim:*application-frame*)
+       "Notes（空 = 清除）：")
+    (unless cancelled-p
+      (ebib-batch-set-notes (or text "")))))
+
+(define-command (com-ebib-attach :name "Ebib attach file" :command-table ebib-table) ()
+  (let ((path (ebib-read-path "附件路径：")))
+    (when path
+      (ebib-batch-add-attachment path))))
+
+(define-command (com-ebib-save-search :name "Ebib save virtual library" :command-table ebib-table) ()
+  (let* ((buffer (current-buffer))
+         (filter (or (buffer-local-value buffer :ebib-filter) "")))
+    (multiple-value-bind (name cancelled-p)
+        (read-minibuffer-line
+         (clim:frame-standard-input clim:*application-frame*)
+         "虚拟库名：" :default (if (plusp (length filter)) filter "all"))
+      (unless cancelled-p
+        (multiple-value-bind (query cancelled-p2)
+            (read-minibuffer-line
+             (clim:frame-standard-input clim:*application-frame*)
+             "过滤条：" :default filter)
+          (unless cancelled-p2
+            (let ((name (and name (string-trim '(#\Space #\Tab) name)))
+                  (query (or query "")))
+              (when (and name (plusp (length name)))
+                (ebib-save-virtual-library
+                 name query
+                 :sort (list (string-downcase
+                              (symbol-name (or (buffer-local-value buffer :ebib-sort)
+                                               :file)))))))))))))
+
+(define-command (com-ebib-apply-search :name "Ebib apply virtual library" :command-table ebib-table) ()
+  (multiple-value-bind (name cancelled-p)
+      (read-minibuffer-line
+       (clim:frame-standard-input clim:*application-frame*)
+       "虚拟库：" :completions (ebib-virtual-libraries))
+    (unless cancelled-p
+      (let ((name (and name (string-trim '(#\Space #\Tab) name))))
+        (when (and name (plusp (length name)))
+          (ebib-apply-virtual-library name (current-buffer)))))))
+
+(define-command (com-ebib-columns :name "Ebib columns" :command-table ebib-table) ()
+  (let* ((buffer (current-buffer))
+         (current (%effective-columns buffer)))
+    (multiple-value-bind (input cancelled-p)
+        (read-minibuffer-line
+         (clim:frame-standard-input clim:*application-frame*)
+         "列（逗号分隔：key,type,year,author,title,journal,tags,status,rating,notes）："
+         :default (format nil "~{~a~^,~}"
+                          (mapcar (lambda (column)
+                                    (string-downcase (symbol-name column)))
+                                  current))
+         :completions '("key" "type" "year" "author" "title" "journal"
+                        "tags" "status" "rating" "notes"))
+      (unless cancelled-p
+        (let ((columns (loop for item in (uiop:split-string (or input "") :separator '(#\,))
+                             for name = (string-trim '(#\Space #\Tab) item)
+                             when (plusp (length name))
+                               collect (intern (string-upcase name) :keyword))))
+          (ebib-set-columns columns buffer))))))
+
+;;; ---------------------------------------------------------------------------
 ;;; Entry editor commands
 ;;; ---------------------------------------------------------------------------
 
@@ -439,6 +702,17 @@
 (bind-key 'ebib-table '(#\n) 'com-ebib-next)
 (bind-key 'ebib-table '(#\p) 'com-ebib-previous)
 (bind-key 'ebib-table '(#\q) 'com-ebib-quit)
+(bind-key 'ebib-table '(#\m) 'com-ebib-mark)
+(bind-key 'ebib-table '(#\M) 'com-ebib-unmark-all)
+(bind-key 'ebib-table '(#\+) 'com-ebib-add-tag)
+(bind-key 'ebib-table '(#\-) 'com-ebib-remove-tag)
+(bind-key 'ebib-table '(#\!) 'com-ebib-set-status)
+(bind-key 'ebib-table '(#\#) 'com-ebib-set-rating)
+(bind-key 'ebib-table '(#\N) 'com-ebib-notes)
+(bind-key 'ebib-table '(#\A) 'com-ebib-attach)
+(bind-key 'ebib-table '(#\v) 'com-ebib-save-search)
+(bind-key 'ebib-table '(#\V) 'com-ebib-apply-search)
+(bind-key 'ebib-table '(#\C) 'com-ebib-columns)
 
 (bind-key 'ebib-entry-table '((#\c :control) (#\c :control))
           'com-ebib-entry-commit)

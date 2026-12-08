@@ -140,6 +140,98 @@
                          eikonal.ebib.ui:*ebib-database*))))))
 
 ;;; ---------------------------------------------------------------------------
+;;; NL1.5：标记 / 批量元数据 / 虚拟库 / 列
+;;; ---------------------------------------------------------------------------
+
+(let ((eikonal.clim:*application-frame* *frame*))
+  (let ((buffer (eikonal.ebib.ui:ebib)))
+    (eikonal.ebib.ui:refresh-ebib-buffer buffer)
+    (let ((first-entry (eikonal.ebib.ui:current-ebib-entry buffer)))
+      (eikonal.ebib.ui::ebib-toggle-mark buffer)
+      (eikonal.ebib.ui::ebib-move-list-cursor buffer 2)
+      (let ((second-entry (eikonal.ebib.ui:current-ebib-entry buffer)))
+        (eikonal.ebib.ui::ebib-toggle-mark buffer)
+        (let ((marked (eikonal.ebib.ui::ebib-marked-entries buffer)))
+          (check "marks: two entries marked" (= 2 (length marked)))
+          (check "marks: marked entries are the first two"
+                 (and (member first-entry marked :test #'eq)
+                      (member second-entry marked :test #'eq)))
+          (check "batch tag"
+                 (progn (eikonal.ebib.ui::ebib-batch-add-tag "batch-tag")
+                        (every (lambda (entry)
+                                 (member "batch-tag" (ebib.native:entry-tags entry)
+                                         :test #'string=))
+                               marked)))
+          (check "batch status"
+                 (progn (eikonal.ebib.ui::ebib-batch-set-status "reading")
+                        (every (lambda (entry)
+                                 (string= "reading" (ebib.native:entry-status entry)))
+                               marked)))
+          (check "batch rating"
+                 (progn (eikonal.ebib.ui::ebib-batch-set-rating 4)
+                        (every (lambda (entry)
+                                 (= 4 (ebib.native:entry-rating entry)))
+                               marked)))
+          (check "batch notes"
+                 (progn (eikonal.ebib.ui::ebib-batch-set-notes "batch note")
+                        (every (lambda (entry)
+                                 (string= "batch note" (ebib.native:entry-notes entry)))
+                               marked)))
+          (let ((attachment (merge-pathnames "_test-state/batch-attachment.txt"
+                                             *ebib-root*)))
+            (with-open-file (out attachment :direction :output
+                                          :if-exists :supersede)
+              (write-string "attachment" out))
+            (check "batch attachment"
+                   (progn (eikonal.ebib.ui::ebib-batch-add-attachment attachment)
+                          (every (lambda (entry)
+                                   (find (namestring attachment)
+                                         (ebib.native:entry-attachments entry)
+                                         :key (lambda (attachment)
+                                                (namestring
+                                                 (ebib.native:attachment-path
+                                                  attachment)))
+                                         :test #'string=))
+                                 marked))))
+          ;; 虚拟库：保存当前筛选（标记的两条）并应用
+          (eikonal.ebib.ui::ebib-save-virtual-library "batch-view" "tag:batch-tag"
+                                                      :sort '("year"))
+          (check "virtual library saved"
+                 (member "batch-view" (eikonal.ebib.ui::ebib-virtual-libraries)
+                         :test #'string=))
+          (eikonal.ebib.ui::ebib-apply-virtual-library "batch-view" buffer)
+          (check "virtual library applies filter"
+                 (string= "tag:batch-tag"
+                          (eikonal.editor.api:buffer-local-value buffer :ebib-filter)))
+          (check "virtual library applies sort"
+                 (eq :year (eikonal.editor.api:buffer-local-value buffer :ebib-sort)))
+          (check "virtual library list has the two marked entries"
+                 (and (search (ebib.native:entry-key first-entry)
+                              (eikonal.editor.api:buffer-text buffer))
+                      (search (ebib.native:entry-key second-entry)
+                              (eikonal.editor.api:buffer-text buffer))))
+          ;; 列配置
+          (check "columns: key + title"
+                 (progn (eikonal.ebib.ui::ebib-set-columns '(:key :title) buffer)
+                        (let ((text (eikonal.editor.api:buffer-text buffer)))
+                          (and (search "Key" text)
+                               (search "Title" text)
+                               (not (search "Type" text))))))
+          (check "columns persist in library settings"
+                 (equal '("key" "title")
+                        (getf (ebib.native:library-settings
+                               (eikonal.ebib.ui::ebib-current-library))
+                              :columns)))
+          (check "clear marks"
+                 (progn (eikonal.ebib.ui::ebib-clear-marks buffer)
+                        (zerop (hash-table-count
+                                (eikonal.editor.api:buffer-local-value
+                                 buffer :ebib-marks)))))
+          (setf (eikonal.editor.api:buffer-local-value buffer :ebib-filter) nil)
+          (setf (eikonal.editor.api:buffer-local-value buffer :ebib-columns) nil)
+          (eikonal.ebib.ui:refresh-ebib-buffer buffer))))))
+
+;;; ---------------------------------------------------------------------------
 ;;; CB1：真实 frame 里的引用对象（插入 → 保存 → 重开 → 打开条目）
 ;;; ---------------------------------------------------------------------------
 
