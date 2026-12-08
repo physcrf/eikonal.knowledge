@@ -16,7 +16,7 @@
    (#:base #:eikonal.base)
    (#:frame #:eikonal.esclados.frame)
    (#:mini #:eikonal.clim.esa.minibuffer)
-   (#:utils #:eikonal.esclados.utils))
+   (#:utils #:eikonal.clim.esa.utils))
   (:export
    #:ebib
    #:ebib-open
