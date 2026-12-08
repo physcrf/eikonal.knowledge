@@ -14,7 +14,7 @@
    (#:editor #:eikonal.editor.base)
    (#:edit #:eikonal.text.editing)
    (#:base #:eikonal.base)
-   (#:frame #:eikonal.esclados.frame)
+   (#:frame #:eikonal.clim.esa.frame)
    (#:mini #:eikonal.clim.esa.minibuffer)
    (#:utils #:eikonal.clim.esa.utils))
   (:export
