@@ -7,6 +7,8 @@
   :description "Ebib UI (database list, entry editor, citation insertion)"
   :version "1.0.0"
   :depends-on ("eikonal.ebib"
+               ;; NL1.4：UI 读取原生库；.bib 打开走可选导入器。
+               "eikonal.ebib.bib"
                "eikonal.ebib.page"
                "eikonal.api"
                "eikonal.editor.api"

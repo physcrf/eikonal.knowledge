@@ -29,7 +29,7 @@
   (check-type text string)
   (let* ((file (ebib:parse-bib-text text))
          (entries
-           (loop for entry in (reverse (ebib:bib-file-entries file))
+           (loop for entry in (ebib:bib-file-entries file)
                  collect (make-bibtex-entry
                           (string-downcase (ebib:bib-entry-type entry))
                           (ebib:bib-entry-key entry)

@@ -1,4 +1,4 @@
-;;;; eikonal.ebib.ui — the entry editor (ebib-entry-mode).
+;;;; eikonal.ebib.ui — the entry editor (ebib-entry-mode), native model (NL1.4).
 (cl:in-package #:eikonal.ebib.ui)
 
 (defvar ebib-entry-mode)
@@ -15,12 +15,12 @@
 (defun entry-editor-text (entry)
   (with-output-to-string (out)
     (format out "Key: ~a~%Type: ~a~%~%"
-            (core:bib-entry-key entry)
-            (core:bib-entry-type entry))
-    (dolist (field (core:bib-entry-fields entry))
+            (native:entry-key entry)
+            (native:entry-type entry))
+    (dolist (field (native:entry-fields entry))
       (format out "~a: ~a~%"
-              (core:bib-field-name field)
-              (%entry-value-text (core:bib-field-value field))))))
+              (native:field-name field)
+              (%entry-value-text (native:field-value field))))))
 
 (defun %entry-lines (text)
   (let ((lines '())
@@ -41,7 +41,7 @@
   "Parse the Key/Type/field text used by ebib-entry-mode.
 
 Returns (VALUES KEY TYPE FIELDS), FIELDS being an ordered alist.  A line indented
-with whitespace continues the previous field's value, so braced multi-line values
+with whitespace continues the previous field's value, so multi-line values
 survive a round trip through the editor."
   (let ((key nil)
         (type nil)
@@ -80,9 +80,7 @@ survive a round trip through the editor."
   "Apply BUFFER's text to its entry, refresh the list, and close the editor."
   (let* ((entry (buffer-local-value buffer :ebib-entry))
          (list-buffer (buffer-local-value buffer :ebib-list-buffer))
-         (database (and entry
-                        (core:bib-entry-file entry)
-                        (core:bib-file-database (core:bib-entry-file entry)))))
+         (library (and entry (native:entry-library entry))))
     (unless entry
       (mini:display-message "这块缓冲区没有对应的条目")
       (return-from commit-entry-buffer nil))
@@ -91,22 +89,24 @@ survive a round trip through the editor."
       (when (or (null key) (zerop (length key)))
         (mini:display-message "Key 不能为空")
         (return-from commit-entry-buffer nil))
-      (when (and (not (string= key (core:bib-entry-key entry)))
-                 database
-                 (core:find-entry database key :all t))
+      (when (and library
+                 (not (string= key (native:entry-key entry)))
+                 (native:find-entry library key))
         (mini:display-message "Key ~a 已存在" key)
         (return-from commit-entry-buffer nil))
       (handler-case
           (progn
-            (when (not (string= key (core:bib-entry-key entry)))
-              (core:rename-entry-key entry key :database database))
-            (core:set-entry-type entry type)
-            (core:set-entry-fields entry fields)
+            (when (not (string= key (native:entry-key entry)))
+              (native:rename-entry-key entry key))
+            (native:set-entry-type entry type)
+            (native:set-entry-fields entry fields)
+            (when library
+              (setf (native:library-dirty-p library) t))
             (when list-buffer
               (eikonal.editor.api:show-buffer list-buffer)
               (refresh-ebib-buffer list-buffer))
             (eikonal.editor.api:close-buffer buffer)
-            (mini:display-message "已提交条目 ~a" key)
+            (mini:display-message "已提交条目 ~a（s 保存库）" key)
             t)
         (error (condition)
           (mini:display-message "提交失败：~a" condition)
@@ -124,7 +124,7 @@ survive a round trip through the editor."
 (defun open-entry-buffer (entry &key list-buffer)
   (let* ((frame clim:*application-frame*)
          (name (eikonal.editor.api:unique-buffer-name
-                frame (format nil "*Ebib Entry: ~a*" (core:bib-entry-key entry))))
+                frame (format nil "*Ebib Entry: ~a*" (native:entry-key entry))))
          (buffer (eikonal.base:make-empty-text-buffer)))
     (setf (utils:name buffer) name)
     (setf (buffer-local-value buffer :ebib-entry) entry
@@ -136,7 +136,7 @@ survive a round trip through the editor."
     (eikonal.editor.api:show-buffer buffer)
     (set-buffer-text buffer (entry-editor-text entry) :line 3)
     (mini:display-message "编辑 ~a：C-c C-c 提交，C-c C-k 取消"
-                          (core:bib-entry-key entry))
+                          (native:entry-key entry))
     buffer))
 
 (clim:define-command-table ebib-entry-table

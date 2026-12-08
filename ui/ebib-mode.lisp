@@ -1,7 +1,10 @@
-;;;; eikonal.ebib.ui — the database list buffer (ebib-mode).
+;;;; eikonal.ebib.ui — the database list buffer (ebib-mode), native model (NL1.4).
 (cl:in-package #:eikonal.ebib.ui)
 
 (defvar ebib-mode)
+
+(defvar *ebib-database* nil
+  "当前 UI 的 native database；`ebib` 第一次打开时创建。")
 
 ;;; ---------------------------------------------------------------------------
 ;;; Buffer helpers
@@ -30,26 +33,22 @@
         text)))
 
 (defun %sort-entries (entries order)
-  (let ((key (ecase order
-               (:file (lambda (entry) (declare (ignore entry)) ""))
-               (:key #'core:bib-entry-key)
-               (:type #'core:bib-entry-type)
-               (:year (lambda (entry) (or (core:entry-year entry) "")))
-               (:author (lambda (entry) (or (core:entry-author entry) "")))
-               (:title (lambda (entry) (or (core:entry-title entry) ""))))))
-    (if (eq order :file)
-        entries
-        (sort (copy-list entries) #'string-lessp :key key))))
+  (if (eq order :file)
+      entries
+      (native:sort-entries entries (list (string-downcase (symbol-name order))))))
 
 (defun refresh-ebib-buffer (&optional (buffer (find-ebib-buffer)))
-  "Rebuild BUFFER's list from the current database, filter and sort order."
+  "Rebuild BUFFER's list from the native database, filter and sort order."
   (when buffer
-    (let* ((database core:*default-database*)
+    (let* ((database *ebib-database*)
            (filter (buffer-local-value buffer :ebib-filter))
            (order (or (buffer-local-value buffer :ebib-sort) :file))
-           (entries (if (and database filter (plusp (length filter)))
-                        (core:find-entries database :query filter)
-                        (and database (core:all-entries database))))
+           (entries
+             (cond
+               ((null database) '())
+               ((and filter (plusp (length filter)))
+                (native:find-entries database :query filter :all t))
+               (t (native:all-entries database :all t))))
            (entries (%sort-entries entries order)))
       (setf (buffer-local-value buffer :ebib-entries) entries)
       (let ((text
@@ -58,15 +57,15 @@
                         #\Tab #\Tab #\Tab #\Tab)
                 (dolist (entry entries)
                   (format out "~a~c~a~c~a~c~a~c~a~%"
-                          (%one-line (core:bib-entry-key entry) 28)
+                          (%one-line (native:entry-key entry) 28)
                           #\Tab
-                          (%one-line (core:bib-entry-type entry) 12)
+                          (%one-line (native:entry-type entry) 12)
                           #\Tab
-                          (%one-line (core:entry-year entry) 6)
+                          (%one-line (native:entry-year entry) 6)
                           #\Tab
-                          (%one-line (core:entry-author entry) 24)
+                          (%one-line (native:entry-author entry) 24)
                           #\Tab
-                          (%one-line (core:entry-title entry) 50))))))
+                          (%one-line (native:entry-title entry) 50))))))
         (set-buffer-text buffer text :line (if entries 1 0)))
       (setf (base:buffer-read-only-p buffer) t)
       (mini:display-message "Ebib：~d 条~@[（过滤：~a）~]"
@@ -98,37 +97,51 @@
         (unless (zerop (length line))
           (uiop:parse-native-namestring line))))))
 
+(defun %extension (path)
+  (string-downcase (or (pathname-type path) "")))
+
 (defun ebib-load-file (path)
-  "Load PATH into the default ebib database.  Returns the database or NIL."
-  (let ((database (or core:*default-database* (core:make-bib-database))))
+  "Load PATH into *EBIB-DATABASE*。
+
+`.ebib` 直接打开；`.bib` 经 `eikonal.ebib.bib` 导入成一个 transient 库（s 会
+要求另存为 `.ebib`，源文件不动）。返回 database 或 NIL。"
+  (let* ((path (pathname path))
+         (database (or *ebib-database*
+                       (setf *ebib-database* (native:make-database)))))
     (handler-case
-        (progn
-          (core:load-file database path)
-          (setf core:*default-database* database)
-          (mini:display-message "Ebib 已加载：~a" (namestring path))
+        (let ((library
+                (cond
+                  ((string= (%extension path) "ebib")
+                   (native:open-library database path))
+                  ((string= (%extension path) "bib")
+                   (let ((library (native:make-library
+                                   :name (pathname-name path))))
+                     (bib:import-bibtex database path :into library)
+                     (setf (native:library-transient-p library) t
+                           (native:library-read-only-p library) nil)
+                     (native:register-library database library)
+                     library))
+                  (t (error "只支持 .ebib / .bib：~a" path)))))
+          (setf *ebib-database* database)
+          (mini:display-message "Ebib 已加载：~a（~a 条）"
+                                (namestring path)
+                                (length (native:library-entries library)))
           database)
       (error (condition)
         (mini:display-message "Ebib 打不开 ~a：~a" (namestring path) condition)
         nil))))
 
 (defun ensure-ebib-database ()
-  "确保有个能用的数据库：默认 bib 文件（CORE:DEFAULT-BIB-FILE-PATHNAME）优先，
-没有默认或默认文件不在时再问路径。"
-  (let ((database core:*default-database*))
-    (unless (and database (core:database-files database))
-      (let ((path (or (core:default-bib-file-pathname)
-                      (ebib-read-path "BibTeX 文件："))))
+  "确保有个能用的 database；没有就问一个 .ebib/.bib 路径。"
+  (let ((database *ebib-database*))
+    (unless (and database (native:database-libraries database))
+      (let ((path (ebib-read-path "文献库（.ebib / .bib）：")))
         (when path
           (setf database (ebib-load-file path)))))
-    database))
+    (or *ebib-database* database)))
 
 (defun ebib-show-list (&key for-insertion)
-  "Open the *Ebib* database list (M-x ebib).
-
-FOR-INSERTION remembers the current editor target as the citation insertion
-target.  A text buffer is the old behaviour; a `.eikon` page has no buffer, so
-its document session is remembered instead (CB1).  Returns the list buffer, or
-NIL when no database could be opened."
+  "Open the *Ebib* database list (M-x ebib)."
   (let ((database (ensure-ebib-database)))
     (unless database
       (return-from ebib-show-list nil))

@@ -19,18 +19,38 @@ eikon: only this hook is shared.")
 (defvar *citation-database* nil
   "显示/解析时绑定的书级数据库；NIL 时用 ebib 的 *DEFAULT-DATABASE*。")
 
+(defvar *citation-entry-resolver* nil
+  "Optional (KEY) -> entry/plist/NIL installed by the UI (NL1.4).
+
+The native library returns a plist `(:summary 'Knuth 1984')` (or the entry's
+key/title/author/year); the default path keeps the v1 `EBIB` database lookup.
+A non-NIL plist entry's `:summary` is used for author-year labels.")
+
 (defun citation-key-entry (key &optional database)
-  "KEY 的条目；DATABASE 优先，其次 *CITATION-DATABASE*，再退会话默认库。"
-  (let ((database (or database *citation-database* core:*default-database*)))
-    (and database (core:find-entry database key))))
+  "KEY 的条目；DATABASE 优先，其次 *CITATION-DATABASE*，再退会话默认库。
+
+装了 `*CITATION-ENTRY-RESOLVER*` 时由它回答（原生库不构造 v1 entry）。"
+  (if *citation-entry-resolver*
+      (funcall *citation-entry-resolver* key)
+      (let ((database (or database *citation-database* core:*default-database*)))
+        (and database (core:find-entry database key)))))
+
+(defun citation-entry-summary (key &optional database)
+  "KEY 的 author-year 标签；兼容 v1 entry 与 resolver 的 plist。"
+  (let ((entry (citation-key-entry key database)))
+    (cond
+      ((null entry) nil)
+      ((consp entry) (or (getf entry :summary)
+                         (format nil "~@[~a~]~@[ ~a~]"
+                                 (getf entry :author) (getf entry :year))))
+      (t (core:entry-summary entry)))))
 
 (defun citation-entry-label (key &optional database)
   "KEY 的 author-year 标签（`Knuth 1984` / `Knuth et al. 1984`）；缺库/缺 key 时 NIL。
 
-复用 ebib 核心公开的 ENTRY-SUMMARY：它是唯一的 author-year 规则来源，页面层不再
-另写一份 family-name 启发式，免得显示与 ebib 列表/导出各说一套。"
-  (let ((entry (citation-key-entry key database)))
-    (and entry (core:entry-summary entry))))
+复用 ebib 核心公开的 ENTRY-SUMMARY（v1）或原生 resolver 的 `:SUMMARY`：页面层
+不另写一份 family-name 启发式，免得显示与 ebib 列表/导出各说一套。"
+  (citation-entry-summary key database))
 
 (defun citation-missing-keys (object)
   "OBJECT 里在它的数据库（或会话默认库）查不到的 key（有序）。"

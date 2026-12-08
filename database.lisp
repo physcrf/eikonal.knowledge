@@ -11,6 +11,12 @@
   (let ((truename (ignore-errors (truename path))))
     (namestring (or truename path))))
 
+(defun %library-registry-key (library)
+  "内存库没有路径：用它自己的 id 造一个注册键（导入/新建后先编辑、后另存）。"
+  (if (library-path library)
+      (%library-key (library-path library))
+      (format nil "memory:~a" (library-id library))))
+
 (defun default-library (database)
   (database-default-library database))
 
@@ -18,7 +24,7 @@
   (gethash (%library-key path) (database-library-index database)))
 
 (defun %register-library (database library)
-  (let ((key (%library-key (library-path library))))
+  (let ((key (%library-registry-key library)))
     (setf (library-database library) database)
     (setf (gethash key (database-library-index database)) library)
     (unless (member library (database-libraries database) :test #'eq)
@@ -27,6 +33,10 @@
     (unless (database-default-library database)
       (setf (database-default-library database) library))
     library))
+
+(defun register-library (database library)
+  "把已构造的 library 注册进 DATABASE（导入/打开后调用）。"
+  (%register-library database library))
 
 (defun create-library (first &rest rest)
   "两种入口：`(create-library database path &key name id)`（注册进 DATABASE）或
@@ -66,7 +76,7 @@ IF-LOADED：`:reuse`（默认）返回已开的库，`:reload` 重读，`:error`
     (when database
       (setf (database-libraries database)
             (remove library (database-libraries database) :test #'eq))
-      (remhash (%library-key (library-path library))
+      (remhash (%library-registry-key library)
                (database-library-index database))
       (when (eq (database-default-library database) library)
         (setf (database-default-library database)

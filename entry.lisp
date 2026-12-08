@@ -224,6 +224,33 @@ DATABASE 用于继承目标跨库查找（NIL 时只在 entry 自己的库里找
     (setf (library-dirty-p library) t)
     entry))
 
+(defun rename-entry-key (entry new-key &key (if-duplicate :error))
+  "改 citation key；旧 key 进 aliases，索引同步。
+
+IF-DUPLICATE：`:error`（默认）/`:suffix`（自动加 -N）。返回 entry。"
+  (check-type new-key string)
+  (unless (valid-entry-key-p new-key)
+    (error 'native-error :message (format nil "非法 entry key：~s" new-key)))
+  (let* ((library (entry-library entry))
+         (old-key (entry-key entry))
+         (existing (and library (find-entry library new-key)))
+         (final-key
+           (cond
+             ((or (null existing) (eq existing entry)) new-key)
+             ((eq if-duplicate :suffix)
+              (loop for index from 2
+                    for candidate = (format nil "~a-~d" new-key index)
+                    unless (find-entry library candidate)
+                      return candidate))
+             (t (error 'native-duplicate-key-error :key new-key)))))
+    (unless (string= old-key final-key)
+      (setf (entry-key entry) final-key)
+      (unless (member old-key (entry-aliases entry) :test #'string=)
+        (setf (entry-aliases entry)
+              (append (entry-aliases entry) (list old-key))))
+      (%touch-entry entry))
+    entry))
+
 (defun find-entry (library key)
   (and key (gethash key (library-key-index library))))
 

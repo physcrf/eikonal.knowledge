@@ -1,55 +1,96 @@
-;;;; eikonal.ebib.ui — commands.
+;;;; eikonal.ebib.ui — commands (native model, NL1.4).
 (cl:in-package #:eikonal.ebib.ui)
 
 ;;; ---------------------------------------------------------------------------
 ;;; Small helpers
 ;;; ---------------------------------------------------------------------------
 
-(defun ebib-current-file (&optional entry)
-  (let ((entry (or entry (current-ebib-entry))))
-    (or (and entry (core:bib-entry-file entry))
-        (first (core:database-files core:*default-database*)))))
+(defun %native-summary (entry)
+  "Author-year summary for citations: first surname (+ et al.) + year."
+  (let* ((author (native:entry-author entry))
+         (year (native:entry-year entry))
+         (surname (and author
+                       (string-trim '(#\Space #\Tab)
+                                    (subseq author 0 (or (position #\, author)
+                                                          (length author))))))
+         (many (and author (search " and " author))))
+    (cond
+      ((and surname year)
+       (format nil "~a~a ~a" surname (if many " et al." "") year))
+      (year (princ-to-string year))
+      (surname surname)
+      (t (native:entry-key entry)))))
 
-(defun ebib-save-current-file ()
-  (let ((file (ebib-current-file)))
-    (if (null file)
-        (mini:display-message "没有可保存的 .bib 文件")
-        (handler-case
-            (progn
-              (core:save-file core:*default-database* file)
-              (refresh-ebib-buffer)
-              (mini:display-message "已保存：~a" (namestring (core:bib-file-path file)))
-              t)
-          (error (condition)
-            (mini:display-message "保存失败：~a" condition)
-            nil)))))
+(defun native-citation-entry (key)
+  "Citation resolver for the native library: KEY -> plist (or NIL)."
+  (let ((entry (and *ebib-database*
+                    (native:find-entry *ebib-database* key :all t))))
+    (when entry
+      (list :key (native:entry-key entry)
+            :title (native:entry-title entry)
+            :author (native:entry-author entry)
+            :year (native:entry-year entry)
+            :summary (%native-summary entry)))))
+
+(setf eikonal.ebib.page:*citation-entry-resolver* #'native-citation-entry)
+
+(defun ebib-current-library (&optional entry)
+  (let ((entry (or entry (current-ebib-entry))))
+    (or (and entry (native:entry-library entry))
+        (and *ebib-database* (native:default-library *ebib-database*))
+        (and *ebib-database* (first (native:database-libraries *ebib-database*))))))
+
+(defun ebib-save-current-library ()
+  (let ((library (ebib-current-library)))
+    (cond
+      ((null library)
+       (mini:display-message "没有可保存的文献库"))
+      ((or (null (native:library-path library))
+           (native:library-transient-p library))
+       ;; `.bib` 导入的临时库 / 内存库：另存为 .ebib。
+       (let ((path (ebib-read-path
+                    "另存为 .ebib：" 
+                    :default (format nil "~a.ebib"
+                                     (native:library-name library)))))
+         (if (null path)
+             (mini:display-message "保存取消")
+             (handler-case
+                 (progn
+                   (native:save-library library :path path)
+                   (setf (native:library-transient-p library) nil)
+                   (refresh-ebib-buffer)
+                   (mini:display-message "已另存：~a" (namestring path))
+                   t)
+               (error (condition)
+                 (mini:display-message "保存失败：~a" condition)
+                 nil)))))
+      (t
+       (handler-case
+           (progn
+             (native:save-library library)
+             (refresh-ebib-buffer)
+             (mini:display-message "已保存：~a"
+                                   (namestring (native:library-path library)))
+             t)
+         (error (condition)
+           (mini:display-message "保存失败：~a" condition)
+           nil))))))
 
 (defun ebib-insertion-target ()
-  "The *Ebib* buffer's insertion target: (values buffer session).
-
-BUFFER is a text buffer target (the original behaviour); SESSION is a document
-session target, used when the citation request came from a `.eikon` page (the
-page has no buffer).  At most one of them is non-NIL."
+  "The *Ebib* buffer's insertion target: (values buffer session)."
   (let ((buffer (find-ebib-buffer)))
     (values (and buffer (buffer-local-value buffer :ebib-return-buffer))
             (and buffer (buffer-local-value buffer :ebib-return-session)))))
 
 (defun ebib-structured-citation-target-p (session)
-  "Can SESSION take a structured citation object?
-
-Only a writable tree document whose document model registered :citation —
-plain buffers keep the citation-backend text path, and an editor without the
-page system must not be handed an object it cannot serialise."
+  "Can SESSION take a structured citation object?"
   (and session
        (not (session-read-only-p session))
        (typep (session-document session) 'base:tree-document)
        (eikonal.document:document-object-kind-registered-p :citation)))
 
 (defun ebib-return-to-target (&optional (buffer (find-ebib-buffer)))
-  "Put the editor back on the remembered insertion target.
-
-A tree document target restores its session (and caret) to the main surface; a
-buffer target uses SHOW-BUFFER, exactly like the pre-CB1 path."
+  "Put the editor back on the remembered insertion target."
   (let* ((target (and buffer (buffer-local-value buffer :ebib-return-buffer)))
          (session (and buffer (buffer-local-value buffer :ebib-return-session)))
          (frame clim:*application-frame*))
@@ -66,7 +107,7 @@ buffer target uses SHOW-BUFFER, exactly like the pre-CB1 path."
 (defun ebib-insert-structured-citation (session entry)
   "Insert ENTRY's key as a citation object into the remembered tree SESSION."
   (let ((object (eikonal.ebib.page:make-citation
-                 :keys (list (core:bib-entry-key entry)))))
+                 :keys (list (native:entry-key entry)))))
     (eikonal.ebib.page:insert-citation-into-session session object)
     (ebib-return-to-target)
     (mini:display-message "已插入引用：~a"
@@ -110,7 +151,7 @@ buffer target uses SHOW-BUFFER, exactly like the pre-CB1 path."
                 (return-from ebib-insert-text-citation nil))
               (setf command (and input (plusp (length input)) input))))
           (let* ((request (core:make-citation-request
-                           :keys (list (core:bib-entry-key entry))
+                           :keys (list (native:entry-key entry))
                            :command command))
                  (text (core:format-citation backend request)))
             (eikonal.editor.api:show-buffer target)
@@ -119,10 +160,7 @@ buffer target uses SHOW-BUFFER, exactly like the pre-CB1 path."
             text))))))
 
 (defun ebib-insert-citation-for-entry (entry)
-  "Insert a citation for ENTRY at the remembered target.
-
-Two destinations: a writable tree document gets a structured citation object
-(no backend prompt); anything else keeps the citation-backend text insertion."
+  "Insert a citation for ENTRY at the remembered target."
   (unless entry
     (mini:display-message "当前行没有条目")
     (return-from ebib-insert-citation-for-entry nil))
@@ -148,16 +186,8 @@ Two destinations: a writable tree document gets a structured citation object
     (when target
       (ebib-move-list-cursor buffer target))))
 
-;;; ---------------------------------------------------------------------------
-;;; Citation objects (CB1): open the cited entry
-;;; ---------------------------------------------------------------------------
-
 (defun ebib-move-list-cursor (buffer line)
-  "Put BUFFER's list cursor on 1-based LINE and sync the visible session caret.
-
-The list buffer's point and the surface session's caret are two places; moving
-only POINT leaves the on-screen caret where it was.  Refresh so the window shows
-the new position too."
+  "Put BUFFER's list cursor on 1-based LINE and sync the visible session caret."
   (edit:move-cursor-to-line (point buffer) line 0)
   (let ((session (ignore-errors (current-document-session))))
     (when (and session (eq (session-document session) buffer))
@@ -167,32 +197,25 @@ the new position too."
   line)
 
 (defun ebib-reveal-entry (entry)
-  "Show ENTRY in the *Ebib* list, clearing the filter if it hides the entry.
-
-SHOW-BUFFER first (it restores the buffer's remembered caret), then move the
-cursor; the old order had SHOW-BUFFER overwrite the move."
+  "Show ENTRY in the *Ebib* list, clearing the filter if it hides the entry."
   (let ((buffer (find-ebib-buffer)))
     (when buffer
       (when (buffer-local-value buffer :ebib-filter)
         (setf (buffer-local-value buffer :ebib-filter) nil)
         (refresh-ebib-buffer buffer))
       (let* ((entries (buffer-local-value buffer :ebib-entries))
-             ;; 条目可能因为 commit/重读被换成新对象：按 key 找，不按对象身份找。
-             (index (position (core:bib-entry-key entry) entries
-                              :key #'core:bib-entry-key :test #'string=)))
+             (index (position (native:entry-key entry) entries
+                              :key #'native:entry-key :test #'string=)))
         (eikonal.editor.api:show-buffer buffer)
         (when index
           (ebib-move-list-cursor buffer (1+ index)))
         t))))
 
 (defun ebib-open-citation (object)
-  "Open the entry behind citation OBJECT (first key for multi-key citations).
-
-This is the page layer's *CITATION-OPENER*: page owns the object, the list/entry
-UI owns where to open it."
+  "Open the entry behind citation OBJECT (first key for multi-key citations)."
   (let* ((key (first (eikonal.ebib.page:citation-keys object)))
-         (entry (and key core:*default-database*
-                     (core:find-entry core:*default-database* key))))
+         (entry (and key *ebib-database*
+                     (native:find-entry *ebib-database* key :all t))))
     (cond
       ((null entry)
        (mini:display-message "当前 ebib 会话里没有引用 key：~a" key)
@@ -200,11 +223,15 @@ UI owns where to open it."
       ((null (find-ebib-buffer))
        (when (ebib-show-list)
          (ebib-reveal-entry entry)
-         (mini:display-message "Ebib：~a" (core:entry-summary entry))
+         (mini:display-message "Ebib：~a / ~a"
+                               (native:entry-key entry)
+                               (or (native:entry-title entry) ""))
          t))
       (t
        (when (ebib-reveal-entry entry)
-         (mini:display-message "Ebib：~a" (core:entry-summary entry))
+         (mini:display-message "Ebib：~a / ~a"
+                               (native:entry-key entry)
+                               (or (native:entry-title entry) ""))
          t)))))
 
 (setf eikonal.ebib.page:*citation-opener* #'ebib-open-citation)
@@ -218,19 +245,15 @@ UI owns where to open it."
   (ebib-show-list))
 
 (define-user-command (ebib-open :name "ebib-open" :command-table global-table) ()
-  "Open a .bib file in the Ebib database."
-  (let ((path (ebib-read-path "BibTeX 文件：")))
+  "Open a .ebib library (or import a .bib) in the Ebib database."
+  (let ((path (ebib-read-path "文献库（.ebib / .bib）：")))
     (when path
       (when (ebib-load-file path)
         (ebib-show-list)))))
 
 (define-user-command (ebib-insert-citation
                       :name "ebib-insert-citation" :command-table global-table) ()
-  "Open Ebib and choose a citation to insert at the current point.
-
-The current editor target is remembered: a text buffer (inserted as text with
-a citation backend) or a `.eikon` page (inserted as a structured citation
-object).  In the Ebib list, press c on an entry."
+  "Open Ebib and choose a citation to insert at the current point."
   (when (ebib-show-list :for-insertion t)
     (multiple-value-bind (target session) (ebib-insertion-target)
       (mini:display-message
@@ -254,9 +277,9 @@ object).  In the Ebib list, press c on an entry."
   (ebib-insert-citation-for-entry (current-ebib-entry)))
 
 (define-command (com-ebib-add :name "Ebib add entry" :command-table ebib-table) ()
-  (let ((file (ebib-current-file)))
-    (unless file
-      (mini:display-message "先打开一个 .bib 文件")
+  (let ((library (ebib-current-library)))
+    (unless library
+      (mini:display-message "先打开一个文献库")
       (return-from com-ebib-add nil))
     (multiple-value-bind (type cancelled-p)
         (read-minibuffer-line
@@ -269,16 +292,15 @@ object).  In the Ebib list, press c on an entry."
       (multiple-value-bind (key cancelled-p)
           (read-minibuffer-line
            (clim:frame-standard-input clim:*application-frame*)
-           "Citation key（空 = 自动生成）：")
+           "Citation key（空 = untitled）：")
         (when cancelled-p
           (return-from com-ebib-add nil))
         (let* ((type (if (and type (plusp (length type))) type "article"))
-               (key (and key (plusp (length key)) key))
+               (key (if (and key (plusp (length key)))
+                        key
+                        "untitled"))
                (entry (handler-case
-                          (core:add-entry core:*default-database* file
-                                          :type type
-                                          :key key
-                                          :if-duplicate :suffix)
+                          (native:add-entry library :type type :key key)
                         (error (condition)
                           (mini:display-message "新建失败：~a" condition)
                           nil))))
@@ -294,45 +316,47 @@ object).  In the Ebib list, press c on an entry."
     (multiple-value-bind (answer cancelled-p)
         (read-minibuffer-line
          (clim:frame-standard-input clim:*application-frame*)
-         (format nil "删除 ~a？（yes/no）" (core:bib-entry-key entry))
+         (format nil "删除 ~a？（yes/no）" (native:entry-key entry))
          :default "no")
       (when (and (not cancelled-p)
                  answer
                  (string-equal (string-trim '(#\Space #\Tab) answer) "yes"))
-        (core:delete-entry entry :database core:*default-database*)
+        (native:delete-entry entry)
         (refresh-ebib-buffer)
-        (mini:display-message "已标记删除；s 保存文件")))))
+        (mini:display-message "已删除；s 保存库")))))
 
-(define-command (com-ebib-save :name "Ebib save file" :command-table ebib-table) ()
-  (ebib-save-current-file))
+(define-command (com-ebib-save :name "Ebib save library" :command-table ebib-table) ()
+  (ebib-save-current-library))
 
 (define-command (com-ebib-save-all :name "Ebib save all" :command-table ebib-table) ()
-  (unless core:*default-database*
+  (unless *ebib-database*
     (mini:display-message "没有数据库")
     (return-from com-ebib-save-all nil))
   (handler-case
-      (progn
-        (core:save-all core:*default-database*)
+      (multiple-value-bind (saved failed) (native:save-all *ebib-database*)
         (refresh-ebib-buffer)
-        (mini:display-message "已保存全部 .bib 文件"))
+        (mini:display-message "已保存 ~d 个库~@[，失败 ~d~]"
+                              (length saved) (length failed)))
     (error (condition)
       (mini:display-message "保存失败：~a" condition))))
 
 (define-command (com-ebib-reload :name "Ebib reload" :command-table ebib-table) ()
-  (let ((database core:*default-database*))
-    (unless database
-      (mini:display-message "没有数据库")
-      (return-from com-ebib-reload nil))
-    (handler-case
-        (let ((file (ebib-current-file)))
-          (if file
-              (core:reload-file database file :force t)
-              (dolist (file (copy-list (core:database-files database)))
-                (core:reload-file database file :force t)))
-          (refresh-ebib-buffer)
-          (mini:display-message "已重新读取"))
-      (error (condition)
-        (mini:display-message "重读失败：~a" condition)))))
+  (let* ((database *ebib-database*)
+         (library (ebib-current-library)))
+    (cond
+      ((or (null database) (null library))
+       (mini:display-message "没有可重读的库"))
+      ((null (native:library-path library))
+       (mini:display-message "这个库还没有文件；先保存"))
+      (t
+       (handler-case
+           (let ((path (native:library-path library)))
+             (native:close-library library :save nil)
+             (native:open-library database path :if-loaded :error)
+             (refresh-ebib-buffer)
+             (mini:display-message "已重新读取：~a" (namestring path)))
+         (error (condition)
+           (mini:display-message "重读失败：~a" condition)))))))
 
 (define-command (com-ebib-filter :name "Ebib filter" :command-table ebib-table) ()
   (let ((buffer (current-buffer)))

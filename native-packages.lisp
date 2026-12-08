@@ -37,6 +37,7 @@
    #:library-diagnostics #:library-dirty-p #:library-read-only-p
    #:library-transient-p #:library-extra #:library-disk-revision
    #:library-disk-mtime #:library-database
+   #:register-library
    #:make-library #:load-library #:create-library #:save-library
    #:reload-library #:validate-library
 
@@ -62,7 +63,7 @@
    #:set-entry-type #:set-entry-status #:set-entry-rating
    #:set-entry-notes #:add-entry-tag #:remove-entry-tag
    #:add-attachment #:add-relation #:find-entry #:find-entry-by-id
-   #:all-entries #:add-entry #:delete-entry
+   #:all-entries #:add-entry #:delete-entry #:rename-entry-key
 
    ;; query / sort
    #:find-entries #:parse-query #:run-query #:sort-entries

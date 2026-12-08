@@ -31,6 +31,7 @@
    #:citation-display-numeric-p
    #:citation-reset-display-body
    #:*citation-text-provider*
+   #:*citation-entry-resolver*
    #:citation-plain-text
    #:citation-entry-label
    #:citation-missing-keys

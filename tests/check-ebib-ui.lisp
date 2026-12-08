@@ -53,9 +53,10 @@
        (format t "~&@@@ ~:[FAIL~;PASS~] ~a~%" ok ,name)
        (finish-output))))
 
-(setf ebib:*default-database*
-      (ebib:load-database
-       (list (merge-pathnames "tests/fixtures/simple.bib" *ebib-root*))))
+(ensure-directories-exist (merge-pathnames "_test-state/" *ebib-root*))
+(setf eikonal.ebib.ui:*ebib-database* (ebib.native:make-database))
+(eikonal.ebib.ui::ebib-load-file
+ (merge-pathnames "tests/fixtures/simple.bib" *ebib-root*))
 
 ;; M-x 只列 :USER 命令（DEFINE-COMMAND 默认 :INTERNAL）；入口命令必须显式登记，
 ;; 否则包加载了、函数也在，M-x 里却找不到 ebib。
@@ -81,7 +82,8 @@
     (eikonal.ebib.ui:refresh-ebib-buffer buffer)
     (check "current entry"
            (eq (eikonal.ebib.ui:current-ebib-entry buffer)
-               (ebib:find-entry ebib:*default-database* "knuth1984")))
+               (ebib.native:find-entry eikonal.ebib.ui:*ebib-database*
+                                       "knuth1984" :all t)))
     (setf (eikonal.editor.api:buffer-local-value buffer :ebib-sort) :year)
     (eikonal.ebib.ui:refresh-ebib-buffer buffer)
     (check "sort refresh" (search "knuth1984" (eikonal.editor.api:buffer-text buffer)))
@@ -103,9 +105,40 @@
       (eikonal.ebib.ui::commit-entry-buffer edit)
       (check "field edited"
              (string= "Literate Programming (edited)"
-                      (ebib:entry-field
-                       (ebib:find-entry ebib:*default-database* "knuth1984")
+                      (ebib.native:entry-field
+                       (ebib.native:find-entry eikonal.ebib.ui:*ebib-database*
+                                               "knuth1984" :all t)
                        "title"))))))
+;;; ---------------------------------------------------------------------------
+;;; NL1.4：filter 与 .ebib 打开
+;;; ---------------------------------------------------------------------------
+
+(let ((eikonal.clim:*application-frame* *frame*))
+  (let ((buffer (eikonal.ebib.ui:ebib)))
+    (setf (eikonal.editor.api:buffer-local-value buffer :ebib-filter) "author:knuth")
+    (eikonal.ebib.ui:refresh-ebib-buffer buffer)
+    (let ((text (eikonal.editor.api:buffer-text buffer)))
+      (check "filter: author:knuth keeps knuth1984"
+             (search "knuth1984" text))
+      (check "filter: author:knuth hides lamport1994"
+             (not (search "lamport1994" text))))
+    (setf (eikonal.editor.api:buffer-local-value buffer :ebib-filter) nil)
+    (eikonal.ebib.ui:refresh-ebib-buffer buffer)
+    (check "filter: clearing restores both entries"
+           (and (search "knuth1984" (eikonal.editor.api:buffer-text buffer))
+                (search "lamport1994" (eikonal.editor.api:buffer-text buffer))))
+    ;; 打开原生 .ebib（normal.ebib）：列表里出现 vaswani2017，且库可切换
+    (check "ebib: open .ebib library"
+           (not (null (eikonal.ebib.ui::ebib-load-file
+                       (merge-pathnames "tests/fixtures/native/normal.ebib"
+                                        *ebib-root*)))))
+    (eikonal.ebib.ui:refresh-ebib-buffer buffer)
+    (check "ebib: .ebib entries appear in the list"
+           (search "vaswani2017" (eikonal.editor.api:buffer-text buffer)))
+    (check "ebib: database now has two libraries"
+           (= 2 (length (ebib.native:database-libraries
+                         eikonal.ebib.ui:*ebib-database*))))))
+
 ;;; ---------------------------------------------------------------------------
 ;;; CB1：真实 frame 里的引用对象（插入 → 保存 → 重开 → 打开条目）
 ;;; ---------------------------------------------------------------------------
@@ -186,7 +219,8 @@
       (check "citation: open positions the first key's entry"
              (eq (eikonal.ebib.ui:current-ebib-entry
                   (eikonal.ebib.ui::find-ebib-buffer))
-                 (ebib:find-entry ebib:*default-database* "knuth1984"))))))
+                 (ebib.native:find-entry eikonal.ebib.ui:*ebib-database*
+                                         "knuth1984" :all t))))))
 
 ;;; ebib 列表按 c：目标是 tree document 时插结构化引用并回到页面。
 (let ((eikonal.clim:*application-frame* *frame*))
