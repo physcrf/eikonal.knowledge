@@ -4,9 +4,10 @@ BibTeX/BibLaTeX bibliography manager for [eikonal](../eikonal/), inspired by
 Emacs ebib. 七个可安装包之一；版本/API/系统见
 [eikonal 包索引](../eikonal/documentation/package-index.md)。
 
-Status: **Phase 1–3 implemented** — the core parser/database/citation protocol
-and the editor UI are loadable and tested.  Reference formatting (BibTeX styles,
-`.bbl` generation) is deliberately out of scope; `eikonal.latex` owns it.
+Status: **2.0.0 (API 14)** — native `.ebib` library (NL1.0–1.7), UI, importer,
+and the v1 `.bib` compatibility bridge are loadable and tested.  Reference
+formatting (BibTeX styles, `.bbl` generation) is deliberately out of scope;
+`eikonal.latex` owns it.
 
 Native library redesign (v2): NL1.0 froze the `.ebib` format, API and fixtures
 ([docs/native-format.md](docs/native-format.md),
@@ -25,12 +26,17 @@ filters) and configurable list columns.  NL1.6 bridges `.ebib` into the v1
 `EBIB` API as a read-only BIB-FILE view: `ebib:load-file` accepts `.ebib`, so
 LaTeX/Eikon read native libraries without code changes (resource resolution
 prefers `.ebib`), while `ebib:save-file` refuses to overwrite a native file.
+NL1.7 added recovery/hardening (`.bak`/`.tmp` via `recover-library`, explicit
+write errors, read-only directories, external-modification prompt in the UI),
+re-ran the 10k budget (open 254ms, save 149ms, substring 11ms), and packaged
+2.0.0 / API 14.
 
 ## Systems
 
 | System | Purpose |
 | --- | --- |
-| `eikonal.ebib` | pure data layer: `.bib` parser/writer, files, entries, crossref, key generation, citation backends |
+| `eikonal.ebib` | pure data layer: native `.ebib` model/database/query/store plus the v1 `.bib` parser/writer and citation backends |
+| `eikonal.ebib.bib` | optional `.bib` import/export/migration on top of the native model |
 | `eikonal.ebib.page` | citations as `.eikon` inline objects: data, author-year display, page constructor, document commands |
 | `eikonal.ebib.ui` | `ebib-mode` database list, `ebib-entry-mode` editor, `bibtex-mode`, commands |
 
@@ -59,8 +65,8 @@ the entry system, so loading the `ebib` package also brings in the core.
 
 | Context | Key | Action |
 | --- | --- | --- |
-| anywhere | `M-x ebib` | open `*Ebib*` (asks for a `.bib` file if none is loaded) |
-| anywhere | `M-x ebib-open` | load another `.bib` file |
+| anywhere | `M-x ebib` | open `*Ebib*` (asks for a `.ebib`/`.bib` if none is loaded) |
+| anywhere | `M-x ebib-open` | load another `.ebib` (or import `.bib`) |
 | anywhere | `M-x ebib-insert-citation` | open `*Ebib*` with the current buffer/`.eikon` page as insertion target |
 | `.eikon` page | `M-x citation-insert` | insert a structured citation at point (key completion from the session database) |
 | `.eikon` page | `M-x citation-edit` | edit keys/pre/post/form of the citation under point (one undo step) |
@@ -71,8 +77,14 @@ the entry system, so loading the `ebib` package also brings in the core.
 | list | `d` | delete the entry (asks `yes`) |
 | list | `s` / `S` | save current file / all files |
 | list | `g` | reload from disk |
-| list | `/` | filter (case-insensitive query) |
+| list | `/` | filter (native query: `tag:`, `author:`, `year:`, `-tag:` …) |
 | list | `o` | sort by `file`, `key`, `type`, `year`, `author`, `title` |
+| list | `m` / `M` | mark/unmark entry, clear marks |
+| list | `+` / `-` | add/remove tag on marked (or current) entries |
+| list | `!` / `#` | set status / rating |
+| list | `N` / `A` | notes / attachment |
+| list | `v` / `V` | save / apply virtual library (saved filter) |
+| list | `C` | choose list columns |
 | list | `n` / `p` | next / previous entry |
 | list | `q` | close the list |
 | entry editor | `C-c C-c` | commit changes |

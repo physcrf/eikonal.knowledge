@@ -72,6 +72,14 @@
                      (ignore-errors (library-name
                                      (native-read-only-error-library condition)))))))
 
+(define-condition native-write-error (native-error)
+  ((path :initarg :path :reader native-write-error-path)
+   (detail :initarg :detail :reader native-write-error-detail))
+  (:report (lambda (condition stream)
+             (format stream "写 ~a 失败：~a"
+                     (native-write-error-path condition)
+                     (native-write-error-detail condition)))))
+
 (define-condition native-external-modification-error (native-error)
   ((path :initarg :path :reader native-external-modification-error-path)
    (expected :initarg :expected :reader native-external-modification-error-expected)

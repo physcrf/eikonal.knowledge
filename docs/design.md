@@ -4,9 +4,11 @@
 > 目标包：`ebib`。
 > 核心系统：`eikonal.ebib`；UI 系统：`eikonal.ebib.ui`。
 >
-> **v2 方向（2026-12-08）**：不再以 `.bib` 为运行时格式，改用原生 `.ebib`
-> 文献库；见 [native-library-plan.md](native-library-plan.md)。本文描述的是
-> v1 的 `.bib` 实现，保留作为现状与迁移来源，不是最终形态。
+> **v2 状态（2026-12-08，NL1.7）**：原生 `.ebib` 已是默认运行时格式（模型/
+> 数据库/查询/store/UI/恢复），`.bib` 通过 `eikonal.ebib.bib` 导入导出，v1
+> `.bib` API 保留为只读兼容桥；见 [native-library-plan.md](native-library-plan.md)
+> 与 [native-api.md](native-api.md)。本文的 v1 `.bib` 描述保留作为迁移来源与
+> 兼容路径，不再是 UI 的主数据路径。
 
 ## 0. 一句话
 

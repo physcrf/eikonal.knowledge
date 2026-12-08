@@ -156,6 +156,17 @@ library 仍成功，保存前 `validate-library` 报错）。
   只作查询加速（`rebuild-indexes` 供外部直接改 entries 后显式重建）。
 - 排序：字符串/关键字列表，`"-year"` 表示降序；空值排最后；稳定排序。
 
+## 5.5 恢复与写错误（NL1.7）
+
+```lisp
+(recover-library path &key (from :auto))   ; => (values library :bak|:tmp)
+```
+
+`.bak` 是上一次成功保存在覆盖前留下的快照；`.tmp` 是崩溃时可能留下的完整
+临时文件。`save-library` 的写失败包成 `native-write-error`（`path`/`detail`）；
+只读挂载、磁盘满都走它。外部修改仍抛 `native-external-modification-error`，
+带 `:expected`/`:actual` revision。
+
 ## 6.0 v1 兼容桥（NL1.6）
 
 v1 的 `EBIB` API（`make-bib-database`、`load-file`、`find-entry`、`all-entries`、

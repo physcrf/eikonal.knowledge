@@ -9,7 +9,7 @@
 (defsystem "eikonal.ebib.page"
   :license "BSD"
   :description "Citations as inline document objects for .eikon pages"
-  :version "1.0.0"
+  :version "2.0.0"
   :depends-on ("eikonal.ebib"
                "eikonal.api"
                "eikonal.editor.api"

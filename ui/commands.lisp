@@ -65,16 +65,33 @@
                  (mini:display-message "保存失败：~a" condition)
                  nil)))))
       (t
-       (handler-case
-           (progn
-             (native:save-library library)
-             (refresh-ebib-buffer)
-             (mini:display-message "已保存：~a"
-                                   (namestring (native:library-path library)))
-             t)
-         (error (condition)
-           (mini:display-message "保存失败：~a" condition)
-           nil))))))
+       (labels ((save (&key force)
+                  (native:save-library library :force force)
+                  (refresh-ebib-buffer)
+                  (mini:display-message "已保存：~a"
+                                        (namestring (native:library-path library)))
+                  t))
+         (handler-case
+             (save)
+           (native:native-external-modification-error (condition)
+             (multiple-value-bind (answer cancelled-p)
+                 (read-minibuffer-line
+                  (clim:frame-standard-input clim:*application-frame*)
+                  (format nil "磁盘已变化（~a）：覆盖？（yes/no）"
+                          (native:native-external-modification-error-path condition))
+                  :default "no")
+               (if (and (not cancelled-p) answer
+                        (string-equal (string-trim '(#\Space #\Tab) answer)
+                                      "yes"))
+                   (handler-case (save :force t)
+                     (error (condition)
+                       (mini:display-message "保存失败：~a" condition)
+                       nil))
+                   (progn (mini:display-message "保存取消；g 可重读")
+                          nil))))
+           (error (condition)
+             (mini:display-message "保存失败：~a" condition)
+             nil)))))))
 
 ;;; ---------------------------------------------------------------------------
 ;;; NL1.5：标记、元数据、批量、虚拟库、列

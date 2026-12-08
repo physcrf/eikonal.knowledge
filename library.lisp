@@ -325,6 +325,34 @@
   (let ((plist (read-library-data path)))
     (%plist->library plist path)))
 
+(defun recover-library (path &key (from :auto))
+  "从 PATH 的备份恢复：`:auto` 先试 `PATH.bak`，再试同目录的 `.NAME.tmp`。
+
+返回 (values LIBRARY SOURCE)，SOURCE 是 :bak/:tmp。恢复出的库指向原来
+PATH、清空 disk-revision，下一次 SAVE-LIBRARY 会写回主文件。都失败时抛
+NATIVE-FORMAT-ERROR 之外的原错误（调用方能看到具体坏在哪）。"
+  (let* ((path (pathname path))
+         (directory (uiop:pathname-directory-pathname path))
+         (bak (merge-pathnames (format nil "~a.bak" (file-namestring path))
+                               directory))
+         (tmp (merge-pathnames (format nil ".~a.tmp" (file-namestring path))
+                               directory))
+         (candidates (ecase from
+                       (:auto (list (cons :bak bak) (cons :tmp tmp)))
+                       (:bak (list (cons :bak bak)))
+                       (:tmp (list (cons :tmp tmp))))))
+    (loop for (source . candidate) in candidates
+          when (probe-file candidate)
+            do (handler-case
+                   (let ((library (load-library candidate)))
+                     (setf (library-path library) path
+                           (library-disk-revision library) nil
+                           (library-disk-mtime library) nil)
+                     (return-from recover-library (values library source)))
+                 (error () nil)))
+    (error 'native-error
+           :message (format nil "没有可恢复的备份：~a" (namestring path)))))
+
 (defun make-library (&key path name id settings strings preamble collections
                         saved-searches entries extra (read-only-p nil)
                         (transient-p nil))
@@ -453,7 +481,12 @@ NATIVE-READ-ONLY-ERROR。返回 LIBRARY。"
             (library-revision library) (1+ (library-revision library))
             (library-modified library) (%now-iso)
             (library-dirty-p library) nil)
-      (%atomic-write target (library-plist library))
+      (handler-case
+          (%atomic-write target (library-plist library))
+        (error (condition)
+          (error 'native-write-error
+                 :path (namestring target)
+                 :detail (princ-to-string condition))))
       (setf (library-disk-revision library) (library-revision library)
             (library-disk-mtime library) (ignore-errors (file-write-date target)))
       library)))

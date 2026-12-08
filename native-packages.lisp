@@ -18,6 +18,7 @@
    #:native-duplicate-id-error #:native-duplicate-id-error-id
    #:native-duplicate-key-error #:native-duplicate-key-error-key
    #:native-read-only-error #:native-read-only-error-library
+   #:native-write-error #:native-write-error-path #:native-write-error-detail
    #:native-external-modification-error
    #:native-external-modification-error-path
    #:native-external-modification-error-expected
@@ -39,7 +40,7 @@
    #:library-disk-mtime #:library-database
    #:register-library
    #:make-library #:load-library #:create-library #:save-library
-   #:reload-library #:validate-library
+   #:reload-library #:validate-library #:recover-library
 
    ;; database
    #:database #:database-p #:make-database #:open-library #:close-library

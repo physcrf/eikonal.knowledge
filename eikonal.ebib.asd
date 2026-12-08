@@ -5,7 +5,7 @@
 (defsystem "eikonal.ebib"
   :license "BSD"
   :description "BibTeX/BibLaTeX database manager for eikonal (core)"
-  :version "1.0.0"
+  :version "2.0.0"
   :depends-on ("uiop")
   :serial t
   :components ((:file "packages")
@@ -35,6 +35,7 @@
   :components ((:file "tests/check-native")
                (:file "tests/check-query")
                (:file "tests/check-compat")
+               (:file "tests/check-recovery")
                (:file "tests/check-ebib"))
   :perform (test-op (operation component)
              (declare (ignore operation component))

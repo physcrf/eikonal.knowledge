@@ -195,6 +195,9 @@
    （`ebib-external-modification-error`；`:force t` 覆盖）。
 3. 同目录 `<file>.tmp`：写、`finish-output`、（平台支持时）fsync。
 4. 原文件存在时先复制为 `<file>.bak`（只保留一份）。
+
+写失败（只读目录/挂载、磁盘满）抛 `NATIVE-WRITE-ERROR`（带 PATH 与原始
+DETAIL），临时文件保留；下一次成功写会覆盖它。
 5. `uiop:rename-file-overwriting-target` 原子替换。
 6. `:revision` +1、`:modified` 更新、清 `dirty-p`；返回 library。
 7. 失败：临时文件不 rename，原文件不动，保留 dirty，错误带 path。
@@ -208,6 +211,12 @@
   `:found` / `:supported` 槽给数字。
 - 未来破坏性变化升 `:format`，`migrate-library` 读旧 → 内存升级 → 写新
   （先 `.bak`）；未知 `:extra` 原样带过；迁移幂等。
+- 恢复：`NATIVE:RECOVER-LIBRARY PATH` 依次尝试 `<file>.bak`、同目录
+  `.<file>.tmp`，恢复出的库指回原 PATH、清空 disk-revision；显式
+  `:from :bak`/`:tmp` 可指定。损坏的主文件不会自动被覆盖，除非再次保存。
+- 只读库：`SAVE-LIBRARY` 不给 `:path` 时抛 `NATIVE-READ-ONLY-ERROR`；磁盘
+  外部改动（revision 变了）抛 `NATIVE-EXTERNAL-MODIFICATION-ERROR`，UI 会问
+  “覆盖？”再带 `:force t` 重试。
 - 向后兼容的增量（新可选键）不升版本；读旧文件补默认值，写回带上新键。
 
 ## 8. fixtures（`tests/fixtures/native/`）
