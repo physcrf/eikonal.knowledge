@@ -8,6 +8,13 @@
 > **过渡期包名（NL1.1–NL1.5）**：实现先放在 `EBIB.NATIVE` 包，v1 的 `EBIB`
 > 保持 `.bib` 语义不变；NL1.6 把公开 API/兼容别名切到 `EBIB`（函数名/签名不变，
 > 只是导出位置变）。测试暂时用 `ebib.native:`。
+>
+> **UI（NL1.4）** 已经跑在 `EBIB.NATIVE` 上：`*Ebib*` 列表、条目编辑器、
+> filter/sort、new/delete/save/save-all/reload、citation 插入；`.ebib` 直接
+> `open-library`，`.bib` 经 `eikonal.ebib.bib` 导入成 transient 库（保存时另存
+> `.ebib`）。引用的 author-year 标签通过
+> `eikonal.ebib.page:*citation-entry-resolver*` 查原生库，不需要 v1 的
+> `*default-database*`。
 
 ## 1. 对象
 

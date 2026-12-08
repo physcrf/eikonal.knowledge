@@ -16,9 +16,11 @@ in the transitional `EBIB.NATIVE` package.  NL1.2 added the multi-library
 database, incremental indexes, the query AST/sort and the library-store
 protocol (10k: open 281ms, save 163ms, substring 9ms).  NL1.3 added the optional
 `eikonal.ebib.bib` system: tolerant import (@string/preamble/crossref/annote/
-keywords/file), export and idempotent `.bib` directory migration.  The v1
-`EBIB` API and UI still read `.bib`; moving the reader into the bib system and
-the UI switch (NL1.4–NL1.6) follow.
+keywords/file), export and idempotent `.bib` directory migration.  NL1.4 moved
+the Ebib UI (list, entry editor, filter/sort, save, citation insertion) onto
+the native model: `.ebib` opens directly, `.bib` opens as a transient library
+that saves as `.ebib`.  The v1 `EBIB` API still backs LaTeX/Eikon; moving the
+reader into the bib system and the upstream switch (NL1.5–NL1.6) follow.
 
 ## Systems
 
