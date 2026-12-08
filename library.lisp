@@ -325,6 +325,34 @@
   (let ((plist (read-library-data path)))
     (%plist->library plist path)))
 
+(defun make-library (&key path name id settings strings preamble collections
+                        saved-searches entries extra (read-only-p nil)
+                        (transient-p nil))
+  "构造一个 library；PATH 可为 NIL（导入时的内存库）。不写盘。"
+  (let ((now (%now-iso)))
+    (let ((library
+            (%make-library
+             :path (and path (pathname path))
+             :name (or name "Untitled")
+             :id (or id (generate-entry-id))
+             :format-version +format-version+
+             :revision 0
+             :created now
+             :modified now
+             :settings settings
+             :strings strings
+             :preamble preamble
+             :collections collections
+             :saved-searches saved-searches
+             :extra extra
+             :read-only-p read-only-p
+             :transient-p transient-p)))
+      (setf (library-entries library)
+            (mapcar (lambda (entry) (%plist->entry entry library)) entries))
+      (%index-library library)
+      (setf (library-diagnostics library) (%library-diagnostics library))
+      library)))
+
 (defun %create-library (path &key name (id (generate-entry-id)))
   (let ((path (pathname path)))
     (when (probe-file path)

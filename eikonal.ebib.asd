@@ -30,7 +30,8 @@
 
 (defsystem "eikonal.ebib/tests"
   :description "Headless tests for eikonal.ebib"
-  :depends-on ("eikonal.ebib")
+  ;; Tests may use the optional .bib system; the core itself still does not.
+  :depends-on ("eikonal.ebib" "eikonal.ebib.bib/tests")
   :components ((:file "tests/check-native")
                (:file "tests/check-query")
                (:file "tests/check-ebib"))

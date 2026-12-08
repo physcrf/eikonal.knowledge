@@ -170,6 +170,14 @@ library 仍成功，保存前 `validate-library` 报错）。
 (ebib.bib:migrate-bib-files source-directory target-path &key ...)
 ```
 
+导入映射（NL1.3）：`@string` 在解析时展开（`#` 拼接还原），`@preamble` 保留到
+library 的 `:preamble`，`@comment` 只计数；`crossref` → `:crossref` 关系（目标
+按 key 解析成 entry id；目标不存在时保留 `crossref` 字段并给诊断）；`annote` →
+`entry-notes`；`keywords` → `entry-tags`（逗号/分号分隔）；`file` →
+`entry-attachments`（`label:path:kind`）；其余字段（含未知类型/字段）原样保留。
+每条导入条目写 provenance `(:source 文件名 :source-key 原 key :imported 时间
+:batch 批次)`。
+
 `import-bibtex` 返回 report plist：
 
 ```lisp
@@ -178,7 +186,12 @@ library 仍成功，保存前 `validate-library` 报错）。
 ```
 
 `:merge-policy` 取 `:suffix`（默认，重复 key 加后缀）/`:skip`/`:replace`；
-`:dry-run` 不写目标（内存构建 + 报告）。源 `.bib` 从不修改。
+`:dry-run` 不写目标（内存构建 + 报告）。源 `.bib` 从不修改；`import-bibtex-files`
+把多个文件合并进同一个目标库。
+
+`migrate-bib-files`：默认 `:dry-run t`；真迁移时先把现有目标读入内存，按
+provenance 的 `(:source :source-key)` 跳过已导入条目（重复运行幂等），最后一次
+原子保存；源文件只读。
 
 ## 8. 兼容层（2.x 保留）
 
@@ -202,5 +215,8 @@ cd eikonal.ebib && make test        # ASDF test-op；headless，只依赖 uiop
 cd eikonal.ebib && make test-ui     # 离屏 UI 检查（需要同级 eikonal checkout）
 ```
 
-`make test` 跑 `ebib.tests:run-tests`：库/条目/codec/fixtures/保存/索引/查询/
-兼容别名。探针不是门禁；最终验收是窗口里真实打开/编辑/保存/迁移。
+`make test` 跑 core 的 `ebib.tests:run-tests`：库/条目/codec/fixtures/保存/
+索引/查询/兼容别名 + native/query/bib 三个新套件（core 的测试系统依赖可选
+`eikonal.ebib.bib/tests`，正式系统仍不依赖）。`eikonal.ebib.bib` 自己的
+`asdf:test-system` 也可单独跑。探针不是门禁；最终验收是窗口里真实
+打开/编辑/保存/迁移。

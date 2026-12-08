@@ -15,6 +15,7 @@
      (,(merge-pathnames "**/*.*" root) ,(merge-pathnames "**/*.*" fasl))
      :inherit-configuration))
   (asdf:load-asd (merge-pathnames "eikonal.ebib.asd" root))
+  (asdf:load-asd (merge-pathnames "eikonal.ebib.bib.asd" root))
   (asdf:load-system "eikonal.ebib")
   (asdf:load-system "eikonal.ebib/tests"))
 (unless (ebib.tests:run-tests)

@@ -14,8 +14,11 @@ Native library redesign (v2): NL1.0 froze the `.ebib` format, API and fixtures
 format-1 codec (read/validate/write) and atomic save with `.bak`/revision checks
 in the transitional `EBIB.NATIVE` package.  NL1.2 added the multi-library
 database, incremental indexes, the query AST/sort and the library-store
-protocol (10k: open 281ms, save 163ms, substring 9ms).  The v1 `EBIB` API and
-UI still read `.bib`; the import/export switch (NL1.3) and UI (NL1.4+) follow.
+protocol (10k: open 281ms, save 163ms, substring 9ms).  NL1.3 added the optional
+`eikonal.ebib.bib` system: tolerant import (@string/preamble/crossref/annote/
+keywords/file), export and idempotent `.bib` directory migration.  The v1
+`EBIB` API and UI still read `.bib`; moving the reader into the bib system and
+the UI switch (NL1.4–NL1.6) follow.
 
 ## Systems
 
