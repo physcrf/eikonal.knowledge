@@ -1,0 +1,5 @@
+(ebib-library
+ :format 1
+ :name "Truncated"
+ :entries
+ ((:id "01JC3ZK8V7Q9M2T4R6X8B0N1PB" :key "x" :type "misc"

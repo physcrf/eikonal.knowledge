@@ -3,6 +3,10 @@
 > 状态：implemented（2026-10-26）；Phase 1–3 已落地，Phase 4 由 eikonal.latex 承担。
 > 目标包：`ebib`。
 > 核心系统：`eikonal.ebib`；UI 系统：`eikonal.ebib.ui`。
+>
+> **v2 方向（2026-12-08）**：不再以 `.bib` 为运行时格式，改用原生 `.ebib`
+> 文献库；见 [native-library-plan.md](native-library-plan.md)。本文描述的是
+> v1 的 `.bib` 实现，保留作为现状与迁移来源，不是最终形态。
 
 ## 0. 一句话
 

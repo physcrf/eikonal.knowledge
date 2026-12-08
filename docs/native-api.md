@@ -1,0 +1,185 @@
+# 原生文献库 API（v2 / NL1）
+
+> 状态：current（2026-12-08，NL1.0）。格式见 [native-format.md](native-format.md)；
+> 规划与取舍见 [native-library-plan.md](native-library-plan.md) §3/§5/§6。
+> 所有函数在 `EBIB` 包；`.bib` 导入/导出在可选系统 `eikonal.ebib.bib`
+> （`EBIB.BIB` 包），核心不依赖它。
+
+## 1. 对象
+
+| 类型 | 访问器（主要） |
+| :--- | :--- |
+| `library` | `library-path` `library-name` `library-id` `library-format-version` `library-revision` `library-entries` `library-collections` `library-strings` `library-settings` `library-saved-searches` `library-diagnostics` `library-dirty-p` `library-read-only-p` `library-transient-p` `library-extra` |
+| `entry` | `entry-id` `entry-key` `entry-type` `entry-fields` `entry-tags` `entry-collections` `entry-status` `entry-rating` `entry-added` `entry-modified` `entry-read-at` `entry-attachments` `entry-notes` `entry-note-file` `entry-relations` `entry-aliases` `entry-provenance` `entry-extra` `entry-library` `entry-deleted-p` |
+| `database` | `database-libraries` `database-default-library` `database-find-library` |
+| `collection` | `collection-id` `collection-name` `collection-parent` `collection-order` |
+| `attachment` | `attachment-id` `attachment-kind` `attachment-path` `attachment-label` `attachment-sha256` `attachment-added` |
+| `relation` | `relation-type` `relation-target` |
+| `field` | `field-name` `field-value`（`entry-field` 第二返回值） |
+
+`entry-library` 是 new API；旧 `bib-entry-file` 也返回它（类型从 `bib-file`
+变成 `library`，已知断点，见 §9）。
+
+## 2. 条件
+
+| 条件 | 槽 | 何时 |
+| :--- | :--- | :--- |
+| `ebib-error` | `message` | 所有错误的基类 |
+| `ebib-format-error` | `path` `line` `column` `detail` `limit` | 读不了/形状不对/超限 |
+| `ebib-validation-error` | `path` `problems` | 结构校验失败（保存前） |
+| `ebib-unknown-format-error` | `path` `found` `supported` | `:format` 缺失/不认识 |
+| `ebib-duplicate-key-error` | `key` `first` `second` | key 冲突（`:error` 策略） |
+| `ebib-duplicate-id-error` | `id` `first` `second` | id 冲突 |
+| `ebib-read-only-error` | `library` | 只读/临时库保存 |
+| `ebib-external-modification-error` | `path` `expected` `actual` | 磁盘 revision/mtime 变了 |
+
+诊断（不是条件）：plist `(:severity :code :message :path :entry :line :column)`，
+`library-diagnostics` / `database-diagnostics` 返回列表。严重度 `:error` /
+`:warning` / `:info`。未知类型、缺必填字段、附件不存在、重复别名、缺 crossref
+目标是 `:warning`；重复 id/key、坏集合父是 `:error`（读入时也构造诊断，构造
+library 仍成功，保存前 `validate-library` 报错）。
+
+## 3. 库生命周期
+
+```lisp
+(make-database)                                   ; => database（空）
+(open-library database path &key if-loaded)       ; => library
+(create-library database path &key name id)       ; => library（不写盘）
+(close-library library &key save)                 ; => t / nil
+(save-library library &key path force)            ; => library
+(save-all database)                               ; => (values saved failed)
+(reload-library library &key force)               ; => library
+(library-path library)                            ; => pathname / nil
+(library-name library)                            ; => string
+(library-entries library)                         ; => list of entry
+(database-libraries database)                     ; => list of library
+(default-library database)                        ; => library / nil
+```
+
+- `open-library` 按扩展名：`.ebib` → 原生；`.bib` → `eikonal.ebib.bib`
+  导入为 `:transient-p t` + `:read-only-p t`；未加载该可选系统给
+  `ebib-error`（“旧版 .bib 导入器未加载”）。`:if-loaded` 取
+  `:reuse`（默认，返回已开的库）/`:reload`/`:error`。
+- `create-library` 不覆盖已有文件；路径存在给 `ebib-error`。
+- `close-library :save t` 先保存；只读库只关闭不保存。
+
+## 4. 条目 CRUD
+
+```lisp
+(find-entry database key &key library all)        ; => entry / nil
+(find-entry-by-id database id)                    ; => entry / nil（跨库）
+(all-entries database &key library)               ; => list
+(add-entry library &key key type fields tags collections)  ; => entry
+(delete-entry entry &key purge)                   ; => t
+(rename-entry-key entry new-key &key (if-duplicate :error)) ; => entry
+(set-entry-field entry name value)                ; => value
+(set-entry-fields entry fields)                   ; => entry
+(remove-entry-field entry name)                   ; => t / nil
+(set-entry-type entry type)                       ; => type
+(entry-field entry name &key inherit database)    ; => (values value field)
+(entry-fields entry)                              ; => alist
+(entry-key entry) (entry-type entry)              ; => string
+(entry-author entry) (entry-authors entry)        ; => string / list
+(entry-year entry) (entry-title entry)            ; => string / nil
+```
+
+- `find-entry` 先查 key 再查 aliases；`all` 跨库。
+- `add-entry` 生成 26 字符 id；key 空时按 `:key-template` 生成并保证唯一；
+  `:if-duplicate` 默认 `:error`，可 `:suffix`。
+- `delete-entry` 软删除（内存移除，保存后消失）；`purge` 同时清关系/别名引用。
+- `entry-field` 默认沿 `:crossref` 继承（最多 4 层，循环给诊断）；第二返回值是
+  实际提供值的字段对象；没有给 `(values nil nil)`。
+- `rename-entry-key`：旧 key 进 `aliases`；新 key 冲突按 `:error`/`:suffix`/
+  `:replace`（`:replace` 要求目标已删/不存在）。
+- 改名/改字段会更新 `entry-modified`；库 `dirty-p` 置 t。
+
+## 5. 元数据
+
+```lisp
+(entry-tags entry)                     ; => list
+(add-entry-tag entry tag)              ; => tag
+(remove-entry-tag entry tag)           ; => t / nil
+(set-entry-collections entry ids)      ; => ids
+(set-entry-status entry status)        ; => status
+(set-entry-rating entry rating)        ; => rating
+(set-entry-notes entry text)           ; => text
+(add-attachment entry path &key kind label copy)  ; => attachment
+(remove-attachment entry attachment)   ; => t
+(open-attachment attachment)           ; => 实现相关的 t（UI 层；核心只给路径）
+(add-relation entry type target)       ; => relation
+(remove-relation entry relation)       ; => t
+(entry-relations entry)                ; => list
+```
+
+- `set-entry-status` 接受 `"unread"`/`"reading"`/`"read"`/`"reference"`/
+  `"abandoned"` 或 NIL；大小写不敏感，存小写。
+- `set-entry-rating` 0–5；越界给 `ebib-error`。
+- `add-attachment :copy t` 复制进库目录 `files/`，返回的 `:path` 是相对路径；
+  默认只存链接。
+- `add-relation` 目标用 entry 或 id；重复关系幂等；`crossref` 成环给
+  `ebib-validation-error`（保存前）。
+
+## 6. 查询与索引
+
+```lisp
+(find-entries database &key query tag collection status type year library sort)
+(parse-query string)                   ; => query AST
+(run-query database query &key sort)   ; => list
+(saved-searches library)               ; => list
+(save-search library name query &key sort)  ; => saved-search
+(delete-search library name)           ; => t / nil
+```
+
+- `parse-query`：`and`/`or`/`not`/括号、`field:value`、裸词；比较
+  `=` `!=` `~` `>=` `<=` `>` `<`；字段名大小写不敏感。
+- `find-entries` 的简单过滤键与 `query` 可叠加（AND）。
+- `sort` 是多键列表，键名 `author`/`year`/`title`/`added`/`modified`/`key`/
+  `rating`；空值排最后，稳定排序。
+- 索引（`entry-index`/`key-index`/`type-index`/`year-index`/`tag-index`/
+  `collection-index`/`status-index`/`text-cache`）在打开/导入时构建，编辑时
+  增量更新；不对外暴露，只作查询加速。
+
+## 7. 导入/导出（可选系统）
+
+```lisp
+(ebib.bib:import-bibtex database path &key into merge-policy dry-run)
+(ebib.bib:import-bibtex-files database paths &key ...)
+(ebib.bib:export-bibtex library path &key entries)
+(ebib:export-library library path &key entries)   ; 原生 .ebib 子集/另存
+(ebib.bib:migrate-bib-files source-directory target-path &key ...)
+```
+
+`import-bibtex` 返回 report plist：
+
+```lisp
+(:added N :updated N :skipped N :duplicates N
+ :diagnostics (...) :comments-dropped N :dry-run BOOLEAN)
+```
+
+`:merge-policy` 取 `:suffix`（默认，重复 key 加后缀）/`:skip`/`:replace`；
+`:dry-run` 不写目标（内存构建 + 报告）。源 `.bib` 从不修改。
+
+## 8. 兼容层（2.x 保留）
+
+| 旧 API | 新行为 |
+| :--- | :--- |
+| `make-bib-database` | `make-database` 别名 |
+| `load-file` | 按扩展名分派 `open-library`（`.bib` → 临时只读库） |
+| `save-file` | `save-library`；临时库报 `ebib-read-only-error` |
+| `all-entries` / `find-entry` / `find-entries` | 语义不变，跨库 |
+| `bib-entry-key` / `bib-entry-type` / `bib-entry-fields` | `entry-key` / `entry-type` / `entry-fields` 别名 |
+| `entry-field` / `set-entry-field` / `entry-author` / `entry-year` / `entry-title` | 不变 |
+| `bib-entry-file` | 返回 `library`（类型从 `bib-file` 变了） |
+| `bib-file-*` / `bib-source-item` / `bib-field-*` | 不再导出（仅 bib 系统内部） |
+
+兼容层只做旧符号 → 新模型，不把 `bib-file`/raw 语义塞回原生模型。
+
+## 9. 测试入口
+
+```sh
+cd eikonal.ebib && make test        # ASDF test-op；headless，只依赖 uiop
+cd eikonal.ebib && make test-ui     # 离屏 UI 检查（需要同级 eikonal checkout）
+```
+
+`make test` 跑 `ebib.tests:run-tests`：库/条目/codec/fixtures/保存/索引/查询/
+兼容别名。探针不是门禁；最终验收是窗口里真实打开/编辑/保存/迁移。

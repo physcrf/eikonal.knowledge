@@ -1,0 +1,20 @@
+;;; -*- mode: lisp; coding: utf-8; -*-
+(ebib-library
+ :format 1
+ :id "01JC3ZK8V7Q9M2T4R6X8B0N1P2"
+ :name "中文库 😀"
+ :created "2026-12-08T10:00:00+08:00"
+ :modified "2026-12-08T10:00:00+08:00"
+ :revision 1
+ :entries
+ ((:id "01JC3ZK8V7Q9M2T4R6X8B0N1P3"
+   :key "zhang2026"
+   :type "article"
+   :fields
+   (("author" . "张三 and 李四")
+    ("title" . "中文标题：测试 — emoji 😀")
+    ("year" . "2026"))
+   :tags ("中文" "测试")
+   :added "2026-12-08T10:00:00+08:00"
+   :modified "2026-12-08T10:00:00+08:00"
+   :notes "第一行\n第二行 \"引号\" \\ 反斜杠 😀")))
