@@ -12,8 +12,10 @@ Native library redesign (v2): NL1.0 froze the `.ebib` format, API and fixtures
 ([docs/native-format.md](docs/native-format.md),
 [docs/native-api.md](docs/native-api.md)); NL1.1 added the native model, the
 format-1 codec (read/validate/write) and atomic save with `.bak`/revision checks
-in the transitional `EBIB.NATIVE` package.  The v1 `EBIB` API still reads
-`.bib`; query/index/database and the UI switch are NL1.2+.
+in the transitional `EBIB.NATIVE` package.  NL1.2 added the multi-library
+database, incremental indexes, the query AST/sort and the library-store
+protocol (10k: open 281ms, save 163ms, substring 9ms).  The v1 `EBIB` API and
+UI still read `.bib`; the import/export switch (NL1.3) and UI (NL1.4+) follow.
 
 ## Systems
 

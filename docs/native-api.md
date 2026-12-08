@@ -126,7 +126,7 @@ library 仍成功，保存前 `validate-library` 报错）。
 ## 6. 查询与索引
 
 ```lisp
-(find-entries database &key query tag collection status type year library sort)
+(find-entries database &key query tag collection status type year library sort all)
 (parse-query string)                   ; => query AST
 (run-query database query &key sort)   ; => list
 (saved-searches library)               ; => list
@@ -136,12 +136,29 @@ library 仍成功，保存前 `validate-library` 报错）。
 
 - `parse-query`：`and`/`or`/`not`/括号、`field:value`、裸词；比较
   `=` `!=` `~` `>=` `<=` `>` `<`；字段名大小写不敏感。
-- `find-entries` 的简单过滤键与 `query` 可叠加（AND）。
+- `find-entries` 的简单过滤键与 `query` 可叠加（AND）；`:all t` 跨所有打开的库
+  （默认只查默认库，`:library` 指定单个库）。简单过滤键优先走索引桶，`query`
+  的词用 `text-cache` 做子串/字段匹配。
 - `sort` 是多键列表，键名 `author`/`year`/`title`/`added`/`modified`/`key`/
   `rating`；空值排最后，稳定排序。
-- 索引（`entry-index`/`key-index`/`type-index`/`year-index`/`tag-index`/
-  `collection-index`/`status-index`/`text-cache`）在打开/导入时构建，编辑时
-  增量更新；不对外暴露，只作查询加速。
+- 索引（`entry-index`/`key-index`/`alias-index`/`type-index`/`year-index`/
+  `tag-index`/`collection-index`/`status-index`/`text-cache`）在打开/导入时
+  构建，`add-entry` 与字段/标签/状态/集合/评分的写入路径增量更新；不对外暴露，
+  只作查询加速（`rebuild-indexes` 供外部直接改 entries 后显式重建）。
+- 排序：字符串/关键字列表，`"-year"` 表示降序；空值排最后；稳定排序。
+
+## 6.1 `library-store` 协议
+
+```lisp
+(store-load store path)                      ; => library
+(store-save-library store library &key path force)  ; => library
+(store-save-entry store library entry)       ; => 实现相关
+(store-delete-entry store library entry)     ; => 实现相关
+```
+
+第一版只有 `sexp-file-store`（整库读写，复用 `load-library`/`save-library`）；
+`*default-store*` 是它的实例。模型/UI 只依赖协议，将来加目录/分片或 SQLite
+后端只加实现。
 
 ## 7. 导入/导出（可选系统）
 
