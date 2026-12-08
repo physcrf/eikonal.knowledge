@@ -156,6 +156,19 @@ library 仍成功，保存前 `validate-library` 报错）。
   只作查询加速（`rebuild-indexes` 供外部直接改 entries 后显式重建）。
 - 排序：字符串/关键字列表，`"-year"` 表示降序；空值排最后；稳定排序。
 
+## 6.0 v1 兼容桥（NL1.6）
+
+v1 的 `EBIB` API（`make-bib-database`、`load-file`、`find-entry`、`all-entries`、
+`bib-entry-key/type`、`entry-field`、`entry-author/year/title`）保持原签名，但
+`load-file` 现在认 `.ebib`：原生库被投影成一个只读的 v1 `BIB-FILE`
+（`bib-file-native-library` 非 NIL），条目/字段/索引都可用。这样 LaTeX 的
+`.bbl` 和 Eikon 的页头 `eikonal-bibliography` 不改代码就能读原生库；资源解析
+在没有显式扩展名时 `.ebib` 优先、`.bib` 兜底。
+
+限制：这个桥是**只读**的。`save-file`/`save-all` 遇到原生 `BIB-FILE` 会报
+`BIB-ERROR`（“用原生 API/UI 保存”），避免 v1 writer 把 `.ebib` 覆写成 `.bib`。
+原生写入仍走 `EBIB.NATIVE:SAVE-LIBRARY` 或 Ebib UI。
+
 ## 6.1 `library-store` 协议
 
 ```lisp

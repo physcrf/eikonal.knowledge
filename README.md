@@ -21,9 +21,10 @@ the Ebib UI (list, entry editor, filter/sort, save, citation insertion) onto
 the native model: `.ebib` opens directly, `.bib` opens as a transient library
 that saves as `.ebib`.  NL1.5 added metadata/batch commands (tags, status,
 rating, notes, attachments on marked entries), virtual libraries (saved
-filters) and configurable list columns.  The v1 `EBIB` API still backs
-LaTeX/Eikon; moving the reader into the bib system and the upstream switch
-(NL1.6) follow.
+filters) and configurable list columns.  NL1.6 bridges `.ebib` into the v1
+`EBIB` API as a read-only BIB-FILE view: `ebib:load-file` accepts `.ebib`, so
+LaTeX/Eikon read native libraries without code changes (resource resolution
+prefers `.ebib`), while `ebib:save-file` refuses to overwrite a native file.
 
 ## Systems
 
