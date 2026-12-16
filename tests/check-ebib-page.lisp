@@ -135,6 +135,48 @@
                 (eikonal.ebib.page:citation-display-text
                  (cite '("knuth1984") :pre "see"))))
 
+(check "author-year 字符下标映射到 key"
+       (let ((object (cite '("knuth1984" "lamport1994"))))
+         (and (equal (eikonal.ebib.page::citation-key-at-index object 1)
+                     "knuth1984")
+              (equal (eikonal.ebib.page::citation-key-at-index object 13)
+                     "lamport1994")
+              (null (eikonal.ebib.page::citation-key-at-index object 0)))))
+
+(check "pre/post 不改变 key 的字符范围"
+       (let* ((object (cite '("knuth1984") :pre "see" :post "p. 3"))
+              (text (eikonal.ebib.page:citation-display-text object))
+              (start (search "Knuth" text)))
+         (and start
+              (equal (eikonal.ebib.page::citation-key-at-index object start)
+                     "knuth1984")
+              (null (eikonal.ebib.page::citation-key-at-index object 0)))))
+
+(let ((object (cite '("knuth1984" "lamport1994" "notes"))))
+  (setf (eikonal.ebib.page::citation-display-body object) "[15, 16, 17]"
+        (eikonal.ebib.page::citation-display-numeric-p object) t)
+  (check "numeric 显示保留缓存正文"
+         (string= (eikonal.ebib.page:citation-display-text object)
+                  "[15, 16, 17]"))
+  (check "numeric 数字字符逐位映射到 key（含两位数）"
+         (and (equal (eikonal.ebib.page::citation-key-at-index object 1)
+                     "knuth1984")
+              (equal (eikonal.ebib.page::citation-key-at-index object 2)
+                     "knuth1984")
+              (equal (eikonal.ebib.page::citation-key-at-index object 5)
+                     "lamport1994")
+              (equal (eikonal.ebib.page::citation-key-at-index object 10)
+                     "notes")))
+  (check "numeric 逗号/空格/方括号不属于任何 key"
+         (every (lambda (index)
+                  (null (eikonal.ebib.page::citation-key-at-index object index)))
+                '(0 3 4 7 8 11)))
+  (check "盖住 15 的字符时信息指向 knuth1984"
+         (let ((info (eikonal.ebib.page::citation-display-info object 2)))
+           (and (search "15" info)
+                (search "knuth1984" info)
+                (search "Literate Programming" info)))))
+
 (check "对象 kind 是 :citation"
        (eq (eikonal.editor.api:document-object-kind (cite '("knuth1984")))
            :citation))
