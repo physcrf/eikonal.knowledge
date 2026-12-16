@@ -3,10 +3,10 @@
 ;;; eikonal-title: GPAI BEN)(DI-SAN CE)
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "GPAI BEN)(DI-SAN CE)") :attributes (list :heading-level 1 :id "gpai-ben-di-san-ce"))
+(document
+  (block :heading (list "GPAI BEN)(DI-SAN CE)") :attributes (list :heading-level 1 :id "gpai-ben-di-san-ce"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版")
+  (link "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版")
   :line
 )

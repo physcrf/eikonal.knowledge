@@ -3,8 +3,8 @@
 ;;; eikonal-title: 微积分学教程 第二卷（第8版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "微积分学教程 第二卷（第8版）") :attributes (list :heading-level 1 :id "微积分学教程-第二卷-第8版"))
+(document
+  (block :heading (list "微积分学教程 第二卷（第8版）") :attributes (list :heading-level 1 :id "微积分学教程-第二卷-第8版"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 1629798 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第二卷-第8版#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第二卷-第8版#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第八章 原函数（不定积分）……1 | §1. 不定积分与它的计算的最简单方法……1 | 263. 原函数（即不定积分）的概念（1）264. 积分与面积定义问题（4）265. 基本积分表（6）266. 最简单的积分法则（7）267. 例题（8）268. 换元积分法（12）269. 例题（15）270. 分部积分法（19）271. 例题（20） | §2. 有理式的积分……23 | 272. 在有限形状中积分问题的提出（23）273. 部分分式与它们的积分（24）274. 分解真分式为部分分式（25）275. 系数的确定、真分式的积分（28）276. 分离积分的有理部分（30）277. 例题（32） | §3. 某些含有根式的函数的积分……35 | 278. 形状为  \\( R\\left(x, \\sqrt[m]{\\left(\\alpha x + \\beta\\right)/\\left(\\gamm..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1. 不定积分与它的计算的最简单方法……1 263. 原函数（即不定积分）的概念（1）264. 积分与面积定义问题（4）265. 基本积分表（6）266. 最简单的积分法则（7）267. 例题（8）268. 换元积分法（12）269. 例题（15）270. 分部积分法（19）271. 例题（20） §2. 有理式的积分……23 272. 在有限形状中积分问题的提出（23）273. 部分分式与它们的积分（24）274. 分解真分式为部分分式（25）275. 系数的确定、真分式的积分（28）276. 分离积分的有理部分（30）277. 例题（32） §3. 某些含有根式的函数的积分……35 27..."
   :line
 )

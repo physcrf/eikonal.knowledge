@@ -3,40 +3,40 @@
 ;;; eikonal-title: mechanics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "mechanics") :attributes (list :heading-level 1 :id "mechanics"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Classical mechanics problem collections"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Other titles in the COURSE OF THEORETICAL PHYSICS by LANDAU and LIFSHITZ Volume 2: The Classical Theory of Fields, 4th Edition Volume 3: Quantum Mechanics (Non-relativistic Theory), 3rd Edition Volume…"
   :line
   "Other Titles in the COURSE OF THEORETICAL PHYSICS by L. D. Landau and E. M. Lifshitz Vol. 1 Mechanics, 3rd edition Vol. 2 The Classical Theory of Fields, 4th edition Vol. 3 Quantum Mechanics – Non-rel…"
   :line
   "COURSE OF THEORETICAL PHYSICS Volume 3 Non-relativistic Theory Third edition, revised and enlarged<｜end▁of▁sentence｜> <--- Page Split ---> Vol. 1. Mechanics, 3rd Ed."
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/mechanics")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/mechanics")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
+  (link "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Fluid Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz")
+  (link "Fluid Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz")
+  (link "Quantum Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
+  (link "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
+  (link "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
+  (link "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
   :line
-  (eikonal.hyperlink:hyperlink "力学（上下册）（强元棨，程稼夫）" "wiki:books/physics/mechanics/力学-上下册-强元棨-程稼夫")
+  (link "力学（上下册）（强元棨，程稼夫）" "wiki:books/physics/mechanics/力学-上下册-强元棨-程稼夫")
   :line
-  (eikonal.hyperlink:hyperlink "Nonequilibrium Statistical Mechanics（Zwanzig）" "wiki:books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig")
+  (link "Nonequilibrium Statistical Mechanics（Zwanzig）" "wiki:books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig")
   :line
-  (eikonal.hyperlink:hyperlink "Path Integrals in Physics Vol 1（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev")
+  (link "Path Integrals in Physics Vol 1（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev")
   :line
 )

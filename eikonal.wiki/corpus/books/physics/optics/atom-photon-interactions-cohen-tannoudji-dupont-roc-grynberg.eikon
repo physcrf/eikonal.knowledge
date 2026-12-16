@@ -3,18 +3,18 @@
 ;;; eikonal-title: Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）") :attributes (list :heading-level 1 :id "atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg"))
+(document
+  (block :heading (list "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）") :attributes (list :heading-level 1 :id "atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg"))
   "Topic: optics"
   "Pages: 660"
   "Size: 1545261 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg#p-1")
+  (link "Source" "wiki:sources/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/optics")
+  (link "Topic page" "wiki:topics/physics/optics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Atom–Photon Interactions<｜end▁of▁sentence｜> <--- Page Split ---> Interactions Basic Processes and Applications Claude Cohen-Tannoudji Jacques Dupont-Roc Gilbert Grynberg"
   :line
 )

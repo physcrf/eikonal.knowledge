@@ -3,18 +3,18 @@
 ;;; eikonal-title: Electron Transport in Mesoscopic Systems（Datta）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Electron Transport in Mesoscopic Systems（Datta）") :attributes (list :heading-level 1 :id "electron-transport-in-mesoscopic-systems-datta"))
+(document
+  (block :heading (list "Electron Transport in Mesoscopic Systems（Datta）") :attributes (list :heading-level 1 :id "electron-transport-in-mesoscopic-systems-datta"))
   "Topic: dynamics"
   "Pages: 54"
   "Size: 156627 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/electron-transport-in-mesoscopic-systems-datta#p-1")
+  (link "Source" "wiki:sources/physics/dynamics/electron-transport-in-mesoscopic-systems-datta#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
+  (link "Topic page" "wiki:topics/physics/dynamics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "ELECTRON TRANSPORT P. B. Allen A voltage gradient  \\( (- \\nabla \\Phi = \\mathbf{E}) \\)  drives an electron current  \\( (\\mathbf{j} = \\sigma \\mathbf{E}) \\) , where  \\( \\sigma \\)  is the conductivity). Many mechanisms of electron transport are known. (1) Electronic quasiparticle propagation, the first"
   :line
 )

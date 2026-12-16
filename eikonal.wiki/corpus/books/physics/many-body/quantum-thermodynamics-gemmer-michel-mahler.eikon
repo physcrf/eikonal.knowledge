@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Thermodynamics（Gemmer, Michel, Mahler）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Thermodynamics（Gemmer, Michel, Mahler）") :attributes (list :heading-level 1 :id "quantum-thermodynamics-gemmer-michel-mahler"))
+(document
+  (block :heading (list "Quantum Thermodynamics（Gemmer, Michel, Mahler）") :attributes (list :heading-level 1 :id "quantum-thermodynamics-gemmer-michel-mahler"))
   "Topic: many-body"
   "Pages: 338"
   "Size: 781848 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler#p-1")
+  (link "Source" "wiki:sources/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Jochen Gemmer M. Michel G. Mahler LECTURE NOTES IN PHYSICS 784 Thermodynamics Emergence of Thermodynamic Behavior Within Composite Quantum Systems Second Edition<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

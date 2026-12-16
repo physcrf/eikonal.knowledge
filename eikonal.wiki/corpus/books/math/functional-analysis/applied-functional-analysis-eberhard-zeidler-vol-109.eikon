@@ -3,8 +3,8 @@
 ;;; eikonal-title: Applied Functional Analysis（Eberhard Zeidler，vol. 109）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Applied Functional Analysis（Eberhard Zeidler，vol. 109）") :attributes (list :heading-level 1 :id "applied-functional-analysis-eberhard-zeidler-vol-109"))
+(document
+  (block :heading (list "Applied Functional Analysis（Eberhard Zeidler，vol. 109）") :attributes (list :heading-level 1 :id "applied-functional-analysis-eberhard-zeidler-vol-109"))
   "Topic: functional"
   "Language: EN"
   "Level: 中级"
@@ -12,17 +12,17 @@
   "Size: 803635 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109#p-1")
+  (link "Source" "wiki:sources/math/functional-analysis/applied-functional-analysis-eberhard-zeidler-vol-109#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Eberhard Zeidler" "wiki:authors/math/eberhard-zeidler")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Eberhard Zeidler" "wiki:authors/math/eberhard-zeidler")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
+  (link "Topic page" "wiki:topics/math/functional")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface vii | Contents of AMS Volume 108 xii | 1 The Hahn–Banach Theorem Optimization Problems 1 | 1.1 The Hahn–Banach Theorem 2 | 1.2 Applications to the Separation of Convex Sets 6 | 1.3 The Dual Space  \\( C[a,b]^{*} \\)  10 | 1.4 Applications to the Moment Problem 13 | 1.5 Minimum Norm Problems and Duality Theory 15 | 1.6 Applications to Čebyšev Approximation 19 | 1.7 Applications to the Optimal..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA1.A647 vol. 109 Printed on acid-free paper. © 1995 Springer-Verlag New York, Inc. All rights reserved. This work may not be translated or copied in whole or in part without the written permission of the publisher (Springer-Verlag New York, Inc., 175 Fifth Avenue, New York, NY 10010, USA), except f..."
   :line
 )

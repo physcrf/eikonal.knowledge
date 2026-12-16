@@ -3,22 +3,22 @@
 ;;; eikonal-title: 紧性
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "紧性") :attributes (list :heading-level 1 :id "紧性"))
+(document
+  (block :heading (list "紧性") :attributes (list :heading-level 1 :id "紧性"))
   "Applied Functional Analysis（Eberhar; Lie Groups, Lie Algebras, and Repre"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/紧性")
+  (link "Concept page" "wiki:concepts/math/紧性")
   :line
   "Books: 5"
   :line
-  (eikonal.hyperlink:hyperlink "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
+  (link "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "泛函分析（Peter D. Lax）" "wiki:books/math/functional-analysis/泛函分析-peter-d-lax")
+  (link "泛函分析（Peter D. Lax）" "wiki:books/math/functional-analysis/泛函分析-peter-d-lax")
   :line
-  (eikonal.hyperlink:hyperlink "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版")
+  (link "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
+  (link "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
+  (link "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
 )

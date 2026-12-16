@@ -3,10 +3,10 @@
 ;;; eikonal-title: Stegun
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Stegun") :attributes (list :heading-level 1 :id "stegun"))
+(document
+  (block :heading (list "Stegun") :attributes (list :heading-level 1 :id "stegun"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）" "wiki:books/math/handbook/handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun")
+  (link "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）" "wiki:books/math/handbook/handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun")
   :line
 )

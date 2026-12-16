@@ -3,18 +3,18 @@
 ;;; eikonal-title: 金融数学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "金融数学") :attributes (list :heading-level 1 :id "金融数学"))
+(document
+  (block :heading (list "金融数学") :attributes (list :heading-level 1 :id "金融数学"))
   "38-金融工程原理（Salih N. Neftci，第1版）.md; 33-金融时间序列分析（Tsay，第2版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/金融数学")
+  (link "Concept page" "wiki:concepts/math/金融数学")
   :line
   "Books: 3"
   :line
-  (eikonal.hyperlink:hyperlink "01-金融数学 衍生产品定价引论" "wiki:books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论")
+  (link "01-金融数学 衍生产品定价引论" "wiki:books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程 英文版（Alison Etheridge）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge")
+  (link "06-金融数学教程 英文版（Alison Etheridge）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
+  (link "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
   :line
 )

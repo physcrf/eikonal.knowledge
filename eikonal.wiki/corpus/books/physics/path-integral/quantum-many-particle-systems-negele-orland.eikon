@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Many-Particle Systems（Negele, Orland）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Many-Particle Systems（Negele, Orland）") :attributes (list :heading-level 1 :id "quantum-many-particle-systems-negele-orland"))
+(document
+  (block :heading (list "Quantum Many-Particle Systems（Negele, Orland）") :attributes (list :heading-level 1 :id "quantum-many-particle-systems-negele-orland"))
   "Topic: path integral"
   "Pages: 474"
   "Size: 1570212 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/quantum-many-particle-systems-negele-orland#p-1")
+  (link "Source" "wiki:sources/physics/path-integral/quantum-many-particle-systems-negele-orland#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
+  (link "Topic page" "wiki:topics/physics/path-integral")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "JOHN W. NEGELE HENRI ORLAND<｜end▁of▁sentence｜> <--- Page Split ---> QUANTUM MANY-PARTICLE SYSTEMS<｜end▁of▁sentence｜> <--- Page Split ---> ADVANCED BOOK CLASSICS David Pines, Series Editor Anderson, P.W., Basic Notions of Condensed Matter Physics Bethe H. and Jackiw, R., Intermediate Quantum Mechanic"
   :line
 )

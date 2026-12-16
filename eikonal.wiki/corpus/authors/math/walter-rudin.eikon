@@ -3,10 +3,10 @@
 ;;; eikonal-title: Walter Rudin
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Walter Rudin") :attributes (list :heading-level 1 :id "walter-rudin"))
+(document
+  (block :heading (list "Walter Rudin") :attributes (list :heading-level 1 :id "walter-rudin"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Functional Analysis（Walter Rudin，2nd ed）" "wiki:books/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed")
+  (link "Functional Analysis（Walter Rudin，2nd ed）" "wiki:books/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed")
   :line
 )

@@ -3,11 +3,11 @@
 ;;; eikonal-title: 编码理论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "编码理论") :attributes (list :heading-level 1 :id "编码理论"))
+(document
+  (block :heading (list "编码理论") :attributes (list :heading-level 1 :id "编码理论"))
   "Solving Transcendental Equations（Jo; Introduction to Algebra（A.I. Kostri"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/编码理论")
+  (link "Concept page" "wiki:concepts/math/编码理论")
   :line
   "Books: 0"
   :line

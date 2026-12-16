@@ -3,11 +3,11 @@
 ;;; eikonal-title: 量子力学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "量子力学") :attributes (list :heading-level 1 :id "量子力学"))
+(document
+  (block :heading (list "量子力学") :attributes (list :heading-level 1 :id "量子力学"))
   "Group Theory in a Nutshell for Phys; Methods of Modern Mathematical Phys"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/量子力学")
+  (link "Concept page" "wiki:concepts/math/量子力学")
   :line
   "Books: 0"
   :line

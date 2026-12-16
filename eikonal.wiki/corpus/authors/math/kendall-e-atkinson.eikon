@@ -3,10 +3,10 @@
 ;;; eikonal-title: Kendall E. Atkinson
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Kendall E. Atkinson") :attributes (list :heading-level 1 :id "kendall-e-atkinson"))
+(document
+  (block :heading (list "Kendall E. Atkinson") :attributes (list :heading-level 1 :id "kendall-e-atkinson"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
+  (link "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
   :line
 )

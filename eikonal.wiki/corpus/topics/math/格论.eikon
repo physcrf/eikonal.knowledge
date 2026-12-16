@@ -3,14 +3,14 @@
 ;;; eikonal-title: 格论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
+(document
+  (block :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
   "29-线性代数及其应用 习题解答（Lax）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/格论")
+  (link "Concept page" "wiki:concepts/math/格论")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
+  (link "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: 奥列尼克
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "奥列尼克") :attributes (list :heading-level 1 :id "奥列尼克"))
+(document
+  (block :heading (list "奥列尼克") :attributes (list :heading-level 1 :id "奥列尼克"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
+  (link "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
   :line
 )

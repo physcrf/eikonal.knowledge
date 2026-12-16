@@ -8,12 +8,12 @@
 (let* ((directory (temporary-directory))
        (a-path (write-eikon
                 directory "a.eikon" "A"
-                (format nil "(eikonal.base:document~%  ~a~%  ~s~%  :line)"
+                (format nil "(document~%  ~a~%  ~s~%  :line)"
                         (heading-form "A")
                         "See [[b]].")))
        (b-path (write-eikon
                 directory "b.eikon" "B"
-                (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                (format nil "(document~%  ~a~%  ~s)"
                         (heading-form "B")
                         "B body.")))
        (result (wiki-rename-page b-path (merge-pathnames "c.eikon" directory)
@@ -49,11 +49,11 @@
 
 (let* ((directory (temporary-directory))
        (first-path (write-eikon directory "A Book.eikon" "First"
-                                (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                                (format nil "(document~%  ~a~%  ~s)"
                                         (heading-form "First")
                                         "first body")))
        (second-path (write-eikon directory "a-book.eikon" "Second"
-                                 (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                                 (format nil "(document~%  ~a~%  ~s)"
                                          (heading-form "Second")
                                          "second body")))
        (index (wiki-corpus-index (scan-corpus directory))))
@@ -80,10 +80,10 @@
 (let* ((directory (temporary-directory))
        (index (progn
                 (write-eikon directory "one.eikon" "Same"
-                             (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                             (format nil "(document~%  ~a~%  ~s)"
                                      (heading-form "Same") "one"))
                 (write-eikon directory "two.eikon" "Same"
-                             (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                             (format nil "(document~%  ~a~%  ~s)"
                                      (heading-form "Same") "two"))
                 (wiki-corpus-index (scan-corpus directory)))))
   (with-test ("a shared title alias reports :ambiguous with candidates")

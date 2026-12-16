@@ -3,18 +3,18 @@
 ;;; eikonal-title: Digital Spectral Analysis（Marple）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Digital Spectral Analysis（Marple）") :attributes (list :heading-level 1 :id "digital-spectral-analysis-marple"))
+(document
+  (block :heading (list "Digital Spectral Analysis（Marple）") :attributes (list :heading-level 1 :id "digital-spectral-analysis-marple"))
   "Topic: mathematical-methods"
   "Pages: 435"
   "Size: 997978 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/mathematical-methods/digital-spectral-analysis-marple#p-1")
+  (link "Source" "wiki:sources/physics/mathematical-methods/digital-spectral-analysis-marple#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/mathematical-methods")
+  (link "Topic page" "wiki:topics/physics/mathematical-methods")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "SPECTRAL ANALYSIS Second Edition S. LAWRENCE MARPLE JR.<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> SPECTRAL"
   :line
 )

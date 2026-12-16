@@ -3,16 +3,16 @@
 ;;; eikonal-title: Sheldon Axler
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Sheldon Axler") :attributes (list :heading-level 1 :id "sheldon-axler"))
+(document
+  (block :heading (list "Sheldon Axler") :attributes (list :heading-level 1 :id "sheldon-axler"))
   "Books: 4"
   :line
-  (eikonal.hyperlink:hyperlink "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）" "wiki:books/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler")
+  (link "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）" "wiki:books/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler")
   :line
-  (eikonal.hyperlink:hyperlink "Linear Algebra Done Right（Sheldon Axler, 2nd ed）" "wiki:books/math/algebra/linear/linear-algebra-done-right-sheldon-axler-2nd-ed")
+  (link "Linear Algebra Done Right（Sheldon Axler, 2nd ed）" "wiki:books/math/algebra/linear/linear-algebra-done-right-sheldon-axler-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "线性代数应该这样学（Sheldon Axler，第2版）" "wiki:books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版")
+  (link "线性代数应该这样学（Sheldon Axler，第2版）" "wiki:books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "34-线性代数应该这样学 课后答案（Sheldon Axler）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler")
+  (link "34-线性代数应该这样学 课后答案（Sheldon Axler）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler")
   :line
 )

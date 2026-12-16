@@ -3,10 +3,10 @@
 ;;; eikonal-title: 庞特里亚金
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "庞特里亚金") :attributes (list :heading-level 1 :id "庞特里亚金"))
+(document
+  (block :heading (list "庞特里亚金") :attributes (list :heading-level 1 :id "庞特里亚金"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
+  (link "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
   :line
 )

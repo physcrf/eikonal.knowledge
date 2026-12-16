@@ -3,22 +3,22 @@
 ;;; eikonal-title: group/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/group")
+(document
+  (block :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
+  (link "Concept page" "wiki:concepts/math/group")
   :line
   "Books: 6"
   :line
-  (eikonal.hyperlink:hyperlink "Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）" "wiki:books/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild")
+  (link "Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）" "wiki:books/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild")
   :line
-  (eikonal.hyperlink:hyperlink "Group Theory in a Nutshell for Physicists（A. Zee）" "wiki:books/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee")
+  (link "Group Theory in a Nutshell for Physicists（A. Zee）" "wiki:books/math/algebra/group/group-theory-in-a-nutshell-for-physicists-a-zee")
   :line
-  (eikonal.hyperlink:hyperlink "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）" "wiki:books/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries")
+  (link "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）" "wiki:books/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries")
   :line
-  (eikonal.hyperlink:hyperlink "Visual Group Theory（Nathan Carter）" "wiki:books/math/algebra/group/visual-group-theory-nathan-carter")
+  (link "Visual Group Theory（Nathan Carter）" "wiki:books/math/algebra/group/visual-group-theory-nathan-carter")
   :line
-  (eikonal.hyperlink:hyperlink "古典数学难题与伽罗瓦理论（徐诚浩）" "wiki:books/math/algebra/group/古典数学难题与伽罗瓦理论-徐诚浩")
+  (link "古典数学难题与伽罗瓦理论（徐诚浩）" "wiki:books/math/algebra/group/古典数学难题与伽罗瓦理论-徐诚浩")
   :line
-  (eikonal.hyperlink:hyperlink "从一元一次方程到伽罗瓦理论（冯承天）" "wiki:books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天")
+  (link "从一元一次方程到伽罗瓦理论（冯承天）" "wiki:books/math/algebra/group/从一元一次方程到伽罗瓦理论-冯承天")
   :line
 )

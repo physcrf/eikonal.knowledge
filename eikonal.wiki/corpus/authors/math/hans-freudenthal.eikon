@@ -3,10 +3,10 @@
 ;;; eikonal-title: Hans Freudenthal
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Hans Freudenthal") :attributes (list :heading-level 1 :id "hans-freudenthal"))
+(document
+  (block :heading (list "Hans Freudenthal") :attributes (list :heading-level 1 :id "hans-freudenthal"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）" "wiki:books/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries")
+  (link "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）" "wiki:books/math/algebra/group/lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries")
   :line
 )

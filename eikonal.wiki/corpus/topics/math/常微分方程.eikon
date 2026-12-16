@@ -3,22 +3,22 @@
 ;;; eikonal-title: 常微分方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "常微分方程") :attributes (list :heading-level 1 :id "常微分方程"))
+(document
+  (block :heading (list "常微分方程") :attributes (list :heading-level 1 :id "常微分方程"))
   "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md; Nonlinear Programming Theory and Al"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/常微分方程")
+  (link "Concept page" "wiki:concepts/math/常微分方程")
   :line
   "Books: 5"
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
+  (link "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
+  (link "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
+  (link "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
+  (link "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
   :line
 )

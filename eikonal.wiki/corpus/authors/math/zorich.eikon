@@ -3,12 +3,12 @@
 ;;; eikonal-title: Zorich
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Zorich") :attributes (list :heading-level 1 :id "zorich"))
+(document
+  (block :heading (list "Zorich") :attributes (list :heading-level 1 :id "zorich"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Analysis II（Zorich）" "wiki:books/math/calculus/mathematical-analysis-ii-zorich")
+  (link "Mathematical Analysis II（Zorich）" "wiki:books/math/calculus/mathematical-analysis-ii-zorich")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
+  (link "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
   :line
 )

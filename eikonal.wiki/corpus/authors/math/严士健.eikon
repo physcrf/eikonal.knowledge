@@ -3,10 +3,10 @@
 ;;; eikonal-title: 严士健
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "严士健") :attributes (list :heading-level 1 :id "严士健"))
+(document
+  (block :heading (list "严士健") :attributes (list :heading-level 1 :id "严士健"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "概率论与数理统计基础（严士健，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版")
+  (link "概率论与数理统计基础（严士健，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版")
   :line
 )

@@ -3,22 +3,22 @@
 ;;; eikonal-title: monte carlo
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
+(document
+  (block :heading (list "monte carlo") :attributes (list :heading-level 1 :id "monte-carlo"))
   "Monte Carlo methods, percolation theory"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/monte-carlo")
+  (link "Concept page" "wiki:concepts/physics/monte-carlo")
   :line
   "Books: 5"
   :line
-  (eikonal.hyperlink:hyperlink "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）" "wiki:books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann")
+  (link "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）" "wiki:books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Percolation Theory（Stauffer, Aharony）" "wiki:books/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony")
+  (link "Introduction to Percolation Theory（Stauffer, Aharony）" "wiki:books/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony")
   :line
-  (eikonal.hyperlink:hyperlink "蒙特卡罗方法（徐钟济）" "wiki:books/physics/monte-carlo/蒙特卡罗方法-徐钟济")
+  (link "蒙特卡罗方法（徐钟济）" "wiki:books/physics/monte-carlo/蒙特卡罗方法-徐钟济")
   :line
-  (eikonal.hyperlink:hyperlink "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）" "wiki:books/physics/monte-carlo/a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder")
+  (link "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）" "wiki:books/physics/monte-carlo/a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）" "wiki:books/physics/monte-carlo/quantum-monte-carlo-methods-gubernatis-kawashima-werner")
+  (link "Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）" "wiki:books/physics/monte-carlo/quantum-monte-carlo-methods-gubernatis-kawashima-werner")
   :line
 )

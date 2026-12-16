@@ -3,16 +3,16 @@
 ;;; eikonal-title: 李群李代数
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "李群李代数") :attributes (list :heading-level 1 :id "李群李代数"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "李群李代数") :attributes (list :heading-level 1 :id "李群李代数"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Group Theory in a Nutshell for Phys; Basic Theory of Algebraic Groups an"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/李群李代数")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/李群李代数")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
 )

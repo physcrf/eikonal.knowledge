@@ -3,18 +3,18 @@
 ;;; eikonal-title: The Two-Dimensional Ising Model（McCoy, Wu）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "The Two-Dimensional Ising Model（McCoy, Wu）") :attributes (list :heading-level 1 :id "the-two-dimensional-ising-model-mccoy-wu"))
+(document
+  (block :heading (list "The Two-Dimensional Ising Model（McCoy, Wu）") :attributes (list :heading-level 1 :id "the-two-dimensional-ising-model-mccoy-wu"))
   "Topic: spin"
   "Pages: 528"
   "Size: 1164893 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/spin/the-two-dimensional-ising-model-mccoy-wu#p-1")
+  (link "Source" "wiki:sources/physics/spin/the-two-dimensional-ising-model-mccoy-wu#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/spin")
+  (link "Topic page" "wiki:topics/physics/spin")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Ising Model Barry M. McCoy & Tai Tsun Wu<｜end▁of▁sentence｜> <--- Page Split ---> The Two-Dimensional Ising Model<｜end▁of▁sentence｜> <--- Page Split ---> The Two-Dimensional"
   :line
 )

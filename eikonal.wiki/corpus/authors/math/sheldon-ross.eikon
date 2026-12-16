@@ -3,8 +3,8 @@
 ;;; eikonal-title: Sheldon Ross
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Sheldon Ross") :attributes (list :heading-level 1 :id "sheldon-ross"))
+(document
+  (block :heading (list "Sheldon Ross") :attributes (list :heading-level 1 :id "sheldon-ross"))
   "Books: 0"
   :line
 )

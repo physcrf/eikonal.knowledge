@@ -3,8 +3,8 @@
 ;;; eikonal-title: Combinatorial Optimization（Christos H. Papadimitriou）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Combinatorial Optimization（Christos H. Papadimitriou）") :attributes (list :heading-level 1 :id "combinatorial-optimization-christos-h-papadimitriou"))
+(document
+  (block :heading (list "Combinatorial Optimization（Christos H. Papadimitriou）") :attributes (list :heading-level 1 :id "combinatorial-optimization-christos-h-papadimitriou"))
   "Topic: Combinatorial Optimization/"
   "Language: EN"
   "Level: 中级"
@@ -14,17 +14,17 @@
   "Publisher: Die Deutsche B"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou#p-1")
+  (link "Source" "wiki:sources/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Christos H. Papadimitriou" "wiki:authors/math/christos-h-papadimitriou")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Christos H. Papadimitriou" "wiki:authors/math/christos-h-papadimitriou")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/combinatorial-optimization")
+  (link "Topic page" "wiki:topics/math/combinatorial-optimization")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## Volume A | 1 Introduction ..... 1 | 1.1 Introduction ..... 1 | 1.2 Matchings ..... 2 | 1.3 But what about nonbipartite graphs? ..... 4 | 1.4 Hamiltonian circuits and the traveling salesman problem ..... 5 | 1.5 Historical and further notes ..... 6 | 1.5a Historical sketch on polyhedral combinatorics ..... 6 | 1.5b Further notes ..... 8 | 2 General preliminaries ..... 9 | 2.1 Sets ..... 9 | 2.2 ..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "7. Shortest paths: nonnegative lengths ..... 96 8. Shortest paths: arbitrary lengths ..... 107 9. Disjoint paths ..... 131 10. Maximum flow ..... 148 11. Circulations and transshipments ..... 170 12. Minimum-cost flows and circulations ..... 177 13. Path and flow polyhedra and total unimodularity ....."
   :line
 )

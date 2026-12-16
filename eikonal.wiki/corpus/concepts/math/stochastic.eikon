@@ -3,28 +3,28 @@
 ;;; eikonal-title: stochastic
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "stochastic") :attributes (list :heading-level 1 :id "stochastic"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "stochastic") :attributes (list :heading-level 1 :id "stochastic"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/stochastic")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/stochastic")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "概率 第1卷（施利亚耶夫）" "wiki:books/math/stochastic/概率-第1卷-施利亚耶夫")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "概率 第1卷（施利亚耶夫）" "wiki:books/math/stochastic/概率-第1卷-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "概率 第2卷（施利亚耶夫，第3版）" "wiki:books/math/stochastic/概率-第2卷-施利亚耶夫-第3版")
+  (link "概率 第2卷（施利亚耶夫，第3版）" "wiki:books/math/stochastic/概率-第2卷-施利亚耶夫-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "概率习题（施利亚耶夫）" "wiki:books/math/stochastic/概率习题-施利亚耶夫")
+  (link "概率习题（施利亚耶夫）" "wiki:books/math/stochastic/概率习题-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "概率论基本概念（柯尔莫哥洛夫）" "wiki:books/math/stochastic/概率论基本概念-柯尔莫哥洛夫")
+  (link "概率论基本概念（柯尔莫哥洛夫）" "wiki:books/math/stochastic/概率论基本概念-柯尔莫哥洛夫")
   :line
-  (eikonal.hyperlink:hyperlink "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
+  (link "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）" "wiki:books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed")
+  (link "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）" "wiki:books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed")
   :line
 )

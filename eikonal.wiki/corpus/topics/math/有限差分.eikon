@@ -3,11 +3,11 @@
 ;;; eikonal-title: 有限差分
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "有限差分") :attributes (list :heading-level 1 :id "有限差分"))
+(document
+  (block :heading (list "有限差分") :attributes (list :heading-level 1 :id "有限差分"))
   "Chebyshev and Fourier Spectral Meth"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/有限差分")
+  (link "Concept page" "wiki:concepts/math/有限差分")
   :line
   "Books: 0"
   :line

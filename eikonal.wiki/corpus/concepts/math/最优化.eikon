@@ -3,20 +3,20 @@
 ;;; eikonal-title: 最优化
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "最优化") :attributes (list :heading-level 1 :id "最优化"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "最优化") :attributes (list :heading-level 1 :id "最优化"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Applied Functional Analysis（Eberhar; Online Convex Optimization（CNPq）.md"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/最优化")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/最优化")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）" "wiki:books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）" "wiki:books/math/functional-analysis/非线性泛函分析及其应用-第3卷-变分法及最优化-宰德勒-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
+  (link "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

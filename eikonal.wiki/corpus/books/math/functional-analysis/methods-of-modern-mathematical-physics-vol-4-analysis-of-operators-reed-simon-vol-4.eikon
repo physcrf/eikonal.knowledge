@@ -3,8 +3,8 @@
 ;;; eikonal-title: Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4"))
+(document
+  (block :heading (list "Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4"))
   "Topic: functional"
   "Language: EN"
   "Level: 中级"
@@ -14,13 +14,13 @@
   "Publisher: Mathematics"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4#p-1")
+  (link "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Reed" "wiki:authors/math/reed")
-  (eikonal.hyperlink:hyperlink "Simon" "wiki:authors/math/simon")
-  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Reed" "wiki:authors/math/reed")
+  (link "Simon" "wiki:authors/math/simon")
+  (link "ODE" "wiki:authors/math/ode")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
+  (link "Topic page" "wiki:topics/math/functional")
   :line
 )

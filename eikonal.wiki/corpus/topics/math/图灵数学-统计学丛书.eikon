@@ -3,152 +3,152 @@
 ;;; eikonal-title: 图灵数学·统计学丛书
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/图灵数学-统计学丛书")
+(document
+  (block :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
+  (link "Concept page" "wiki:concepts/math/图灵数学-统计学丛书")
   :line
   "Books: 71"
   :line
-  (eikonal.hyperlink:hyperlink "01-金融数学 衍生产品定价引论" "wiki:books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论")
+  (link "01-金融数学 衍生产品定价引论" "wiki:books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论")
   :line
-  (eikonal.hyperlink:hyperlink "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
+  (link "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
+  (link "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
+  (link "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
   :line
-  (eikonal.hyperlink:hyperlink "04-实用非参数统计（第3版）" "wiki:books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版")
+  (link "04-实用非参数统计（第3版）" "wiki:books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
+  (link "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程 英文版（Alison Etheridge）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge")
+  (link "06-金融数学教程 英文版（Alison Etheridge）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
+  (link "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
+  (link "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
+  (link "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）" "wiki:books/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed")
+  (link "09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）" "wiki:books/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed")
   :line
-  (eikonal.hyperlink:hyperlink "09-概率统计（DeGroot，第3版）" "wiki:books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版")
+  (link "09-概率统计（DeGroot，第3版）" "wiki:books/math/图灵数学-统计学丛书/09-概率统计-degroot-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "10-应用数值线性代数（Demmel）" "wiki:books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel")
+  (link "10-应用数值线性代数（Demmel）" "wiki:books/math/图灵数学-统计学丛书/10-应用数值线性代数-demmel")
   :line
-  (eikonal.hyperlink:hyperlink "11-统计模拟（Ross，第4版）" "wiki:books/math/图灵数学-统计学丛书/11-统计模拟-ross-第4版")
+  (link "11-统计模拟（Ross，第4版）" "wiki:books/math/图灵数学-统计学丛书/11-统计模拟-ross-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "12-线性代数及其应用（Lay，第3版）" "wiki:books/math/图灵数学-统计学丛书/12-线性代数及其应用-lay-第3版")
+  (link "12-线性代数及其应用（Lay，第3版）" "wiki:books/math/图灵数学-统计学丛书/12-线性代数及其应用-lay-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
+  (link "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
   :line
-  (eikonal.hyperlink:hyperlink "14-随机过程初级教程（Ross, 第2版）" "wiki:books/math/图灵数学-统计学丛书/14-随机过程初级教程-ross-第2版")
+  (link "14-随机过程初级教程（Ross, 第2版）" "wiki:books/math/图灵数学-统计学丛书/14-随机过程初级教程-ross-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "15-分形几何（第2版）" "wiki:books/math/图灵数学-统计学丛书/15-分形几何-第2版")
+  (link "15-分形几何（第2版）" "wiki:books/math/图灵数学-统计学丛书/15-分形几何-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
+  (link "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "17-应用随机过程 概率模型导论（Ross，第9版）" "wiki:books/math/图灵数学-统计学丛书/17-应用随机过程-概率模型导论-ross-第9版")
+  (link "17-应用随机过程 概率模型导论（Ross，第9版）" "wiki:books/math/图灵数学-统计学丛书/17-应用随机过程-概率模型导论-ross-第9版")
   :line
-  (eikonal.hyperlink:hyperlink "18-概率论及其应用 第2卷（Feller，第2版）" "wiki:books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版")
+  (link "18-概率论及其应用 第2卷（Feller，第2版）" "wiki:books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
+  (link "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "20-微积分入门 I 一元微积分（小平邦彦，第1版）" "wiki:books/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版")
+  (link "20-微积分入门 I 一元微积分（小平邦彦，第1版）" "wiki:books/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "21-微积分入门 II 多元微积分（小平邦彦）" "wiki:books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦")
+  (link "21-微积分入门 II 多元微积分（小平邦彦）" "wiki:books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦")
   :line
-  (eikonal.hyperlink:hyperlink "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
+  (link "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "23-数论导引（Hardy，第5版）" "wiki:books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版")
+  (link "23-数论导引（Hardy，第5版）" "wiki:books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版")
   :line
-  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
+  (link "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
-  (eikonal.hyperlink:hyperlink "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
+  (link "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "26-陶哲轩实分析" "wiki:books/math/图灵数学-统计学丛书/26-陶哲轩实分析")
+  (link "26-陶哲轩实分析" "wiki:books/math/图灵数学-统计学丛书/26-陶哲轩实分析")
   :line
-  (eikonal.hyperlink:hyperlink "27-不等式（Hardy，第2版）" "wiki:books/math/图灵数学-统计学丛书/27-不等式-hardy-第2版")
+  (link "27-不等式（Hardy，第2版）" "wiki:books/math/图灵数学-统计学丛书/27-不等式-hardy-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
+  (link "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "29-线性代数及其应用 习题解答（Lax）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-习题解答-lax")
+  (link "29-线性代数及其应用 习题解答（Lax）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-习题解答-lax")
   :line
-  (eikonal.hyperlink:hyperlink "29-线性代数及其应用 英文版（Lax，2nd ed）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-英文版-lax-2nd-ed")
+  (link "29-线性代数及其应用 英文版（Lax，2nd ed）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-英文版-lax-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "29-线性代数及其应用（Lax，第2版）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版")
+  (link "29-线性代数及其应用（Lax，第2版）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "30-损失模型 从数据到决策（Harry H. Panjer，第2版）" "wiki:books/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版")
+  (link "30-损失模型 从数据到决策（Harry H. Panjer，第2版）" "wiki:books/math/图灵数学-统计学丛书/30-损失模型-从数据到决策-harry-h-panjer-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）" "wiki:books/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed")
+  (link "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）" "wiki:books/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "31-实验设计与分析（Douglas C. Montgomery，第6版）" "wiki:books/math/图灵数学-统计学丛书/31-实验设计与分析-douglas-c-montgomery-第6版")
+  (link "31-实验设计与分析（Douglas C. Montgomery，第6版）" "wiki:books/math/图灵数学-统计学丛书/31-实验设计与分析-douglas-c-montgomery-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "32-应用组合数学（Tucker，第5版）" "wiki:books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版")
+  (link "32-应用组合数学（Tucker，第5版）" "wiki:books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版")
   :line
-  (eikonal.hyperlink:hyperlink "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
+  (link "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "34-线性代数应该这样学 课后答案（Sheldon Axler）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler")
+  (link "34-线性代数应该这样学 课后答案（Sheldon Axler）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler")
   :line
-  (eikonal.hyperlink:hyperlink "34-线性代数应该这样学（Axler，第2版）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版")
+  (link "34-线性代数应该这样学（Axler，第2版）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "35-纯数学教程 纪念版（Hardy，第1版）" "wiki:books/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版")
+  (link "35-纯数学教程 纪念版（Hardy，第1版）" "wiki:books/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "36-复分析 可视化方法（Needham，第1版）" "wiki:books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版")
+  (link "36-复分析 可视化方法（Needham，第1版）" "wiki:books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "37-计算统计 英文版（Geoff H. Givens, Jennifer A. Hoeting, 2nd ed）" "wiki:books/math/图灵数学-统计学丛书/37-计算统计-英文版-geoff-h-givens-jennifer-a-hoeting-2nd-ed")
+  (link "37-计算统计 英文版（Geoff H. Givens, Jennifer A. Hoeting, 2nd ed）" "wiki:books/math/图灵数学-统计学丛书/37-计算统计-英文版-geoff-h-givens-jennifer-a-hoeting-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "37-计算统计（Givens，第1版）" "wiki:books/math/图灵数学-统计学丛书/37-计算统计-givens-第1版")
+  (link "37-计算统计（Givens，第1版）" "wiki:books/math/图灵数学-统计学丛书/37-计算统计-givens-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "38-金融工程原理（Salih N. Neftci，第1版）" "wiki:books/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版")
+  (link "38-金融工程原理（Salih N. Neftci，第1版）" "wiki:books/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
+  (link "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "40-概率导论（Bertsekas，第1版）" "wiki:books/math/图灵数学-统计学丛书/40-概率导论-bertsekas-第1版")
+  (link "40-概率导论（Bertsekas，第1版）" "wiki:books/math/图灵数学-统计学丛书/40-概率导论-bertsekas-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "41-数值分析（Sauer，第1版）" "wiki:books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版")
+  (link "41-数值分析（Sauer，第1版）" "wiki:books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "42-概率论基础教程（Ross，第8版）" "wiki:books/math/图灵数学-统计学丛书/42-概率论基础教程-ross-第8版")
+  (link "42-概率论基础教程（Ross，第8版）" "wiki:books/math/图灵数学-统计学丛书/42-概率论基础教程-ross-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
+  (link "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
   :line
-  (eikonal.hyperlink:hyperlink "44-随机过程（伊藤清，第9版）" "wiki:books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版")
+  (link "44-随机过程（伊藤清，第9版）" "wiki:books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版")
   :line
-  (eikonal.hyperlink:hyperlink "45-数学分析八讲（辛钦）" "wiki:books/math/图灵数学-统计学丛书/45-数学分析八讲-辛钦")
+  (link "45-数学分析八讲（辛钦）" "wiki:books/math/图灵数学-统计学丛书/45-数学分析八讲-辛钦")
   :line
-  (eikonal.hyperlink:hyperlink "46-哈代数论（Hardy，第6版）" "wiki:books/math/图灵数学-统计学丛书/46-哈代数论-hardy-第6版")
+  (link "46-哈代数论（Hardy，第6版）" "wiki:books/math/图灵数学-统计学丛书/46-哈代数论-hardy-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "47-泛函分析 英文版（Lax）" "wiki:books/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax")
+  (link "47-泛函分析 英文版（Lax）" "wiki:books/math/图灵数学-统计学丛书/47-泛函分析-英文版-lax")
   :line
-  (eikonal.hyperlink:hyperlink "48-实用微积分 英文版（James S. Walker）" "wiki:books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker")
+  (link "48-实用微积分 英文版（James S. Walker）" "wiki:books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker")
   :line
-  (eikonal.hyperlink:hyperlink "48-实用微积分（第3版）" "wiki:books/math/图灵数学-统计学丛书/48-实用微积分-第3版")
+  (link "48-实用微积分（第3版）" "wiki:books/math/图灵数学-统计学丛书/48-实用微积分-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski")
+  (link "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski")
   :line
-  (eikonal.hyperlink:hyperlink "49-普林斯顿微积分读本（第1版）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-第1版")
+  (link "49-普林斯顿微积分读本（第1版）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "50-线性代数及其应用导论（Apostol，第1版）" "wiki:books/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版")
+  (link "50-线性代数及其应用导论（Apostol，第1版）" "wiki:books/math/图灵数学-统计学丛书/50-线性代数及其应用导论-apostol-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）" "wiki:books/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed")
+  (link "51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）" "wiki:books/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "51-多元统计分析导论（Anderson，第3版）" "wiki:books/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版")
+  (link "51-多元统计分析导论（Anderson，第3版）" "wiki:books/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "52-伊藤清概率论（伊藤清）" "wiki:books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清")
+  (link "52-伊藤清概率论（伊藤清）" "wiki:books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清")
   :line
-  (eikonal.hyperlink:hyperlink "52-矩阵计算 英文版（Golub，第3版）" "wiki:books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版")
+  (link "52-矩阵计算 英文版（Golub，第3版）" "wiki:books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "53-应用随机过程 概率模型导论（Ross，第10版）" "wiki:books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版")
+  (link "53-应用随机过程 概率模型导论（Ross，第10版）" "wiki:books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版")
   :line
-  (eikonal.hyperlink:hyperlink "EECS应用概率论（Jean Walrand，第1版）" "wiki:books/math/图灵数学-统计学丛书/eecs应用概率论-jean-walrand-第1版")
+  (link "EECS应用概率论（Jean Walrand，第1版）" "wiki:books/math/图灵数学-统计学丛书/eecs应用概率论-jean-walrand-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗")
+  (link "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆")
+  (link "图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
+  (link "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "实用多元统计分析（Johnson & Wichern，第6版）" "wiki:books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版")
+  (link "实用多元统计分析（Johnson & Wichern，第6版）" "wiki:books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "随机过程高级教程（Karlin & Taylor）" "wiki:books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor")
+  (link "随机过程高级教程（Karlin & Taylor）" "wiki:books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor")
   :line
 )

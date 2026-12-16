@@ -3,14 +3,14 @@
 ;;; eikonal-title: 最小二乘
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "最小二乘") :attributes (list :heading-level 1 :id "最小二乘"))
+(document
+  (block :heading (list "最小二乘") :attributes (list :heading-level 1 :id "最小二乘"))
   "Chebyshev Polynomials（Theodore J. R; 07-数值线性代数（第1版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/最小二乘")
+  (link "Concept page" "wiki:concepts/math/最小二乘")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
+  (link "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
   :line
 )

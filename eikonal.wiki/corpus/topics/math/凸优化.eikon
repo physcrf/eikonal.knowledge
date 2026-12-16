@@ -3,11 +3,11 @@
 ;;; eikonal-title: 凸优化
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "凸优化") :attributes (list :heading-level 1 :id "凸优化"))
+(document
+  (block :heading (list "凸优化") :attributes (list :heading-level 1 :id "凸优化"))
   "Convex Optimization（Boyd & Vandenbe; 非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/凸优化")
+  (link "Concept page" "wiki:concepts/math/凸优化")
   :line
   "Books: 0"
   :line

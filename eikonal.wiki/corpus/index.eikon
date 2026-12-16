@@ -3,23 +3,23 @@
 ;;; eikonal-title: Eikonal knowledge base
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Eikonal knowledge base") :attributes (list :heading-level 1 :id "index"))
-  (eikonal.base:block-page :heading (list "math") :attributes (list :heading-level 2 :id "math"))
+(document
+  (block :heading (list "Eikonal knowledge base") :attributes (list :heading-level 1 :id "index"))
+  (block :heading (list "math") :attributes (list :heading-level 2 :id "math"))
   "Books: 254, topics: 133, authors: 203"
   :line
-  (eikonal.hyperlink:hyperlink "All books" "wiki:books/math/index")
+  (link "All books" "wiki:books/math/index")
   :line
-  (eikonal.hyperlink:hyperlink "All topics" "wiki:topics/math/index")
+  (link "All topics" "wiki:topics/math/index")
   :line
-  (eikonal.hyperlink:hyperlink "All authors" "wiki:authors/math/index")
+  (link "All authors" "wiki:authors/math/index")
   :line
-  (eikonal.base:block-page :heading (list "physics") :attributes (list :heading-level 2 :id "physics"))
+  (block :heading (list "physics") :attributes (list :heading-level 2 :id "physics"))
   "Books: 142, topics: 19, authors: 0"
   :line
-  (eikonal.hyperlink:hyperlink "All books" "wiki:books/physics/index")
+  (link "All books" "wiki:books/physics/index")
   :line
-  (eikonal.hyperlink:hyperlink "All topics" "wiki:topics/physics/index")
+  (link "All topics" "wiki:topics/physics/index")
   :line
   "Generated from the OCR README catalogs."
   :line

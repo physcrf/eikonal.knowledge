@@ -3,8 +3,8 @@
 ;;; eikonal-title: 第二卷 第二分册（R. 柯朗 F. 约翰）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "第二卷 第二分册（R. 柯朗 F. 约翰）") :attributes (list :heading-level 1 :id "第二卷-第二分册-r-柯朗-f-约翰"))
+(document
+  (block :heading (list "第二卷 第二分册（R. 柯朗 F. 约翰）") :attributes (list :heading-level 1 :id "第二卷-第二分册-r-柯朗-f-约翰"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 522240 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第四章 多重积分……453 | 4.1 平面上的面积……453 | a. 面积的若当测度的定义(453) b. 一个没有面积的集合(456) | c. 面积的运算法则(458) 练习 4.1 (460) | 4.2 二重积分……460 | a. 作为体积的二重积分(460) b. 积分的一般分析概念(462) c. 例(466) d. 记号、推广、基本法则(468) e. 积分估计与中值定理(469) | 4.3 三维及高维区域上的积分……472 | 4.4 空间微分、质量与密度……473 | 4.5 化重积分为累次单积分……474 | a. 在矩形上的积分(474) b. 积分交换次序. 积分号下求微分(477) | c. 在更一般的区域上化二重积分为单重积分(478) d. 在多维区域中的推广(482) | 4.6 重积分的变换……484 | a. 平面上的积分的变换(484)b. 高..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "4.1 平面上的面积……453 a. 面积的若当测度的定义(453) b. 一个没有面积的集合(456) c. 面积的运算法则(458) 练习 4.1 (460) 4.2 二重积分……460 a. 作为体积的二重积分(460) b. 积分的一般分析概念(462) c. 例(466) d. 记号、推广、基本法则(468) e. 积分估计与中值定理(469) 4.3 三维及高维区域上的积分……472 4.4 空间微分、质量与密度……473 4.5 化重积分为累次单积分……474 a. 在矩形上的积分(474) b. 积分交换次序. 积分号下求微分(477) c. 在更一般的区域上化二重积分为单重积..."
   :line
 )

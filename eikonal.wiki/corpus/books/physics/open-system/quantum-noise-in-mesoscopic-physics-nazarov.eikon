@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Noise in Mesoscopic Physics（Nazarov）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Noise in Mesoscopic Physics（Nazarov）") :attributes (list :heading-level 1 :id "quantum-noise-in-mesoscopic-physics-nazarov"))
+(document
+  (block :heading (list "Quantum Noise in Mesoscopic Physics（Nazarov）") :attributes (list :heading-level 1 :id "quantum-noise-in-mesoscopic-physics-nazarov"))
   "Topic: open system"
   "Pages: 521"
   "Size: 1402034 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov#p-1")
+  (link "Source" "wiki:sources/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
+  (link "Topic page" "wiki:topics/physics/open-system")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Quantum Noise in Mesoscopic Physics<｜end▁of▁sentence｜> <--- Page Split ---> A Series presenting the results of scientific meetings supported under the NATO Science Programme. The Series is published by IOS Press, Amsterdam, and Kluwer Academic Publishers in conjunction with the NATO Scientific Affai"
   :line
 )

@@ -3,18 +3,18 @@
 ;;; eikonal-title: States, Effects, and Operations（Kraus）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "States, Effects, and Operations（Kraus）") :attributes (list :heading-level 1 :id "states-effects-and-operations-kraus"))
+(document
+  (block :heading (list "States, Effects, and Operations（Kraus）") :attributes (list :heading-level 1 :id "states-effects-and-operations-kraus"))
   "Topic: open system"
   "Pages: 160"
   "Size: 372302 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/states-effects-and-operations-kraus#p-1")
+  (link "Source" "wiki:sources/physics/open-system/states-effects-and-operations-kraus#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
+  (link "Topic page" "wiki:topics/physics/open-system")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "in Physics Edited by H. Araki, Kyoto, J. Ehlers, München, K. Hepp, Zürich R. Kippenhahn, München, H. A. Weidenmüller, Heidelberg and J. Zittartz, Köln 190 Karl Kraus States, Effects, and Operations Fundamental Notions of Quantum Theory"
   :line
 )

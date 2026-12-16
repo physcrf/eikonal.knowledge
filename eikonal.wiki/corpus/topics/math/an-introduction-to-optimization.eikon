@@ -3,14 +3,14 @@
 ;;; eikonal-title: An Introduction to Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "An Introduction to Optimization/") :attributes (list :heading-level 1 :id "an-introduction-to-optimization"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/an-introduction-to-optimization")
+(document
+  (block :heading (list "An Introduction to Optimization/") :attributes (list :heading-level 1 :id "an-introduction-to-optimization"))
+  (link "Concept page" "wiki:concepts/math/an-introduction-to-optimization")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "An Introduction to Optimization（Edwin K. P. Chong）" "wiki:books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong")
+  (link "An Introduction to Optimization（Edwin K. P. Chong）" "wiki:books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong")
   :line
-  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
+  (link "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

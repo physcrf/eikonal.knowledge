@@ -3,12 +3,12 @@
 ;;; eikonal-title: Combinatorial Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Combinatorial Optimization/") :attributes (list :heading-level 1 :id "combinatorial-optimization"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/combinatorial-optimization")
+(document
+  (block :heading (list "Combinatorial Optimization/") :attributes (list :heading-level 1 :id "combinatorial-optimization"))
+  (link "Concept page" "wiki:concepts/math/combinatorial-optimization")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Combinatorial Optimization（Christos H. Papadimitriou）" "wiki:books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou")
+  (link "Combinatorial Optimization（Christos H. Papadimitriou）" "wiki:books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou")
   :line
 )

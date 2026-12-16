@@ -3,8 +3,8 @@
 ;;; eikonal-title: 51-多元统计分析导论（Anderson，第3版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "51-多元统计分析导论（Anderson，第3版）") :attributes (list :heading-level 1 :id "51-多元统计分析导论-anderson-第3版"))
+(document
+  (block :heading (list "51-多元统计分析导论（Anderson，第3版）") :attributes (list :heading-level 1 :id "51-多元统计分析导论-anderson-第3版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 1724826 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/51-多元统计分析导论-anderson-第3版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Anderson" "wiki:authors/math/anderson")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Anderson" "wiki:authors/math/anderson")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 引论 …… 1 | 1.1 多元统计分析 …… 1 | 1.2 多元正态分布 …… 2 | 第2章 多元正态分布 …… 5 | 2.1 引言 …… 5 | 2.2 多元分布的概念 …… 5 | 2.3 多元正态分布 …… 10 | 2.4 正态分布变量线性组合的分布，变量的独立性，边缘分布 …… 17 | 2.5 条件分布和多重相关系数 …… 24 | 2.6 特征函数和矩 …… 29 | 2.7 椭球等高分布 …… 33 | 习题 …… 40"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 多元统计分析 …… 1 1.2 多元正态分布 …… 2 第2章 多元正态分布 …… 5 2.1 引言 …… 5 2.2 多元分布的概念 …… 5 2.3 多元正态分布 …… 10 2.4 正态分布变量线性组合的分布，变量的独立性，边缘分布 …… 17 2.5 条件分布和多重相关系数 …… 24 2.6 特征函数和矩 …… 29 2.7 椭球等高分布 …… 33..."
   :line
 )

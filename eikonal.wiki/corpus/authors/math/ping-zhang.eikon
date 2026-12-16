@@ -3,10 +3,10 @@
 ;;; eikonal-title: Ping Zhang
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Ping Zhang") :attributes (list :heading-level 1 :id "ping-zhang"))
+(document
+  (block :heading (list "Ping Zhang") :attributes (list :heading-level 1 :id "ping-zhang"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
+  (link "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
   :line
 )

@@ -3,36 +3,36 @@
 ;;; eikonal-title: 图灵数学·统计学丛书
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "图灵数学·统计学丛书") :attributes (list :heading-level 1 :id "图灵数学-统计学丛书"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "01-金融数学 衍生产品定价引论" "wiki:books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "01-金融数学 衍生产品定价引论" "wiki:books/math/图灵数学-统计学丛书/01-金融数学-衍生产品定价引论")
   :line
-  (eikonal.hyperlink:hyperlink "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
+  (link "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
+  (link "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
+  (link "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
   :line
-  (eikonal.hyperlink:hyperlink "04-实用非参数统计（第3版）" "wiki:books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版")
+  (link "04-实用非参数统计（第3版）" "wiki:books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
+  (link "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程 英文版（Alison Etheridge）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge")
+  (link "06-金融数学教程 英文版（Alison Etheridge）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-英文版-alison-etheridge")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
+  (link "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
+  (link "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
+  (link "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
   :line
 )

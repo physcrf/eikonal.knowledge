@@ -3,8 +3,8 @@
 ;;; eikonal-title: V. M. Starzhinskii
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "V. M. Starzhinskii") :attributes (list :heading-level 1 :id "v-m-starzhinskii"))
+(document
+  (block :heading (list "V. M. Starzhinskii") :attributes (list :heading-level 1 :id "v-m-starzhinskii"))
   "Books: 0"
   :line
 )

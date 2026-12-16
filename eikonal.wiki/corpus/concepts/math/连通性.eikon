@@ -3,22 +3,22 @@
 ;;; eikonal-title: 连通性
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "连通性") :attributes (list :heading-level 1 :id "连通性"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "连通性") :attributes (list :heading-level 1 :id "连通性"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Lie Groups, Lie Algebras, and Repre; Mathematical Analysis II（Zorich）.md"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "第 1 章 实分析和函数论 1 | 引言 1 | 1.1 集合 2 | 1.2 映射 3 | 1.3 选择公理和 Zorn 引理 5 | 1.4 集合 R 和 C 的构造 8 | 1.5 基数；有限集和无限集 9 | 1.6 拓扑空间 11 | 1.7 拓扑空间中的连续性 14 | 1.8 拓扑空间中的紧性 15 | 1.9 拓扑空间中的连通和单连通性 16 | 1.10 距离空间 18 | 1.…"
   :line
   "\\[ h\\left(0\\right)=0, \\] \\[ h(re^{i\\theta})=r\\exp\\left[i\\left(\\theta+\\frac{2\\pi r}{1-r}\\right)\\right]. \\] 证明 h 为同胚，但 h 不能扩张为一个从 D 到 D 的同胚。画图显示 h 在 D 的一条直径上的影响。 23. 用连通性的直观概念论证圆周与长了一个角的圆周不能同胚(图1.26)。 2…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/连通性")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/连通性")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "线性与非线性泛函分析及其应用 上册（Ciarlet，第1版）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-上册-ciarlet-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
+  (link "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: Khinchin
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Khinchin") :attributes (list :heading-level 1 :id "khinchin"))
+(document
+  (block :heading (list "Khinchin") :attributes (list :heading-level 1 :id "khinchin"))
   "Books: 0"
   :line
 )

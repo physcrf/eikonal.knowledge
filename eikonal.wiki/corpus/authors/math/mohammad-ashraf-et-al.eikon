@@ -3,10 +3,10 @@
 ;;; eikonal-title: Mohammad Ashraf et al.
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Mohammad Ashraf et al.") :attributes (list :heading-level 1 :id "mohammad-ashraf-et-al"))
+(document
+  (block :heading (list "Mohammad Ashraf et al.") :attributes (list :heading-level 1 :id "mohammad-ashraf-et-al"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）" "wiki:books/math/algebra/linear/advanced-linear-algebra-with-applications-mohammad-ashraf-et-al")
+  (link "Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）" "wiki:books/math/algebra/linear/advanced-linear-algebra-with-applications-mohammad-ashraf-et-al")
   :line
 )

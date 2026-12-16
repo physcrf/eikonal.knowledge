@@ -3,10 +3,10 @@
 ;;; eikonal-title: 刘鼎元
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "刘鼎元") :attributes (list :heading-level 1 :id "刘鼎元"))
+(document
+  (block :heading (list "刘鼎元") :attributes (list :heading-level 1 :id "刘鼎元"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
+  (link "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
   :line
 )

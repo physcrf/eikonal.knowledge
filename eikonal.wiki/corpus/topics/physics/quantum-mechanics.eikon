@@ -3,22 +3,22 @@
 ;;; eikonal-title: quantum-mechanics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
+(document
+  (block :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
   "Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/quantum-mechanics")
+  (link "Concept page" "wiki:concepts/physics/quantum-mechanics")
   :line
   "Books: 5"
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 卷II（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷ii-曾谨言")
+  (link "量子力学 卷II（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷ii-曾谨言")
   :line
-  (eikonal.hyperlink:hyperlink "高等量子力学（喀兴林）" "wiki:books/physics/quantum-mechanics/高等量子力学-喀兴林")
+  (link "高等量子力学（喀兴林）" "wiki:books/physics/quantum-mechanics/高等量子力学-喀兴林")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 卷I（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷i-曾谨言")
+  (link "量子力学 卷I（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷i-曾谨言")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 第二卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第二卷-cohen-tannoudji")
+  (link "量子力学 第二卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第二卷-cohen-tannoudji")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 第一卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第一卷-cohen-tannoudji")
+  (link "量子力学 第一卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第一卷-cohen-tannoudji")
   :line
 )

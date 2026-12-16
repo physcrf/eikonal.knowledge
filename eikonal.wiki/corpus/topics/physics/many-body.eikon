@@ -3,88 +3,88 @@
 ;;; eikonal-title: many-body
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
+(document
+  (block :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
   "Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/many-body")
+  (link "Concept page" "wiki:concepts/physics/many-body")
   :line
   "Books: 38"
   :line
-  (eikonal.hyperlink:hyperlink "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
+  (link "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
   :line
-  (eikonal.hyperlink:hyperlink "Potential Scattering in Atomic Physics（Burke）" "wiki:books/physics/many-body/potential-scattering-in-atomic-physics-burke")
+  (link "Potential Scattering in Atomic Physics（Burke）" "wiki:books/physics/many-body/potential-scattering-in-atomic-physics-burke")
   :line
-  (eikonal.hyperlink:hyperlink "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
+  (link "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Liquids Vol II（Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres")
+  (link "Theory of Quantum Liquids Vol II（Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
+  (link "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
   :line
-  (eikonal.hyperlink:hyperlink "The Method of Second Quantization（Berezin）" "wiki:books/physics/many-body/the-method-of-second-quantization-berezin")
+  (link "The Method of Second Quantization（Berezin）" "wiki:books/physics/many-body/the-method-of-second-quantization-berezin")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
+  (link "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
+  (link "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
+  (link "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
   :line
-  (eikonal.hyperlink:hyperlink "A Course in Quantum Many-Body Theory（Fabrizio）" "wiki:books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio")
+  (link "A Course in Quantum Many-Body Theory（Fabrizio）" "wiki:books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio")
   :line
-  (eikonal.hyperlink:hyperlink "Symmetry of Many-Electron Systems（Kaplan）" "wiki:books/physics/many-body/symmetry-of-many-electron-systems-kaplan")
+  (link "Symmetry of Many-Electron Systems（Kaplan）" "wiki:books/physics/many-body/symmetry-of-many-electron-systems-kaplan")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）" "wiki:books/physics/many-body/methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski")
+  (link "Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）" "wiki:books/physics/many-body/methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Liquids Vol I（Pines, Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-i-pines-nozieres")
+  (link "Theory of Quantum Liquids Vol I（Pines, Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-i-pines-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Interacting Fermi Systems（Nozieres）" "wiki:books/physics/many-body/theory-of-interacting-fermi-systems-nozieres")
+  (link "Theory of Interacting Fermi Systems（Nozieres）" "wiki:books/physics/many-body/theory-of-interacting-fermi-systems-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Condensed Matter Theories Vol 3（Parisi, Tosi）" "wiki:books/physics/many-body/condensed-matter-theories-vol-3-parisi-tosi")
+  (link "Condensed Matter Theories Vol 3（Parisi, Tosi）" "wiki:books/physics/many-body/condensed-matter-theories-vol-3-parisi-tosi")
   :line
-  (eikonal.hyperlink:hyperlink "Strongly Correlated Systems（Avella, Mancini）" "wiki:books/physics/many-body/strongly-correlated-systems-avella-mancini")
+  (link "Strongly Correlated Systems（Avella, Mancini）" "wiki:books/physics/many-body/strongly-correlated-systems-avella-mancini")
   :line
-  (eikonal.hyperlink:hyperlink "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）" "wiki:books/physics/many-body/many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg")
+  (link "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）" "wiki:books/physics/many-body/many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg")
   :line
-  (eikonal.hyperlink:hyperlink "Principles of the Theory of Solids（Ziman）" "wiki:books/physics/many-body/principles-of-the-theory-of-solids-ziman")
+  (link "Principles of the Theory of Solids（Ziman）" "wiki:books/physics/many-body/principles-of-the-theory-of-solids-ziman")
   :line
-  (eikonal.hyperlink:hyperlink "Fractional Statistics and Anyon Superconductivity（Wilczek）" "wiki:books/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek")
+  (link "Fractional Statistics and Anyon Superconductivity（Wilczek）" "wiki:books/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek")
   :line
-  (eikonal.hyperlink:hyperlink "Qualitative Methods in Quantum Theory（Migdal, Leggett）" "wiki:books/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett")
+  (link "Qualitative Methods in Quantum Theory（Migdal, Leggett）" "wiki:books/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett")
   :line
-  (eikonal.hyperlink:hyperlink "The Kondo Problem to Heavy Fermions（Hewson）" "wiki:books/physics/many-body/the-kondo-problem-to-heavy-fermions-hewson")
+  (link "The Kondo Problem to Heavy Fermions（Hewson）" "wiki:books/physics/many-body/the-kondo-problem-to-heavy-fermions-hewson")
   :line
-  (eikonal.hyperlink:hyperlink "固体物理导论（Kittel）" "wiki:books/physics/many-body/固体物理导论-kittel")
+  (link "固体物理导论（Kittel）" "wiki:books/physics/many-body/固体物理导论-kittel")
   :line
-  (eikonal.hyperlink:hyperlink "Green Functions in Quantum Physics（Economou）" "wiki:books/physics/many-body/green-functions-in-quantum-physics-economou")
+  (link "Green Functions in Quantum Physics（Economou）" "wiki:books/physics/many-body/green-functions-in-quantum-physics-economou")
   :line
-  (eikonal.hyperlink:hyperlink "Strongly Correlated Systems（Fazekas）" "wiki:books/physics/many-body/strongly-correlated-systems-fazekas")
+  (link "Strongly Correlated Systems（Fazekas）" "wiki:books/physics/many-body/strongly-correlated-systems-fazekas")
   :line
-  (eikonal.hyperlink:hyperlink "Thermodynamics and an Introduction to Thermostatistics（Callen）" "wiki:books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen")
+  (link "Thermodynamics and an Introduction to Thermostatistics（Callen）" "wiki:books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen")
   :line
-  (eikonal.hyperlink:hyperlink "The Theory of Quantum Liquids（Pines）" "wiki:books/physics/many-body/the-theory-of-quantum-liquids-pines")
+  (link "The Theory of Quantum Liquids（Pines）" "wiki:books/physics/many-body/the-theory-of-quantum-liquids-pines")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）" "wiki:books/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello")
+  (link "Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）" "wiki:books/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello")
   :line
-  (eikonal.hyperlink:hyperlink "固体理论（李正中）" "wiki:books/physics/many-body/固体理论-李正中")
+  (link "固体理论（李正中）" "wiki:books/physics/many-body/固体理论-李正中")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Theory of Many-Particle Systems（Fetter, Walecka）" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka")
+  (link "Quantum Theory of Many-Particle Systems（Fetter, Walecka）" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Theory of Many-Particle Systems（Fetter, Walecka）2" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2")
+  (link "Quantum Theory of Many-Particle Systems（Fetter, Walecka）2" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2")
   :line
-  (eikonal.hyperlink:hyperlink "Equilibrium Statistical Physics（Plischke, Bergersen）" "wiki:books/physics/many-body/equilibrium-statistical-physics-plischke-bergersen")
+  (link "Equilibrium Statistical Physics（Plischke, Bergersen）" "wiki:books/physics/many-body/equilibrium-statistical-physics-plischke-bergersen")
   :line
-  (eikonal.hyperlink:hyperlink "量子系统格林函数法的理论与应用（王怀玉）" "wiki:books/physics/many-body/量子系统格林函数法的理论与应用-王怀玉")
+  (link "量子系统格林函数法的理论与应用（王怀玉）" "wiki:books/physics/many-body/量子系统格林函数法的理论与应用-王怀玉")
   :line
-  (eikonal.hyperlink:hyperlink "Polarons in Advanced Materials（Alexandrov）" "wiki:books/physics/many-body/polarons-in-advanced-materials-alexandrov")
+  (link "Polarons in Advanced Materials（Alexandrov）" "wiki:books/physics/many-body/polarons-in-advanced-materials-alexandrov")
   :line
-  (eikonal.hyperlink:hyperlink "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/many-body/understanding-quantum-phase-transitions-carr")
+  (link "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/many-body/understanding-quantum-phase-transitions-carr")
   :line
-  (eikonal.hyperlink:hyperlink "Many-Particle Physics（Mahan）" "wiki:books/physics/many-body/many-particle-physics-mahan")
+  (link "Many-Particle Physics（Mahan）" "wiki:books/physics/many-body/many-particle-physics-mahan")
   :line
-  (eikonal.hyperlink:hyperlink "Solid State Physics（Ashcroft, Mermin）" "wiki:books/physics/many-body/solid-state-physics-ashcroft-mermin")
+  (link "Solid State Physics（Ashcroft, Mermin）" "wiki:books/physics/many-body/solid-state-physics-ashcroft-mermin")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Tensor Network Methods（Montangero）" "wiki:books/physics/renormalization/introduction-to-tensor-network-methods-montangero")
+  (link "Introduction to Tensor Network Methods（Montangero）" "wiki:books/physics/renormalization/introduction-to-tensor-network-methods-montangero")
   :line
-  (eikonal.hyperlink:hyperlink "Density Matrix and Tensor Network Renormalization（Xiang）" "wiki:books/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang")
+  (link "Density Matrix and Tensor Network Renormalization（Xiang）" "wiki:books/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang")
   :line
 )

@@ -3,36 +3,36 @@
 ;;; eikonal-title: physics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/physics")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）" "wiki:books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）" "wiki:books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
+  (link "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" "wiki:books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1")
+  (link "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" "wiki:books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev and Fourier Spectral Methods（John P. Boyd）" "wiki:books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd")
+  (link "Chebyshev and Fourier Spectral Methods（John P. Boyd）" "wiki:books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd")
   :line
-  (eikonal.hyperlink:hyperlink "Hilbert Transforms（Frederick W. King，Volume 1）" "wiki:books/math/physics/hilbert-transforms-frederick-w-king-volume-1")
+  (link "Hilbert Transforms（Frederick W. King，Volume 1）" "wiki:books/math/physics/hilbert-transforms-frederick-w-king-volume-1")
   :line
-  (eikonal.hyperlink:hyperlink "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" "wiki:books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al")
+  (link "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" "wiki:books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed")
+  (link "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Methods for Physicists（Arfken）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken")
+  (link "Mathematical Methods for Physicists（Arfken）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）" "wiki:books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed")
+  (link "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）" "wiki:books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）" "wiki:books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert")
+  (link "Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）" "wiki:books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert")
   :line
 )

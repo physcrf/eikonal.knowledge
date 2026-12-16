@@ -3,10 +3,10 @@
 ;;; eikonal-title: Dynamical Systems An Introduction
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Dynamical Systems An Introduction") :attributes (list :heading-level 1 :id "dynamical-systems-an-introduction"))
+(document
+  (block :heading (list "Dynamical Systems An Introduction") :attributes (list :heading-level 1 :id "dynamical-systems-an-introduction"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）" "wiki:books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction")
+  (link "微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）" "wiki:books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction")
   :line
 )

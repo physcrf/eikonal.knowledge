@@ -3,11 +3,11 @@
 ;;; eikonal-title: 鲁棒优化
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "鲁棒优化") :attributes (list :heading-level 1 :id "鲁棒优化"))
+(document
+  (block :heading (list "鲁棒优化") :attributes (list :heading-level 1 :id "鲁棒优化"))
   "Applied Multidimensional Systems Th"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/鲁棒优化")
+  (link "Concept page" "wiki:concepts/math/鲁棒优化")
   :line
   "Books: 0"
   :line

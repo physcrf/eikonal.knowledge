@@ -13,7 +13,7 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "alpha.eikon" "Alpha"
-               (format nil "(eikonal.base:document~%  ~a~%  \"body\"~%  ~a~%  \"tail\")"
+               (format nil "(document~%  ~a~%  \"body\"~%  ~a~%  \"tail\")"
                        (heading-form "Top" :level 1 :id "top")
                        (heading-form "Second" :level 2 :id "second")))
   (let* ((index (backlink-index directory))
@@ -45,11 +45,11 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A")
                        "See [[b]] and [[b]] and [[b]]."))
   (write-eikon directory "b.eikon" "B"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s~%  ~a~%  ~s)"
                        (heading-form "B" :id "b")
                        "B body."
                        (heading-form "Part" :level 2 :id "p-3")
@@ -72,11 +72,11 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A")
                        "See [[b#p-3]]."))
   (write-eikon directory "b.eikon" "B"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s~%  ~a~%  ~s)"
                        (heading-form "B" :id "b")
                        "B body."
                        (heading-form "Part" :level 2 :id "p-3")
@@ -97,11 +97,11 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A")
                        "See [[b#nope]]."))
   (write-eikon directory "b.eikon" "B"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "B" :id "b")
                        "B body."))
   (let* ((index (backlink-index directory))
@@ -121,7 +121,7 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A")
                        "See [[missing]]."))
   (let* ((a-page (parse-eikon-page (merge-pathnames "a.eikon" directory)
@@ -133,7 +133,7 @@
       (check-equal 0 (length (wiki-backlink-entries index a-page))))
     (with-test ("adding the target promotes the edge after reindex")
       (write-eikon directory "missing.eikon" "Missing"
-                   (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                   (format nil "(document~%  ~a~%  ~s)"
                            (heading-form "Missing") "Now here."))
       (let ((missing (parse-eikon-page
                       (merge-pathnames "missing.eikon" directory)
@@ -157,10 +157,10 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A") "See [[b]]."))
   (write-eikon directory "b.eikon" "B"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "B") "B body."))
   (let* ((index (backlink-index directory))
          (a (wiki-index-page index "a"))
@@ -198,7 +198,7 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A" :id "intro")
                        "See [[#intro]]."))
   (let* ((index (backlink-index directory))
@@ -222,10 +222,10 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A") "See [[b]]."))
   (write-eikon directory "b.eikon" "B"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "B") "B body."))
   (let* ((index (backlink-index directory))
          (a (wiki-index-page index "a"))
@@ -240,7 +240,7 @@
                     "snippet points at the link"))
       ;; Simulate the editor saving A with a different target.
       (write-eikon directory "a.eikon" "A"
-                   (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                   (format nil "(document~%  ~a~%  ~s)"
                            (heading-form "A") "See [[c]]."))
       (wiki-note-page-saved index (merge-pathnames "a.eikon" directory)
                             :root directory)
@@ -254,10 +254,10 @@
 
 (let ((directory (temporary-directory)))
   (write-file (merge-pathnames "stable.eikon" directory)
-              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-id: stable-node~%(eikonal.base:document~%  ~a~%  ~s)~%"
+              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-id: stable-node~%(document~%  ~a~%  ~s)~%"
                       (heading-form "Stable") "Body."))
   (write-eikon directory "linker.eikon" "Linker"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "Linker") "See [[stable-node]]."))
   (let* ((index (backlink-index directory))
          (stable (wiki-index-page index "stable-node")))
@@ -280,10 +280,10 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "a.eikon" "A"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "A" :id "a") "See [[b#anchor-b]]."))
   (write-eikon directory "b.eikon" "B"
-               (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+               (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "B" :id "anchor-b") "B body."))
   (let* ((index (backlink-index directory))
          (path (merge-pathnames "index.sexp" directory))

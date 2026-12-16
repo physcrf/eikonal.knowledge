@@ -3,8 +3,8 @@
 ;;; eikonal-title: The Theory of Matrices, Vol. 1（F. R. Gantmacher）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "The Theory of Matrices, Vol. 1（F. R. Gantmacher）") :attributes (list :heading-level 1 :id "the-theory-of-matrices-vol-1-f-r-gantmacher"))
+(document
+  (block :heading (list "The Theory of Matrices, Vol. 1（F. R. Gantmacher）") :attributes (list :heading-level 1 :id "the-theory-of-matrices-vol-1-f-r-gantmacher"))
   "Topic: matrix/"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 1040998 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher#p-1")
+  (link "Source" "wiki:sources/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "F. R. Gantmacher" "wiki:authors/math/f-r-gantmacher")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "F. R. Gantmacher" "wiki:authors/math/f-r-gantmacher")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
+  (link "Topic page" "wiki:topics/math/matrix")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "PREFACE ..... iii | PUBLISHERS' PREFACE ..... vi | I. MATRICES AND OPERATIONS ON MATRICES ..... 1 | § 1. Matrices. Basic notation ..... 1 | § 2. Addition and multiplication of rectangular matrices ..... 3 | § 3. Square matrices ..... 12 | § 4. Compound matrices. Minors of the inverse matrix ..... 19 | II. THE ALGORITHM OF GAUSS AND SOME OF ITS APPLICATIONS ..... 23 | § 1. Gauss's elimination metho..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "In Chapter IV we introduce the extremely important ‘characteristic’ and ‘minimal’ polynomials of a square matrix, and the ‘adjoint’ and ‘reduced adjoint’ matrices. In Chapter V, which is devoted to functions of matrices, we give the general definition of  \\( f(A) \\)  as well as concrete methods of c..."
   :line
 )

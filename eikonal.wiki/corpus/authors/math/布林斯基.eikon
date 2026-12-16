@@ -3,10 +3,10 @@
 ;;; eikonal-title: 布林斯基
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "布林斯基") :attributes (list :heading-level 1 :id "布林斯基"))
+(document
+  (block :heading (list "布林斯基") :attributes (list :heading-level 1 :id "布林斯基"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
+  (link "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
   :line
 )

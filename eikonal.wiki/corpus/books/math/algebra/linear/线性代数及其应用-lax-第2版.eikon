@@ -3,8 +3,8 @@
 ;;; eikonal-title: 线性代数及其应用（Lax，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "线性代数及其应用（Lax，第2版）") :attributes (list :heading-level 1 :id "线性代数及其应用-lax-第2版"))
+(document
+  (block :heading (list "线性代数及其应用（Lax，第2版）") :attributes (list :heading-level 1 :id "线性代数及其应用-lax-第2版"))
   "Topic: linear/"
   "Language: CN"
   "Level: 入门"
@@ -13,14 +13,14 @@
   "Size: 630989 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/linear/线性代数及其应用-lax-第2版#p-1")
+  (link "Source" "wiki:sources/math/algebra/linear/线性代数及其应用-lax-第2版#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/linear")
+  (link "Topic page" "wiki:topics/math/linear")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 预备知识 ..... 1 | 线性空间和同构 ..... 1 | 子空间 ..... 3 | 线性相关 ..... 4 | 基和维数 ..... 5 | 商空间 ..... 7 | 第2章 对偶 ..... 11 | 线性函数 ..... 11 | 线性空间的对偶 ..... 11 | 零化子 ..... 13 | 余维数 ..... 13 | 求积公式 ..... 14"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "间都具有相同的维数。这个命题的证明引出了若当标准形的概念。 欧几里得结构第一次出现是在第7章。第8章中我用它推导出自伴随矩阵的谱理论。书中给出了两种证明：一种基于普通矩阵的谱理论，另一种利用了本征向量和本征值的特征。费希尔（Fischer）的最小最大原理也在这一章中介绍。 第9章介绍了单变元向量值、矩阵值函数的微积分，这是在本科生教材中不常见到的一个重要内容。这一章最重要的结果是非退化可微矩阵函数的本征值和单位本征向量的连续性及可微性特征，此外还对“错开交叉（avoided crossings）”的奇特现象作了简要叙述和解释。 本书前9章，或者严格地说前8章，构成线性代数的核心理论。后8章讨论..."
   :line
 )

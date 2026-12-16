@@ -3,11 +3,11 @@
 ;;; eikonal-title: 回归分析
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "回归分析") :attributes (list :heading-level 1 :id "回归分析"))
+(document
+  (block :heading (list "回归分析") :attributes (list :heading-level 1 :id "回归分析"))
   "Online Convex Optimization（CNPq）.md; Introduction to Applied Linear Alge"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/回归分析")
+  (link "Concept page" "wiki:concepts/math/回归分析")
   :line
   "Books: 0"
   :line

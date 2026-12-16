@@ -3,18 +3,18 @@
 ;;; eikonal-title: Semiclassical Dynamics and Relaxation（Crothers）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Semiclassical Dynamics and Relaxation（Crothers）") :attributes (list :heading-level 1 :id "semiclassical-dynamics-and-relaxation-crothers"))
+(document
+  (block :heading (list "Semiclassical Dynamics and Relaxation（Crothers）") :attributes (list :heading-level 1 :id "semiclassical-dynamics-and-relaxation-crothers"))
   "Topic: dynamics"
   "Pages: 135"
   "Size: 341089 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers#p-1")
+  (link "Source" "wiki:sources/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
+  (link "Topic page" "wiki:topics/physics/dynamics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Karsten Balzer Michael Bonitz Green's Functions Approach to Inhomogeneous Systems<｜end▁of▁sentence｜> <--- Page Split ---> Volume 867"
   :line
 )

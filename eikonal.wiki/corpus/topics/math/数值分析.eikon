@@ -3,16 +3,16 @@
 ;;; eikonal-title: 数值分析
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "数值分析") :attributes (list :heading-level 1 :id "数值分析"))
+(document
+  (block :heading (list "数值分析") :attributes (list :heading-level 1 :id "数值分析"))
   "10-应用数值线性代数（Demmel）.md; 矩阵计算讲义（潘建瑜）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/数值分析")
+  (link "Concept page" "wiki:concepts/math/数值分析")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
+  (link "39-数值分析导论（Kendall E. Atkinson, 第3版）" "wiki:books/math/图灵数学-统计学丛书/39-数值分析导论-kendall-e-atkinson-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "41-数值分析（Sauer，第1版）" "wiki:books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版")
+  (link "41-数值分析（Sauer，第1版）" "wiki:books/math/图灵数学-统计学丛书/41-数值分析-sauer-第1版")
   :line
 )

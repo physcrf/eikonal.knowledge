@@ -3,11 +3,11 @@
 ;;; eikonal-title: 渐近分析
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "渐近分析") :attributes (list :heading-level 1 :id "渐近分析"))
+(document
+  (block :heading (list "渐近分析") :attributes (list :heading-level 1 :id "渐近分析"))
   "Volume 2（Harry Bateman Late Profess; 特殊函数概论（王竹溪, 郭敦仁）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/渐近分析")
+  (link "Concept page" "wiki:concepts/math/渐近分析")
   :line
   "Books: 0"
   :line

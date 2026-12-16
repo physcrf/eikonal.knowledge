@@ -3,10 +3,10 @@
 ;;; eikonal-title: Theodore J. Rivlin
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Theodore J. Rivlin") :attributes (list :heading-level 1 :id "theodore-j-rivlin"))
+(document
+  (block :heading (list "Theodore J. Rivlin") :attributes (list :heading-level 1 :id "theodore-j-rivlin"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" "wiki:books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1")
+  (link "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" "wiki:books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1")
   :line
 )

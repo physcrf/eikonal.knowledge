@@ -3,28 +3,28 @@
 ;;; eikonal-title: 同济/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "同济/") :attributes (list :heading-level 1 :id "同济"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "同济/") :attributes (list :heading-level 1 :id "同济"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/同济")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/同济")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "线性代数学习辅导与习题全解（同济六版，第6版）" "wiki:books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "线性代数学习辅导与习题全解（同济六版，第6版）" "wiki:books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "线性代数（第六版）" "wiki:books/math/algebra/同济/线性代数-第六版")
+  (link "线性代数（第六版）" "wiki:books/math/algebra/同济/线性代数-第六版")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学习题全解指南 上册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版")
+  (link "高等数学习题全解指南 上册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-上册-同济七版-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学习题全解指南 下册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版")
+  (link "高等数学习题全解指南 下册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学教材 上册（第七版）" "wiki:books/math/algebra/同济/高等数学教材-上册-第七版")
+  (link "高等数学教材 上册（第七版）" "wiki:books/math/algebra/同济/高等数学教材-上册-第七版")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学教材 下册（第七版）" "wiki:books/math/algebra/同济/高等数学教材-下册-第七版")
+  (link "高等数学教材 下册（第七版）" "wiki:books/math/algebra/同济/高等数学教材-下册-第七版")
   :line
 )

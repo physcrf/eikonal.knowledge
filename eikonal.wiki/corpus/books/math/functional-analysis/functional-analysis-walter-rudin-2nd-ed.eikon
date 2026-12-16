@@ -3,8 +3,8 @@
 ;;; eikonal-title: Functional Analysis（Walter Rudin，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Functional Analysis（Walter Rudin，2nd ed）") :attributes (list :heading-level 1 :id "functional-analysis-walter-rudin-2nd-ed"))
+(document
+  (block :heading (list "Functional Analysis（Walter Rudin，2nd ed）") :attributes (list :heading-level 1 :id "functional-analysis-walter-rudin-2nd-ed"))
   "Topic: functional"
   "Language: EN"
   "Level: 中级"
@@ -14,14 +14,14 @@
   "Publisher: Hermann Strohbach"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed#p-1")
+  (link "Source" "wiki:sources/math/functional-analysis/functional-analysis-walter-rudin-2nd-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Walter Rudin" "wiki:authors/math/walter-rudin")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Walter Rudin" "wiki:authors/math/walter-rudin")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
+  (link "Topic page" "wiki:topics/math/functional")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA320.R83 1991 515'.7-dc20 When ordering this title, use ISBN 0-07-100944-2 Printed in Singapore In addition to Functional Analysis, Second Edition, Walter Rudin is the author of two other books: Principles of Mathematical Analysis and Real and Complex Analysis, whose widespread use is illustrated b..."
   :line
 )

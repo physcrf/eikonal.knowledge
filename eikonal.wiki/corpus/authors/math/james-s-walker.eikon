@@ -3,10 +3,10 @@
 ;;; eikonal-title: James S. Walker
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "James S. Walker") :attributes (list :heading-level 1 :id "james-s-walker"))
+(document
+  (block :heading (list "James S. Walker") :attributes (list :heading-level 1 :id "james-s-walker"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "48-实用微积分 英文版（James S. Walker）" "wiki:books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker")
+  (link "48-实用微积分 英文版（James S. Walker）" "wiki:books/math/图灵数学-统计学丛书/48-实用微积分-英文版-james-s-walker")
   :line
 )

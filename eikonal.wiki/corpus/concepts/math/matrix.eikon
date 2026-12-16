@@ -3,36 +3,36 @@
 ;;; eikonal-title: matrix/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "matrix/") :attributes (list :heading-level 1 :id "matrix"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "matrix/") :attributes (list :heading-level 1 :id "matrix"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/matrix")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）" "wiki:books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）" "wiki:books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud")
   :line
-  (eikonal.hyperlink:hyperlink "Matrices and Indefinite Scalar Products（Gohberg, Lancaster）" "wiki:books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster")
+  (link "Matrices and Indefinite Scalar Products（Gohberg, Lancaster）" "wiki:books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster")
   :line
-  (eikonal.hyperlink:hyperlink "Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）" "wiki:books/math/algebra/matrix/matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle")
+  (link "Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）" "wiki:books/math/algebra/matrix/matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle")
   :line
-  (eikonal.hyperlink:hyperlink "Matrix Analysis（Rajendra Bhatia, 2nd ed）" "wiki:books/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed")
+  (link "Matrix Analysis（Rajendra Bhatia, 2nd ed）" "wiki:books/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "Matrix Computations 4th（2013）" "wiki:books/math/algebra/matrix/matrix-computations-4th-2013")
+  (link "Matrix Computations 4th（2013）" "wiki:books/math/algebra/matrix/matrix-computations-4th-2013")
   :line
-  (eikonal.hyperlink:hyperlink "Matrix Mathematics Theory, Facts, and Formulas（Dennis S. Bernstein，2nd ed）" "wiki:books/math/algebra/matrix/matrix-mathematics-theory-facts-and-formulas-dennis-s-bernstein-2nd-ed")
+  (link "Matrix Mathematics Theory, Facts, and Formulas（Dennis S. Bernstein，2nd ed）" "wiki:books/math/algebra/matrix/matrix-mathematics-theory-facts-and-formulas-dennis-s-bernstein-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）" "wiki:books/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer")
+  (link "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）" "wiki:books/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer")
   :line
-  (eikonal.hyperlink:hyperlink "The Theory of Matrices, Vol. 1（F. R. Gantmacher）" "wiki:books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher")
+  (link "The Theory of Matrices, Vol. 1（F. R. Gantmacher）" "wiki:books/math/algebra/matrix/the-theory-of-matrices-vol-1-f-r-gantmacher")
   :line
-  (eikonal.hyperlink:hyperlink "Topics in Matrix Analysis（Horn & Johnson）" "wiki:books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson")
+  (link "Topics in Matrix Analysis（Horn & Johnson）" "wiki:books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson")
   :line
-  (eikonal.hyperlink:hyperlink "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
+  (link "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
   :line
 )

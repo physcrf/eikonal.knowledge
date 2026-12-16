@@ -3,8 +3,8 @@
 ;;; eikonal-title: 概率 第1卷（施利亚耶夫）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "概率 第1卷（施利亚耶夫）") :attributes (list :heading-level 1 :id "概率-第1卷-施利亚耶夫"))
+(document
+  (block :heading (list "概率 第1卷（施利亚耶夫）") :attributes (list :heading-level 1 :id "概率-第1卷-施利亚耶夫"))
   "Topic: stochastic"
   "Language: CN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 1114726 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/stochastic/概率-第1卷-施利亚耶夫#p-1")
+  (link "Source" "wiki:sources/math/stochastic/概率-第1卷-施利亚耶夫#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "施利亚耶夫" "wiki:authors/math/施利亚耶夫")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "施利亚耶夫" "wiki:authors/math/施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/stochastic")
+  (link "Topic page" "wiki:topics/math/stochastic")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第三版前言 ..... i | 第二版前言 ..... i | 第一版前言 ..... i | 序言 ..... i | 第一章 初等概率论 ..... 1 | §1. 有限种结局试验的概率模型 ..... 4 | §2. 某些经典模型和分布 ..... 16 | §3. 条件概率. 独立性 ..... 23 | §4. 随机变量及其特征 ..... 31 | §5. 伯努利概型 I. 大数定律 ..... 44 | §6. 伯努利概型 II. 极限定理 (棣莫弗 - 拉普拉斯局部定理、泊松定理) ..... 54 | §7. 伯努利概型中“成功”概率的估计 ..... 69 | §8. 关于分割的条件概率与条件数学期望 ..... 74 | §9. 随机游动 I. 掷硬币博弈的破产概率和平均持续时间 ..... 82"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1. 有限种结局试验的概率模型 ..... 4 §2. 某些经典模型和分布 ..... 16 §3. 条件概率. 独立性 ..... 23 §4. 随机变量及其特征 ..... 31 §5. 伯努利概型 I. 大数定律 ..... 44 §6. 伯努利概型 II. 极限定理 (棣莫弗 - 拉普拉斯局部定理、泊松定理) ..... 54 §7. 伯努利概型中“成功”概率的估计 ..... 69 §8. 关于分割的条件概率与条件数学期望 ..... 74 §9. 随机游动 I. 掷硬币博弈的破产概率和平均持续时间 ..... 82..."
   :line
 )

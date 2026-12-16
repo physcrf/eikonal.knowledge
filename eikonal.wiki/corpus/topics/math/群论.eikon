@@ -3,18 +3,18 @@
 ;;; eikonal-title: 群论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "群论") :attributes (list :heading-level 1 :id "群论"))
+(document
+  (block :heading (list "群论") :attributes (list :heading-level 1 :id "群论"))
   "Group Theory in a Nutshell for Phys; 代数学引论（第3卷）（柯斯特利金）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/群论")
+  (link "Concept page" "wiki:concepts/math/群论")
   :line
   "Books: 3"
   :line
-  (eikonal.hyperlink:hyperlink "代数学引论（第3卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第3卷-柯斯特利金")
+  (link "代数学引论（第3卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第3卷-柯斯特利金")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
+  (link "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
 )

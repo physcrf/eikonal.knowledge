@@ -3,10 +3,10 @@
 ;;; eikonal-title: Zehnder
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Zehnder") :attributes (list :heading-level 1 :id "zehnder"))
+(document
+  (block :heading (list "Zehnder") :attributes (list :heading-level 1 :id "zehnder"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Notes on Dynamical Systems（Moser & Zehnder）" "wiki:books/math/physics/notes-on-dynamical-systems-moser-zehnder")
+  (link "Notes on Dynamical Systems（Moser & Zehnder）" "wiki:books/math/physics/notes-on-dynamical-systems-moser-zehnder")
   :line
 )

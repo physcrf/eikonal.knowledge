@@ -3,18 +3,18 @@
 ;;; eikonal-title: Elements of Quantum Optics（Meystre, Sargent）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Elements of Quantum Optics（Meystre, Sargent）") :attributes (list :heading-level 1 :id "elements-of-quantum-optics-meystre-sargent"))
+(document
+  (block :heading (list "Elements of Quantum Optics（Meystre, Sargent）") :attributes (list :heading-level 1 :id "elements-of-quantum-optics-meystre-sargent"))
   "Topic: optics"
   "Pages: 507"
   "Size: 1289970 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/optics/elements-of-quantum-optics-meystre-sargent#p-1")
+  (link "Source" "wiki:sources/physics/optics/elements-of-quantum-optics-meystre-sargent#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/optics")
+  (link "Topic page" "wiki:topics/physics/optics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "of Quantum Optics 4th Edition Springer<｜end▁of▁sentence｜> <--- Page Split ---> Elements of Quantum Optics<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

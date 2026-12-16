@@ -3,8 +3,8 @@
 ;;; eikonal-title: 09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）") :attributes (list :heading-level 1 :id "09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed"))
+(document
+  (block :heading (list "09-概率统计 英文版（Morris H. DeGroot, Mark J. Schervish, 4th ed）") :attributes (list :heading-level 1 :id "09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -13,15 +13,15 @@
   "Size: 3128934 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/09-概率统计-英文版-morris-h-degroot-mark-j-schervish-4th-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Morris H. DeGroot" "wiki:authors/math/morris-h-degroot")
-  (eikonal.hyperlink:hyperlink "Mark J. Schervish" "wiki:authors/math/mark-j-schervish")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Morris H. DeGroot" "wiki:authors/math/morris-h-degroot")
+  (link "Mark J. Schervish" "wiki:authors/math/mark-j-schervish")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "I. Schervish, Mark J. II. Title. QA273.D35 2012 Copyright  \\( \\copyright \\)  2012, 2002 Pearson Education, Inc. All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted, in any form or by any means, electronic, mechanical, photocopying, recordi..."
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: Matrix Analysis（Rajendra Bhatia, 2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Matrix Analysis（Rajendra Bhatia, 2nd ed）") :attributes (list :heading-level 1 :id "matrix-analysis-rajendra-bhatia-2nd-ed"))
+(document
+  (block :heading (list "Matrix Analysis（Rajendra Bhatia, 2nd ed）") :attributes (list :heading-level 1 :id "matrix-analysis-rajendra-bhatia-2nd-ed"))
   "Topic: matrix/"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 835379 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed#p-1")
+  (link "Source" "wiki:sources/math/algebra/matrix/matrix-analysis-rajendra-bhatia-2nd-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Rajendra Bhatia" "wiki:authors/math/rajendra-bhatia")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Rajendra Bhatia" "wiki:authors/math/rajendra-bhatia")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
+  (link "Topic page" "wiki:topics/math/matrix")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface v | I A Review of Linear Algebra 1 | I.1 Vector Spaces and Inner Product Spaces 1 | I.2 Linear Operators and Matrices 3 | I.3 Direct Sums 9 | I.4 Tensor Products 12 | I.5 Symmetry Classes 16 | I.6 Problems 20 | I.7 Notes and References 26 | II Majorisation and Doubly Stochastic Matrices 28 | II.1 Basic Notions 28 | II.2 Birkhoff's Theorem 36 | II.3 Convex and Monotone Functions 40 | II.4 B..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA188.B485 1996 512.9'434—dc20 Printed on acid-free paper. © 1997 Springer Science+Business Media New York Originally published by Springer-Verlag New York Berlin Heidelberg in 1997 Softcover reprint of the hardcover 1st edition 1997 All rights reserved. This work may not be translated or copied in ..."
   :line
 )

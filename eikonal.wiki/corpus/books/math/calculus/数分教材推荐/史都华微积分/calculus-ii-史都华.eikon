@@ -3,8 +3,8 @@
 ;;; eikonal-title: Calculus II（史都华）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Calculus II（史都华）") :attributes (list :heading-level 1 :id "calculus-ii-史都华"))
+(document
+  (block :heading (list "Calculus II（史都华）") :attributes (list :heading-level 1 :id "calculus-ii-史都华"))
   "Topic: 卓里奇/"
   "Language: EN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 2034586 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/史都华微积分/calculus-ii-史都华#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/史都华微积分/calculus-ii-史都华#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "史都华" "wiki:authors/math/史都华")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "史都华" "wiki:authors/math/史都华")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "32. Parabola, focus (0, 0), directrix y = 6 33. Parabola, focus  \\( (-4, 0) \\) , directrix x = 2 34. Parabola, focus  \\( (2, -1) \\) , vertex  \\( (2, 3) \\) 35. Parabola, vertex  \\( (3, -1) \\) , horizontal axis, passing through  \\( (-15, 2) \\) 36. Parabola, vertical axis, passing through  \\( (0, 4) \\)..."
   :line
 )

@@ -3,16 +3,16 @@
 ;;; eikonal-title: Boyd
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Boyd") :attributes (list :heading-level 1 :id "boyd"))
+(document
+  (block :heading (list "Boyd") :attributes (list :heading-level 1 :id "boyd"))
   "Books: 4"
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" "wiki:books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe")
+  (link "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" "wiki:books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe")
   :line
-  (eikonal.hyperlink:hyperlink "Convex Optimization（Boyd & Vandenberghe）" "wiki:books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe")
+  (link "Convex Optimization（Boyd & Vandenberghe）" "wiki:books/math/optimazition/convex-optimization/convex-optimization-boyd-vandenberghe")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev and Fourier Spectral Methods（John P. Boyd）" "wiki:books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd")
+  (link "Chebyshev and Fourier Spectral Methods（John P. Boyd）" "wiki:books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd")
   :line
-  (eikonal.hyperlink:hyperlink "Solving Transcendental Equations（John P. Boyd）" "wiki:books/math/physics/solving-transcendental-equations-john-p-boyd")
+  (link "Solving Transcendental Equations（John P. Boyd）" "wiki:books/math/physics/solving-transcendental-equations-john-p-boyd")
   :line
 )

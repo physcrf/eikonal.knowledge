@@ -3,18 +3,18 @@
 ;;; eikonal-title: Decoherence and the Quantum-to-Classical Transition（Schlosshauer）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）") :attributes (list :heading-level 1 :id "decoherence-and-the-quantum-to-classical-transition-schlosshauer"))
+(document
+  (block :heading (list "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）") :attributes (list :heading-level 1 :id "decoherence-and-the-quantum-to-classical-transition-schlosshauer"))
   "Topic: open system"
   "Pages: 428"
   "Size: 1232247 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer#p-1")
+  (link "Source" "wiki:sources/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
+  (link "Topic page" "wiki:topics/physics/open-system")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Maximilian Schlosshauer AND THE QUANTUM-TO-CLASSICAL TRANSITION<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> Series Editors: A.C. Elitzur M.P. Silverman J. Tuszynski R. Vaas H.D. Zeh"
   :line
 )

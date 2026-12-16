@@ -3,18 +3,18 @@
 ;;; eikonal-title: 矩阵计算
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "矩阵计算") :attributes (list :heading-level 1 :id "矩阵计算"))
+(document
+  (block :heading (list "矩阵计算") :attributes (list :heading-level 1 :id "矩阵计算"))
   "52-矩阵计算 中文版（Golub，第3版）.md; 52-矩阵计算 英文版（Golub，第3版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/矩阵计算")
+  (link "Concept page" "wiki:concepts/math/矩阵计算")
   :line
   "Books: 3"
   :line
-  (eikonal.hyperlink:hyperlink "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
+  (link "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
   :line
-  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
+  (link "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
-  (eikonal.hyperlink:hyperlink "52-矩阵计算 英文版（Golub，第3版）" "wiki:books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版")
+  (link "52-矩阵计算 英文版（Golub，第3版）" "wiki:books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版")
   :line
 )

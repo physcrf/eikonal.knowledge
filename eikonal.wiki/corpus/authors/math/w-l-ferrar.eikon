@@ -3,8 +3,8 @@
 ;;; eikonal-title: W. L. Ferrar
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "W. L. Ferrar") :attributes (list :heading-level 1 :id "w-l-ferrar"))
+(document
+  (block :heading (list "W. L. Ferrar") :attributes (list :heading-level 1 :id "w-l-ferrar"))
   "Books: 0"
   :line
 )

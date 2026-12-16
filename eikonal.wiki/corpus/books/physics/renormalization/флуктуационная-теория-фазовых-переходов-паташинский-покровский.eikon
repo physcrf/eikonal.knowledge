@@ -3,18 +3,18 @@
 ;;; eikonal-title: Флуктуационная теория фазовых переходов（Паташинский, Покровский）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Флуктуационная теория фазовых переходов（Паташинский, Покровский）") :attributes (list :heading-level 1 :id "флуктуационная-теория-фазовых-переходов-паташинский-покровский"))
+(document
+  (block :heading (list "Флуктуационная теория фазовых переходов（Паташинский, Покровский）") :attributes (list :heading-level 1 :id "флуктуационная-теория-фазовых-переходов-паташинский-покровский"))
   "Topic: renormalization"
   "Pages: 197"
   "Size: 1357187 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский#p-1")
+  (link "Source" "wiki:sources/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
+  (link "Topic page" "wiki:topics/physics/renormalization")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "ПАТАШИНСКИЙ А. Э., ПОКРОВСКИЙ В. Л. Факулгационал теория фазовых переходов.—2-е изд., перераб.—М.: Наука, Главная редакция физико-математической литературы, 1982.—382 с. Книга посвящена систематическому изложению современной теории фазовых переходов. В ней изложены теоретические представления, необх"
   :line
 )

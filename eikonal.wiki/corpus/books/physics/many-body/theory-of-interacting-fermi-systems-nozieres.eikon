@@ -3,18 +3,18 @@
 ;;; eikonal-title: Theory of Interacting Fermi Systems（Nozieres）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Theory of Interacting Fermi Systems（Nozieres）") :attributes (list :heading-level 1 :id "theory-of-interacting-fermi-systems-nozieres"))
+(document
+  (block :heading (list "Theory of Interacting Fermi Systems（Nozieres）") :attributes (list :heading-level 1 :id "theory-of-interacting-fermi-systems-nozieres"))
   "Topic: many-body"
   "Pages: 385"
   "Size: 812308 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/theory-of-interacting-fermi-systems-nozieres#p-1")
+  (link "Source" "wiki:sources/physics/many-body/theory-of-interacting-fermi-systems-nozieres#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "THEORY OF INTERACTING FERMI SYSTEMS PHILIPPE NOZIERES ADVANCED BOOK Classics<｜end▁of▁sentence｜> <--- Page Split ---> THEORY OF INTERACTING FERMI SYSTEMS<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

@@ -3,12 +3,12 @@
 ;;; eikonal-title: Robust optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Robust optimization/") :attributes (list :heading-level 1 :id "robust-optimization"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/robust-optimization")
+(document
+  (block :heading (list "Robust optimization/") :attributes (list :heading-level 1 :id "robust-optimization"))
+  (link "Concept page" "wiki:concepts/math/robust-optimization")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
+  (link "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
   :line
 )

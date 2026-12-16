@@ -3,8 +3,8 @@
 ;;; eikonal-title: 变分法基础（老大中，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "变分法基础（老大中，第2版）") :attributes (list :heading-level 1 :id "变分法基础-老大中-第2版"))
+(document
+  (block :heading (list "变分法基础（老大中，第2版）") :attributes (list :heading-level 1 :id "变分法基础-老大中-第2版"))
   "Topic: functional"
   "Language: CN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 1379942 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/变分法基础-老大中-第2版#p-1")
+  (link "Source" "wiki:sources/math/functional-analysis/变分法基础-老大中-第2版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "老大中" "wiki:authors/math/老大中")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "老大中" "wiki:authors/math/老大中")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
+  (link "Topic page" "wiki:topics/math/functional")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 预备知识……1 | 1.1 泰勒公式……1 | 1.1.1 一元函数的情形……1 | 1.1.2 多元函数的情形……1 | 1.2 含参变量的积分……3 | 1.3 场论基础……5 | 1.3.1 方向导数及梯度……5 | 1.3.2 向量场的通量和散度……8 | 1.3.3 高斯定理与格林公式……10 | 1.3.4 向量场的环量与旋度……15 | 1.3.5 斯托克斯定理……18 | 1.3.6 梯度、散度和旋度表示的统一高斯公式……18 | 1.4 直角坐标与极坐标的坐标变换……19 | 1.5 变分法基本引理……22 | 1.6 求和约定、克罗内克尔符号和排列符号……26"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 泰勒公式……1 1.1.1 一元函数的情形……1 1.1.2 多元函数的情形……1 1.2 含参变量的积分……3 1.3 场论基础……5 1.3.1 方向导数及梯度……5 1.3.2 向量场的通量和散度……8 1.3.3 高斯定理与格林公式……10 1.3.4 向量场的环量与旋度……15 1.3.5 斯托克斯定理……18..."
   :line
 )

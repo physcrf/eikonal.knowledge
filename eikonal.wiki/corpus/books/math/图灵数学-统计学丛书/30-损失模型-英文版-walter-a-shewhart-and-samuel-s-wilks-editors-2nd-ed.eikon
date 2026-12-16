@@ -3,8 +3,8 @@
 ;;; eikonal-title: 30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）") :attributes (list :heading-level 1 :id "30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed"))
+(document
+  (block :heading (list "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）") :attributes (list :heading-level 1 :id "30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -13,18 +13,18 @@
   "Size: 1477939 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
-  (eikonal.hyperlink:hyperlink "WALTER A. SHEWHART" "wiki:authors/math/walter-a-shewhart")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
+  (link "WALTER A. SHEWHART" "wiki:authors/math/walter-a-shewhart")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface xvii | Acknowledgments xvi | Part I Introduction | 1 Modeling 3 | 1.1 The model-based approach 3 | 1.1.1 The modeling process 3 | 1.1.2 The modeling advantage 5 | 1.2 Organization of this book 6 | Part II Actuarial models | 2 Random variables 11 | 2.1 Introduction 11 | 2.2 Key functions and four models 13 | 2.2.1 Exercises 23"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "HG8781.K583 2004 368.01—dc22 Printed in the United States of America. 12000404806 ## Contents Preface xvii Acknowledgments xvi Part I Introduction 1 Modeling 3 1.1 The model-based approach 3..."
   :line
 )

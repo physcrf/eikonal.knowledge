@@ -3,10 +3,10 @@
 ;;; eikonal-title: Douglas C. Montgomery
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Douglas C. Montgomery") :attributes (list :heading-level 1 :id "douglas-c-montgomery"))
+(document
+  (block :heading (list "Douglas C. Montgomery") :attributes (list :heading-level 1 :id "douglas-c-montgomery"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "31-实验设计与分析（Douglas C. Montgomery，第6版）" "wiki:books/math/图灵数学-统计学丛书/31-实验设计与分析-douglas-c-montgomery-第6版")
+  (link "31-实验设计与分析（Douglas C. Montgomery，第6版）" "wiki:books/math/图灵数学-统计学丛书/31-实验设计与分析-douglas-c-montgomery-第6版")
   :line
 )

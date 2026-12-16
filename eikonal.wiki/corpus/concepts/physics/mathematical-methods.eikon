@@ -3,20 +3,20 @@
 ;;; eikonal-title: mathematical-methods
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "mathematical-methods") :attributes (list :heading-level 1 :id "mathematical-methods"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "mathematical-methods") :attributes (list :heading-level 1 :id "mathematical-methods"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Mathematical methods: spectral analysis, tensor analysis"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/mathematical-methods")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/mathematical-methods")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "张量分析（黄克智）" "wiki:books/physics/mathematical-methods/张量分析-黄克智")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "张量分析（黄克智）" "wiki:books/physics/mathematical-methods/张量分析-黄克智")
   :line
-  (eikonal.hyperlink:hyperlink "Digital Spectral Analysis（Marple）" "wiki:books/physics/mathematical-methods/digital-spectral-analysis-marple")
+  (link "Digital Spectral Analysis（Marple）" "wiki:books/physics/mathematical-methods/digital-spectral-analysis-marple")
   :line
 )

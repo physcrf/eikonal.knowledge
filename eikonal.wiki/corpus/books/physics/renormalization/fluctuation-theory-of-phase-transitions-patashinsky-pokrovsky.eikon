@@ -3,18 +3,18 @@
 ;;; eikonal-title: Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）") :attributes (list :heading-level 1 :id "fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky"))
+(document
+  (block :heading (list "Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）") :attributes (list :heading-level 1 :id "fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky"))
   "Topic: renormalization"
   "Pages: 331"
   "Size: 788180 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky#p-1")
+  (link "Source" "wiki:sources/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
+  (link "Topic page" "wiki:topics/physics/renormalization")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "OF PHASE TRANSITIONS by A. Z. PATASHINSKI and V. L. POKROVSKI<｜end▁of▁sentence｜> <--- Page Split ---> OF PHASE TRANSITIONS"
   :line
 )

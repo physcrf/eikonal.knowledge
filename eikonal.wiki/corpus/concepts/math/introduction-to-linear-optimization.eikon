@@ -3,18 +3,18 @@
 ;;; eikonal-title: Introduction to Linear Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Introduction to Linear Optimization/") :attributes (list :heading-level 1 :id "introduction-to-linear-optimization"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "Introduction to Linear Optimization/") :attributes (list :heading-level 1 :id "introduction-to-linear-optimization"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/introduction-to-linear-optimization")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/introduction-to-linear-optimization")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）" "wiki:books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Introduction to Linear Optimization（Dimitri P. Bertsekas and John N. Tsitsiklis）" "wiki:books/math/optimazition/introduction-to-linear-optimization/introduction-to-linear-optimization-dimitri-p-bertsekas-and-john-n-tsitsiklis")
   :line
 )

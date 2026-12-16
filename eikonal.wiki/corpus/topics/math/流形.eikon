@@ -3,26 +3,26 @@
 ;;; eikonal-title: 流形
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "流形") :attributes (list :heading-level 1 :id "流形"))
+(document
+  (block :heading (list "流形") :attributes (list :heading-level 1 :id "流形"))
   "Methods of Modern Mathematical Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/流形")
+  (link "Concept page" "wiki:concepts/math/流形")
   :line
   "Books: 7"
   :line
-  (eikonal.hyperlink:hyperlink "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
+  (link "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
+  (link "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
+  (link "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
+  (link "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
+  (link "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
+  (link "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
   :line
-  (eikonal.hyperlink:hyperlink "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
+  (link "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
   :line
 )

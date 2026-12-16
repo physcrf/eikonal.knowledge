@@ -3,14 +3,14 @@
 ;;; eikonal-title: 相对论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "相对论") :attributes (list :heading-level 1 :id "相对论"))
+(document
+  (block :heading (list "相对论") :attributes (list :heading-level 1 :id "相对论"))
   "Modern Geometry Methods and Applica; Mathematical Methods of Classical M"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/相对论")
+  (link "Concept page" "wiki:concepts/math/相对论")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 第二分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰")
+  (link "第一卷 第二分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰")
   :line
 )

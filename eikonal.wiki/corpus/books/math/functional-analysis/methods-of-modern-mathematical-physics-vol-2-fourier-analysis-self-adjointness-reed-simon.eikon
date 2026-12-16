@@ -3,8 +3,8 @@
 ;;; eikonal-title: Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon"))
+(document
+  (block :heading (list "Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon"))
   "Topic: functional"
   "Language: EN"
   "Level: 入门"
@@ -14,13 +14,13 @@
   "Publisher: Mathematics"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon#p-1")
+  (link "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Reed" "wiki:authors/math/reed")
-  (eikonal.hyperlink:hyperlink "Simon" "wiki:authors/math/simon")
-  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Reed" "wiki:authors/math/reed")
+  (link "Simon" "wiki:authors/math/simon")
+  (link "ODE" "wiki:authors/math/ode")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
+  (link "Topic page" "wiki:topics/math/functional")
   :line
 )

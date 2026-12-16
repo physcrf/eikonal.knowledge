@@ -3,10 +3,10 @@
 ;;; eikonal-title: Taylor
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Taylor") :attributes (list :heading-level 1 :id "taylor"))
+(document
+  (block :heading (list "Taylor") :attributes (list :heading-level 1 :id "taylor"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "随机过程高级教程（Karlin & Taylor）" "wiki:books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor")
+  (link "随机过程高级教程（Karlin & Taylor）" "wiki:books/math/图灵数学-统计学丛书/随机过程高级教程-karlin-taylor")
   :line
 )

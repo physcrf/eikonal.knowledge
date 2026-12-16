@@ -66,32 +66,32 @@
            title body)))
 
 (defun heading-form (title &key (level 1) id)
-  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d~@[ :id ~s~]))"
+  (format nil "(block :heading (list ~s) :attributes (list :heading-level ~d~@[ :id ~s~]))"
           title level id))
 
 (defun make-corpus-fixture ()
   (let ((directory (temporary-directory)))
     (write-eikon directory "index.eikon" "Index"
-                 (format nil "(eikonal.base:document~%  ~a~%  ~s~%  :line~%  ~s)"
+                 (format nil "(document~%  ~a~%  ~s~%  :line~%  ~s)"
                          (heading-form "Index")
                          "See [[Alpha]] and [[Beta#p-2|Beta page]]."
                          "Broken wiki:Missing."))
     (write-eikon directory "alpha.eikon" "Alpha"
-                 (format nil "(eikonal.base:document~%  ~a~%  ~s~%  :line~%  ~s)"
+                 (format nil "(document~%  ~a~%  ~s~%  :line~%  ~s)"
                          (heading-form "Alpha")
                          "Alpha body links to [[Beta]]."
                          "wiki:Beta#p-2"))
     (write-eikon directory "beta.eikon" "Beta"
-                 (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                 (format nil "(document~%  ~a~%  ~s)"
                          (heading-form "Beta")
                          "Beta body."))
     (write-eikon directory "gamma.eikon" "Gamma"
-                 (format nil "(eikonal.base:document~%  ~a~%  ~s~%  :line~%  ~s)"
+                 (format nil "(document~%  ~a~%  ~s~%  :line~%  ~s)"
                          (heading-form "Gamma")
                          "Gamma body links to [[Alpha]]."
                          "wiki:Alpha#p-1"))
     (write-eikon directory "orphan.eikon" "Orphan"
-                 (format nil "(eikonal.base:document~%  ~a~%  ~s)"
+                 (format nil "(document~%  ~a~%  ~s)"
                          (heading-form "Orphan")
                          "Nobody links here."))
     directory))
@@ -218,10 +218,10 @@
 
 (let ((directory (temporary-directory)))
   (write-eikon directory "same1.eikon" "Same"
-               (format nil "(eikonal.base:document ~a)"
+               (format nil "(document ~a)"
                        (heading-form "Same")))
   (write-eikon directory "same2.eikon" "Same"
-               (format nil "(eikonal.base:document ~a)"
+               (format nil "(document ~a)"
                        (heading-form "Same")))
   (let* ((corpus (scan-corpus directory))
          (index (wiki-corpus-index corpus)))
@@ -237,7 +237,7 @@
   (write-eikon directory "alpha.eikon" "Alpha"
                (heading-form "Alpha"))
   (write-eikon directory "object.eikon" "Object"
-               (format nil "(eikonal.base:document ~a \"See \" (eikonal.hyperlink:hyperlink \"Alpha\" \"wiki:alpha#alpha\") \" now\")"
+               (format nil "(document ~a \"See \" (link \"Alpha\" \"wiki:alpha#alpha\") \" now\")"
                        (heading-form "Object")))
   (let* ((corpus (scan-corpus directory))
          (index (wiki-corpus-index corpus))

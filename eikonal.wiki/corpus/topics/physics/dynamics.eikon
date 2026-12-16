@@ -3,52 +3,52 @@
 ;;; eikonal-title: dynamics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "dynamics") :attributes (list :heading-level 1 :id "dynamics"))
+(document
+  (block :heading (list "dynamics") :attributes (list :heading-level 1 :id "dynamics"))
   "Quantum transport, nonequilibrium, spin dynamics, mesoscopic physics"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/dynamics")
+  (link "Concept page" "wiki:concepts/physics/dynamics")
   :line
   "Books: 20"
   :line
-  (eikonal.hyperlink:hyperlink "Electron Transport in Mesoscopic Systems（Datta）" "wiki:books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta")
+  (link "Electron Transport in Mesoscopic Systems（Datta）" "wiki:books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta")
   :line
-  (eikonal.hyperlink:hyperlink "Semiclassical Dynamics and Relaxation（Crothers）" "wiki:books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers")
+  (link "Semiclassical Dynamics and Relaxation（Crothers）" "wiki:books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers")
   :line
-  (eikonal.hyperlink:hyperlink "Near-Equilibrium Transport（Jeong, Lundstrom）" "wiki:books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom")
+  (link "Near-Equilibrium Transport（Jeong, Lundstrom）" "wiki:books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Transport at Nanoscale（Ryndyk）" "wiki:books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk")
+  (link "Theory of Quantum Transport at Nanoscale（Ryndyk）" "wiki:books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）" "wiki:books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng")
+  (link "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）" "wiki:books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
+  (link "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
   :line
-  (eikonal.hyperlink:hyperlink "Entropy in Dynamical Systems（Downarowicz）" "wiki:books/physics/dynamics/entropy-in-dynamical-systems-downarowicz")
+  (link "Entropy in Dynamical Systems（Downarowicz）" "wiki:books/physics/dynamics/entropy-in-dynamical-systems-downarowicz")
   :line
-  (eikonal.hyperlink:hyperlink "Transport in Multilayered Nanostructures（Freericks）" "wiki:books/physics/dynamics/transport-in-multilayered-nanostructures-freericks")
+  (link "Transport in Multilayered Nanostructures（Freericks）" "wiki:books/physics/dynamics/transport-in-multilayered-nanostructures-freericks")
   :line
-  (eikonal.hyperlink:hyperlink "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）" "wiki:books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn")
+  (link "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）" "wiki:books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn")
   :line
-  (eikonal.hyperlink:hyperlink "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
+  (link "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
   :line
-  (eikonal.hyperlink:hyperlink "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）" "wiki:books/physics/dynamics/mesoscopic-quantum-physics-akkermans-montambaux-et-al")
+  (link "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）" "wiki:books/physics/dynamics/mesoscopic-quantum-physics-akkermans-montambaux-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
   :line
-  (eikonal.hyperlink:hyperlink "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
+  (link "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
+  (link "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/quantum-electrodynamics-berestetskii-lifshitz-pitaevskii")
+  (link "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/quantum-electrodynamics-berestetskii-lifshitz-pitaevskii")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
+  (link "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
   :line
-  (eikonal.hyperlink:hyperlink "Thermodynamics and an Introduction to Thermostatistics（Callen）" "wiki:books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen")
+  (link "Thermodynamics and an Introduction to Thermostatistics（Callen）" "wiki:books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen")
   :line
-  (eikonal.hyperlink:hyperlink "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
+  (link "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics（Kadanoff）" "wiki:books/physics/statistical-physics/statistical-physics-kadanoff")
+  (link "Statistical Physics（Kadanoff）" "wiki:books/physics/statistical-physics/statistical-physics-kadanoff")
   :line
 )

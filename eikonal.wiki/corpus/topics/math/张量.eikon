@@ -3,14 +3,14 @@
 ;;; eikonal-title: 张量
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "张量") :attributes (list :heading-level 1 :id "张量"))
+(document
+  (block :heading (list "张量") :attributes (list :heading-level 1 :id "张量"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 无误差多项式矩阵计算（蒋昌俊, 阎春纲）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/张量")
+  (link "Concept page" "wiki:concepts/math/张量")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
+  (link "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
 )

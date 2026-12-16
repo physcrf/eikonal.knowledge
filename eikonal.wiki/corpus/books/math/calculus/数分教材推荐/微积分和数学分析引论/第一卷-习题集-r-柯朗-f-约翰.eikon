@@ -3,8 +3,8 @@
 ;;; eikonal-title: 第一卷 习题集（R.柯朗 F.约翰）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "第一卷 习题集（R.柯朗 F.约翰）") :attributes (list :heading-level 1 :id "第一卷-习题集-r-柯朗-f-约翰"))
+(document
+  (block :heading (list "第一卷 习题集（R.柯朗 F.约翰）") :attributes (list :heading-level 1 :id "第一卷-习题集-r-柯朗-f-约翰"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 436224 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 引论……1 | 第二章 积分学和微分学的基本概念……100 | 第三章 微分法与积分法……137 | 第四章 在物理和几何中的应用……207 | 第五章 Taylor 展开式……241 | 第六章 数值方法……259 | 第七章 无穷和与无穷乘积……269 | 第八章 三角级数……303 | 第九章 关于振动的最简单类型的微分方程……314"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第二章 积分学和微分学的基本概念……100 第三章 微分法与积分法……137 第四章 在物理和几何中的应用……207 第五章 Taylor 展开式……241 第六章 数值方法……259 第七章 无穷和与无穷乘积……269 第八章 三角级数……303 第九章 关于振动的最简单类型的微分方程……314..."
   :line
 )

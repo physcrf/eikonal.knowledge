@@ -3,8 +3,8 @@
 ;;; eikonal-title: Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-vladimir-i-arnold-3rd-ed"))
+(document
+  (block :heading (list "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-vladimir-i-arnold-3rd-ed"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Roger Cooke"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed#p-1")
+  (link "Source" "wiki:sources/math/calculus/ordinary-differential-equations-vladimir-i-arnold-3rd-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Vladimir I. Arnold" "wiki:authors/math/vladimir-i-arnold")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Vladimir I. Arnold" "wiki:authors/math/vladimir-i-arnold")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
 )

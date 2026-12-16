@@ -3,10 +3,10 @@
 ;;; eikonal-title: Hermite
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Hermite") :attributes (list :heading-level 1 :id "hermite"))
+(document
+  (block :heading (list "Hermite") :attributes (list :heading-level 1 :id "hermite"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Weber Equation（Hermite in）" "wiki:books/math/handbook/weber-equation-hermite-in")
+  (link "Weber Equation（Hermite in）" "wiki:books/math/handbook/weber-equation-hermite-in")
   :line
 )

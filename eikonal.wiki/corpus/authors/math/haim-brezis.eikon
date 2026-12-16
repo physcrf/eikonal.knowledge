@@ -3,10 +3,10 @@
 ;;; eikonal-title: Haim Brezis
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Haim Brezis") :attributes (list :heading-level 1 :id "haim-brezis"))
+(document
+  (block :heading (list "Haim Brezis") :attributes (list :heading-level 1 :id "haim-brezis"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "泛函分析（Haim Brezis）" "wiki:books/math/functional-analysis/泛函分析-haim-brezis")
+  (link "泛函分析（Haim Brezis）" "wiki:books/math/functional-analysis/泛函分析-haim-brezis")
   :line
 )

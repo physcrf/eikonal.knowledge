@@ -3,8 +3,8 @@
 ;;; eikonal-title: Harmonic Analysis on Semigroups（Christian Berg et al.）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Harmonic Analysis on Semigroups（Christian Berg et al.）") :attributes (list :heading-level 1 :id "harmonic-analysis-on-semigroups-christian-berg-et-al"))
+(document
+  (block :heading (list "Harmonic Analysis on Semigroups（Christian Berg et al.）") :attributes (list :heading-level 1 :id "harmonic-analysis-on-semigroups-christian-berg-et-al"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -13,11 +13,11 @@
   "Size: 779878 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al#p-1")
+  (link "Source" "wiki:sources/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Christian Berg" "wiki:authors/math/christian-berg")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Christian Berg" "wiki:authors/math/christian-berg")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
 )

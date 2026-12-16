@@ -3,30 +3,30 @@
 ;;; eikonal-title: optics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "optics") :attributes (list :heading-level 1 :id "optics"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "optics") :attributes (list :heading-level 1 :id "optics"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Quantum optics, atom-photon interactions"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "H.J. Carmichael in Quantum Optics 1 Master Equations and Fokker–Planck Equations<｜end▁of▁sentence｜> <--- Page Split ---> Series Editors: R. Balian W. Beiglböck H. Grosse E. H. Lieb N. Reshetikhin H. S…"
   :line
   "C.W. Gardiner P. Zoller A Handbook of Markovian and Non-Markovian Quantum Stochastic Methods with Applications to Quantum Optics Second Enlarged Edition With 57 Figures<｜end▁of▁sentence｜>"
   :line
   "of Quantum Optics 4th Edition Springer<｜end▁of▁sentence｜> <--- Page Split ---> Elements of Quantum Optics<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/optics")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/optics")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Methods in Quantum Optics 1（Carmichael）" "wiki:books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael")
+  (link "Statistical Methods in Quantum Optics 1（Carmichael）" "wiki:books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Noise（Gardiner, Zoller）" "wiki:books/physics/open-system/quantum-noise-gardiner-zoller")
+  (link "Quantum Noise（Gardiner, Zoller）" "wiki:books/physics/open-system/quantum-noise-gardiner-zoller")
   :line
-  (eikonal.hyperlink:hyperlink "Elements of Quantum Optics（Meystre, Sargent）" "wiki:books/physics/optics/elements-of-quantum-optics-meystre-sargent")
+  (link "Elements of Quantum Optics（Meystre, Sargent）" "wiki:books/physics/optics/elements-of-quantum-optics-meystre-sargent")
   :line
-  (eikonal.hyperlink:hyperlink "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）" "wiki:books/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg")
+  (link "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）" "wiki:books/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg")
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: 余红兵
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "余红兵") :attributes (list :heading-level 1 :id "余红兵"))
+(document
+  (block :heading (list "余红兵") :attributes (list :heading-level 1 :id "余红兵"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "整数与多项式（冯克勤, 余红兵，第1版）" "wiki:books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版")
+  (link "整数与多项式（冯克勤, 余红兵，第1版）" "wiki:books/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版")
   :line
 )

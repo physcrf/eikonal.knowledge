@@ -3,10 +3,10 @@
 ;;; eikonal-title: B. H. Смирнов
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "B. H. Смирнов") :attributes (list :heading-level 1 :id "b-h-смирнов"))
+(document
+  (block :heading (list "B. H. Смирнов") :attributes (list :heading-level 1 :id "b-h-смирнов"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第三卷 第三分册（B. H. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第三分册-b-h-смирнов")
+  (link "斯米尔诺夫高等数学 第三卷 第三分册（B. H. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第三分册-b-h-смирнов")
   :line
 )

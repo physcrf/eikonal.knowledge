@@ -32,7 +32,7 @@
                   "topic page links to the book card as a link object")
       (let ((source (uiop:read-file-string
                      (merge-pathnames "topics/math/algebra.eikon" output))))
-        (check-true (search "eikonal.hyperlink:hyperlink" source)
+        (check-true (search "(link " source)
                     "generated page stores a hyperlink object")
         (check-true (not (search "[[" source))
                     "generated page contains no [[...]] text links"))

@@ -4,7 +4,7 @@
 (let* ((directory (temporary-directory))
        (path (write-file
               (merge-pathnames "citation.eikon" directory)
-              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-title: C~%(eikonal.base:document~%  (eikonal.base:block-page :heading (list \"p. 1\") :attributes (list :heading-level 6 :id \"p-1\"))~%  \"text\")~%")))
+              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-title: C~%(document~%  (block :heading (list \"p. 1\") :attributes (list :heading-level 6 :id \"p-1\"))~%  \"text\")~%")))
        (citation (list :index 1 :source "c" :anchor "p-1"
                        :path (namestring path)))
        (missing (list :index 2 :source "m" :anchor "p-1"

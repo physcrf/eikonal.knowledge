@@ -3,18 +3,18 @@
 ;;; eikonal-title: 波动方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "波动方程") :attributes (list :heading-level 1 :id "波动方程"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "波动方程") :attributes (list :heading-level 1 :id "波动方程"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Methods of Modern Mathematical Phys; Handbook of Mathematical Functions（"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "§1 波动方程 //1 163. 弦的振动方程 //1 164. 达朗贝尔解 //4 165. 特殊情形 //7 166. 有界弦 //10 167. 傅里叶法 //14 168. 调和素与驻波 //16 169. 强迫振动 //18 170. 集中的力 //20 171. 泊松公式 //24..."
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/波动方程")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/波动方程")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов")
   :line
 )

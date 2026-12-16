@@ -3,68 +3,68 @@
 ;;; eikonal-title: 卓里奇/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "卓里奇/") :attributes (list :heading-level 1 :id "卓里奇"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/卓里奇")
+(document
+  (block :heading (list "卓里奇/") :attributes (list :heading-level 1 :id "卓里奇"))
+  (link "Concept page" "wiki:concepts/math/卓里奇")
   :line
   "Books: 29"
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第一卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第一卷-第7版")
+  (link "数学分析 第一卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第一卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
+  (link "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "Calculus II（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-ii-史都华")
+  (link "Calculus II（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-ii-史都华")
   :line
-  (eikonal.hyperlink:hyperlink "Calculus I（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-i-史都华")
+  (link "Calculus I（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-i-史都华")
   :line
-  (eikonal.hyperlink:hyperlink "一元函数微分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会")
+  (link "一元函数微分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会")
   :line
-  (eikonal.hyperlink:hyperlink "一元函数积分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会")
+  (link "一元函数积分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数积分学-丛书编委会")
   :line
-  (eikonal.hyperlink:hyperlink "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
+  (link "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
   :line
-  (eikonal.hyperlink:hyperlink "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
+  (link "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "概率论与数理统计基础（严士健，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版")
+  (link "概率论与数理统计基础（严士健，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
+  (link "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 第一分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰")
+  (link "第一卷 第一分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 第二分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰")
+  (link "第一卷 第二分册（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第二分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第一分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰")
+  (link "第二卷 第一分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第一分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
+  (link "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第二分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰")
+  (link "第二卷 第二分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 第一册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第一册-原版")
+  (link "数学分析新讲 第一册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第一册-原版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 第三册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第三册-原版")
+  (link "数学分析新讲 第三册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第三册-原版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 第二册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第二册-原版")
+  (link "数学分析新讲 第二册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第二册-原版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce")
+  (link "数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版")
+  (link "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 重排本 第二册（GPAI BEN) (DI-ER CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第二册-gpai-ben-di-er-ce-第1版")
+  (link "数学分析新讲 重排本 第二册（GPAI BEN) (DI-ER CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第二册-gpai-ben-di-er-ce-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析解题指南（林源渠, 方企勤）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析解题指南-林源渠-方企勤")
+  (link "数学分析解题指南（林源渠, 方企勤）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析解题指南-林源渠-方企勤")
   :line
-  (eikonal.hyperlink:hyperlink "微积分学教程 第一卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第一卷-第8版")
+  (link "微积分学教程 第一卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第一卷-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "微积分学教程 第三卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版")
+  (link "微积分学教程 第三卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "微积分学教程 第二卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第二卷-第8版")
+  (link "微积分学教程 第二卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第二卷-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第1册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚")
+  (link "高等数学引论（第1册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第2册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第2册-华罗庚")
+  (link "高等数学引论（第2册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第2册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第3册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第3册-华罗庚")
+  (link "高等数学引论（第3册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第3册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
+  (link "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
   :line
 )

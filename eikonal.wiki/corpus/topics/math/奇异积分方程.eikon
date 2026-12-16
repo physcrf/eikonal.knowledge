@@ -3,14 +3,14 @@
 ;;; eikonal-title: 奇异积分方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "奇异积分方程") :attributes (list :heading-level 1 :id "奇异积分方程"))
+(document
+  (block :heading (list "奇异积分方程") :attributes (list :heading-level 1 :id "奇异积分方程"))
   "Methods of Mathematical Physics（Vol"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/奇异积分方程")
+  (link "Concept page" "wiki:concepts/math/奇异积分方程")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
+  (link "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
   :line
 )

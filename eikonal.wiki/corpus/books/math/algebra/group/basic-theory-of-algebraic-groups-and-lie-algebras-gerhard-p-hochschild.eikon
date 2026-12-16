@@ -3,8 +3,8 @@
 ;;; eikonal-title: Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）") :attributes (list :heading-level 1 :id "basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild"))
+(document
+  (block :heading (list "Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）") :attributes (list :heading-level 1 :id "basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild"))
   "Topic: group/"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Mathematics"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild#p-1")
+  (link "Source" "wiki:sources/math/algebra/group/basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Gerhard P. Hochschild" "wiki:authors/math/gerhard-p-hochschild")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Gerhard P. Hochschild" "wiki:authors/math/gerhard-p-hochschild")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/group")
+  (link "Topic page" "wiki:topics/math/group")
   :line
 )

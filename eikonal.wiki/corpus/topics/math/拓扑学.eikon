@@ -3,16 +3,16 @@
 ;;; eikonal-title: 拓扑学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "拓扑学") :attributes (list :heading-level 1 :id "拓扑学"))
+(document
+  (block :heading (list "拓扑学") :attributes (list :heading-level 1 :id "拓扑学"))
   "泛函分析（Haim Brezis）.md; 非线性动力学定性理论方法 第二卷（施尔尼科夫）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/拓扑学")
+  (link "Concept page" "wiki:concepts/math/拓扑学")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
+  (link "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗")
+  (link "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗")
   :line
 )

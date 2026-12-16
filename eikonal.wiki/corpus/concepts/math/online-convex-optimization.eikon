@@ -3,20 +3,20 @@
 ;;; eikonal-title: Online Convex Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Online Convex Optimization/") :attributes (list :heading-level 1 :id "online-convex-optimization"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "Online Convex Optimization/") :attributes (list :heading-level 1 :id "online-convex-optimization"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/online-convex-optimization")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/online-convex-optimization")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Online Convex Optimization（CNPq）" "wiki:books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Online Convex Optimization（CNPq）" "wiki:books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq")
   :line
-  (eikonal.hyperlink:hyperlink "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）" "wiki:books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann")
+  (link "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）" "wiki:books/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann")
   :line
 )

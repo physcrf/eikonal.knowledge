@@ -3,8 +3,8 @@
 ;;; eikonal-title: 数学分析解题指南（林源渠, 方企勤）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "数学分析解题指南（林源渠, 方企勤）") :attributes (list :heading-level 1 :id "数学分析解题指南-林源渠-方企勤"))
+(document
+  (block :heading (list "数学分析解题指南（林源渠, 方企勤）") :attributes (list :heading-level 1 :id "数学分析解题指南-林源渠-方企勤"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -13,12 +13,12 @@
   "Size: 939725 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析解题指南-林源渠-方企勤#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析解题指南-林源渠-方企勤#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "方企勤" "wiki:authors/math/方企勤")
-  (eikonal.hyperlink:hyperlink "林源渠" "wiki:authors/math/林源渠")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "方企勤" "wiki:authors/math/方企勤")
+  (link "林源渠" "wiki:authors/math/林源渠")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
 )

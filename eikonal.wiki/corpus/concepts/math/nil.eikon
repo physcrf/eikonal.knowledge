@@ -3,18 +3,18 @@
 ;;; eikonal-title: NIL
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "NIL") :attributes (list :heading-level 1 :id "nil"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "NIL") :attributes (list :heading-level 1 :id "nil"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/nil")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/nil")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "The Numerical Solution of Volterra Equations（Brunner）" "wiki:books/math/the-numerical-solution-of-volterra-equations-brunner")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "The Numerical Solution of Volterra Equations（Brunner）" "wiki:books/math/the-numerical-solution-of-volterra-equations-brunner")
   :line
 )

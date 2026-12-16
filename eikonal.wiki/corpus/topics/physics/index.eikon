@@ -3,63 +3,63 @@
 ;;; eikonal-title: physics topics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "physics topics") :attributes (list :heading-level 1 :id "index"))
-  (eikonal.hyperlink:hyperlink "computation" "wiki:topics/physics/computation")
+(document
+  (block :heading (list "physics topics") :attributes (list :heading-level 1 :id "index"))
+  (link "computation" "wiki:topics/physics/computation")
   " (2752)"
   :line
-  (eikonal.hyperlink:hyperlink "disordered-systems" "wiki:topics/physics/disordered-systems")
+  (link "disordered-systems" "wiki:topics/physics/disordered-systems")
   " (1486)"
   :line
-  (eikonal.hyperlink:hyperlink "dynamics" "wiki:topics/physics/dynamics")
+  (link "dynamics" "wiki:topics/physics/dynamics")
   " (124842)"
   :line
-  (eikonal.hyperlink:hyperlink "landau-lifshitz" "wiki:topics/physics/landau-lifshitz")
+  (link "landau-lifshitz" "wiki:topics/physics/landau-lifshitz")
   " (2314436)"
   :line
-  (eikonal.hyperlink:hyperlink "many-body" "wiki:topics/physics/many-body")
+  (link "many-body" "wiki:topics/physics/many-body")
   " (3515917)"
   :line
-  (eikonal.hyperlink:hyperlink "mathematical-methods" "wiki:topics/physics/mathematical-methods")
+  (link "mathematical-methods" "wiki:topics/physics/mathematical-methods")
   " (2735)"
   :line
-  (eikonal.hyperlink:hyperlink "mechanics" "wiki:topics/physics/mechanics")
+  (link "mechanics" "wiki:topics/physics/mechanics")
   " (11091)"
   :line
-  (eikonal.hyperlink:hyperlink "monte carlo" "wiki:topics/physics/monte-carlo")
+  (link "monte carlo" "wiki:topics/physics/monte-carlo")
   " (51671)"
   :line
-  (eikonal.hyperlink:hyperlink "open system" "wiki:topics/physics/open-system")
+  (link "open system" "wiki:topics/physics/open-system")
   " (104353)"
   :line
-  (eikonal.hyperlink:hyperlink "optics" "wiki:topics/physics/optics")
+  (link "optics" "wiki:topics/physics/optics")
   " (21167)"
   :line
-  (eikonal.hyperlink:hyperlink "path integral" "wiki:topics/physics/path-integral")
+  (link "path integral" "wiki:topics/physics/path-integral")
   " (135560)"
   :line
-  (eikonal.hyperlink:hyperlink "qft" "wiki:topics/physics/qft")
+  (link "qft" "wiki:topics/physics/qft")
   " (21823)"
   :line
-  (eikonal.hyperlink:hyperlink "quantum information" "wiki:topics/physics/quantum-information")
+  (link "quantum information" "wiki:topics/physics/quantum-information")
   " (31436)"
   :line
-  (eikonal.hyperlink:hyperlink "quantum-mechanics" "wiki:topics/physics/quantum-mechanics")
+  (link "quantum-mechanics" "wiki:topics/physics/quantum-mechanics")
   " (53213)"
   :line
-  (eikonal.hyperlink:hyperlink "renormalization" "wiki:topics/physics/renormalization")
+  (link "renormalization" "wiki:topics/physics/renormalization")
   " (123435)"
   :line
-  (eikonal.hyperlink:hyperlink "semiconductor" "wiki:topics/physics/semiconductor")
+  (link "semiconductor" "wiki:topics/physics/semiconductor")
   " (3869)"
   :line
-  (eikonal.hyperlink:hyperlink "spin" "wiki:topics/physics/spin")
+  (link "spin" "wiki:topics/physics/spin")
   " (52804)"
   :line
-  (eikonal.hyperlink:hyperlink "statistical-physics" "wiki:topics/physics/statistical-physics")
+  (link "statistical-physics" "wiki:topics/physics/statistical-physics")
   " (52045)"
   :line
-  (eikonal.hyperlink:hyperlink "topology" "wiki:topics/physics/topology")
+  (link "topology" "wiki:topics/physics/topology")
   " (175)"
   :line
 )

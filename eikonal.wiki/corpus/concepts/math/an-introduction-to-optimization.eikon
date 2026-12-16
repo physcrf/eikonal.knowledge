@@ -3,20 +3,20 @@
 ;;; eikonal-title: An Introduction to Optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "An Introduction to Optimization/") :attributes (list :heading-level 1 :id "an-introduction-to-optimization"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "An Introduction to Optimization/") :attributes (list :heading-level 1 :id "an-introduction-to-optimization"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/an-introduction-to-optimization")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/an-introduction-to-optimization")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "An Introduction to Optimization（Edwin K. P. Chong）" "wiki:books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "An Introduction to Optimization（Edwin K. P. Chong）" "wiki:books/math/optimazition/an-introduction-to-optimization/an-introduction-to-optimization-edwin-k-p-chong")
   :line
-  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
+  (link "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: 34-线性代数应该这样学 课后答案（Sheldon Axler）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "34-线性代数应该这样学 课后答案（Sheldon Axler）") :attributes (list :heading-level 1 :id "34-线性代数应该这样学-课后答案-sheldon-axler"))
+(document
+  (block :heading (list "34-线性代数应该这样学 课后答案（Sheldon Axler）") :attributes (list :heading-level 1 :id "34-线性代数应该这样学-课后答案-sheldon-axler"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 中级"
@@ -14,14 +14,14 @@
   "Publisher: Francisco State"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/34-线性代数应该这样学-课后答案-sheldon-axler#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Sheldon Axler" "wiki:authors/math/sheldon-axler")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Sheldon Axler" "wiki:authors/math/sheldon-axler")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ 1/(a+b i)=c+d i. \\] SOLUTION: Multiplying both the numerator and the denominator of the left side of the equation above by \\(a - b i\\) gives \\[ \\frac{a-b i}{a^{2}+b^{2}}=c+d i. \\] Thus we must have \\[ c=\\frac{a}{a^{2}+b^{2}}\\quad and\\quad d=\\frac{-b}{a^{2}+b^{2}}; \\] because a and b are not both ..."
   :line
 )

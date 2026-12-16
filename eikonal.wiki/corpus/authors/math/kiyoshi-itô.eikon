@@ -3,8 +3,8 @@
 ;;; eikonal-title: Kiyoshi Itô
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Kiyoshi Itô") :attributes (list :heading-level 1 :id "kiyoshi-itô"))
+(document
+  (block :heading (list "Kiyoshi Itô") :attributes (list :heading-level 1 :id "kiyoshi-itô"))
   "Books: 0"
   :line
 )

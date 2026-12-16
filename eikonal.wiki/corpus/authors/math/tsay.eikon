@@ -3,10 +3,10 @@
 ;;; eikonal-title: Tsay
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Tsay") :attributes (list :heading-level 1 :id "tsay"))
+(document
+  (block :heading (list "Tsay") :attributes (list :heading-level 1 :id "tsay"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
+  (link "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
   :line
 )

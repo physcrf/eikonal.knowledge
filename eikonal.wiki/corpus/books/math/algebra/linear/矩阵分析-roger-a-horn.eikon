@@ -3,8 +3,8 @@
 ;;; eikonal-title: 矩阵分析（Roger A. Horn）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "矩阵分析（Roger A. Horn）") :attributes (list :heading-level 1 :id "矩阵分析-roger-a-horn"))
+(document
+  (block :heading (list "矩阵分析（Roger A. Horn）") :attributes (list :heading-level 1 :id "矩阵分析-roger-a-horn"))
   "Topic: linear/"
   "Language: CN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 1337958 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/linear/矩阵分析-roger-a-horn#p-1")
+  (link "Source" "wiki:sources/math/algebra/linear/矩阵分析-roger-a-horn#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Roger A. Horn" "wiki:authors/math/roger-a-horn")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Roger A. Horn" "wiki:authors/math/roger-a-horn")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/linear")
+  (link "Topic page" "wiki:topics/math/linear")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "译者序 | 前言 | 符号表 | 第0章 复习及其他 ..... 1 | 0.0 导引 ..... 1 | 0.1 向量空间 ..... 1 | 0.2 矩阵 ..... 3 | 0.3 行列式 ..... 5 | 0.4 秩 ..... 8 | 0.5 非奇异性 ..... 9 | 0.6 普通内积 ..... 10 | 0.7 分块矩阵 ..... 11 | 0.8 行列式(续) ..... 13 | 0.9 矩阵的特殊形式 ..... 16 | 0.10 基的变换 ..... 21"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "0.0 导引 ..... 1 0.1 向量空间 ..... 1 0.2 矩阵 ..... 3 0.3 行列式 ..... 5 0.4 秩 ..... 8 0.5 非奇异性 ..... 9 0.6 普通内积 ..... 10 0.7 分块矩阵 ..... 11 0.8 行列式(续) ..... 13 0.9 矩阵的特殊形式 ..... 16..."
   :line
 )

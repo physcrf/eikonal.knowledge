@@ -3,18 +3,18 @@
 ;;; eikonal-title: Introduction to Statistical Physics（Huang）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Introduction to Statistical Physics（Huang）") :attributes (list :heading-level 1 :id "introduction-to-statistical-physics-huang"))
+(document
+  (block :heading (list "Introduction to Statistical Physics（Huang）") :attributes (list :heading-level 1 :id "introduction-to-statistical-physics-huang"))
   "Topic: statistical-physics"
   "Pages: 335"
   "Size: 583890 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/statistical-physics/introduction-to-statistical-physics-huang#p-1")
+  (link "Source" "wiki:sources/physics/statistical-physics/introduction-to-statistical-physics-huang#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/statistical-physics")
+  (link "Topic page" "wiki:topics/physics/statistical-physics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "INTRODUCTION TO STATISTICAL PHYSICS Kerson Huang CRC Press Taylor & Francis Group CHAPMAN & HALL BOOK<｜end▁of▁sentence｜> <--- Page Split ---> STATISTICAL PHYSICS"
   :line
 )

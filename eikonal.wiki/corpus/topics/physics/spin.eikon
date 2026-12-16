@@ -3,24 +3,24 @@
 ;;; eikonal-title: spin
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
+(document
+  (block :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
   "Spin physics, NMR, Ising model, angular momentum"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/spin")
+  (link "Concept page" "wiki:concepts/physics/spin")
   :line
   "Books: 6"
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
+  (link "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
   :line
-  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
+  (link "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
   :line
-  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
+  (link "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
   :line
-  (eikonal.hyperlink:hyperlink "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
+  (link "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
   :line
 )

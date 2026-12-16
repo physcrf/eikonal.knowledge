@@ -3,11 +3,11 @@
 ;;; eikonal-title: 正则方程(Canonical/Hamiltonian系统)
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "正则方程(Canonical/Hamiltonian系统)") :attributes (list :heading-level 1 :id "正则方程-canonical-hamiltonian系统"))
+(document
+  (block :heading (list "正则方程(Canonical/Hamiltonian系统)") :attributes (list :heading-level 1 :id "正则方程-canonical-hamiltonian系统"))
   "Linear Differential Equations with"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/正则方程-canonical-hamiltonian系统")
+  (link "Concept page" "wiki:concepts/math/正则方程-canonical-hamiltonian系统")
   :line
   "Books: 0"
   :line

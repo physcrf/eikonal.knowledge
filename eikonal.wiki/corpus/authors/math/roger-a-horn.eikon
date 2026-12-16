@@ -3,10 +3,10 @@
 ;;; eikonal-title: Roger A. Horn
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Roger A. Horn") :attributes (list :heading-level 1 :id "roger-a-horn"))
+(document
+  (block :heading (list "Roger A. Horn") :attributes (list :heading-level 1 :id "roger-a-horn"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
+  (link "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
   :line
 )

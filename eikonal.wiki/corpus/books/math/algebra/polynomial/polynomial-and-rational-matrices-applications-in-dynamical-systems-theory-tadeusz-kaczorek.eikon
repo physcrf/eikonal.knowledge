@@ -3,8 +3,8 @@
 ;;; eikonal-title: Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）") :attributes (list :heading-level 1 :id "polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek"))
+(document
+  (block :heading (list "Polynomial and Rational Matrices Applications in Dynamical Systems Theory（Tadeusz Kaczorek）") :attributes (list :heading-level 1 :id "polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek"))
   "Topic: polynomial/"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Feedback"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek#p-1")
+  (link "Source" "wiki:sources/math/algebra/polynomial/polynomial-and-rational-matrices-applications-in-dynamical-systems-theory-tadeusz-kaczorek#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Tadeusz Kaczorek" "wiki:authors/math/tadeusz-kaczorek")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Tadeusz Kaczorek" "wiki:authors/math/tadeusz-kaczorek")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
+  (link "Topic page" "wiki:topics/math/polynomial")
   :line
 )

@@ -3,18 +3,18 @@
 ;;; eikonal-title: 高等量子力学（喀兴林）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "高等量子力学（喀兴林）") :attributes (list :heading-level 1 :id "高等量子力学-喀兴林"))
+(document
+  (block :heading (list "高等量子力学（喀兴林）") :attributes (list :heading-level 1 :id "高等量子力学-喀兴林"))
   "Topic: quantum-mechanics"
   "Pages: 540"
   "Size: 1402334 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/quantum-mechanics/高等量子力学-喀兴林#p-1")
+  (link "Source" "wiki:sources/physics/quantum-mechanics/高等量子力学-喀兴林#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/quantum-mechanics")
+  (link "Topic page" "wiki:topics/physics/quantum-mechanics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Advanced Quantum Mechanics (第二版) 盛兴林 高等教育出版社<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

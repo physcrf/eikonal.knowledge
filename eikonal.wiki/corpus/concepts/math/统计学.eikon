@@ -3,16 +3,16 @@
 ;;; eikonal-title: 统计学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "统计学") :attributes (list :heading-level 1 :id "统计学"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "统计学") :attributes (list :heading-level 1 :id "统计学"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Online Convex Optimization（CNPq）.md; 31-实验设计与分析（Douglas C. Montgomery，第6"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/统计学")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/统计学")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
 )

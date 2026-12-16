@@ -3,14 +3,14 @@
 ;;; eikonal-title: 波动方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "波动方程") :attributes (list :heading-level 1 :id "波动方程"))
+(document
+  (block :heading (list "波动方程") :attributes (list :heading-level 1 :id "波动方程"))
   "Methods of Modern Mathematical Phys; Handbook of Mathematical Functions（"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/波动方程")
+  (link "Concept page" "wiki:concepts/math/波动方程")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第二卷 第三分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第三分册-b-и-смирнов")
   :line
 )

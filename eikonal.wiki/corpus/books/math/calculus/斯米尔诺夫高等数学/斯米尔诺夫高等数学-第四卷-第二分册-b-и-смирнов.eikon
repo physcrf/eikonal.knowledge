@@ -3,8 +3,8 @@
 ;;; eikonal-title: 斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов"))
+(document
+  (block :heading (list "斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов"))
   "Topic: 斯米尔诺夫高等数学/"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 1223680 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов#p-1")
+  (link "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
+  (link "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§2 高阶方程 //63 §3 方程组 //138 第 4 章 边值问题 //165 §1 常微分方程的边值问题 //165 §2 椭圆型方程 //210 §3 抛物型与双曲型方程 //336 附录 俄国大众数学传统——过去..."
   :line
 )

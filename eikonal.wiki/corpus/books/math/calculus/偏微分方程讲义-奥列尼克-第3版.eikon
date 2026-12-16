@@ -3,8 +3,8 @@
 ;;; eikonal-title: 偏微分方程讲义（奥列尼克，第3版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "偏微分方程讲义（奥列尼克，第3版）") :attributes (list :heading-level 1 :id "偏微分方程讲义-奥列尼克-第3版"))
+(document
+  (block :heading (list "偏微分方程讲义（奥列尼克，第3版）") :attributes (list :heading-level 1 :id "偏微分方程讲义-奥列尼克-第3版"))
   "Topic: calculus"
   "Language: CN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 561152 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/偏微分方程讲义-奥列尼克-第3版#p-1")
+  (link "Source" "wiki:sources/math/calculus/偏微分方程讲义-奥列尼克-第3版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "奥列尼克" "wiki:authors/math/奥列尼克")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "奥列尼克" "wiki:authors/math/奥列尼克")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《俄罗斯数学教材选译》序 | ## 第二版序 | ## 第一版序节录 | 第 1 章 辅助命题 ..... 1 | 1.1 符号. 分析中的一些命题 ..... 1 | 1.1.1 赫尔德 (Hölder) 不等式 ..... 4 | 1.1.2 弗里德里希斯 (Friedrichs) 不等式 ..... 5 | 1.1.3 非负函数的导数的估计 ..... 6 | 1.2 磨光函数. 广义导数 ..... 6 | 1.3 广义函数理论的基本概念与定理 ..... 12 | 1.3.1 广义函数空间  \\( D'(\\Omega) \\)  ..... 12 | 1.3.2 广义函数的直积 ..... 14 | 1.3.3 广义函数的卷积 ..... 17 | 1.3.4 广义函数空间  \\( S'(\\mathbb{R}_n^n) \\)  ..... 21 | 1.3.5 微分方程的广义..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2.1 归结为偏微分方程的一些物理问题 ..... 29 2.2 柯西问题. 特征. 方程的分类 ..... 35 第3章 拉普拉斯方程 ..... 48 3.1 调和函数. 泊松方程. 格林公式 ..... 48 3.2 基本解 ..... 50 3.3 借助势表示解 ..... 52 3.4 基本边值问题 ..... 54 3.5 算术平均定理. 极值原理 ..... 55 3.6 格林函数. 球的狄利克雷问题的解 ..... 61 3.7 边值问题解的唯一性和对边界条件的连续依赖性 ..... 66..."
   :line
 )

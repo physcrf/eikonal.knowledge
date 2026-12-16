@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Field Theory and Critical Phenomena（Zinn-Justin）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Field Theory and Critical Phenomena（Zinn-Justin）") :attributes (list :heading-level 1 :id "quantum-field-theory-and-critical-phenomena-zinn-justin"))
+(document
+  (block :heading (list "Quantum Field Theory and Critical Phenomena（Zinn-Justin）") :attributes (list :heading-level 1 :id "quantum-field-theory-and-critical-phenomena-zinn-justin"))
   "Topic: qft"
   "Pages: 1218"
   "Size: 3495534 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/qft/quantum-field-theory-and-critical-phenomena-zinn-justin#p-1")
+  (link "Source" "wiki:sources/physics/qft/quantum-field-theory-and-critical-phenomena-zinn-justin#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/qft")
+  (link "Topic page" "wiki:topics/physics/qft")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Fourth Edition JEAN ZINN-JUSTIN Commissariat à l'Energie Atomique Direction des Sciences de la matière Gif sur Yvette, France CLARENDON PRESS • OXFORD 2002<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

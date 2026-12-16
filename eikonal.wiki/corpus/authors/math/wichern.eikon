@@ -3,10 +3,10 @@
 ;;; eikonal-title: Wichern
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Wichern") :attributes (list :heading-level 1 :id "wichern"))
+(document
+  (block :heading (list "Wichern") :attributes (list :heading-level 1 :id "wichern"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "实用多元统计分析（Johnson & Wichern，第6版）" "wiki:books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版")
+  (link "实用多元统计分析（Johnson & Wichern，第6版）" "wiki:books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版")
   :line
 )

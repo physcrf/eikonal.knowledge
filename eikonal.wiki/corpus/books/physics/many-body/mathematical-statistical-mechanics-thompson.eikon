@@ -3,18 +3,18 @@
 ;;; eikonal-title: Mathematical Statistical Mechanics（Thompson）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Mathematical Statistical Mechanics（Thompson）") :attributes (list :heading-level 1 :id "mathematical-statistical-mechanics-thompson"))
+(document
+  (block :heading (list "Mathematical Statistical Mechanics（Thompson）") :attributes (list :heading-level 1 :id "mathematical-statistical-mechanics-thompson"))
   "Topic: many-body"
   "Pages: 288"
   "Size: 512598 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/mathematical-statistical-mechanics-thompson#p-1")
+  (link "Source" "wiki:sources/physics/many-body/mathematical-statistical-mechanics-thompson#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Mathematical Statistical Mechanics<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> Statistical Mechanics COLIN J. THOMPSON Princeton University Press Princeton, New Jersey<｜end▁of▁sentence｜>"
   :line
 )

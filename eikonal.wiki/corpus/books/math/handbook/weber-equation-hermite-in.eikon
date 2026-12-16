@@ -3,8 +3,8 @@
 ;;; eikonal-title: Weber Equation（Hermite in）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Weber Equation（Hermite in）") :attributes (list :heading-level 1 :id "weber-equation-hermite-in"))
+(document
+  (block :heading (list "Weber Equation（Hermite in）") :attributes (list :heading-level 1 :id "weber-equation-hermite-in"))
   "Topic: handbook"
   "Language: EN"
   "Level: 入门"
@@ -13,15 +13,15 @@
   "Size: 44544 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/handbook/weber-equation-hermite-in#p-1")
+  (link "Source" "wiki:sources/math/handbook/weber-equation-hermite-in#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Weber" "wiki:authors/math/weber")
-  (eikonal.hyperlink:hyperlink "Hermite" "wiki:authors/math/hermite")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Weber" "wiki:authors/math/weber")
+  (link "Hermite" "wiki:authors/math/hermite")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
+  (link "Topic page" "wiki:topics/math/handbook")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ U^{\\prime\\prime}(z)-2z U^{\\prime}(z)+2\\kappa U(z)=0, \\] which is satisfied by the Hermite polynomials \\[ U_{\\star}=(-1)^{\\kappa}e^{\\kappa^{2}}\\frac{d^{\\kappa}(e^{-z^{2}})}{d z^{\\kappa}} \\] when the parameter  \\( \\kappa \\)  is a positive integer, has been widely discussed. The forms of its solutio..."
   :line
 )

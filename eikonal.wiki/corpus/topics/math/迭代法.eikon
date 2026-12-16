@@ -3,11 +3,11 @@
 ;;; eikonal-title: 迭代法
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "迭代法") :attributes (list :heading-level 1 :id "迭代法"))
+(document
+  (block :heading (list "迭代法") :attributes (list :heading-level 1 :id "迭代法"))
   "Solving Transcendental Equations（Jo; 非线性泛函分析及其应用 第1卷 不动点定理（宰德勒，Vol. 1）.m"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/迭代法")
+  (link "Concept page" "wiki:concepts/math/迭代法")
   :line
   "Books: 0"
   :line

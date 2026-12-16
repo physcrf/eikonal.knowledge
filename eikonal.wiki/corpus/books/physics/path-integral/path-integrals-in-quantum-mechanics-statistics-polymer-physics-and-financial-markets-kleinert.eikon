@@ -3,18 +3,18 @@
 ;;; eikonal-title: Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）") :attributes (list :heading-level 1 :id "path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert"))
+(document
+  (block :heading (list "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）") :attributes (list :heading-level 1 :id "path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert"))
   "Topic: path integral"
   "Pages: 1529"
   "Size: 4284937 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert#p-1")
+  (link "Source" "wiki:sources/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
+  (link "Topic page" "wiki:topics/physics/path-integral")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets<｜end▁of▁sentence｜> <--- Page Split ---> in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets Hagen Kleinert Professor of Physics Freie Universität Berlin"
   :line
 )

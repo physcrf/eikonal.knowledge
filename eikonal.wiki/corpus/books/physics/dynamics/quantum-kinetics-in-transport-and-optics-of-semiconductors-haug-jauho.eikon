@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）") :attributes (list :heading-level 1 :id "quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho"))
+(document
+  (block :heading (list "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）") :attributes (list :heading-level 1 :id "quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho"))
   "Topic: dynamics"
   "Pages: 364"
   "Size: 942461 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho#p-1")
+  (link "Source" "wiki:sources/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
+  (link "Topic page" "wiki:topics/physics/dynamics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "<｜end▁of▁sentence｜> <--- Page Split ---> SOLID-STATE SCIENCES Series Editors: M. Cardona P. Fulde K. von Klitzing R. Merlin H.-J. Queisser H. Störmer The Springer Series in Solid-State Sciences consists of fundamental scientific books prepared by leading researchers in the field. They strive to comm"
   :line
 )

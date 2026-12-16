@@ -3,10 +3,10 @@
 ;;; eikonal-title: 沈燮昌
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "沈燮昌") :attributes (list :heading-level 1 :id "沈燮昌"))
+(document
+  (block :heading (list "沈燮昌") :attributes (list :heading-level 1 :id "沈燮昌"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
+  (link "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
   :line
 )

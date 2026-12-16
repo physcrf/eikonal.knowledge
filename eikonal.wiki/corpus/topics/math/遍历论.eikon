@@ -3,11 +3,11 @@
 ;;; eikonal-title: 遍历论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "遍历论") :attributes (list :heading-level 1 :id "遍历论"))
+(document
+  (block :heading (list "遍历论") :attributes (list :heading-level 1 :id "遍历论"))
   "随机过程高级教程（Karlin & Taylor）.md; 概率习题（施利亚耶夫）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/遍历论")
+  (link "Concept page" "wiki:concepts/math/遍历论")
   :line
   "Books: 0"
   :line

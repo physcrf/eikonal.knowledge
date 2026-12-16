@@ -3,10 +3,10 @@
 ;;; eikonal-title: 波利亚
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "波利亚") :attributes (list :heading-level 1 :id "波利亚"))
+(document
+  (block :heading (list "波利亚") :attributes (list :heading-level 1 :id "波利亚"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "不等式（哈代, 利特尔伍德, 波利亚，第2版）" "wiki:books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版")
+  (link "不等式（哈代, 利特尔伍德, 波利亚，第2版）" "wiki:books/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版")
   :line
 )

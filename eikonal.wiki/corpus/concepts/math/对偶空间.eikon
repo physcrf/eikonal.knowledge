@@ -3,18 +3,18 @@
 ;;; eikonal-title: 对偶空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "对偶空间") :attributes (list :heading-level 1 :id "对偶空间"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "对偶空间") :attributes (list :heading-level 1 :id "对偶空间"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "代数学引论（第2卷）（柯斯特利金）.md; 非线性泛函分析及其应用 第3卷 变分法及最优化（宰德勒，2nd ed）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "2. 线性包络. 子空间 3. 关于几何解释的说明 2. 向量空间的维数与它的基底 3. 坐标. 空间的同构 4. 子空间的交集与和 2. 对偶空间与对偶基底 4. 线性无关性的判别法 5. 齐次线性方程组解的几何解释 §4 双线性型和二次型..."
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/对偶空间")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/对偶空间")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
   :line
 )

@@ -56,7 +56,7 @@ over the OCR corpus without starting the editor.
 `.eikon` navigation pages store links as hyperlink objects:
 
 ```lisp
-(eikonal.hyperlink:hyperlink "All books" "wiki:books/math/index")
+(link "All books" "wiki:books/math/index")
 ```
 
 The scanner reads those objects directly, so the link graph does not depend on

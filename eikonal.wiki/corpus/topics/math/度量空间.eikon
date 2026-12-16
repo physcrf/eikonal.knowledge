@@ -3,20 +3,20 @@
 ;;; eikonal-title: 度量空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "度量空间") :attributes (list :heading-level 1 :id "度量空间"))
+(document
+  (block :heading (list "度量空间") :attributes (list :heading-level 1 :id "度量空间"))
   "Applied Mathematics Data Compressio; 16-实分析习题集（Owen Burkinshaw，第2版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/度量空间")
+  (link "Concept page" "wiki:concepts/math/度量空间")
   :line
   "Books: 4"
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
+  (link "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第五卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第五卷-第二分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
+  (link "16-实分析习题集（Owen Burkinshaw，第2版）" "wiki:books/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
+  (link "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
 )

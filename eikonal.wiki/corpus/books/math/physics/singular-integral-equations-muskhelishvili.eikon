@@ -3,8 +3,8 @@
 ;;; eikonal-title: Singular Integral Equations（Muskhelishvili）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Singular Integral Equations（Muskhelishvili）") :attributes (list :heading-level 1 :id "singular-integral-equations-muskhelishvili"))
+(document
+  (block :heading (list "Singular Integral Equations（Muskhelishvili）") :attributes (list :heading-level 1 :id "singular-integral-equations-muskhelishvili"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 1028710 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/singular-integral-equations-muskhelishvili#p-1")
+  (link "Source" "wiki:sources/math/physics/singular-integral-equations-muskhelishvili#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Muskhelishvili" "wiki:authors/math/muskhelishvili")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Muskhelishvili" "wiki:authors/math/muskhelishvili")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (link "Topic page" "wiki:topics/math/physics")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## PART 1 | ## FUNDAMENTAL PROPERTIES OF CAUCHY INTEGRALS | ## Chapter 1 | ## The Hölder Condition | § 1 Smooth and piecewise smooth lines ..... 7 | § 2 Some properties of smooth lines ..... 9 | § 3 The Hölder Condition (II condition) ..... 11 | § 4 Generalization to the case of several variables ..... 12 | § 5 Two auxiliary inequalities ..... 12 | § 6 Sufficient conditions for the H condition to ..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 2 Some properties of smooth lines ..... 9 § 3 The Hölder Condition (II condition) ..... 11 § 4 Generalization to the case of several variables ..... 12 § 5 Two auxiliary inequalities ..... 12 § 6 Sufficient conditions for the H condition to be satisfied ..... 13 § 7 Sufficient conditions for the H..."
   :line
 )

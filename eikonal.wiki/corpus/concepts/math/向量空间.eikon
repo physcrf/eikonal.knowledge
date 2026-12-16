@@ -3,36 +3,36 @@
 ;;; eikonal-title: 向量空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "向量空间") :attributes (list :heading-level 1 :id "向量空间"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "向量空间") :attributes (list :heading-level 1 :id "向量空间"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 线性代数应该这样学（Sheldon Axler，第2版）.md"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "2. 线性包络. 子空间 3. 关于几何解释的说明 2. 向量空间的维数与它的基底 3. 坐标. 空间的同构 4. 子空间的交集与和 2. 对偶空间与对偶基底 4. 线性无关性的判别法 5. 齐次线性方程组解的几何解释 §4 双线性型和二次型..."
   :line
   "0.0 导引 ..... 1 0.1 向量空间 ..... 1 0.2 矩阵 ..... 3 0.3 行列式 ..... 5 0.4 秩 ..... 8 0.5 非奇异性 ..... 9 0.6 普通内积 ..... 10 0.7 分块矩阵 ..... 11 0.8 行列式(续) ..... 13 0.9 矩阵的特殊形式 ..... 16..."
   :line
   "§1.1 复数 …… 2 §1.2 向量空间的定义 …… 4 §1.3 向量空间的性质 …… 11 §1.4 子空间 …… 13 §1.5 和与直和 …… 14 第2章 有限维向量空间 …… 21 §2.1 张成与线性无关 …… 22 §2.2 基 …… 27 §2.3 维数 …… 31 第3章 线性映射 …… 37..."
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/向量空间")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/向量空间")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "代数学引论（第2卷）（柯斯特利金）" "wiki:books/math/algebra/代数学引论-第2卷-柯斯特利金")
   :line
-  (eikonal.hyperlink:hyperlink "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
+  (link "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
   :line
-  (eikonal.hyperlink:hyperlink "线性代数应该这样学（Sheldon Axler，第2版）" "wiki:books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版")
+  (link "线性代数应该这样学（Sheldon Axler，第2版）" "wiki:books/math/algebra/linear/线性代数应该这样学-sheldon-axler-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "线性与非线性泛函分析及其应用 下册（Ciarlet）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet")
+  (link "线性与非线性泛函分析及其应用 下册（Ciarlet）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet")
   :line
-  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
+  (link "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
+  (link "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
-  (eikonal.hyperlink:hyperlink "34-线性代数应该这样学（Axler，第2版）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版")
+  (link "34-线性代数应该这样学（Axler，第2版）" "wiki:books/math/图灵数学-统计学丛书/34-线性代数应该这样学-axler-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
+  (link "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版")
   :line
 )

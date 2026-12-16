@@ -3,39 +3,39 @@
 ;;; eikonal-title: calculus
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "calculus") :attributes (list :heading-level 1 :id "calculus"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "2. One-variable Differential Calculus ..... 546 3. Integration. Introduction to Several Variables ..... 547 4. Differential Calculus of Several Variables ..... 549<｜end▁of▁sentence｜> Examination Topics ..... 551 1. First Semester ..... 551 1.1. Introduction and One-var"
   :line
   "摘录自 "
-  (eikonal.hyperlink:hyperlink "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
+  (link "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "2. One-variable Differential Calculus ..... 546 3. Integration. Introduction to Several Variables ..... 547 4. Differential Calculus of Several Variables ..... 549<｜end▁of▁sentence｜> Examination Topic…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "A Course of Modern Analysis（Whittaker & Watson）" "wiki:books/math/calculus/a-course-of-modern-analysis-whittaker-watson")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "A Course of Modern Analysis（Whittaker & Watson）" "wiki:books/math/calculus/a-course-of-modern-analysis-whittaker-watson")
   :line
-  (eikonal.hyperlink:hyperlink "A Treatise on Differential Equations（Forsyth, 1888）" "wiki:books/math/calculus/a-treatise-on-differential-equations-forsyth-1888")
+  (link "A Treatise on Differential Equations（Forsyth, 1888）" "wiki:books/math/calculus/a-treatise-on-differential-equations-forsyth-1888")
   :line
-  (eikonal.hyperlink:hyperlink "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）" "wiki:books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60")
+  (link "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）" "wiki:books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60")
   :line
-  (eikonal.hyperlink:hyperlink "Harmonic Analysis on Semigroups（Christian Berg et al.）" "wiki:books/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al")
+  (link "Harmonic Analysis on Semigroups（Christian Berg et al.）" "wiki:books/math/calculus/harmonic-analysis-on-semigroups-christian-berg-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Harmonic Function Theory（Axler, Bourdon, Wade）" "wiki:books/math/calculus/harmonic-function-theory-axler-bourdon-wade")
+  (link "Harmonic Function Theory（Axler, Bourdon, Wade）" "wiki:books/math/calculus/harmonic-function-theory-axler-bourdon-wade")
   :line
-  (eikonal.hyperlink:hyperlink "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）" "wiki:books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2")
+  (link "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii, alt，Volume 2）" "wiki:books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii-alt-volume-2")
   :line
-  (eikonal.hyperlink:hyperlink "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）" "wiki:books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii")
+  (link "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）" "wiki:books/math/calculus/linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Analysis II（Zorich）" "wiki:books/math/calculus/mathematical-analysis-ii-zorich")
+  (link "Mathematical Analysis II（Zorich）" "wiki:books/math/calculus/mathematical-analysis-ii-zorich")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
+  (link "Mathematical Analysis I（Zorich）" "wiki:books/math/calculus/mathematical-analysis-i-zorich")
   :line
-  (eikonal.hyperlink:hyperlink "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）" "wiki:books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed")
+  (link "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）" "wiki:books/math/calculus/modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed")
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: Nathan Carter
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Nathan Carter") :attributes (list :heading-level 1 :id "nathan-carter"))
+(document
+  (block :heading (list "Nathan Carter") :attributes (list :heading-level 1 :id "nathan-carter"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Visual Group Theory（Nathan Carter）" "wiki:books/math/algebra/group/visual-group-theory-nathan-carter")
+  (link "Visual Group Theory（Nathan Carter）" "wiki:books/math/algebra/group/visual-group-theory-nathan-carter")
   :line
 )

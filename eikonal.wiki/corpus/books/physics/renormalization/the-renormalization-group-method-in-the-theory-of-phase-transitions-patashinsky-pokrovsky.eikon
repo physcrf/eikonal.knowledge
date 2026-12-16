@@ -3,18 +3,18 @@
 ;;; eikonal-title: The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）") :attributes (list :heading-level 1 :id "the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky"))
+(document
+  (block :heading (list "The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）") :attributes (list :heading-level 1 :id "the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky"))
   "Topic: renormalization"
   "Pages: 25"
   "Size: 144763 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky#p-1")
+  (link "Source" "wiki:sources/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
+  (link "Topic page" "wiki:topics/physics/renormalization")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "The renormalization-group method in the theory of phase transitions This article has been downloaded from IOPscience. Please scroll down to see the full text article. 1977 Sov. Phys. Usp. 20 31 (http://iopscience.iop.org/0038-5670/20/1/R02) View the table of contents for this issue, or go to the jou"
   :line
 )

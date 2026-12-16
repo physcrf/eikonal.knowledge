@@ -3,18 +3,18 @@
 ;;; eikonal-title: Many-Particle Physics（Mahan）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Many-Particle Physics（Mahan）") :attributes (list :heading-level 1 :id "many-particle-physics-mahan"))
+(document
+  (block :heading (list "Many-Particle Physics（Mahan）") :attributes (list :heading-level 1 :id "many-particle-physics-mahan"))
   "Topic: many-body"
   "Pages: 792"
   "Size: 2459674 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/many-particle-physics-mahan#p-1")
+  (link "Source" "wiki:sources/physics/many-body/many-particle-physics-mahan#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "THIRD EDITION Gerald D. Mahan<｜end▁of▁sentence｜> <--- Page Split ---> THIRD EDITION<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

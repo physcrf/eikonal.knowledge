@@ -3,18 +3,18 @@
 ;;; eikonal-title: Robust optimization/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Robust optimization/") :attributes (list :heading-level 1 :id "robust-optimization"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "Robust optimization/") :attributes (list :heading-level 1 :id "robust-optimization"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/robust-optimization")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/robust-optimization")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
   :line
 )

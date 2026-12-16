@@ -3,8 +3,8 @@
 ;;; eikonal-title: Symplectic Matrices First Order Systems and Special Relativity（Kauderer）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）") :attributes (list :heading-level 1 :id "symplectic-matrices-first-order-systems-and-special-relativity-kauderer"))
+(document
+  (block :heading (list "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）") :attributes (list :heading-level 1 :id "symplectic-matrices-first-order-systems-and-special-relativity-kauderer"))
   "Topic: matrix/"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 773530 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer#p-1")
+  (link "Source" "wiki:sources/math/algebra/matrix/symplectic-matrices-first-order-systems-and-special-relativity-kauderer#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Kauderer" "wiki:authors/math/kauderer")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Kauderer" "wiki:authors/math/kauderer")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
+  (link "Topic page" "wiki:topics/math/matrix")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface ..... v | Acknowledgements ..... ix | 1. Complex Symmetric Matrices and the Theory of First Order Systems ..... 1 | I. Introduction ..... 2 | II. The connection between symplectic matrices and the Heisenberg commutation relations ..... 2 | III. The connection between the matrix and integral representations of the symplectic group ..... 9 | IV. The symplectic embedding theorem and reflectio..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "I. Introduction ..... 2 II. The connection between symplectic matrices and the Heisenberg commutation relations ..... 2 III. The connection between the matrix and integral representations of the symplectic group ..... 9 IV. The symplectic embedding theorem and reflections ..... 32 V. Complex integra..."
   :line
 )

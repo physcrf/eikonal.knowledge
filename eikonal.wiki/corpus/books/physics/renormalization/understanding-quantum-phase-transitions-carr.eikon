@@ -3,18 +3,18 @@
 ;;; eikonal-title: Understanding Quantum Phase Transitions（Carr）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Understanding Quantum Phase Transitions（Carr）") :attributes (list :heading-level 1 :id "understanding-quantum-phase-transitions-carr"))
+(document
+  (block :heading (list "Understanding Quantum Phase Transitions（Carr）") :attributes (list :heading-level 1 :id "understanding-quantum-phase-transitions-carr"))
   "Topic: renormalization"
   "Pages: 752"
   "Size: 1819139 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/understanding-quantum-phase-transitions-carr#p-1")
+  (link "Source" "wiki:sources/physics/renormalization/understanding-quantum-phase-transitions-carr#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
+  (link "Topic page" "wiki:topics/physics/renormalization")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QUANTUM PHASE TRANSITIONS LINCOLN D. CARR<｜end▁of▁sentence｜> <--- Page Split ---> Understanding Quantum Phase Transitions<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: Jack K. Hale
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Jack K. Hale") :attributes (list :heading-level 1 :id "jack-k-hale"))
+(document
+  (block :heading (list "Jack K. Hale") :attributes (list :heading-level 1 :id "jack-k-hale"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Ordinary Differential Equations（Jack K. Hale）" "wiki:books/math/calculus/ordinary-differential-equations-jack-k-hale")
+  (link "Ordinary Differential Equations（Jack K. Hale）" "wiki:books/math/calculus/ordinary-differential-equations-jack-k-hale")
   :line
 )

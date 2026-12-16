@@ -3,10 +3,10 @@
 ;;; eikonal-title: 郭敦仁
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "郭敦仁") :attributes (list :heading-level 1 :id "郭敦仁"))
+(document
+  (block :heading (list "郭敦仁") :attributes (list :heading-level 1 :id "郭敦仁"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
+  (link "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
   :line
 )

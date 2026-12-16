@@ -3,12 +3,12 @@
 ;;; eikonal-title: 史都华
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "史都华") :attributes (list :heading-level 1 :id "史都华"))
+(document
+  (block :heading (list "史都华") :attributes (list :heading-level 1 :id "史都华"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "Calculus II（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-ii-史都华")
+  (link "Calculus II（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-ii-史都华")
   :line
-  (eikonal.hyperlink:hyperlink "Calculus I（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-i-史都华")
+  (link "Calculus I（史都华）" "wiki:books/math/calculus/数分教材推荐/史都华微积分/calculus-i-史都华")
   :line
 )

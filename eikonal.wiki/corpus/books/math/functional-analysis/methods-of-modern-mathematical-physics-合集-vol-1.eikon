@@ -3,8 +3,8 @@
 ;;; eikonal-title: Methods of Modern Mathematical Physics（合集，Vol. 1）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Methods of Modern Mathematical Physics（合集，Vol. 1）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-合集-vol-1"))
+(document
+  (block :heading (list "Methods of Modern Mathematical Physics（合集，Vol. 1）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-合集-vol-1"))
   "Topic: functional"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Mathematics"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1#p-1")
+  (link "Source" "wiki:sources/math/functional-analysis/methods-of-modern-mathematical-physics-合集-vol-1#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "ODE" "wiki:authors/math/ode")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/functional")
+  (link "Topic page" "wiki:topics/math/functional")
   :line
 )

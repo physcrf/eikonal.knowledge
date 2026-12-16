@@ -3,8 +3,8 @@
 ;;; eikonal-title: 16-实分析习题集（Owen Burkinshaw，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "16-实分析习题集（Owen Burkinshaw，第2版）") :attributes (list :heading-level 1 :id "16-实分析习题集-owen-burkinshaw-第2版"))
+(document
+  (block :heading (list "16-实分析习题集（Owen Burkinshaw，第2版）") :attributes (list :heading-level 1 :id "16-实分析习题集-owen-burkinshaw-第2版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 929690 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/16-实分析习题集-owen-burkinshaw-第2版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Owen Burkinshaw" "wiki:authors/math/owen-burkinshaw")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Owen Burkinshaw" "wiki:authors/math/owen-burkinshaw")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 实分析基础 …… 1 | 1. 初等集合论 …… 1 | 2. 可数和不可数集 …… 5 | 3. 实数 …… 9 | 4. 实数列 …… 16 | 5. 广义实数 …… 28 | 6. 度量空间 …… 37 | 7. 度量空间中的紧性 …… 43 | 第2章 拓扑和连续 …… 52 | 8. 拓扑空间 …… 52 | 9. 连续的实值函数 …… 59 | 10. 连续函数的分离性质 …… 73 | 11. Stone-Weierstrass逼近定理 …… 78"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1. 初等集合论 …… 1 2. 可数和不可数集 …… 5 4. 实数列 …… 16 5. 广义实数 …… 28 6. 度量空间 …… 37 7. 度量空间中的紧性 …… 43 第2章 拓扑和连续 …… 52 8. 拓扑空间 …… 52 9. 连续的实值函数 …… 59 10. 连续函数的分离性质 …… 73..."
   :line
 )

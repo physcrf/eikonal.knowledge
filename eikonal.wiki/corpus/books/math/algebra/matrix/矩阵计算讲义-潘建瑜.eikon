@@ -3,8 +3,8 @@
 ;;; eikonal-title: 矩阵计算讲义（潘建瑜）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "矩阵计算讲义（潘建瑜）") :attributes (list :heading-level 1 :id "矩阵计算讲义-潘建瑜"))
+(document
+  (block :heading (list "矩阵计算讲义（潘建瑜）") :attributes (list :heading-level 1 :id "矩阵计算讲义-潘建瑜"))
   "Topic: matrix/"
   "Language: CN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 731546 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/矩阵计算讲义-潘建瑜#p-1")
+  (link "Source" "wiki:sources/math/algebra/matrix/矩阵计算讲义-潘建瑜#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "潘建瑜" "wiki:authors/math/潘建瑜")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "潘建瑜" "wiki:authors/math/潘建瑜")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
+  (link "Topic page" "wiki:topics/math/matrix")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第零讲 引言 | 0.1 计算数学介绍 | 0.2 数值线性代数 | 第一讲 线性代数基础 | 1.1 线性空间与内积空间 | 1.1.1 线性空间 | 1.1.2 内积空间 | 1.1.3 正交与正交补 | 1.2 矩阵与投影 | 1.2.1 矩阵的秩 | 1.2.2 特征值与特征向量 | 1.2.3 特征值的粗略估计 | 1.2.4 不变子空间 | 1.2.5 投影变换 | 1.3 向量范数与矩阵范数"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. Simplex Method for Linear Programming (1947) 3. Krylov Subspace Iteration Methods (1950) 4. The Decompositional Approach to Matrix Computations (1951) 5. The Fortran Optimizing Compiler (1957) 6. QR Algorithm for Computing Eigenvalues (1959-61) 7. Quicksort Algorithm for Sorting (1962) 8. Fast Fo..."
   :line
 )

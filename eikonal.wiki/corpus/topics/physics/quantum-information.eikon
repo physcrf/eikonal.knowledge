@@ -3,18 +3,18 @@
 ;;; eikonal-title: quantum information
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
+(document
+  (block :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
   "Quantum information, quantum computation, quantum chaos"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/quantum-information")
+  (link "Concept page" "wiki:concepts/physics/quantum-information")
   :line
   "Books: 3"
   :line
-  (eikonal.hyperlink:hyperlink "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
+  (link "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Signatures of Chaos（Haake）" "wiki:books/physics/quantum-information/quantum-signatures-of-chaos-haake")
+  (link "Quantum Signatures of Chaos（Haake）" "wiki:books/physics/quantum-information/quantum-signatures-of-chaos-haake")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
+  (link "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
   :line
 )

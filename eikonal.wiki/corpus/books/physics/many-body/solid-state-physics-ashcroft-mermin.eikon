@@ -3,18 +3,18 @@
 ;;; eikonal-title: Solid State Physics（Ashcroft, Mermin）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Solid State Physics（Ashcroft, Mermin）") :attributes (list :heading-level 1 :id "solid-state-physics-ashcroft-mermin"))
+(document
+  (block :heading (list "Solid State Physics（Ashcroft, Mermin）") :attributes (list :heading-level 1 :id "solid-state-physics-ashcroft-mermin"))
   "Topic: many-body"
   "Pages: 848"
   "Size: 2122347 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/solid-state-physics-ashcroft-mermin#p-1")
+  (link "Source" "wiki:sources/physics/many-body/solid-state-physics-ashcroft-mermin#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "ASHCROFT/MERMIN <--- Page Split ---> <table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>"
   :line
 )

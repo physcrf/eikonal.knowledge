@@ -3,10 +3,10 @@
 ;;; eikonal-title: Aharon Ben-Tal
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Aharon Ben-Tal") :attributes (list :heading-level 1 :id "aharon-ben-tal"))
+(document
+  (block :heading (list "Aharon Ben-Tal") :attributes (list :heading-level 1 :id "aharon-ben-tal"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）" "wiki:books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui")
+  (link "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）" "wiki:books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui")
   :line
 )

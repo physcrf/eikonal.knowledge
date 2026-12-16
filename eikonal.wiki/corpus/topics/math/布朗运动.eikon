@@ -3,14 +3,14 @@
 ;;; eikonal-title: 布朗运动
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "布朗运动") :attributes (list :heading-level 1 :id "布朗运动"))
+(document
+  (block :heading (list "布朗运动") :attributes (list :heading-level 1 :id "布朗运动"))
   "随机过程论（布林斯基, 施利亚耶夫）.md; 随机过程高级教程（Karlin & Taylor）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/布朗运动")
+  (link "Concept page" "wiki:concepts/math/布朗运动")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
+  (link "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
   :line
 )

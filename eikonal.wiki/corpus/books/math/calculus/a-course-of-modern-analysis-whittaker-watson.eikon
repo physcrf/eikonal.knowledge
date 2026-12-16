@@ -3,8 +3,8 @@
 ;;; eikonal-title: A Course of Modern Analysis（Whittaker & Watson）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "A Course of Modern Analysis（Whittaker & Watson）") :attributes (list :heading-level 1 :id "a-course-of-modern-analysis-whittaker-watson"))
+(document
+  (block :heading (list "A Course of Modern Analysis（Whittaker & Watson）") :attributes (list :heading-level 1 :id "a-course-of-modern-analysis-whittaker-watson"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -13,13 +13,13 @@
   "Size: 1872384 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/a-course-of-modern-analysis-whittaker-watson#p-1")
+  (link "Source" "wiki:sources/math/calculus/a-course-of-modern-analysis-whittaker-watson#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Watson" "wiki:authors/math/watson")
-  (eikonal.hyperlink:hyperlink "Whittaker" "wiki:authors/math/whittaker")
-  (eikonal.hyperlink:hyperlink "ODE" "wiki:authors/math/ode")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Watson" "wiki:authors/math/watson")
+  (link "Whittaker" "wiki:authors/math/whittaker")
+  (link "ODE" "wiki:authors/math/ode")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: Henryk Minc
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Henryk Minc") :attributes (list :heading-level 1 :id "henryk-minc"))
+(document
+  (block :heading (list "Henryk Minc") :attributes (list :heading-level 1 :id "henryk-minc"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Permanents（Henryk Minc）" "wiki:books/math/algebra/determinant/permanents-henryk-minc")
+  (link "Permanents（Henryk Minc）" "wiki:books/math/algebra/determinant/permanents-henryk-minc")
   :line
 )

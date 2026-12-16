@@ -3,70 +3,70 @@
 ;;; eikonal-title: 微分
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
+(document
+  (block :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
   "Mathematical Methods for Physicists; 50-线性代数及其应用导论（Apostol，第1版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/微分")
+  (link "Concept page" "wiki:concepts/math/微分")
   :line
   "Books: 29"
   :line
-  (eikonal.hyperlink:hyperlink "高等数学习题全解指南 下册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版")
+  (link "高等数学习题全解指南 下册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
+  (link "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
+  (link "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
+  (link "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
+  (link "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
+  (link "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "一元函数微分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会")
+  (link "一元函数微分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会")
   :line
-  (eikonal.hyperlink:hyperlink "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
+  (link "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
+  (link "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
+  (link "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第二分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰")
+  (link "第二卷 第二分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第二分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 第三册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第三册-原版")
+  (link "数学分析新讲 第三册（原版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-第三册-原版")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版")
+  (link "数学分析新讲 重排本 第三册（GPAI BEN)(DI-SAN CE)，第1版）" "wiki:books/math/calculus/数分教材推荐/数学分析新讲/数学分析新讲-张筑生-重排本123册/数学分析新讲-重排本-第三册-gpai-ben-di-san-ce-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "微积分学教程 第三卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版")
+  (link "微积分学教程 第三卷（第8版）" "wiki:books/math/calculus/数分教材推荐/菲赫金哥尔茨/微积分学教程-第三卷-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第一卷（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第一卷-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第一卷（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第一卷-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第二卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第一分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第二卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第四卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第二分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "线性与非线性泛函分析及其应用 下册（Ciarlet）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet")
+  (link "线性与非线性泛函分析及其应用 下册（Ciarlet）" "wiki:books/math/functional-analysis/线性与非线性泛函分析及其应用-下册-ciarlet")
   :line
-  (eikonal.hyperlink:hyperlink "微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）" "wiki:books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction")
+  (link "微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）" "wiki:books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction")
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
+  (link "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
+  (link "随机过程论（布林斯基, 施利亚耶夫）" "wiki:books/math/stochastic/随机过程论-布林斯基-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
+  (link "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
+  (link "03-流形上的微积分（双语版）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-双语版")
   :line
-  (eikonal.hyperlink:hyperlink "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
+  (link "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "21-微积分入门 II 多元微积分（小平邦彦）" "wiki:books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦")
+  (link "21-微积分入门 II 多元微积分（小平邦彦）" "wiki:books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦")
   :line
-  (eikonal.hyperlink:hyperlink "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
+  (link "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "35-纯数学教程 纪念版（Hardy，第1版）" "wiki:books/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版")
+  (link "35-纯数学教程 纪念版（Hardy，第1版）" "wiki:books/math/图灵数学-统计学丛书/35-纯数学教程-纪念版-hardy-第1版")
   :line
 )

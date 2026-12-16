@@ -3,8 +3,8 @@
 ;;; eikonal-title: 最优化导论（Chong & Zak，第4版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "最优化导论（Chong & Zak，第4版）") :attributes (list :heading-level 1 :id "最优化导论-chong-zak-第4版"))
+(document
+  (block :heading (list "最优化导论（Chong & Zak，第4版）") :attributes (list :heading-level 1 :id "最优化导论-chong-zak-第4版"))
   "Topic: An Introduction to Optimization/"
   "Language: CN"
   "Level: 入门"
@@ -13,18 +13,18 @@
   "Size: 1209958 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版#p-1")
+  (link "Source" "wiki:sources/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Chong" "wiki:authors/math/chong")
-  (eikonal.hyperlink:hyperlink "Zak" "wiki:authors/math/zak")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Chong" "wiki:authors/math/chong")
+  (link "Zak" "wiki:authors/math/zak")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/an-introduction-to-optimization")
+  (link "Topic page" "wiki:topics/math/an-introduction-to-optimization")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 第一部分 数学知识回顾 | 第1章 证明方法与相关记法 ..... 2 | 1.1 证明方法 ..... 2 | 1.2 记法 ..... 3 | 习题 ..... 4 | 第2章 向量空间与矩阵 ..... 5 | 2.1 向量与矩阵 ..... 5 | 2.2 矩阵的秩 ..... 9 | 2.3 线性方程组 ..... 12 | 2.4 内积和范数 ..... 14 | 习题 ..... 16"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 证明方法 ..... 2 1.2 记法 ..... 3 第2章 向量空间与矩阵 ..... 5 2.1 向量与矩阵 ..... 5 2.2 矩阵的秩 ..... 9 2.3 线性方程组 ..... 12 2.4 内积和范数 ..... 14 习题 ..... 16 第3章 变换 ..... 18 3.1 线性变换 ..... 18..."
   :line
 )

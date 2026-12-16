@@ -3,10 +3,10 @@
 ;;; eikonal-title: Bourdon
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Bourdon") :attributes (list :heading-level 1 :id "bourdon"))
+(document
+  (block :heading (list "Bourdon") :attributes (list :heading-level 1 :id "bourdon"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Harmonic Function Theory（Axler, Bourdon, Wade）" "wiki:books/math/calculus/harmonic-function-theory-axler-bourdon-wade")
+  (link "Harmonic Function Theory（Axler, Bourdon, Wade）" "wiki:books/math/calculus/harmonic-function-theory-axler-bourdon-wade")
   :line
 )

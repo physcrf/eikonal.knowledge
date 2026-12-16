@@ -3,8 +3,8 @@
 ;;; eikonal-title: 斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов"))
+(document
+  (block :heading (list "斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов"))
   "Topic: 斯米尔诺夫高等数学/"
   "Language: CN"
   "Level: 入门"
@@ -13,14 +13,14 @@
   "Size: 655258 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов#p-1")
+  (link "Source" "wiki:sources/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "B. И. Смирнов" "wiki:authors/math/b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
+  (link "Topic page" "wiki:topics/math/斯米尔诺夫高等数学")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 3 保角变换 //11 § 4 积分 //13 § 5 柯西定理 //15 § 6 积分学的基本公式 //18 § 7 柯西公式 //20 § 8 柯西型积分 //25 § 9 柯西公式的推论 //28 § 10 孤立奇异点 //29 § 11 具复数项的无穷级数 //31 § 12 魏尔斯特拉斯定理 //34..."
   :line
 )

@@ -3,11 +3,11 @@
 ;;; eikonal-title: 稀疏矩阵
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "稀疏矩阵") :attributes (list :heading-level 1 :id "稀疏矩阵"))
+(document
+  (block :heading (list "稀疏矩阵") :attributes (list :heading-level 1 :id "稀疏矩阵"))
   "Optimization Theory, Methods, and A"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/稀疏矩阵")
+  (link "Concept page" "wiki:concepts/math/稀疏矩阵")
   :line
   "Books: 0"
   :line

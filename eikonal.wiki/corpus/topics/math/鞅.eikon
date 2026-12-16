@@ -3,16 +3,16 @@
 ;;; eikonal-title: 鞅
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "鞅") :attributes (list :heading-level 1 :id "鞅"))
+(document
+  (block :heading (list "鞅") :attributes (list :heading-level 1 :id "鞅"))
   "随机过程高级教程（Karlin & Taylor）.md; 概率习题（施利亚耶夫）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/鞅")
+  (link "Concept page" "wiki:concepts/math/鞅")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "概率习题（施利亚耶夫）" "wiki:books/math/stochastic/概率习题-施利亚耶夫")
+  (link "概率习题（施利亚耶夫）" "wiki:books/math/stochastic/概率习题-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
+  (link "06-金融数学教程（Alison Etheridge，第1版）" "wiki:books/math/图灵数学-统计学丛书/06-金融数学教程-alison-etheridge-第1版")
   :line
 )

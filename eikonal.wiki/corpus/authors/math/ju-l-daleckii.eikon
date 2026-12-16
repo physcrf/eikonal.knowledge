@@ -3,8 +3,8 @@
 ;;; eikonal-title: Ju. L. Daleckii
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Ju. L. Daleckii") :attributes (list :heading-level 1 :id "ju-l-daleckii"))
+(document
+  (block :heading (list "Ju. L. Daleckii") :attributes (list :heading-level 1 :id "ju-l-daleckii"))
   "Books: 0"
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: 高等数学引论（第1册）（华罗庚）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "高等数学引论（第1册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第1册-华罗庚"))
+(document
+  (block :heading (list "高等数学引论（第1册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第1册-华罗庚"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 入门"
@@ -13,14 +13,14 @@
   "Size: 709837 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "华罗庚" "wiki:authors/math/华罗庚")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "华罗庚" "wiki:authors/math/华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 1. 有理数 ..... 1 § 2. 无理数的存在 ..... 2 § 3. 实数的描述 ..... 3 § 4. 极限 ..... 6 § 5. Bolzano-Weierstrass 定理 ..... 9 § 6. 复数的定义和矢量 ..... 12 § 7. 极坐标及复数乘法 ..... 14 § 8. De Moivre 定理 ..... 16 § 9. 复数的完备性 ..... 19 § 10. 四元数简介 ..... 20..."
   :line
 )

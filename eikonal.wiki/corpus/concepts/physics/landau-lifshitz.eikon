@@ -3,36 +3,36 @@
 ;;; eikonal-title: landau-lifshitz
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "landau-lifshitz") :attributes (list :heading-level 1 :id "landau-lifshitz"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "landau-lifshitz") :attributes (list :heading-level 1 :id "landau-lifshitz"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Landau-Lifshitz Course of Theoretical Physics (English + Chinese)"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/力学-朗道-栗弗席兹")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/力学-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
+  (link "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Elasticity（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz")
+  (link "Theory of Elasticity（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "弹性理论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/弹性理论-朗道-栗弗席兹")
+  (link "弹性理论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/弹性理论-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "连续介质电动力学 下册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹")
+  (link "连续介质电动力学 下册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "连续介质电动力学 上册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-上册-朗道-栗弗席兹")
+  (link "连续介质电动力学 上册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-上册-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "The Classical Theory of Fields（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz")
+  (link "The Classical Theory of Fields（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基")
+  (link "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics Part 2（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-2-lifshitz-pitaevskii")
+  (link "Statistical Physics Part 2（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-2-lifshitz-pitaevskii")
   :line
-  (eikonal.hyperlink:hyperlink "量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基")
+  (link "量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基")
   :line
 )

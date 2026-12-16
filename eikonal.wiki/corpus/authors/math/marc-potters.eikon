@@ -3,10 +3,10 @@
 ;;; eikonal-title: Marc Potters
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Marc Potters") :attributes (list :heading-level 1 :id "marc-potters"))
+(document
+  (block :heading (list "Marc Potters") :attributes (list :heading-level 1 :id "marc-potters"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）" "wiki:books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud")
+  (link "A First Course in Random Matrix Theory（Marc Potters, Jean-Philippe Bouchaud）" "wiki:books/math/algebra/matrix/a-first-course-in-random-matrix-theory-marc-potters-jean-philippe-bouchaud")
   :line
 )

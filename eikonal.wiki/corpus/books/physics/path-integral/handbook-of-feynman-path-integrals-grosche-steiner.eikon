@@ -3,18 +3,18 @@
 ;;; eikonal-title: Handbook of Feynman Path Integrals（Grosche, Steiner）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Handbook of Feynman Path Integrals（Grosche, Steiner）") :attributes (list :heading-level 1 :id "handbook-of-feynman-path-integrals-grosche-steiner"))
+(document
+  (block :heading (list "Handbook of Feynman Path Integrals（Grosche, Steiner）") :attributes (list :heading-level 1 :id "handbook-of-feynman-path-integrals-grosche-steiner"))
   "Topic: path integral"
   "Pages: 459"
   "Size: 1407217 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner#p-1")
+  (link "Source" "wiki:sources/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
+  (link "Topic page" "wiki:topics/physics/path-integral")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Volume 145 Managing Editor: G. Höhler, Karlsruhe Editors: J. Kühn, Karlsruhe Th. Müller, Karlsruhe R. D. Peccei, Los Angeles F. Steiner, Ulm J. Trümper, Garching P. Wölfle, Karlsruhe Honorary Editor: E. A. Niekisch, Jülich"
   :line
 )

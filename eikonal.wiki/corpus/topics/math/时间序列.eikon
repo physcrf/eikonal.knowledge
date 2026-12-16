@@ -3,14 +3,14 @@
 ;;; eikonal-title: 时间序列
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "时间序列") :attributes (list :heading-level 1 :id "时间序列"))
+(document
+  (block :heading (list "时间序列") :attributes (list :heading-level 1 :id "时间序列"))
   "33-金融时间序列分析（Tsay，第2版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/时间序列")
+  (link "Concept page" "wiki:concepts/math/时间序列")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
+  (link "33-金融时间序列分析（Tsay，第2版）" "wiki:books/math/图灵数学-统计学丛书/33-金融时间序列分析-tsay-第2版")
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: MacLane
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "MacLane") :attributes (list :heading-level 1 :id "maclane"))
+(document
+  (block :heading (list "MacLane") :attributes (list :heading-level 1 :id "maclane"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
+  (link "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
 )

@@ -3,18 +3,18 @@
 ;;; eikonal-title: 华罗庚
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "华罗庚") :attributes (list :heading-level 1 :id "华罗庚"))
+(document
+  (block :heading (list "华罗庚") :attributes (list :heading-level 1 :id "华罗庚"))
   "Books: 5"
   :line
-  (eikonal.hyperlink:hyperlink "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
+  (link "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第1册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚")
+  (link "高等数学引论（第1册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第1册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第2册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第2册-华罗庚")
+  (link "高等数学引论（第2册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第2册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第3册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第3册-华罗庚")
+  (link "高等数学引论（第3册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第3册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
+  (link "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
   :line
 )

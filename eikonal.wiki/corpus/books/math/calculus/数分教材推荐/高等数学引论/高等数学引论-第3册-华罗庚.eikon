@@ -3,8 +3,8 @@
 ;;; eikonal-title: 高等数学引论（第3册）（华罗庚）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "高等数学引论（第3册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第3册-华罗庚"))
+(document
+  (block :heading (list "高等数学引论（第3册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第3册-华罗庚"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 670106 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第3册-华罗庚#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第3册-华罗庚#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "华罗庚" "wiki:authors/math/华罗庚")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "华罗庚" "wiki:authors/math/华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 复数平面上的几何 …… 1 | § 1. 复数平面 …… 1 | § 2. 复平面上的几何学 …… 2 | § 3. 线性变形（Möbius 变形） …… 4 | § 4. 群与分群 …… 5 | § 5. Neumann 球 …… 7 | § 6. 交比 …… 8 | § 7. 圆对 …… 10 | § 8. 圆串（Pencil） …… 11 | § 9. 圆族（Bundle） …… 12 | § 10. Hermitian 方阵 …… 14 | § 11. 变形分类 …… 17 | § 12. 广义线性群 …… 19 | § 13. 射影几何的基本定理 …… 21"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 1. 复数平面 …… 1 § 2. 复平面上的几何学 …… 2 § 3. 线性变形（Möbius 变形） …… 4 § 4. 群与分群 …… 5 § 5. Neumann 球 …… 7 § 6. 交比 …… 8 § 7. 圆对 …… 10 § 8. 圆串（Pencil） …… 11 § 9. 圆族（Bundle） …… 12 § 10. Hermitian 方阵 …… 14..."
   :line
 )

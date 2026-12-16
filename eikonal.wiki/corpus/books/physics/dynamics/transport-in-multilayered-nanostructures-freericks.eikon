@@ -3,18 +3,18 @@
 ;;; eikonal-title: Transport in Multilayered Nanostructures（Freericks）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Transport in Multilayered Nanostructures（Freericks）") :attributes (list :heading-level 1 :id "transport-in-multilayered-nanostructures-freericks"))
+(document
+  (block :heading (list "Transport in Multilayered Nanostructures（Freericks）") :attributes (list :heading-level 1 :id "transport-in-multilayered-nanostructures-freericks"))
   "Topic: dynamics"
   "Pages: 442"
   "Size: 1036655 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/transport-in-multilayered-nanostructures-freericks#p-1")
+  (link "Source" "wiki:sources/physics/dynamics/transport-in-multilayered-nanostructures-freericks#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
+  (link "Topic page" "wiki:topics/physics/dynamics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2nd edition transport in multilayered nanostructures the dynamical mean-field theory approach<｜end▁of▁sentence｜> <--- Page Split ---> This page intentionally left blank<｜end▁of▁sentence｜> <--- Page Split ---> 2nd edition"
   :line
 )

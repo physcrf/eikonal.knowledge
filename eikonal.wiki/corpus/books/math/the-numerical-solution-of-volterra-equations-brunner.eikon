@@ -3,15 +3,15 @@
 ;;; eikonal-title: The Numerical Solution of Volterra Equations（Brunner）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "The Numerical Solution of Volterra Equations（Brunner）") :attributes (list :heading-level 1 :id "the-numerical-solution-of-volterra-equations-brunner"))
+(document
+  (block :heading (list "The Numerical Solution of Volterra Equations（Brunner）") :attributes (list :heading-level 1 :id "the-numerical-solution-of-volterra-equations-brunner"))
   "Topic: NIL"
   "Language: EN"
   "Lines: 17255"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/the-numerical-solution-of-volterra-equations-brunner#p-1")
+  (link "Source" "wiki:sources/math/the-numerical-solution-of-volterra-equations-brunner#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/nil")
+  (link "Topic page" "wiki:topics/math/nil")
   :line
 )

@@ -3,18 +3,18 @@
 ;;; eikonal-title: Qualitative Methods in Quantum Theory（Migdal, Leggett）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Qualitative Methods in Quantum Theory（Migdal, Leggett）") :attributes (list :heading-level 1 :id "qualitative-methods-in-quantum-theory-migdal-leggett"))
+(document
+  (block :heading (list "Qualitative Methods in Quantum Theory（Migdal, Leggett）") :attributes (list :heading-level 1 :id "qualitative-methods-in-quantum-theory-migdal-leggett"))
   "Topic: many-body"
   "Pages: 460"
   "Size: 776963 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett#p-1")
+  (link "Source" "wiki:sources/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QUALITATIVE METHODS IN QUANTUM THEORY A. B. MIGDAL<｜end▁of▁sentence｜> <--- Page Split ---> Qualitative Methods in Quantum Theory<｜end▁of▁sentence｜> <--- Page Split ---> Taylor & Francis Group"
   :line
 )

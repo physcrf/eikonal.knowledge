@@ -3,40 +3,40 @@
 ;;; eikonal-title: many-body
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "many-body") :attributes (list :heading-level 1 :id "many-body"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Many-body theory, quantum liquids, solid state, statistical mechanics, Green functions"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Many-Body Theory of Quantum Systems A Modern Introduction <｜end▁of▁sentence｜> <--- Page Split ---> QUANTUM SYSTEMS The Green’s function method is one of the most powerful and versatile formalisms in p…"
   :line
   "→ ∑(i∈n, k) Michele Fabrizio in Quantum Many-Body Theory From Conventional Fermi Liquids to Strongly Correlated Systems<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
   "Tensor Network Methods Numerical Simulations of Low-Dimensional Many-Body Quantum Systems<｜end▁of▁sentence｜> <--- Page Split ---> Introduction to Tensor Network Methods<｜end▁of▁sentence｜> <--- Page Sp…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
   :line
-  (eikonal.hyperlink:hyperlink "Potential Scattering in Atomic Physics（Burke）" "wiki:books/physics/many-body/potential-scattering-in-atomic-physics-burke")
+  (link "Potential Scattering in Atomic Physics（Burke）" "wiki:books/physics/many-body/potential-scattering-in-atomic-physics-burke")
   :line
-  (eikonal.hyperlink:hyperlink "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
+  (link "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Liquids Vol II（Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres")
+  (link "Theory of Quantum Liquids Vol II（Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
+  (link "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
   :line
-  (eikonal.hyperlink:hyperlink "The Method of Second Quantization（Berezin）" "wiki:books/physics/many-body/the-method-of-second-quantization-berezin")
+  (link "The Method of Second Quantization（Berezin）" "wiki:books/physics/many-body/the-method-of-second-quantization-berezin")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
+  (link "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
+  (link "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
+  (link "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
   :line
-  (eikonal.hyperlink:hyperlink "A Course in Quantum Many-Body Theory（Fabrizio）" "wiki:books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio")
+  (link "A Course in Quantum Many-Body Theory（Fabrizio）" "wiki:books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio")
   :line
 )

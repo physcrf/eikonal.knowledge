@@ -3,8 +3,8 @@
 ;;; eikonal-title: 整数与多项式（冯克勤, 余红兵，第1版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "整数与多项式（冯克勤, 余红兵，第1版）") :attributes (list :heading-level 1 :id "整数与多项式-冯克勤-余红兵-第1版"))
+(document
+  (block :heading (list "整数与多项式（冯克勤, 余红兵，第1版）") :attributes (list :heading-level 1 :id "整数与多项式-冯克勤-余红兵-第1版"))
   "Topic: polynomial/"
   "Language: CN"
   "Level: 入门"
@@ -13,18 +13,18 @@
   "Size: 325120 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版#p-1")
+  (link "Source" "wiki:sources/math/algebra/polynomial/整数与多项式-冯克勤-余红兵-第1版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "余红兵" "wiki:authors/math/余红兵")
-  (eikonal.hyperlink:hyperlink "冯克勤" "wiki:authors/math/冯克勤")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "余红兵" "wiki:authors/math/余红兵")
+  (link "冯克勤" "wiki:authors/math/冯克勤")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
+  (link "Topic page" "wiki:topics/math/polynomial")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "引言 …… (1) | ## 第一部分 整 数 | 第一章 数的整除性 ..... (11) | § 1. 整除 ..... (11) | § 2. 最大公约数与最小公倍数 ..... (15) | § 3. 唯一分解定理 ..... (22) | 第二章 同 余 ..... (30) | § 4. 同余式与同余类 ..... (30) | § 5. 同余类的运算 ..... (37) | § 6. 欧拉—费马定理 ..... (41) | § 7. 同余方程(组) ..... (47)"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§ 1. 整除 ..... (11) § 2. 最大公约数与最小公倍数 ..... (15) § 3. 唯一分解定理 ..... (22) 第二章 同 余 ..... (30) § 4. 同余式与同余类 ..... (30) § 5. 同余类的运算 ..... (37) § 6. 欧拉—费马定理 ..... (41) § 7. 同余方程(组) ..... (47) 第三章 原根和指数 ..... (56) § 8. 原根 ..... (56)..."
   :line
 )

@@ -3,42 +3,42 @@
 ;;; eikonal-title: 概率论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "概率论") :attributes (list :heading-level 1 :id "概率论"))
+(document
+  (block :heading (list "概率论") :attributes (list :heading-level 1 :id "概率论"))
   "04-实用非参数统计（第3版）.md; 15-分形几何（第2版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/概率论")
+  (link "Concept page" "wiki:concepts/math/概率论")
   :line
   "Books: 15"
   :line
-  (eikonal.hyperlink:hyperlink "概率论与数理统计基础（严士健，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版")
+  (link "概率论与数理统计基础（严士健，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/概率论与数理统计基础-严士健-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "概率 第1卷（施利亚耶夫）" "wiki:books/math/stochastic/概率-第1卷-施利亚耶夫")
+  (link "概率 第1卷（施利亚耶夫）" "wiki:books/math/stochastic/概率-第1卷-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "概率习题（施利亚耶夫）" "wiki:books/math/stochastic/概率习题-施利亚耶夫")
+  (link "概率习题（施利亚耶夫）" "wiki:books/math/stochastic/概率习题-施利亚耶夫")
   :line
-  (eikonal.hyperlink:hyperlink "概率论基本概念（柯尔莫哥洛夫）" "wiki:books/math/stochastic/概率论基本概念-柯尔莫哥洛夫")
+  (link "概率论基本概念（柯尔莫哥洛夫）" "wiki:books/math/stochastic/概率论基本概念-柯尔莫哥洛夫")
   :line
-  (eikonal.hyperlink:hyperlink "04-实用非参数统计（第3版）" "wiki:books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版")
+  (link "04-实用非参数统计（第3版）" "wiki:books/math/图灵数学-统计学丛书/04-实用非参数统计-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
+  (link "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
+  (link "08-概率论基础教程（第7版）" "wiki:books/math/图灵数学-统计学丛书/08-概率论基础教程-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "15-分形几何（第2版）" "wiki:books/math/图灵数学-统计学丛书/15-分形几何-第2版")
+  (link "15-分形几何（第2版）" "wiki:books/math/图灵数学-统计学丛书/15-分形几何-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "17-应用随机过程 概率模型导论（Ross，第9版）" "wiki:books/math/图灵数学-统计学丛书/17-应用随机过程-概率模型导论-ross-第9版")
+  (link "17-应用随机过程 概率模型导论（Ross，第9版）" "wiki:books/math/图灵数学-统计学丛书/17-应用随机过程-概率模型导论-ross-第9版")
   :line
-  (eikonal.hyperlink:hyperlink "18-概率论及其应用 第2卷（Feller，第2版）" "wiki:books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版")
+  (link "18-概率论及其应用 第2卷（Feller，第2版）" "wiki:books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "42-概率论基础教程（Ross，第8版）" "wiki:books/math/图灵数学-统计学丛书/42-概率论基础教程-ross-第8版")
+  (link "42-概率论基础教程（Ross，第8版）" "wiki:books/math/图灵数学-统计学丛书/42-概率论基础教程-ross-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "44-随机过程（伊藤清，第9版）" "wiki:books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版")
+  (link "44-随机过程（伊藤清，第9版）" "wiki:books/math/图灵数学-统计学丛书/44-随机过程-伊藤清-第9版")
   :line
-  (eikonal.hyperlink:hyperlink "52-伊藤清概率论（伊藤清）" "wiki:books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清")
+  (link "52-伊藤清概率论（伊藤清）" "wiki:books/math/图灵数学-统计学丛书/52-伊藤清概率论-伊藤清")
   :line
-  (eikonal.hyperlink:hyperlink "53-应用随机过程 概率模型导论（Ross，第10版）" "wiki:books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版")
+  (link "53-应用随机过程 概率模型导论（Ross，第10版）" "wiki:books/math/图灵数学-统计学丛书/53-应用随机过程-概率模型导论-ross-第10版")
   :line
-  (eikonal.hyperlink:hyperlink "EECS应用概率论（Jean Walrand，第1版）" "wiki:books/math/图灵数学-统计学丛书/eecs应用概率论-jean-walrand-第1版")
+  (link "EECS应用概率论（Jean Walrand，第1版）" "wiki:books/math/图灵数学-统计学丛书/eecs应用概率论-jean-walrand-第1版")
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）") :attributes (list :heading-level 1 :id "oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein"))
+(document
+  (block :heading (list "Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）") :attributes (list :heading-level 1 :id "oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 929690 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein#p-1")
+  (link "Source" "wiki:sources/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (link "Topic page" "wiki:topics/math/physics")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to the Revised English Edition v | Foreword to the Second Edition vii | Introduction 1 | Chapter I. Review of Matrices and Quadratic Forms 9 | 1. Matrices and operations on matrices 9 | 2. Sylvester's identity 12 | 3. Eigenvalues and eigenvectors of a matrix 14 | 4. Real symmetric matrices 21 | 5. Reduction of a quadratic form to the principal axes 23 | 6. Reduction of a quadratic form to ..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA188.G3613 2002 512.9'434—dc21 © 2002 by the American Mathematical Society. All rights reserved. Printed in the United States of America. The American Mathematical Society retains all rights except those granted to the United States Government. The paper used in this book is acid-free and falls wit..."
   :line
 )

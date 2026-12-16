@@ -3,8 +3,8 @@
 ;;; eikonal-title: 不等式（哈代, 利特尔伍德, 波利亚，第2版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "不等式（哈代, 利特尔伍德, 波利亚，第2版）") :attributes (list :heading-level 1 :id "不等式-哈代-利特尔伍德-波利亚-第2版"))
+(document
+  (block :heading (list "不等式（哈代, 利特尔伍德, 波利亚，第2版）") :attributes (list :heading-level 1 :id "不等式-哈代-利特尔伍德-波利亚-第2版"))
   "Topic: algebra"
   "Language: CN"
   "Level: 入门"
@@ -13,18 +13,18 @@
   "Size: 666010 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版#p-1")
+  (link "Source" "wiki:sources/math/algebra/不等式-哈代-利特尔伍德-波利亚-第2版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "利特尔伍德" "wiki:authors/math/利特尔伍德")
-  (eikonal.hyperlink:hyperlink "波利亚" "wiki:authors/math/波利亚")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "利特尔伍德" "wiki:authors/math/利特尔伍德")
+  (link "波利亚" "wiki:authors/math/波利亚")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/algebra")
+  (link "Topic page" "wiki:topics/math/algebra")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 导论 ..... 1 | 1.1 有限的、无限的、积分的 | 不等式 ..... 1 | 1.2 记号 ..... 2 | 1.3 正不等式 ..... 2 | 1.4 齐次不等式 ..... 3 | 1.5 代数不等式的公理基础 ..... 4 | 1.6 可比较的函数 ..... 5 | 1.7 证明的选择 ..... 5 | 1.8 主题的选择 ..... 7"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 有限的、无限的、积分的 不等式 ..... 1 1.2 记号 ..... 2 1.3 正不等式 ..... 2 1.4 齐次不等式 ..... 3 1.5 代数不等式的公理基础 ..... 4 1.6 可比较的函数 ..... 5 1.7 证明的选择 ..... 5 1.8 主题的选择 ..... 7 第2章 初等平均值 ..... 9..."
   :line
 )

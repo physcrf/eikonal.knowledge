@@ -3,8 +3,8 @@
 ;;; eikonal-title: Ordinary Differential Equations（Jack K. Hale）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Ordinary Differential Equations（Jack K. Hale）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-jack-k-hale"))
+(document
+  (block :heading (list "Ordinary Differential Equations（Jack K. Hale）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-jack-k-hale"))
   "Topic: calculus"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 970854 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/ordinary-differential-equations-jack-k-hale#p-1")
+  (link "Source" "wiki:sources/math/calculus/ordinary-differential-equations-jack-k-hale#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Jack K. Hale" "wiki:authors/math/jack-k-hale")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Jack K. Hale" "wiki:authors/math/jack-k-hale")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "CHAPTER 0. | Mathematical preliminaries 1 | 0.1. Banach spaces and examples 1 | 0.2. Linear transformations 3 | 0.3. Fixed point theorems 4 | CHAPTER 1. | General properties of differential equations 12 | I.1. Existence 12 | I.2. Continuation of solutions 16 | I.3. Uniqueness and continuity properties 18 | I.4. Continuous dependence and stability 25 | I.5. Extension of the concept of a differentia..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "[QA372.H184 1980] 515'.352 79-17238 ISBN 0-89874-011-8 This book is the outgrowth of a course given for a number of years in the Division of Applied Mathematics at Brown University. Most of the students were in their first and second years of graduate study in applied mathematics, although some were..."
   :line
 )

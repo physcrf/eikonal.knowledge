@@ -3,8 +3,8 @@
 ;;; eikonal-title: Numerical Optimization（Frederick V. Field）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Numerical Optimization（Frederick V. Field）") :attributes (list :heading-level 1 :id "numerical-optimization-frederick-v-field"))
+(document
+  (block :heading (list "Numerical Optimization（Frederick V. Field）") :attributes (list :heading-level 1 :id "numerical-optimization-frederick-v-field"))
   "Topic: Numerical Optimization/"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Department"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field#p-1")
+  (link "Source" "wiki:sources/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Frederick V. Field" "wiki:authors/math/frederick-v-field")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Frederick V. Field" "wiki:authors/math/frederick-v-field")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/numerical-optimization")
+  (link "Topic page" "wiki:topics/math/numerical-optimization")
   :line
 )

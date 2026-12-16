@@ -3,22 +3,22 @@
 ;;; eikonal-title: semiconductor
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "semiconductor") :attributes (list :heading-level 1 :id "semiconductor"))
+(document
+  (block :heading (list "semiconductor") :attributes (list :heading-level 1 :id "semiconductor"))
   "Semiconductor physics, quantum processes"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/semiconductor")
+  (link "Concept page" "wiki:concepts/physics/semiconductor")
   :line
   "Books: 5"
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
+  (link "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
   :line
-  (eikonal.hyperlink:hyperlink "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
+  (link "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
   :line
-  (eikonal.hyperlink:hyperlink "Semiconductor Physics（Seeger）" "wiki:books/physics/semiconductor/semiconductor-physics-seeger")
+  (link "Semiconductor Physics（Seeger）" "wiki:books/physics/semiconductor/semiconductor-physics-seeger")
   :line
-  (eikonal.hyperlink:hyperlink "Electron Spectrum in Gapless Semiconductors（Tsidilkovski）" "wiki:books/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski")
+  (link "Electron Spectrum in Gapless Semiconductors（Tsidilkovski）" "wiki:books/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Processes in Semiconductors（Ridley）" "wiki:books/physics/semiconductor/quantum-processes-in-semiconductors-ridley")
+  (link "Quantum Processes in Semiconductors（Ridley）" "wiki:books/physics/semiconductor/quantum-processes-in-semiconductors-ridley")
   :line
 )

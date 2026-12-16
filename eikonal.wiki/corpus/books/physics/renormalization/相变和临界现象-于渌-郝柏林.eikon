@@ -3,18 +3,18 @@
 ;;; eikonal-title: 相变和临界现象（于渌，郝柏林）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "相变和临界现象（于渌，郝柏林）") :attributes (list :heading-level 1 :id "相变和临界现象-于渌-郝柏林"))
+(document
+  (block :heading (list "相变和临界现象（于渌，郝柏林）") :attributes (list :heading-level 1 :id "相变和临界现象-于渌-郝柏林"))
   "Topic: renormalization"
   "Pages: 225"
   "Size: 293014 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/相变和临界现象-于渌-郝柏林#p-1")
+  (link "Source" "wiki:sources/physics/renormalization/相变和临界现象-于渌-郝柏林#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
+  (link "Topic page" "wiki:topics/physics/renormalization")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "<｜end▁of▁sentence｜> <--- Page Split ---> 于 渫 郝柏林 著 科学出版社 1992<｜end▁of▁sentence｜>"
   :line
 )

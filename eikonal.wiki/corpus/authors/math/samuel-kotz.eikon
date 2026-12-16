@@ -3,8 +3,8 @@
 ;;; eikonal-title: Samuel Kotz
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Samuel Kotz") :attributes (list :heading-level 1 :id "samuel-kotz"))
+(document
+  (block :heading (list "Samuel Kotz") :attributes (list :heading-level 1 :id "samuel-kotz"))
   "Books: 0"
   :line
 )

@@ -3,12 +3,12 @@
 ;;; eikonal-title: 梁昆淼
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "梁昆淼") :attributes (list :heading-level 1 :id "梁昆淼"))
+(document
+  (block :heading (list "梁昆淼") :attributes (list :heading-level 1 :id "梁昆淼"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "数学物理方法（梁昆淼）" "wiki:books/math/physics/数学物理方法-梁昆淼")
+  (link "数学物理方法（梁昆淼）" "wiki:books/math/physics/数学物理方法-梁昆淼")
   :line
-  (eikonal.hyperlink:hyperlink "数学物理方法（梁昆淼，第1版）" "wiki:books/math/physics/数学物理方法-梁昆淼-第1版")
+  (link "数学物理方法（梁昆淼，第1版）" "wiki:books/math/physics/数学物理方法-梁昆淼-第1版")
   :line
 )

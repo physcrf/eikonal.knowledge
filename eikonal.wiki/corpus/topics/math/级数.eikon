@@ -3,42 +3,42 @@
 ;;; eikonal-title: 级数
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "级数") :attributes (list :heading-level 1 :id "级数"))
+(document
+  (block :heading (list "级数") :attributes (list :heading-level 1 :id "级数"))
   "Volume 3（Harry Bateman Late Profess; Mathematical Methods for Physicists"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/级数")
+  (link "Concept page" "wiki:concepts/math/级数")
   :line
   "Books: 15"
   :line
-  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
+  (link "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
-  (eikonal.hyperlink:hyperlink "傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）" "wiki:books/math/calculus/傅立叶级数和球面调和函数的几何应用-groemer-2nd-ed")
+  (link "傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）" "wiki:books/math/calculus/傅立叶级数和球面调和函数的几何应用-groemer-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
+  (link "复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）" "wiki:books/math/calculus/复分析导论-第2卷-多复变函数-b-b-沙巴特-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
+  (link "多复变数函数论中的典型域的调和分析（华罗庚）" "wiki:books/math/calculus/多复变数函数论中的典型域的调和分析-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
+  (link "特殊函数概论（王竹溪, 郭敦仁）" "wiki:books/math/calculus/特殊函数概论-王竹溪-郭敦仁")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
+  (link "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
+  (link "复变函数论基础（沈燮昌，第1版）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/复变函数论基础-沈燮昌-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
+  (link "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
+  (link "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第三卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第二分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第二卷 第二分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第二卷-第二分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
+  (link "02-偏微分方程数值解（第2版）" "wiki:books/math/图灵数学-统计学丛书/02-偏微分方程数值解-第2版")
   :line
-  (eikonal.hyperlink:hyperlink "23-数论导引（Hardy，第5版）" "wiki:books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版")
+  (link "23-数论导引（Hardy，第5版）" "wiki:books/math/图灵数学-统计学丛书/23-数论导引-hardy-第5版")
   :line
-  (eikonal.hyperlink:hyperlink "36-复分析 可视化方法（Needham，第1版）" "wiki:books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版")
+  (link "36-复分析 可视化方法（Needham，第1版）" "wiki:books/math/图灵数学-统计学丛书/36-复分析-可视化方法-needham-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆")
+  (link "图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）" "wiki:books/math/图灵数学-统计学丛书/图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆")
   :line
 )

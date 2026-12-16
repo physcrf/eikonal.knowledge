@@ -3,30 +3,30 @@
 ;;; eikonal-title: computation
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "computation") :attributes (list :heading-level 1 :id "computation"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Computational physics, LAMMPS, molecular simulation"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglb…"
   :line
   "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
   "Anjan Kumar Chandra Arnab Das Bikas K. Chakrabarti Editors LECTURE NOTES IN PHYSICS 802 Quantum Quenching, Annealing and Computation<｜end▁of▁sentence｜> <--- Page Split ---> Founding Editors: W. Beiglb…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/computation")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/computation")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "分子模拟的理论与实践（陈正隆）" "wiki:books/physics/computation/分子模拟的理论与实践-陈正隆")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "分子模拟的理论与实践（陈正隆）" "wiki:books/physics/computation/分子模拟的理论与实践-陈正隆")
   :line
-  (eikonal.hyperlink:hyperlink "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）" "wiki:books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton")
+  (link "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）" "wiki:books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
+  (link "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
+  (link "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
+  (link "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
 )

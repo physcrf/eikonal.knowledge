@@ -3,18 +3,18 @@
 ;;; eikonal-title: Fractional Statistics and Anyon Superconductivity（Wilczek）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Fractional Statistics and Anyon Superconductivity（Wilczek）") :attributes (list :heading-level 1 :id "fractional-statistics-and-anyon-superconductivity-wilczek"))
+(document
+  (block :heading (list "Fractional Statistics and Anyon Superconductivity（Wilczek）") :attributes (list :heading-level 1 :id "fractional-statistics-and-anyon-superconductivity-wilczek"))
   "Topic: many-body"
   "Pages: 457"
   "Size: 1316482 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek#p-1")
+  (link "Source" "wiki:sources/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "物理所 550172 AND ANYON SUPERCONDUCTIVITY<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (www.tcpdf.org)<｜end▁of▁sentence｜> <--- Page Split ---> AND ANYON SUPERCONDUCTIVITY"
   :line
 )

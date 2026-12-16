@@ -3,10 +3,10 @@
 ;;; eikonal-title: K. A. Ari Rama Mohan
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "K. A. Ari Rama Mohan") :attributes (list :heading-level 1 :id "k-a-ari-rama-mohan"))
+(document
+  (block :heading (list "K. A. Ari Rama Mohan") :attributes (list :heading-level 1 :id "k-a-ari-rama-mohan"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
+  (link "Stochastic Global Optimization（K. A. Ari Rama Mohan, H. J. Kushner）" "wiki:books/math/optimazition/stochastic-global-optimization-k-a-ari-rama-mohan-h-j-kushner")
   :line
 )

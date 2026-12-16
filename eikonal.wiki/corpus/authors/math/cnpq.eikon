@@ -3,10 +3,10 @@
 ;;; eikonal-title: CNPq
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "CNPq") :attributes (list :heading-level 1 :id "cnpq"))
+(document
+  (block :heading (list "CNPq") :attributes (list :heading-level 1 :id "cnpq"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Online Convex Optimization（CNPq）" "wiki:books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq")
+  (link "Online Convex Optimization（CNPq）" "wiki:books/math/optimazition/online-convex-optimization/online-convex-optimization-cnpq")
   :line
 )

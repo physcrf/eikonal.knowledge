@@ -3,16 +3,16 @@
 ;;; eikonal-title: Simon
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Simon") :attributes (list :heading-level 1 :id "simon"))
+(document
+  (block :heading (list "Simon") :attributes (list :heading-level 1 :id "simon"))
   "Books: 4"
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.1 Functional Analysis（Reed & Simon）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-1-functional-analysis-reed-simon")
+  (link "Methods of Modern Mathematical Physics Vol.1 Functional Analysis（Reed & Simon）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-1-functional-analysis-reed-simon")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon")
+  (link "Methods of Modern Mathematical Physics Vol.2 Fourier Analysis, Self-Adjointness（Reed & Simon）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-2-fourier-analysis-self-adjointness-reed-simon")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-3-scattering-theory-reed-simon-vol-3")
+  (link "Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-3-scattering-theory-reed-simon-vol-3")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4")
+  (link "Methods of Modern Mathematical Physics Vol.4 Analysis of Operators（Reed & Simon，Vol. 4）" "wiki:books/math/functional-analysis/methods-of-modern-mathematical-physics-vol-4-analysis-of-operators-reed-simon-vol-4")
   :line
 )

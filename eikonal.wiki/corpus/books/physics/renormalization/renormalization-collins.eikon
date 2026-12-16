@@ -3,18 +3,18 @@
 ;;; eikonal-title: Renormalization（Collins）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Renormalization（Collins）") :attributes (list :heading-level 1 :id "renormalization-collins"))
+(document
+  (block :heading (list "Renormalization（Collins）") :attributes (list :heading-level 1 :id "renormalization-collins"))
   "Topic: renormalization"
   "Pages: 388"
   "Size: 1009314 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/renormalization/renormalization-collins#p-1")
+  (link "Source" "wiki:sources/physics/renormalization/renormalization-collins#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/renormalization")
+  (link "Topic page" "wiki:topics/physics/renormalization")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "An introduction to renormalization, the renormalization group, and the operator-product expansion JOHN C. COLLINS Illinois Institute of Technology CAMBRIDGE UNIVERSITY PRESS CAMBRIDGE LONDON NEW YORK NEW ROCHELLE MELBOURNE SYDNEY<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

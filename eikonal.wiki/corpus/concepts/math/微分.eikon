@@ -3,40 +3,40 @@
 ;;; eikonal-title: 微分
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Mathematical Methods for Physicists; 50-线性代数及其应用导论（Apostol，第1版）.md"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "习题 8-1 向量及其线性运算 ..... 3 习题 8-2 数量积 向量积 ‘混合积 ..... 7 习题 8-3 平面及其方程 ..... 11 习题 8-4 空间直线及其方程 ..... 14 习题 8-5 曲面及其方程 ..... 20 习题 8-6 空间曲线及其方程 ..... 24 总习题八 ..... 27 第九章 多元函数微分法及其应用 ..... 37 习题 9-1 多元函数的基…"
   :line
   "2.1 归结为偏微分方程的一些物理问题 ..... 29 2.2 柯西问题. 特征. 方程的分类 ..... 35 第3章 拉普拉斯方程 ..... 48 3.1 调和函数. 泊松方程. 格林公式 ..... 48 3.2 基本解 ..... 50 3.3 借助势表示解 ..... 52 3.4 基本边值问题 ..... 54 3.5 算术平均定理. 极值原理 ..... 55 3.6 格林函数.…"
   :line
   "第七章涉及古典解析理论中一些常见的内容。而第八章比较简要地介绍了现代定性理论中的基本思想和方法。这些内容有利于培养学生对一般微分方程进行分析的能力。 另外，根据我们的教学经验，有不少精力充沛的学生常常不满足于课堂讲授的内容，而另找合适的课外读物又不容易。为了使这部分学生能顺手得到自学的材料，本书专门在某些节目上增添了适当的内容和难度，并以 \\( ^{*} \\) 号标明，例如：皮亚诺存在定理，微分方…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/微分")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/微分")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "高等数学习题全解指南 下册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "高等数学习题全解指南 下册（同济七版，第7版）" "wiki:books/math/algebra/同济/高等数学习题全解指南-下册-同济七版-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
+  (link "偏微分方程讲义（奥列尼克，第3版）" "wiki:books/math/calculus/偏微分方程讲义-奥列尼克-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
+  (link "常微分方程（ODE）" "wiki:books/math/calculus/常微分方程-ode")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
+  (link "常微分方程（庞特里亚金，第6版）" "wiki:books/math/calculus/常微分方程-庞特里亚金-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
+  (link "常微分方程（阿诺尔德）" "wiki:books/math/calculus/常微分方程-阿诺尔德")
   :line
-  (eikonal.hyperlink:hyperlink "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
+  (link "数学分析 第二卷（第7版）" "wiki:books/math/calculus/数分教材推荐/卓里奇/数学分析-第二卷-第7版")
   :line
-  (eikonal.hyperlink:hyperlink "一元函数微分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会")
+  (link "一元函数微分学（丛书编委会）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/一元函数微分学-丛书编委会")
   :line
-  (eikonal.hyperlink:hyperlink "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
+  (link "初等微分几何（苏步青, 刘鼎元）" "wiki:books/math/calculus/数分教材推荐/大学基础数学自学丛书/初等微分几何-苏步青-刘鼎元")
   :line
-  (eikonal.hyperlink:hyperlink "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
+  (link "第一卷 习题集（R.柯朗 F.约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-习题集-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
+  (link "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
   :line
 )

@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Signatures of Chaos（Haake）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Signatures of Chaos（Haake）") :attributes (list :heading-level 1 :id "quantum-signatures-of-chaos-haake"))
+(document
+  (block :heading (list "Quantum Signatures of Chaos（Haake）") :attributes (list :heading-level 1 :id "quantum-signatures-of-chaos-haake"))
   "Topic: quantum information"
   "Pages: 594"
   "Size: 1620292 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/quantum-information/quantum-signatures-of-chaos-haake#p-1")
+  (link "Source" "wiki:sources/physics/quantum-information/quantum-signatures-of-chaos-haake#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/quantum-information")
+  (link "Topic page" "wiki:topics/physics/quantum-information")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "SPRINGER SERIES Springer IN SYNERGETICS COMPLEXITY Fritz Haake Signatures of Chaos Springer<｜end▁of▁sentence｜> <--- Page Split ---> Springer Complexity is an interdisciplinary program publishing the best research and academic-level teaching on both fundamental and applied aspects of complex systems"
   :line
 )

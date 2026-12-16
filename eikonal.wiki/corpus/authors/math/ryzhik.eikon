@@ -3,10 +3,10 @@
 ;;; eikonal-title: Ryzhik
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Ryzhik") :attributes (list :heading-level 1 :id "ryzhik"))
+(document
+  (block :heading (list "Ryzhik") :attributes (list :heading-level 1 :id "ryzhik"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）" "wiki:books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik")
+  (link "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）" "wiki:books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik")
   :line
 )

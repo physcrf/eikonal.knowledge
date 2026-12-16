@@ -3,12 +3,12 @@
 ;;; eikonal-title: Birkh
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Birkh") :attributes (list :heading-level 1 :id "birkh"))
+(document
+  (block :heading (list "Birkh") :attributes (list :heading-level 1 :id "birkh"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）" "wiki:books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60")
+  (link "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）" "wiki:books/math/calculus/floquet-theory-for-partial-differential-equations-birkh-vol-60")
   :line
-  (eikonal.hyperlink:hyperlink "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
+  (link "24-近世代数概论（Birkhoff & MacLane，第5版）" "wiki:books/math/图灵数学-统计学丛书/24-近世代数概论-birkhoff-maclane-第5版")
   :line
 )

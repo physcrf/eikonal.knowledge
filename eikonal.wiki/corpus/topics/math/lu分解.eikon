@@ -3,11 +3,11 @@
 ;;; eikonal-title: LU分解
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "LU分解") :attributes (list :heading-level 1 :id "lu分解"))
+(document
+  (block :heading (list "LU分解") :attributes (list :heading-level 1 :id "lu分解"))
   "52-矩阵计算 英文版（Golub，第3版）.md; Matrix Cookbook（The Matrix Cookbook"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/lu分解")
+  (link "Concept page" "wiki:concepts/math/lu分解")
   :line
   "Books: 0"
   :line

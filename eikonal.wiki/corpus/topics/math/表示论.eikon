@@ -3,11 +3,11 @@
 ;;; eikonal-title: 表示论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "表示论") :attributes (list :heading-level 1 :id "表示论"))
+(document
+  (block :heading (list "表示论") :attributes (list :heading-level 1 :id "表示论"))
   "Volume 2（Harry Bateman Late Profess; Methods of Mathematical Physics（Vol"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/表示论")
+  (link "Concept page" "wiki:concepts/math/表示论")
   :line
   "Books: 0"
   :line

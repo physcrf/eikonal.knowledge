@@ -3,10 +3,10 @@
 ;;; eikonal-title: Zak
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Zak") :attributes (list :heading-level 1 :id "zak"))
+(document
+  (block :heading (list "Zak") :attributes (list :heading-level 1 :id "zak"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
+  (link "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

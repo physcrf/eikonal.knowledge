@@ -3,18 +3,18 @@
 ;;; eikonal-title: Statistical Physics II（Kubo, Toda, Hashitsume）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Statistical Physics II（Kubo, Toda, Hashitsume）") :attributes (list :heading-level 1 :id "statistical-physics-ii-kubo-toda-hashitsume"))
+(document
+  (block :heading (list "Statistical Physics II（Kubo, Toda, Hashitsume）") :attributes (list :heading-level 1 :id "statistical-physics-ii-kubo-toda-hashitsume"))
   "Topic: many-body"
   "Pages: 296"
   "Size: 765801 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume#p-1")
+  (link "Source" "wiki:sources/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "R. Kubo M. Toda N. Hashitsume Statistical Physics II Nonequilibrium Statistical Mechanics Second Edition<｜end▁of▁sentence｜> <--- Page Split ---> 31 Springer Series in Solid-State Sciences"
   :line
 )

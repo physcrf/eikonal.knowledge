@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Mechanics（Landau, Lifshitz）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Mechanics（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "quantum-mechanics-landau-lifshitz"))
+(document
+  (block :heading (list "Quantum Mechanics（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "quantum-mechanics-landau-lifshitz"))
   "Topic: landau-lifshitz"
   "Pages: 691"
   "Size: 1848653 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz#p-1")
+  (link "Source" "wiki:sources/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
+  (link "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "COURSE OF THEORETICAL PHYSICS Volume 3 Non-relativistic Theory Third edition, revised and enlarged<｜end▁of▁sentence｜> <--- Page Split ---> Vol. 1. Mechanics, 3rd Ed."
   :line
 )

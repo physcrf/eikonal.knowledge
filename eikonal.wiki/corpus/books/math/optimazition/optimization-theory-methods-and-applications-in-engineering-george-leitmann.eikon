@@ -3,8 +3,8 @@
 ;;; eikonal-title: Optimization Theory, Methods, and Applications in Engineering（George Leitmann）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）") :attributes (list :heading-level 1 :id "optimization-theory-methods-and-applications-in-engineering-george-leitmann"))
+(document
+  (block :heading (list "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）") :attributes (list :heading-level 1 :id "optimization-theory-methods-and-applications-in-engineering-george-leitmann"))
   "Topic: Online Convex Optimization/"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 2186650 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann#p-1")
+  (link "Source" "wiki:sources/math/optimazition/optimization-theory-methods-and-applications-in-engineering-george-leitmann#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "George Leitmann" "wiki:authors/math/george-leitmann")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "George Leitmann" "wiki:authors/math/george-leitmann")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/online-convex-optimization")
+  (link "Topic page" "wiki:topics/math/online-convex-optimization")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Optimization Theory, Methods, and Applications in Engineering, Jung-Fa Tsai, John Gunnar Carlsson, Dongdong Ge, Yi-Chung Hu, and Jianming Shi Volume 2012, Article ID 759548, 7 pages | A Stone Resource Assignment Model under the Fuzzy Environment, Liming Yao, Jiuping Xu, and Feng Guo | Volume 2012, Article ID 265837, 26 pages | Dynamic Programming and Heuristic for Stochastic Uncapacitated Lot-Sizi..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. Constraint handling method 2.1 The Gradient Repair Method. Repair particles that violate the constraints by directing the infeasible solution toward the feasible region. 2.2 Identify solutions (that fulfill the constraint conditions) and arrange them in the order of good to bad. 3. Nelder-Mead Me..."
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: 井竹君
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "井竹君") :attributes (list :heading-level 1 :id "井竹君"))
+(document
+  (block :heading (list "井竹君") :attributes (list :heading-level 1 :id "井竹君"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "群在物理学中的应用（井竹君）" "wiki:books/math/physics/群在物理学中的应用-井竹君")
+  (link "群在物理学中的应用（井竹君）" "wiki:books/math/physics/群在物理学中的应用-井竹君")
   :line
 )

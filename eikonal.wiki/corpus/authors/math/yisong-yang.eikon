@@ -3,10 +3,10 @@
 ;;; eikonal-title: Yisong Yang
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Yisong Yang") :attributes (list :heading-level 1 :id "yisong-yang"))
+(document
+  (block :heading (list "Yisong Yang") :attributes (list :heading-level 1 :id "yisong-yang"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "A Concise Text on Advanced Linear Algebra（Yisong Yang）" "wiki:books/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang")
+  (link "A Concise Text on Advanced Linear Algebra（Yisong Yang）" "wiki:books/math/algebra/linear/a-concise-text-on-advanced-linear-algebra-yisong-yang")
   :line
 )

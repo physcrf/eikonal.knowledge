@@ -3,10 +3,10 @@
 ;;; eikonal-title: Milnor
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Milnor") :attributes (list :heading-level 1 :id "milnor"))
+(document
+  (block :heading (list "Milnor") :attributes (list :heading-level 1 :id "milnor"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
+  (link "25-从微分观点看拓扑（Milnor，第4版）" "wiki:books/math/图灵数学-统计学丛书/25-从微分观点看拓扑-milnor-第4版")
   :line
 )

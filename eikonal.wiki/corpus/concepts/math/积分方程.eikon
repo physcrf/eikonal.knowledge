@@ -3,20 +3,20 @@
 ;;; eikonal-title: 积分方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "非线性泛函分析及其应用 第1卷 不动点定理（宰德勒，Vol. 1）.m; The Numerical Solution of Volterra"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "第二章 变分学 //165 附录 俄国大众数学传统——过去和现在 //261 ## 1. 积分方程形成的举例 在积分号下含有未知函数的一切方程都称为积分方程. 设求微分方程  \\( y' = f(x, y) \\)  满足初始条件  \\( y(x_{0}) = y_{0} \\)  的解. 我们已在前面 [Ⅱ; 51] 见过这个问题, 归结到求解积分方程 \\[ y(x)=\\int_{x_{0}}^{x…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/积分方程")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/积分方程")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
+  (link "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
   :line
 )

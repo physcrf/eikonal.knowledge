@@ -3,18 +3,18 @@
 ;;; eikonal-title: 固体理论（李正中）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "固体理论（李正中）") :attributes (list :heading-level 1 :id "固体理论-李正中"))
+(document
+  (block :heading (list "固体理论（李正中）") :attributes (list :heading-level 1 :id "固体理论-李正中"))
   "Topic: many-body"
   "Pages: 597"
   "Size: 1510619 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/固体理论-李正中#p-1")
+  (link "Source" "wiki:sources/physics/many-body/固体理论-李正中#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "研究生教学用书 教育部研究生工作办公室推荐 (第二版) 李正中 著 高等教育出版社<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

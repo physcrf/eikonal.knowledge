@@ -3,10 +3,10 @@
 ;;; eikonal-title: Forsyth
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Forsyth") :attributes (list :heading-level 1 :id "forsyth"))
+(document
+  (block :heading (list "Forsyth") :attributes (list :heading-level 1 :id "forsyth"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "A Treatise on Differential Equations（Forsyth, 1888）" "wiki:books/math/calculus/a-treatise-on-differential-equations-forsyth-1888")
+  (link "A Treatise on Differential Equations（Forsyth, 1888）" "wiki:books/math/calculus/a-treatise-on-differential-equations-forsyth-1888")
   :line
 )

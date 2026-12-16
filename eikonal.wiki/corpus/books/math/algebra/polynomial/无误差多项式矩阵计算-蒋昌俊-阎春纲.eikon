@@ -3,8 +3,8 @@
 ;;; eikonal-title: 无误差多项式矩阵计算（蒋昌俊, 阎春纲）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "无误差多项式矩阵计算（蒋昌俊, 阎春纲）") :attributes (list :heading-level 1 :id "无误差多项式矩阵计算-蒋昌俊-阎春纲"))
+(document
+  (block :heading (list "无误差多项式矩阵计算（蒋昌俊, 阎春纲）") :attributes (list :heading-level 1 :id "无误差多项式矩阵计算-蒋昌俊-阎春纲"))
   "Topic: polynomial/"
   "Language: CN"
   "Level: 中级"
@@ -13,18 +13,18 @@
   "Size: 439194 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲#p-1")
+  (link "Source" "wiki:sources/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "蒋昌俊" "wiki:authors/math/蒋昌俊")
-  (eikonal.hyperlink:hyperlink "阎春纲" "wiki:authors/math/阎春纲")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "蒋昌俊" "wiki:authors/math/蒋昌俊")
+  (link "阎春纲" "wiki:authors/math/阎春纲")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/polynomial")
+  (link "Topic page" "wiki:topics/math/polynomial")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "符号简介 ..... 1 | 第一章 基本概念 ..... 1 | §1 群、环、整区和域 ..... 1 | §2 幂级数与多项式 ..... 14 | §3 中国剩余定理和插值 ..... 31 | §4 多元多项式 ..... 39 | 练习一 ..... 47 | 第二章 多项式矩阵的计值、插值和求逆 ..... 49 | §1 矩阵理论概述 ..... 50 | §2 矩阵方法——一元多项式的计值和插值 ..... 60 | §3 张量积方法——多元多项式的计值和插值 ..... 67 | 练习二 ..... 77"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1 群、环、整区和域 ..... 1 §2 幂级数与多项式 ..... 14 §3 中国剩余定理和插值 ..... 31 §4 多元多项式 ..... 39 练习一 ..... 47 第二章 多项式矩阵的计值、插值和求逆 ..... 49 §1 矩阵理论概述 ..... 50 §2 矩阵方法——一元多项式的计值和插值 ..... 60 §3 张量积方法——多元多项式的计值和插值 ..... 67 练习二 ..... 77..."
   :line
 )

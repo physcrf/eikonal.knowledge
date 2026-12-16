@@ -3,16 +3,16 @@
 ;;; eikonal-title: 稳定性
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
+(document
+  (block :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
   "Linear Differential Equations with ; Chebyshev Polynomials（Mason & Hands"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/稳定性")
+  (link "Concept page" "wiki:concepts/math/稳定性")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
+  (link "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
+  (link "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
   :line
 )

@@ -3,10 +3,10 @@
 ;;; eikonal-title: Golub
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Golub") :attributes (list :heading-level 1 :id "golub"))
+(document
+  (block :heading (list "Golub") :attributes (list :heading-level 1 :id "golub"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "52-矩阵计算 英文版（Golub，第3版）" "wiki:books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版")
+  (link "52-矩阵计算 英文版（Golub，第3版）" "wiki:books/math/图灵数学-统计学丛书/52-矩阵计算-英文版-golub-第3版")
   :line
 )

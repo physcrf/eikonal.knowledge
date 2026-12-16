@@ -3,8 +3,8 @@
 ;;; eikonal-title: Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）") :attributes (list :heading-level 1 :id "introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe"))
+(document
+  (block :heading (list "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）") :attributes (list :heading-level 1 :id "introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe"))
   "Topic: linear/"
   "Language: EN"
   "Level: 入门"
@@ -14,13 +14,13 @@
   "Publisher: Engineering"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe#p-1")
+  (link "Source" "wiki:sources/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Vandenberghe" "wiki:authors/math/vandenberghe")
-  (eikonal.hyperlink:hyperlink "Boyd" "wiki:authors/math/boyd")
-  (eikonal.hyperlink:hyperlink "Stephen Boyd" "wiki:authors/math/stephen-boyd")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Vandenberghe" "wiki:authors/math/vandenberghe")
+  (link "Boyd" "wiki:authors/math/boyd")
+  (link "Stephen Boyd" "wiki:authors/math/stephen-boyd")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/linear")
+  (link "Topic page" "wiki:topics/math/linear")
   :line
 )

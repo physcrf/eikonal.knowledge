@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Processes in Semiconductors（Ridley）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Processes in Semiconductors（Ridley）") :attributes (list :heading-level 1 :id "quantum-processes-in-semiconductors-ridley"))
+(document
+  (block :heading (list "Quantum Processes in Semiconductors（Ridley）") :attributes (list :heading-level 1 :id "quantum-processes-in-semiconductors-ridley"))
   "Topic: semiconductor"
   "Pages: 449"
   "Size: 1155198 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/semiconductor/quantum-processes-in-semiconductors-ridley#p-1")
+  (link "Source" "wiki:sources/physics/semiconductor/quantum-processes-in-semiconductors-ridley#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/semiconductor")
+  (link "Topic page" "wiki:topics/physics/semiconductor")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Processes in Semiconductors FIFTH EDITION OXFORD B. K. RIDLEY<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> This page intentionally left blank<｜end▁of▁sentence｜>"
   :line
 )

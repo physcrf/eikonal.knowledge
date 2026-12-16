@@ -3,8 +3,8 @@
 ;;; eikonal-title: 高等数学教材 上册（第七版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "高等数学教材 上册（第七版）") :attributes (list :heading-level 1 :id "高等数学教材-上册-第七版"))
+(document
+  (block :heading (list "高等数学教材 上册（第七版）") :attributes (list :heading-level 1 :id "高等数学教材-上册-第七版"))
   "Topic: 同济/"
   "Language: CN"
   "Level: 入门"
@@ -13,14 +13,14 @@
   "Size: 1017037 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/同济/高等数学教材-上册-第七版#p-1")
+  (link "Source" "wiki:sources/math/algebra/同济/高等数学教材-上册-第七版#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/同济")
+  (link "Topic page" "wiki:topics/math/同济")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 函数与极限 ..... 1 | 第一节 映射与函数 ..... 1 | 一、映射(1) 二、函数(3) 习题 1-1(16) | 第二节 数列的极限 ..... 18 | 一、数列极限的定义(18) 二、收敛数列的性质(23) 习题 1-2(26) | 第三节 函数的极限 ..... 27 | 一、函数极限的定义(27) 二、函数极限的性质(32) 习题 1-3(33) | 第四节 无穷小与无穷大 ..... 34 | 一、无穷小(34) 二、无穷大(35) 习题 1-4(37) | 第五节 极限运算法则 ..... 38 | 习题 1-5(45) | 第六节 极限存在准则 两个重要极限 ..... 45 | 习题 1-6(52) | 第七节 无穷小的比较 ..... 52 | 习题 1-7(55)"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第一节 不定积分的概念与性质……184 一、原函数与不定积分的概念(184) 二、基本积分表(188) 三、不定积分的性质(189) 习题4-1(192) 第二节 换元积分法……193 一、第一类换元法(194) 二、第二类换元法(200) 习题4-2(207) 第三节 分部积分法……208 第四节 有理函数的积分……213 一、有理函数的积分(213) 二、可化为有理函数的积分举例(216) 习题4-4(218) 第五节 积分表的使用……219 第五章 定积分……224 第一节 定积分的概念与性质……224..."
   :line
 )

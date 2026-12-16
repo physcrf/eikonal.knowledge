@@ -3,32 +3,32 @@
 ;;; eikonal-title: spin
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Spin physics, NMR, Ising model, angular momentum"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
   :line
   "Daniel L. Stein and Charles M. Newman<｜end▁of▁sentence｜> <--- Page Split ---> SPIN GLASSES AND COMPLEXITY<｜end▁of▁sentence｜> <--- Page Split ---> Editorial Advisory Board John H. Miller, Editor-in-Chi…"
   :line
   "Spin Dynamics Basics of Nuclear Magnetic Resonance Second edition Malcolm H. Levitt The University of Southampton, UK John Wiley & Sons, Ltd<｜end▁of▁sentence｜> <--- Page Split ---> Powered by TCPDF (w…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/spin")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/spin")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
+  (link "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
   :line
-  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
+  (link "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
   :line
-  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
+  (link "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
   :line
-  (eikonal.hyperlink:hyperlink "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
+  (link "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
   :line
 )

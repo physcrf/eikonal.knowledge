@@ -233,7 +233,7 @@ syntax are removed."
 
 The wiki scanner does not need the provider packages to exist, and creating stubs
 would still require every exported symbol.  A lexical rewrite lets `read` intern
-`document` and `block-page` in the reader package while keywords (`:heading`)
+`document` and `block` in the reader package while keywords (`:heading`)
 keep their meaning."
   (let ((out (make-string-output-stream))
         (length (length text))
@@ -314,12 +314,11 @@ keep their meaning."
 (defun %hyperlink-form-p (form)
   "True when FORM is a `.eikon` hyperlink object constructor.
 
-The page generator writes `(eikonal.hyperlink:hyperlink LABEL URL)`; the
-package prefix is stripped before READ, so the symbol name is enough here."
+The page generator writes `(link LABEL URL)`; the package prefix is stripped
+before READ, so the symbol name is enough here."
   (and (consp form)
        (symbolp (first form))
-       (member (string-upcase (symbol-name (first form)))
-               '("HYPERLINK" "MAKE-HYPERLINK") :test #'string=)))
+       (string-equal (symbol-name (first form)) "LINK")))
 
 (defun %wiki-url-target (url)
   "Return the page#anchor part of a `wiki:` URL, or NIL for another scheme."
@@ -341,11 +340,9 @@ metadata (and may contain `#`/punctuation), not page text."
 (defun %block-page-form-p (form)
   "FORM 是不是块页面元素构造器。
 
-当前方言写 `BLOCK-PAGE`；迁移窗口内也认 `MAKE-BLOCK-PAGE`，旧语料读得进来，
-但生成器只写短名（A1/A3，见 eikonal `documentation/tasks/A-page-dialect.md`）。"
+当前方言写 `BLOCK`；生成器也只写短名。"
   (and (consp form)
-       (or (%symbol-name-is (first form) "BLOCK-PAGE")
-           (%symbol-name-is (first form) "MAKE-BLOCK-PAGE"))))
+       (%symbol-name-is (first form) "BLOCK")))
 
 (defun %walk-form (form builder state)
   "Append FORM's text to BUILDER and collect anchors/links.

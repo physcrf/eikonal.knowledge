@@ -3,10 +3,10 @@
 ;;; eikonal-title: Norden E. Huang
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Norden E. Huang") :attributes (list :heading-level 1 :id "norden-e-huang"))
+(document
+  (block :heading (list "Norden E. Huang") :attributes (list :heading-level 1 :id "norden-e-huang"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" "wiki:books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al")
+  (link "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" "wiki:books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al")
   :line
 )

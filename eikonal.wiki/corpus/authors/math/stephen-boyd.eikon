@@ -3,10 +3,10 @@
 ;;; eikonal-title: Stephen Boyd
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Stephen Boyd") :attributes (list :heading-level 1 :id "stephen-boyd"))
+(document
+  (block :heading (list "Stephen Boyd") :attributes (list :heading-level 1 :id "stephen-boyd"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" "wiki:books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe")
+  (link "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" "wiki:books/math/algebra/linear/introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe")
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: 代数学引论（第1卷）（柯斯特利金）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "代数学引论（第1卷）（柯斯特利金）") :attributes (list :heading-level 1 :id "代数学引论-第1卷-柯斯特利金"))
+(document
+  (block :heading (list "代数学引论（第1卷）（柯斯特利金）") :attributes (list :heading-level 1 :id "代数学引论-第1卷-柯斯特利金"))
   "Topic: algebra"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 601190 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/代数学引论-第1卷-柯斯特利金#p-1")
+  (link "Source" "wiki:sources/math/algebra/代数学引论-第1卷-柯斯特利金#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/algebra")
+  (link "Topic page" "wiki:topics/math/algebra")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "《俄罗斯数学教材选译》序 | 前言 | 给读者的建议 | 第1章 代数的起源……1 | §1 简谈代数……2 | §2 几个典型问题……5 | 1. 方程的根式解问题……5 | 2. 多原子分子的状态问题……6 | 3. 通信编码问题……7 | 4. 平板受热问题……7 | §3 线性方程组初步……8 | 1. 名词……8 | 2. 线性方程组的等价……10 | 3. 化为阶梯型……11 | 4. 对阶梯形线性方程组的研究……12"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§2 几个典型问题……5 1. 方程的根式解问题……5 2. 多原子分子的状态问题……6 3. 通信编码问题……7 4. 平板受热问题……7 §3 线性方程组初步……8 2. 线性方程组的等价……10 3. 化为阶梯型……11 4. 对阶梯形线性方程组的研究……12 5. 评注和例子……14..."
   :line
 )

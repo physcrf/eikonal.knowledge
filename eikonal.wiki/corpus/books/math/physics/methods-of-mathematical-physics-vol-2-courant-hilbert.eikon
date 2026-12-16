@@ -3,8 +3,8 @@
 ;;; eikonal-title: Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）") :attributes (list :heading-level 1 :id "methods-of-mathematical-physics-vol-2-courant-hilbert"))
+(document
+  (block :heading (list "Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）") :attributes (list :heading-level 1 :id "methods-of-mathematical-physics-vol-2-courant-hilbert"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -14,14 +14,14 @@
   "Publisher: Die Deutsche B"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert#p-1")
+  (link "Source" "wiki:sources/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (link "Topic page" "wiki:topics/math/physics")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "I. Introductory Remarks ..... 1 | §1. General Information about the Variety of Solutions ..... 2 | 1. Examples ..... 2 | 2. Differential Equations for Given Families of Functions ..... 8 | §2. Systems of Differential Equations ..... 12 | 1. The Question of Equivalence of a System of Differential Equations and a Single Differential Equation ..... 12 | 2. Elimination from a Linear System with Consta..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1. Examples ..... 2 2. Differential Equations for Given Families of Functions ..... 8 §2. Systems of Differential Equations ..... 12 1. The Question of Equivalence of a System of Differential Equations and a Single Differential Equation ..... 12 2. Elimination from a Linear System with Constant Coef..."
   :line
 )

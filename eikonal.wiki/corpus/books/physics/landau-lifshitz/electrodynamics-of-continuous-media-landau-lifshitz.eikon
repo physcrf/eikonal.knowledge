@@ -3,18 +3,18 @@
 ;;; eikonal-title: Electrodynamics of Continuous Media（Landau, Lifshitz）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Electrodynamics of Continuous Media（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "electrodynamics-of-continuous-media-landau-lifshitz"))
+(document
+  (block :heading (list "Electrodynamics of Continuous Media（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "electrodynamics-of-continuous-media-landau-lifshitz"))
   "Topic: landau-lifshitz"
   "Pages: 474"
   "Size: 1496579 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz#p-1")
+  (link "Source" "wiki:sources/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
+  (link "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Other Titles in the COURSE OF THEORETICAL PHYSICS by L. D. Landau and E. M. Lifshitz Vol. 1 Mechanics, 3rd edition Vol. 2 The Classical Theory of Fields, 4th edition Vol. 3 Quantum Mechanics – Non-relativistic Theory, 3rd edition Vol. 4 Quantum Electrodynamics, 2nd edition Vol. 5 Statistical Physics"
   :line
 )

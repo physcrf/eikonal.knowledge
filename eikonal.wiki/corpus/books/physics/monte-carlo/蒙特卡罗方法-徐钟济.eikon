@@ -3,18 +3,18 @@
 ;;; eikonal-title: 蒙特卡罗方法（徐钟济）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "蒙特卡罗方法（徐钟济）") :attributes (list :heading-level 1 :id "蒙特卡罗方法-徐钟济"))
+(document
+  (block :heading (list "蒙特卡罗方法（徐钟济）") :attributes (list :heading-level 1 :id "蒙特卡罗方法-徐钟济"))
   "Topic: monte carlo"
   "Pages: 336"
   "Size: 605965 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/monte-carlo/蒙特卡罗方法-徐钟济#p-1")
+  (link "Source" "wiki:sources/physics/monte-carlo/蒙特卡罗方法-徐钟济#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/monte-carlo")
+  (link "Topic page" "wiki:topics/physics/monte-carlo")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "计算数学丛书 徐钟济 编著 上海科学技术出版社<｜end▁of▁sentence｜> <--- Page Split ---> 计算数学丛书 蒙特卡罗方法"
   :line
 )

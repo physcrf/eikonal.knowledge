@@ -3,8 +3,8 @@
 ;;; eikonal-title: 第一卷 第一分册（R.柯朗 F.约翰）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "第一卷 第一分册（R.柯朗 F.约翰）") :attributes (list :heading-level 1 :id "第一卷-第一分册-r-柯朗-f-约翰"))
+(document
+  (block :heading (list "第一卷 第一分册（R.柯朗 F.约翰）") :attributes (list :heading-level 1 :id "第一卷-第一分册-r-柯朗-f-约翰"))
   "Topic: 卓里奇/"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 573235 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰#p-1")
+  (link "Source" "wiki:sources/math/calculus/数分教材推荐/微积分和数学分析引论/第一卷-第一分册-r-柯朗-f-约翰#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/卓里奇")
+  (link "Topic page" "wiki:topics/math/卓里奇")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 引言 …… (1) | 1.1 实数连续统 …… (1) | a. 自然数系及其扩充 计数和度量 (2) b. 实数和区间套 (7) | c. 十进小数. 其他进位制 (9) d. 邻域的定义 (13) e. 不等式 (14) | 1.2 函数的概念 …… (19) | a. 映射 —— 图形 (21) b. 单连续变量的函数概念的定义. | 函数的定义域和值域 (24) c. 函数的图形表示. 单调函数 (27) | d. 连续性 (34) e. 中间值定理. 反函数 (47) | 1.3 初等函数 …… (51) | a. 有理函数 (51) b. 代数函数 (52) c. 三角函数 (53) d. 指数函数和对数函数 (55) e. 复合函数. 符号积. 反函数 (56) | 1.4 序列 …… (60) | 1.5 数学归纳法 …… (61) | 1.6 序列的极限 …… ..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 实数连续统 …… (1) a. 自然数系及其扩充 计数和度量 (2) b. 实数和区间套 (7) c. 十进小数. 其他进位制 (9) d. 邻域的定义 (13) e. 不等式 (14) 1.2 函数的概念 …… (19) a. 映射 —— 图形 (21) b. 单连续变量的函数概念的定义. 函数的定义域和值域 (24) c. 函数的图形表示. 单调函数 (27) d. 连续性 (34) e. 中间值定理. 反函数 (47) 1.3 初等函数 …… (51) a. 有理函数 (51) b. 代数函数 (52) c. 三角函数 (53) d. 指数函数和对数函数 (55) e. 复合函数..."
   :line
 )

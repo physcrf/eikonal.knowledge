@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Theory of Many-Particle Systems（Fetter, Walecka）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Theory of Many-Particle Systems（Fetter, Walecka）") :attributes (list :heading-level 1 :id "quantum-theory-of-many-particle-systems-fetter-walecka"))
+(document
+  (block :heading (list "Quantum Theory of Many-Particle Systems（Fetter, Walecka）") :attributes (list :heading-level 1 :id "quantum-theory-of-many-particle-systems-fetter-walecka"))
   "Topic: many-body"
   "Pages: 601"
   "Size: 1590654 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka#p-1")
+  (link "Source" "wiki:sources/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "OF MANY-PARTICLE SYSTEMS ALEXANDER L. FETTER Associate Professor of Physics Stanford University JOHN DIRK WALECKA Professor of Physics Stanford University McGraw-Hill, Inc. New York St. Louis San Francisco Auckland Bogotá"
   :line
 )

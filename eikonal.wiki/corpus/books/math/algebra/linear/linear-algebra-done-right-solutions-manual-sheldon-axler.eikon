@@ -3,8 +3,8 @@
 ;;; eikonal-title: Linear Algebra Done Right - Solutions Manual（Sheldon Axler）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）") :attributes (list :heading-level 1 :id "linear-algebra-done-right-solutions-manual-sheldon-axler"))
+(document
+  (block :heading (list "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）") :attributes (list :heading-level 1 :id "linear-algebra-done-right-solutions-manual-sheldon-axler"))
   "Topic: linear/"
   "Language: EN"
   "Level: 中级"
@@ -14,14 +14,14 @@
   "Publisher: Francisco State"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler#p-1")
+  (link "Source" "wiki:sources/math/algebra/linear/linear-algebra-done-right-solutions-manual-sheldon-axler#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Sheldon Axler" "wiki:authors/math/sheldon-axler")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Sheldon Axler" "wiki:authors/math/sheldon-axler")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/linear")
+  (link "Topic page" "wiki:topics/math/linear")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ 1/(a+bi)=c+di. \\] SOLUTION: Multiplying both the numerator and the denominator of the left side of the equation above by  \\( a - bi \\)  gives \\[ \\frac{a-bi}{a^{2}+b^{2}}=c+di. \\] Thus we must have \\[ c=\\frac{a}{a^{2}+b^{2}}\\quad and\\quad d=\\frac{-b}{a^{2}+b^{2}}; \\] because a and b are not both 0..."
   :line
 )

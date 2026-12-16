@@ -3,16 +3,16 @@
 ;;; eikonal-title: 线性变换
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
+(document
+  (block :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
   "Applied Mathematics Data Compressio; Algebra A Text-Book of Determinants"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/线性变换")
+  (link "Concept page" "wiki:concepts/math/线性变换")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
+  (link "最优化导论（Chong & Zak，第4版）" "wiki:books/math/optimazition/an-introduction-to-optimization/最优化导论-chong-zak-第4版")
   :line
 )

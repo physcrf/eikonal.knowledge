@@ -3,8 +3,8 @@
 ;;; eikonal-title: V. A. Yakubovich
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "V. A. Yakubovich") :attributes (list :heading-level 1 :id "v-a-yakubovich"))
+(document
+  (block :heading (list "V. A. Yakubovich") :attributes (list :heading-level 1 :id "v-a-yakubovich"))
   "Books: 0"
   :line
 )

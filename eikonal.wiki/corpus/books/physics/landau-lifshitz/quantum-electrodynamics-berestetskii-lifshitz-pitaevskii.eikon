@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "quantum-electrodynamics-berestetskii-lifshitz-pitaevskii"))
+(document
+  (block :heading (list "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "quantum-electrodynamics-berestetskii-lifshitz-pitaevskii"))
   "Topic: landau-lifshitz"
   "Pages: 666"
   "Size: 1799270 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/quantum-electrodynamics-berestetskii-lifshitz-pitaevskii#p-1")
+  (link "Source" "wiki:sources/physics/landau-lifshitz/quantum-electrodynamics-berestetskii-lifshitz-pitaevskii#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
+  (link "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "by V. B. BERESTETSKII, E. M. LIFSHITZ and L. P. PITAEVSKII Institute of Physical Problems, U.S.S.R. Academy of Sciences Volume 4 of Course of Theoretical Physics Second edition"
   :line
 )

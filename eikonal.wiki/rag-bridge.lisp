@@ -143,7 +143,7 @@ FULL-TEXT disables the navigation text limit; KIND is :flat or :inverted."
   (with-output-to-string (out) (prin1 object out)))
 
 (defun %answer-heading (title level id)
-  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
+  (format nil "(block :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           title level id))
 
 (defun rag-answer-elements (answer)
@@ -163,7 +163,7 @@ prose, so it can be shown before/without a model answer."
         (push (%answer-heading (format nil "[~d] ~a" index title)
                                2 (format nil "hit-~d" index))
               elements)
-        (push (format nil "(eikonal.hyperlink:hyperlink ~s ~s)"
+        (push (format nil "(link ~s ~s)"
                       "Source" (format nil "wiki:~a#~a" source anchor))
               elements)
         (push :line elements)))
@@ -177,7 +177,7 @@ prose, so it can be shown before/without a model answer."
     (format out ";;; eikonal-title: RAG: ~a~%" (getf answer :query))
     (format out ";;; eikonal-style: generic~%")
     (format out ";;; eikonal-read-only: t~%")
-    (format out "(eikonal.base:document~%")
+    (format out "(document~%")
     (dolist (element (rag-answer-elements answer))
       (format out "  ~a~%" element))
     (format out ")~%")))

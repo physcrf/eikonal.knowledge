@@ -3,8 +3,8 @@
 ;;; eikonal-title: 常微分方程（庞特里亚金，第6版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "常微分方程（庞特里亚金，第6版）") :attributes (list :heading-level 1 :id "常微分方程-庞特里亚金-第6版"))
+(document
+  (block :heading (list "常微分方程（庞特里亚金，第6版）") :attributes (list :heading-level 1 :id "常微分方程-庞特里亚金-第6版"))
   "Topic: calculus"
   "Language: CN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 636518 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/calculus/常微分方程-庞特里亚金-第6版#p-1")
+  (link "Source" "wiki:sources/math/calculus/常微分方程-庞特里亚金-第6版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "庞特里亚金" "wiki:authors/math/庞特里亚金")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "庞特里亚金" "wiki:authors/math/庞特里亚金")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/calculus")
+  (link "Topic page" "wiki:topics/math/calculus")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## 《俄罗斯数学教材选译》序 | ## 原书的序 | 第一章 引论 ..... 1 | §1. 一阶微分方程式 ..... 1 | §2. 一些初等的求积方法 ..... 5 | §3. 存在和唯一性定理的叙述 ..... 11 | §4. 化一般微分方程组到标准方程组的知识 ..... 15 | §5. 复值微分方程 ..... 21 | §6. 关于线性微分方程的一些知识 ..... 25"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1. 一阶微分方程式 ..... 1 §2. 一些初等的求积方法 ..... 5 §3. 存在和唯一性定理的叙述 ..... 11 §4. 化一般微分方程组到标准方程组的知识 ..... 15 §5. 复值微分方程 ..... 21 §6. 关于线性微分方程的一些知识 ..... 25 第二章 常系数线性方程 ..... 27 §7. 常系数线性齐次方程 (单根情形) ..... 28 §8. 常系数线性齐次方程 (重根情形) ..... 34 §9. 稳定多项式 ..... 40..."
   :line
 )

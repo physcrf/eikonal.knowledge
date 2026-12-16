@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Noise（Gardiner, Zoller）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Noise（Gardiner, Zoller）") :attributes (list :heading-level 1 :id "quantum-noise-gardiner-zoller"))
+(document
+  (block :heading (list "Quantum Noise（Gardiner, Zoller）") :attributes (list :heading-level 1 :id "quantum-noise-gardiner-zoller"))
   "Topic: open system"
   "Pages: 458"
   "Size: 1211601 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/quantum-noise-gardiner-zoller#p-1")
+  (link "Source" "wiki:sources/physics/open-system/quantum-noise-gardiner-zoller#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
+  (link "Topic page" "wiki:topics/physics/open-system")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "C.W. Gardiner P. Zoller A Handbook of Markovian and Non-Markovian Quantum Stochastic Methods with Applications to Quantum Optics Second Enlarged Edition With 57 Figures<｜end▁of▁sentence｜>"
   :line
 )

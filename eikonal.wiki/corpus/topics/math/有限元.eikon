@@ -3,11 +3,11 @@
 ;;; eikonal-title: 有限元
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "有限元") :attributes (list :heading-level 1 :id "有限元"))
+(document
+  (block :heading (list "有限元") :attributes (list :heading-level 1 :id "有限元"))
   "Chebyshev and Fourier Spectral Meth"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/有限元")
+  (link "Concept page" "wiki:concepts/math/有限元")
   :line
   "Books: 0"
   :line

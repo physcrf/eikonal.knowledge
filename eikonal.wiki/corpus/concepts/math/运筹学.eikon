@@ -3,22 +3,22 @@
 ;;; eikonal-title: 运筹学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "22-运筹学导论 初级篇（第8版）.md"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "4. 本书中，TORA 仍然充当教学软件的重要角色。 - 所有与计算机相关的材料都相对独立，有的作为单独的章节，有的按照标题 ① 原书附录 C 拆分到上、下两册。本书将不包含习题答案，读者可到图灵网站（www.turingbook.com）免费注册下载。——编者注 优化方法处于非常重要的地位. 运筹学的非凡价值使得许多国家大学的学里的运筹学系、管理科学系、经济学系、工业工程系、系统科学系、数学系、…"
   :line
   "4. 本书中，TORA 仍然充当教学软件的重要角色. - 所有与计算机相关的材料都相对独立，有的作为单独的章节，有的按照标题 AMPL/Excel/Solver/TORA 程序作为一小节，以尽量不影响本书的主要内容的介绍. 为了限制本书的页数, 我们把一些小节、一部分整章以及两个附录都放在了附带的光盘里. 作者根据运筹学导论课程中不太经常用到的内容藏选下来, 放在光盘里. \\( ^{①} \\) 我…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/运筹学")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/运筹学")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
+  (link "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
 )

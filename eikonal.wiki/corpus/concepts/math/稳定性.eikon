@@ -3,22 +3,22 @@
 ;;; eikonal-title: 稳定性
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "稳定性") :attributes (list :heading-level 1 :id "稳定性"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Linear Differential Equations with ; Chebyshev Polynomials（Mason & Hands"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "6.1 空间质点运动的微分方程……765 a. 运动方程(765) b. 能量守恒原理(767) c. 平衡. 稳定性(769) d. 在平衡位置附近的小振动(771) e. 行星运动(774) 练习6.1e (780) t. 边值问题. 有载荷的绳与有载荷的梁(781) 6.2 一般的一阶线性微分方程……787 a. 分离变量法(787) b. 一阶线性方程(789) 练习6.2(791) 6.…"
   :line
   "第Ⅰ部分 基础 | 第1讲 矩阵-向量乘法……3 | 第2讲 正交向量和矩阵……10 | 第3讲 范数……15 | 第4讲 奇异值分解……22 | 第5讲 SVD 的进一步讨论……28 | 第Ⅱ部分 QR 因子分解和最小二乘 | 第6讲 投影算子……35 | 第7讲 QR 因子分解……41 | 第8讲 格拉姆-施密特正交化……48 | 第9讲 MATLAB……53 | 第10讲 豪斯霍尔德三角形化…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/稳定性")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/稳定性")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "第二卷 第三分册（R. 柯朗 F. 约翰）" "wiki:books/math/calculus/数分教材推荐/微积分和数学分析引论/第二卷-第三分册-r-柯朗-f-约翰")
   :line
-  (eikonal.hyperlink:hyperlink "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
+  (link "07-数值线性代数（第1版）" "wiki:books/math/图灵数学-统计学丛书/07-数值线性代数-第1版")
   :line
 )

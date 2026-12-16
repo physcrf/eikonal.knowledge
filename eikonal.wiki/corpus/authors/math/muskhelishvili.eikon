@@ -3,10 +3,10 @@
 ;;; eikonal-title: Muskhelishvili
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Muskhelishvili") :attributes (list :heading-level 1 :id "muskhelishvili"))
+(document
+  (block :heading (list "Muskhelishvili") :attributes (list :heading-level 1 :id "muskhelishvili"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Singular Integral Equations（Muskhelishvili）" "wiki:books/math/physics/singular-integral-equations-muskhelishvili")
+  (link "Singular Integral Equations（Muskhelishvili）" "wiki:books/math/physics/singular-integral-equations-muskhelishvili")
   :line
 )

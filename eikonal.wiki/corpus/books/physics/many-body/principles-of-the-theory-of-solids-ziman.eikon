@@ -3,18 +3,18 @@
 ;;; eikonal-title: Principles of the Theory of Solids（Ziman）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Principles of the Theory of Solids（Ziman）") :attributes (list :heading-level 1 :id "principles-of-the-theory-of-solids-ziman"))
+(document
+  (block :heading (list "Principles of the Theory of Solids（Ziman）") :attributes (list :heading-level 1 :id "principles-of-the-theory-of-solids-ziman"))
   "Topic: many-body"
   "Pages: 451"
   "Size: 946608 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/principles-of-the-theory-of-solids-ziman#p-1")
+  (link "Source" "wiki:sources/physics/many-body/principles-of-the-theory-of-solids-ziman#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "PRINCIPLES OF THE THEORY OF SOLIDS<｜end▁of▁sentence｜> <--- Page Split ---> How much better is it to get wisdom than gold. And to get understanding rather to be chosen than silver. Proverbs xvi. 16<｜end▁of▁sentence｜> <--- Page Split ---> THE THEORY OF SOLIDS"
   :line
 )

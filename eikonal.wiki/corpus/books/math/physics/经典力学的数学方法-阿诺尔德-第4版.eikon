@@ -3,8 +3,8 @@
 ;;; eikonal-title: 经典力学的数学方法（阿诺尔德，第4版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "经典力学的数学方法（阿诺尔德，第4版）") :attributes (list :heading-level 1 :id "经典力学的数学方法-阿诺尔德-第4版"))
+(document
+  (block :heading (list "经典力学的数学方法（阿诺尔德，第4版）") :attributes (list :heading-level 1 :id "经典力学的数学方法-阿诺尔德-第4版"))
   "Topic: physics"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 971674 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/经典力学的数学方法-阿诺尔德-第4版#p-1")
+  (link "Source" "wiki:sources/math/physics/经典力学的数学方法-阿诺尔德-第4版#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (link "Topic page" "wiki:topics/math/physics")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一部分 牛顿力学 1 | 第一章 实验事实 3 | §1. 相对性原理和决定性原理 3 | §2. 伽利略群和牛顿方程 4 | §3. 力学系的例子 8 | 第二章 运动方程的研究 11 | §4. 具一自由度的力学系 11 | §5. 具二自由度的力学系 16 | §6. 保守力场 21 | §7. 角动量 23 | §8. 在有心力场中的运动的研究 25 | §9. 三维空间中质点的运动 32 | §10. n 质点力学系的运动 33 | §11. 相似性方法 39"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1. 相对性原理和决定性原理 3 §2. 伽利略群和牛顿方程 4 §3. 力学系的例子 8 第二章 运动方程的研究 11 §4. 具一自由度的力学系 11 §5. 具二自由度的力学系 16 §6. 保守力场 21 §8. 在有心力场中的运动的研究 25 §9. 三维空间中质点的运动 32 §10. n 质点力学系的运动 33..."
   :line
 )

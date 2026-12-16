@@ -3,18 +3,18 @@
 ;;; eikonal-title: Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）") :attributes (list :heading-level 1 :id "feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai"))
+(document
+  (block :heading (list "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）") :attributes (list :heading-level 1 :id "feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai"))
   "Topic: path integral"
   "Pages: 415"
   "Size: 1062108 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai#p-1")
+  (link "Source" "wiki:sources/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
+  (link "Topic page" "wiki:topics/physics/path-integral")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "INTEGRALS in Quantum Mechanics and Statistical Physics \\( \\Psi(\\vec{r}_{2}, q_{2}) = \\int K_{e} \\Phi(\\vec{r}_{1}) \\int K_{L,e-L} \\Psi(\\vec{r}_{1}, q_{1}) \\) \\( \\rho(\\vec{r}_{2}, q_{2}; \\vec{r}^{\\prime}_{2}, q^{\\prime}_{2}) = \\sum_{i} \\int K^{\\prime*} \\int \\mathrm{KW}_{i} \\rho_{i}(\\vec{r}_{1}, q_{1};"
   :line
 )

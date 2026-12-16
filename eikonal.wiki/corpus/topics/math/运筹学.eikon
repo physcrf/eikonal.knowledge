@@ -3,16 +3,16 @@
 ;;; eikonal-title: 运筹学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
+(document
+  (block :heading (list "运筹学") :attributes (list :heading-level 1 :id "运筹学"))
   "22-运筹学导论 初级篇（第8版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/运筹学")
+  (link "Concept page" "wiki:concepts/math/运筹学")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
+  (link "22-运筹学导论 初级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/22-运筹学导论-初级篇-第8版")
   :line
-  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
+  (link "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
 )

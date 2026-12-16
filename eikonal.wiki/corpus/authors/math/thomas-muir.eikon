@@ -3,10 +3,10 @@
 ;;; eikonal-title: Thomas Muir
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Thomas Muir") :attributes (list :heading-level 1 :id "thomas-muir"))
+(document
+  (block :heading (list "Thomas Muir") :attributes (list :heading-level 1 :id "thomas-muir"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "A Treatise on the Theory of Determinants（Thomas Muir）" "wiki:books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir")
+  (link "A Treatise on the Theory of Determinants（Thomas Muir）" "wiki:books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir")
   :line
 )

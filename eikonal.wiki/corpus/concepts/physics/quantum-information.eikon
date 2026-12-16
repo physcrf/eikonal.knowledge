@@ -3,24 +3,24 @@
 ;;; eikonal-title: quantum information
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Quantum information, quantum computation, quantum chaos"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "Thermodynamics An introduction to the thermodynamics of quantum information Sebastian Deffner Steve Campbell<｜end▁of▁sentence｜> <--- Page Split ---> An introduction to the thermodynamics of quantum in…"
   :line
   "Computation and Quantum Information MICHAEL A. NIELSEN and ISAAC L. CHUANG CAMBRIDGE<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split --->"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/quantum-information")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/physics/quantum-information")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Signatures of Chaos（Haake）" "wiki:books/physics/quantum-information/quantum-signatures-of-chaos-haake")
+  (link "Quantum Signatures of Chaos（Haake）" "wiki:books/physics/quantum-information/quantum-signatures-of-chaos-haake")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
+  (link "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
   :line
 )

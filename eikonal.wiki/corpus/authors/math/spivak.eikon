@@ -3,10 +3,10 @@
 ;;; eikonal-title: Spivak
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Spivak") :attributes (list :heading-level 1 :id "spivak"))
+(document
+  (block :heading (list "Spivak") :attributes (list :heading-level 1 :id "spivak"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
+  (link "03-流形上的微积分 英文版（Spivak）" "wiki:books/math/图灵数学-统计学丛书/03-流形上的微积分-英文版-spivak")
   :line
 )

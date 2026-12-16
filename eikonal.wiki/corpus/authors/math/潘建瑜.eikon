@@ -3,10 +3,10 @@
 ;;; eikonal-title: 潘建瑜
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "潘建瑜") :attributes (list :heading-level 1 :id "潘建瑜"))
+(document
+  (block :heading (list "潘建瑜") :attributes (list :heading-level 1 :id "潘建瑜"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
+  (link "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
   :line
 )

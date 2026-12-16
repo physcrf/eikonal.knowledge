@@ -3,18 +3,18 @@
 ;;; eikonal-title: 物理动理学（栗弗席兹，皮塔耶夫斯基）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "物理动理学（栗弗席兹，皮塔耶夫斯基）") :attributes (list :heading-level 1 :id "物理动理学-栗弗席兹-皮塔耶夫斯基"))
+(document
+  (block :heading (list "物理动理学（栗弗席兹，皮塔耶夫斯基）") :attributes (list :heading-level 1 :id "物理动理学-栗弗席兹-皮塔耶夫斯基"))
   "Topic: landau-lifshitz"
   "Pages: 434"
   "Size: 1139959 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/landau-lifshitz/朗道物理十卷-全-12册/物理动理学-栗弗席兹-皮塔耶夫斯基#p-1")
+  (link "Source" "wiki:sources/physics/landau-lifshitz/朗道物理十卷-全-12册/物理动理学-栗弗席兹-皮塔耶夫斯基#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/landau-lifshitz")
+  (link "Topic page" "wiki:topics/physics/landau-lifshitz")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "ТЕОРЕТИЧЕСКАЯ ФИЗИКА ТОМ X Е.М.ЛИФИШИ Л.П.ПИТАЕВСКИЙ ФИЗИЧЕСКАЯ КИНЕТИКА 理论物理学教程 第十卷 物理动力学（第二版）"
   :line
 )

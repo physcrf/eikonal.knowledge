@@ -3,18 +3,18 @@
 ;;; eikonal-title: Spin Glasses and Complexity（Stein, Newman）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Spin Glasses and Complexity（Stein, Newman）") :attributes (list :heading-level 1 :id "spin-glasses-and-complexity-stein-newman"))
+(document
+  (block :heading (list "Spin Glasses and Complexity（Stein, Newman）") :attributes (list :heading-level 1 :id "spin-glasses-and-complexity-stein-newman"))
   "Topic: spin"
   "Pages: 336"
   "Size: 606571 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/spin/spin-glasses-and-complexity-stein-newman#p-1")
+  (link "Source" "wiki:sources/physics/spin/spin-glasses-and-complexity-stein-newman#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/spin")
+  (link "Topic page" "wiki:topics/physics/spin")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Daniel L. Stein and Charles M. Newman<｜end▁of▁sentence｜> <--- Page Split ---> SPIN GLASSES AND COMPLEXITY<｜end▁of▁sentence｜> <--- Page Split ---> Editorial Advisory Board John H. Miller, Editor-in-Chief, Carnegie Mellon University"
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: 群在物理学中的应用（井竹君）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "群在物理学中的应用（井竹君）") :attributes (list :heading-level 1 :id "群在物理学中的应用-井竹君"))
+(document
+  (block :heading (list "群在物理学中的应用（井竹君）") :attributes (list :heading-level 1 :id "群在物理学中的应用-井竹君"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 1292800 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/群在物理学中的应用-井竹君#p-1")
+  (link "Source" "wiki:sources/math/physics/群在物理学中的应用-井竹君#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "井竹君" "wiki:authors/math/井竹君")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "井竹君" "wiki:authors/math/井竹君")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (link "Topic page" "wiki:topics/math/physics")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一章 群和群表示……1 | §1.1 群的定义和有限群的几个性质……1 | §1.2 子群和商群……4 | §1.3 同构群与同态群，核……11 | §1.4 群的矩阵表示与有关的定理……12 | §1.5 有关不可约表示的几个定理……16 | §1.6 不可约表示的特征标……25 | §1.7 规则表示……29 | §1.8 直接乘积……35 | §1.9 几种常见的群……38 | §1.10 晶体中对称操作的数学描述……41 | §1.11 晶体中的基本对称操作……46 | §1.12 32个点群……50 | §1.13 32个点群的特征标……70"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1.1 群的定义和有限群的几个性质……1 §1.2 子群和商群……4 §1.3 同构群与同态群，核……11 §1.4 群的矩阵表示与有关的定理……12 §1.5 有关不可约表示的几个定理……16 §1.6 不可约表示的特征标……25 §1.7 规则表示……29 §1.8 直接乘积……35 §1.9 几种常见的群……38 §1.10 晶体中对称操作的数学描述……41..."
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）") :attributes (list :heading-level 1 :id "mathematical-methods-for-physicists-arfken-weber-7th-ed"))
+(document
+  (block :heading (list "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）") :attributes (list :heading-level 1 :id "mathematical-methods-for-physicists-arfken-weber-7th-ed"))
   "Topic: physics"
   "Language: EN"
   "Level: 中级"
@@ -14,12 +14,12 @@
   "Publisher: Arfken"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed#p-1")
+  (link "Source" "wiki:sources/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Weber" "wiki:authors/math/weber")
-  (eikonal.hyperlink:hyperlink "Arfken" "wiki:authors/math/arfken")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Weber" "wiki:authors/math/weber")
+  (link "Arfken" "wiki:authors/math/arfken")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/physics")
+  (link "Topic page" "wiki:topics/math/physics")
   :line
 )

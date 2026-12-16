@@ -3,18 +3,18 @@
 ;;; eikonal-title: Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）") :attributes (list :heading-level 1 :id "introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng"))
+(document
+  (block :heading (list "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）") :attributes (list :heading-level 1 :id "introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng"))
   "Topic: dynamics"
   "Pages: 353"
   "Size: 811738 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng#p-1")
+  (link "Source" "wiki:sources/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
+  (link "Topic page" "wiki:topics/physics/dynamics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Introduction to Wave Scattering, Localization, and Mesoscopic Phenomena PING SHENG<｜end▁of▁sentence｜> <--- Page Split ---> Introduction to Wave Scattering, Localization, and Mesoscopic Phenomena<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

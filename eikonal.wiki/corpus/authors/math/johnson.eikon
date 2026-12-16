@@ -3,14 +3,14 @@
 ;;; eikonal-title: Johnson
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Johnson") :attributes (list :heading-level 1 :id "johnson"))
+(document
+  (block :heading (list "Johnson") :attributes (list :heading-level 1 :id "johnson"))
   "Books: 3"
   :line
-  (eikonal.hyperlink:hyperlink "Topics in Matrix Analysis（Horn & Johnson）" "wiki:books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson")
+  (link "Topics in Matrix Analysis（Horn & Johnson）" "wiki:books/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson")
   :line
-  (eikonal.hyperlink:hyperlink "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）" "wiki:books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed")
+  (link "Continuous Multivariate Distributions: Models and Applications, Volume 1（Kotz, Balakrishnan, Johnson，2nd ed）" "wiki:books/math/stochastic/continuous-multivariate-distributions-models-and-applications-volume-1-kotz-balakrishnan-johnson-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "实用多元统计分析（Johnson & Wichern，第6版）" "wiki:books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版")
+  (link "实用多元统计分析（Johnson & Wichern，第6版）" "wiki:books/math/图灵数学-统计学丛书/实用多元统计分析-johnson-wichern-第6版")
   :line
 )

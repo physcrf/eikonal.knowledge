@@ -3,12 +3,12 @@
 ;;; eikonal-title: Feller
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Feller") :attributes (list :heading-level 1 :id "feller"))
+(document
+  (block :heading (list "Feller") :attributes (list :heading-level 1 :id "feller"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
+  (link "05-概率论及其应用 第1卷（Feller，第3版）" "wiki:books/math/图灵数学-统计学丛书/05-概率论及其应用-第1卷-feller-第3版")
   :line
-  (eikonal.hyperlink:hyperlink "18-概率论及其应用 第2卷（Feller，第2版）" "wiki:books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版")
+  (link "18-概率论及其应用 第2卷（Feller，第2版）" "wiki:books/math/图灵数学-统计学丛书/18-概率论及其应用-第2卷-feller-第2版")
   :line
 )

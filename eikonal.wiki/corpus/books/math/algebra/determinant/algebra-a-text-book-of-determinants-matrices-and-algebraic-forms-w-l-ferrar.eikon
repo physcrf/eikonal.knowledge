@@ -3,8 +3,8 @@
 ;;; eikonal-title: Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）") :attributes (list :heading-level 1 :id "algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar"))
+(document
+  (block :heading (list "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）") :attributes (list :heading-level 1 :id "algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar"))
   "Topic: determinant/"
   "Language: EN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 446669 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar#p-1")
+  (link "Source" "wiki:sources/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/determinant")
+  (link "Topic page" "wiki:topics/math/determinant")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "## PART I | DETERMINANTS | PRELIMINARY NOTE: NUMBER, NUMBER FIELDS, AND MATRICES . . . . . . . . . . . . . . . . . . . . 1 | I. ELEMENTARY PROPERTIES OF DETERMINANTS . . . . . . . . . . . . . . . . . . . . 5 | II. THE MINORS OF A DETERMINANT . . . . . . . . . . . . . . . . . . . . 28 | III. THE PRODUCT OF TWO DETERMINANTS . . . . . . . . . . . . . . . . . . . . 41 | IV. JACOBI'S THEOREM AND ITS EX..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "\\[ \\Delta=\\left|\\begin{array}{cccc}{{{87}}}&{{{42}}}&{{{3}}}&{{{-1}}} \\\\{{{45}}}&{{{18}}}&{{{7}}}&{{{4}}} \\\\{{{50}}}&{{{17}}}&{{{3}}}&{{{-5}}} \\\\{{{91}}}&{{{9}}}&{{{6}}}&{{{0}}} \\\\\\end{array}\\right|. \\] The working that follows is an illustration of how one may deal with an isolated numerical determ..."
   :line
 )

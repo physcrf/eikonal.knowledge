@@ -3,12 +3,12 @@
 ;;; eikonal-title: 小平邦彦
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "小平邦彦") :attributes (list :heading-level 1 :id "小平邦彦"))
+(document
+  (block :heading (list "小平邦彦") :attributes (list :heading-level 1 :id "小平邦彦"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "20-微积分入门 I 一元微积分（小平邦彦，第1版）" "wiki:books/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版")
+  (link "20-微积分入门 I 一元微积分（小平邦彦，第1版）" "wiki:books/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "21-微积分入门 II 多元微积分（小平邦彦）" "wiki:books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦")
+  (link "21-微积分入门 II 多元微积分（小平邦彦）" "wiki:books/math/图灵数学-统计学丛书/21-微积分入门-ii-多元微积分-小平邦彦")
   :line
 )

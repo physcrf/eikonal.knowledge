@@ -3,24 +3,24 @@
 ;;; eikonal-title: determinant/
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "determinant/") :attributes (list :heading-level 1 :id "determinant"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "determinant/") :attributes (list :heading-level 1 :id "determinant"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/determinant")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/determinant")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "A Treatise on the Theory of Determinants（Thomas Muir）" "wiki:books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "A Treatise on the Theory of Determinants（Thomas Muir）" "wiki:books/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir")
   :line
-  (eikonal.hyperlink:hyperlink "Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）" "wiki:books/math/algebra/determinant/advanced-combinatorics-the-art-of-finite-and-infinite-expansions-louis-comtet")
+  (link "Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）" "wiki:books/math/algebra/determinant/advanced-combinatorics-the-art-of-finite-and-infinite-expansions-louis-comtet")
   :line
-  (eikonal.hyperlink:hyperlink "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）" "wiki:books/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar")
+  (link "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）" "wiki:books/math/algebra/determinant/algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar")
   :line
-  (eikonal.hyperlink:hyperlink "Permanents（Henryk Minc）" "wiki:books/math/algebra/determinant/permanents-henryk-minc")
+  (link "Permanents（Henryk Minc）" "wiki:books/math/algebra/determinant/permanents-henryk-minc")
   :line
 )

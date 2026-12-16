@@ -3,8 +3,8 @@
 ;;; eikonal-title: Topics in Matrix Analysis（Horn & Johnson）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Topics in Matrix Analysis（Horn & Johnson）") :attributes (list :heading-level 1 :id "topics-in-matrix-analysis-horn-johnson"))
+(document
+  (block :heading (list "Topics in Matrix Analysis（Horn & Johnson）") :attributes (list :heading-level 1 :id "topics-in-matrix-analysis-horn-johnson"))
   "Topic: matrix/"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Tokyo"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson#p-1")
+  (link "Source" "wiki:sources/math/algebra/matrix/topics-in-matrix-analysis-horn-johnson#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Johnson" "wiki:authors/math/johnson")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Johnson" "wiki:authors/math/johnson")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/matrix")
+  (link "Topic page" "wiki:topics/math/matrix")
   :line
 )

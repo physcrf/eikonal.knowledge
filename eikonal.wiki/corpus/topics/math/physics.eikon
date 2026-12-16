@@ -3,56 +3,56 @@
 ;;; eikonal-title: physics
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/physics")
+(document
+  (block :heading (list "physics") :attributes (list :heading-level 1 :id "physics"))
+  (link "Concept page" "wiki:concepts/math/physics")
   :line
   "Books: 23"
   :line
-  (eikonal.hyperlink:hyperlink "Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）" "wiki:books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al")
+  (link "Applied Mathematics Data Compression, Spectral Methods, Fourier Analysis, Wavelets（Volume 2）（G. Beylkin et al.）" "wiki:books/math/physics/applied-mathematics-data-compression-spectral-methods-fourier-analysis-wavelets-volume-2-g-beylkin-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
+  (link "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" "wiki:books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1")
+  (link "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" "wiki:books/math/physics/chebyshev-polynomials-theodore-j-rivlin-vol-1")
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev and Fourier Spectral Methods（John P. Boyd）" "wiki:books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd")
+  (link "Chebyshev and Fourier Spectral Methods（John P. Boyd）" "wiki:books/math/physics/chebyshev-and-fourier-spectral-methods-john-p-boyd")
   :line
-  (eikonal.hyperlink:hyperlink "Hilbert Transforms（Frederick W. King，Volume 1）" "wiki:books/math/physics/hilbert-transforms-frederick-w-king-volume-1")
+  (link "Hilbert Transforms（Frederick W. King，Volume 1）" "wiki:books/math/physics/hilbert-transforms-frederick-w-king-volume-1")
   :line
-  (eikonal.hyperlink:hyperlink "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" "wiki:books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al")
+  (link "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" "wiki:books/math/physics/hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed")
+  (link "Mathematical Methods for Physicists（Arfken & Weber，7th Ed.）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken-weber-7th-ed")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Methods for Physicists（Arfken）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken")
+  (link "Mathematical Methods for Physicists（Arfken）" "wiki:books/math/physics/mathematical-methods-for-physicists-arfken")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）" "wiki:books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed")
+  (link "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）" "wiki:books/math/physics/mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）" "wiki:books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert")
+  (link "Methods of Mathematical Physics（Vol. 2）（Courant & Hilbert）" "wiki:books/math/physics/methods-of-mathematical-physics-vol-2-courant-hilbert")
   :line
-  (eikonal.hyperlink:hyperlink "Notes on Dynamical Systems（Moser & Zehnder）" "wiki:books/math/physics/notes-on-dynamical-systems-moser-zehnder")
+  (link "Notes on Dynamical Systems（Moser & Zehnder）" "wiki:books/math/physics/notes-on-dynamical-systems-moser-zehnder")
   :line
-  (eikonal.hyperlink:hyperlink "Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）" "wiki:books/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein")
+  (link "Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）" "wiki:books/math/physics/oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein")
   :line
-  (eikonal.hyperlink:hyperlink "Singular Integral Equations（Muskhelishvili）" "wiki:books/math/physics/singular-integral-equations-muskhelishvili")
+  (link "Singular Integral Equations（Muskhelishvili）" "wiki:books/math/physics/singular-integral-equations-muskhelishvili")
   :line
-  (eikonal.hyperlink:hyperlink "Solving Transcendental Equations（John P. Boyd）" "wiki:books/math/physics/solving-transcendental-equations-john-p-boyd")
+  (link "Solving Transcendental Equations（John P. Boyd）" "wiki:books/math/physics/solving-transcendental-equations-john-p-boyd")
   :line
-  (eikonal.hyperlink:hyperlink "Topics in Polynomials（G. V. Milovanović et al.）" "wiki:books/math/physics/topics-in-polynomials-g-v-milovanović-et-al")
+  (link "Topics in Polynomials（G. V. Milovanović et al.）" "wiki:books/math/physics/topics-in-polynomials-g-v-milovanović-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
+  (link "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）" "wiki:books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction")
+  (link "微分方程、动力系统与混沌导论（Dynamical Systems An Introduction）" "wiki:books/math/physics/微分方程-动力系统与混沌导论-dynamical-systems-an-introduction")
   :line
-  (eikonal.hyperlink:hyperlink "数学物理方法（梁昆淼）" "wiki:books/math/physics/数学物理方法-梁昆淼")
+  (link "数学物理方法（梁昆淼）" "wiki:books/math/physics/数学物理方法-梁昆淼")
   :line
-  (eikonal.hyperlink:hyperlink "数学物理方法（梁昆淼，第1版）" "wiki:books/math/physics/数学物理方法-梁昆淼-第1版")
+  (link "数学物理方法（梁昆淼，第1版）" "wiki:books/math/physics/数学物理方法-梁昆淼-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "经典力学的数学方法（阿诺尔德，第4版）" "wiki:books/math/physics/经典力学的数学方法-阿诺尔德-第4版")
+  (link "经典力学的数学方法（阿诺尔德，第4版）" "wiki:books/math/physics/经典力学的数学方法-阿诺尔德-第4版")
   :line
-  (eikonal.hyperlink:hyperlink "群在物理学中的应用（井竹君）" "wiki:books/math/physics/群在物理学中的应用-井竹君")
+  (link "群在物理学中的应用（井竹君）" "wiki:books/math/physics/群在物理学中的应用-井竹君")
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
+  (link "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第二卷（施尔尼科夫）" "wiki:books/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫")
+  (link "非线性动力学定性理论方法 第二卷（施尔尼科夫）" "wiki:books/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫")
   :line
 )

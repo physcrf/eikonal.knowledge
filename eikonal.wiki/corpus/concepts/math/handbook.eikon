@@ -3,28 +3,28 @@
 ;;; eikonal-title: handbook
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "handbook") :attributes (list :heading-level 1 :id "handbook"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "handbook") :attributes (list :heading-level 1 :id "handbook"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/handbook")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）" "wiki:books/math/handbook/handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）" "wiki:books/math/handbook/handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun")
   :line
-  (eikonal.hyperlink:hyperlink "Matrix Cookbook（The Matrix Cookbook）" "wiki:books/math/handbook/matrix-cookbook-the-matrix-cookbook")
+  (link "Matrix Cookbook（The Matrix Cookbook）" "wiki:books/math/handbook/matrix-cookbook-the-matrix-cookbook")
   :line
-  (eikonal.hyperlink:hyperlink "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）" "wiki:books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik")
+  (link "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）" "wiki:books/math/handbook/table-of-integrals-series-and-products-gradshteyn-ryzhik")
   :line
-  (eikonal.hyperlink:hyperlink "Volume 1（Harry Bateman Lale Professor of Mathematics）" "wiki:books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics")
+  (link "Volume 1（Harry Bateman Lale Professor of Mathematics）" "wiki:books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics")
   :line
-  (eikonal.hyperlink:hyperlink "Volume 2（Harry Bateman Late Professor of Mathematics）" "wiki:books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics")
+  (link "Volume 2（Harry Bateman Late Professor of Mathematics）" "wiki:books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics")
   :line
-  (eikonal.hyperlink:hyperlink "Weber Equation（Hermite in）" "wiki:books/math/handbook/weber-equation-hermite-in")
+  (link "Weber Equation（Hermite in）" "wiki:books/math/handbook/weber-equation-hermite-in")
   :line
 )

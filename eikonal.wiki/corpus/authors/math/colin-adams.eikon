@@ -3,10 +3,10 @@
 ;;; eikonal-title: Colin Adams
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Colin Adams") :attributes (list :heading-level 1 :id "colin-adams"))
+(document
+  (block :heading (list "Colin Adams") :attributes (list :heading-level 1 :id "colin-adams"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski")
+  (link "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）" "wiki:books/math/图灵数学-统计学丛书/49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski")
   :line
 )

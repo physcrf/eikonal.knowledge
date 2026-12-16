@@ -3,10 +3,10 @@
 ;;; eikonal-title: Yinyu Ye
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Yinyu Ye") :attributes (list :heading-level 1 :id "yinyu-ye"))
+(document
+  (block :heading (list "Yinyu Ye") :attributes (list :heading-level 1 :id "yinyu-ye"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" "wiki:books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228")
+  (link "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" "wiki:books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228")
   :line
 )

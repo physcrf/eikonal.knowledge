@@ -3,8 +3,8 @@
 ;;; eikonal-title: V. I. Smirnov
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "V. I. Smirnov") :attributes (list :heading-level 1 :id "v-i-smirnov"))
+(document
+  (block :heading (list "V. I. Smirnov") :attributes (list :heading-level 1 :id "v-i-smirnov"))
   "Books: 0"
   :line
 )

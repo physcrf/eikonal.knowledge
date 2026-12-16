@@ -3,18 +3,18 @@
 ;;; eikonal-title: Open Quantum Systems and Feynman Integrals（Exner）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Open Quantum Systems and Feynman Integrals（Exner）") :attributes (list :heading-level 1 :id "open-quantum-systems-and-feynman-integrals-exner"))
+(document
+  (block :heading (list "Open Quantum Systems and Feynman Integrals（Exner）") :attributes (list :heading-level 1 :id "open-quantum-systems-and-feynman-integrals-exner"))
   "Topic: path integral"
   "Pages: 374"
   "Size: 1178169 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner#p-1")
+  (link "Source" "wiki:sources/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/path-integral")
+  (link "Topic page" "wiki:topics/physics/path-integral")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Quantum Systems and Feynman Integrals by Pavel Exner D. Reidel Publishing Company / Dordrecht / Boston / Lancaster Fundamental Theories of Physics<｜end▁of▁sentence｜> <--- Page Split ---> Open Quantum Systems and Feynman Integrals<｜end▁of▁sentence｜>"
   :line
 )

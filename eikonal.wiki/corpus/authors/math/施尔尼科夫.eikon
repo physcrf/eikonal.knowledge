@@ -3,12 +3,12 @@
 ;;; eikonal-title: 施尔尼科夫
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "施尔尼科夫") :attributes (list :heading-level 1 :id "施尔尼科夫"))
+(document
+  (block :heading (list "施尔尼科夫") :attributes (list :heading-level 1 :id "施尔尼科夫"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
+  (link "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）" "wiki:books/math/physics/非线性动力学定性理论方法-第一卷-施尔尼科夫-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "非线性动力学定性理论方法 第二卷（施尔尼科夫）" "wiki:books/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫")
+  (link "非线性动力学定性理论方法 第二卷（施尔尼科夫）" "wiki:books/math/physics/非线性动力学定性理论方法-第二卷-施尔尼科夫")
   :line
 )

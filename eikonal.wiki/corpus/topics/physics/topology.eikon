@@ -3,14 +3,14 @@
 ;;; eikonal-title: topology
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "topology") :attributes (list :heading-level 1 :id "topology"))
+(document
+  (block :heading (list "topology") :attributes (list :heading-level 1 :id "topology"))
   "Topological quantum numbers"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/physics/topology")
+  (link "Concept page" "wiki:concepts/physics/topology")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Topological Quantum Numbers（Thouless）" "wiki:books/physics/topology/introduction-to-topological-quantum-numbers-thouless")
+  (link "Introduction to Topological Quantum Numbers（Thouless）" "wiki:books/physics/topology/introduction-to-topological-quantum-numbers-thouless")
   :line
 )

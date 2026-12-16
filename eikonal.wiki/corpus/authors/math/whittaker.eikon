@@ -3,10 +3,10 @@
 ;;; eikonal-title: Whittaker
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Whittaker") :attributes (list :heading-level 1 :id "whittaker"))
+(document
+  (block :heading (list "Whittaker") :attributes (list :heading-level 1 :id "whittaker"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "A Course of Modern Analysis（Whittaker & Watson）" "wiki:books/math/calculus/a-course-of-modern-analysis-whittaker-watson")
+  (link "A Course of Modern Analysis（Whittaker & Watson）" "wiki:books/math/calculus/a-course-of-modern-analysis-whittaker-watson")
   :line
 )

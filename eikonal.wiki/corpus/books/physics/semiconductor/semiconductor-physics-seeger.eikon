@@ -3,18 +3,18 @@
 ;;; eikonal-title: Semiconductor Physics（Seeger）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Semiconductor Physics（Seeger）") :attributes (list :heading-level 1 :id "semiconductor-physics-seeger"))
+(document
+  (block :heading (list "Semiconductor Physics（Seeger）") :attributes (list :heading-level 1 :id "semiconductor-physics-seeger"))
   "Topic: semiconductor"
   "Pages: 161"
   "Size: 354160 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/semiconductor/semiconductor-physics-seeger#p-1")
+  (link "Source" "wiki:sources/physics/semiconductor/semiconductor-physics-seeger#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/semiconductor")
+  (link "Topic page" "wiki:topics/physics/semiconductor")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Prof. Dr. Ansgar Jüngel Institut für Mathematik Johannes Gutenberg-Universität Mainz Winter 2004 Preliminary Lectures Notes (Feb. 2005) 1 Introduction 3 2 Basic Semiconductor Physics 8 2.1 Semiconductor crystals 8"
   :line
 )

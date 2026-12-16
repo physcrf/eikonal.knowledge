@@ -3,14 +3,14 @@
 ;;; eikonal-title: 单纯形法
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "单纯形法") :attributes (list :heading-level 1 :id "单纯形法"))
+(document
+  (block :heading (list "单纯形法") :attributes (list :heading-level 1 :id "单纯形法"))
   "Linear and Nonlinear Programming（Da; Nonlinear Programming Theory and Al"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/单纯形法")
+  (link "Concept page" "wiki:concepts/math/单纯形法")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
+  (link "28-运筹学导论 高级篇（第8版）" "wiki:books/math/图灵数学-统计学丛书/28-运筹学导论-高级篇-第8版")
   :line
 )

@@ -3,8 +3,8 @@
 ;;; eikonal-title: 45-数学分析八讲（辛钦）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "45-数学分析八讲（辛钦）") :attributes (list :heading-level 1 :id "45-数学分析八讲-辛钦"))
+(document
+  (block :heading (list "45-数学分析八讲（辛钦）") :attributes (list :heading-level 1 :id "45-数学分析八讲-辛钦"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 中级"
@@ -13,11 +13,11 @@
   "Size: 480256 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/45-数学分析八讲-辛钦#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/45-数学分析八讲-辛钦#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第一讲 连续统 …… 1 | 1.1 为什么数学分析必须从研究连续统开始？ …… 1 | 1.2 为什么没有建立完整的实数理论是不能研究连续统的？ …… 2 | 1.3 无理数的构造 …… 5 | 1.4 连续统理论 …… 7 | 1.5 基本引理 …… 10 | 第二讲 极限 …… 15 | 2.1 什么是极限？ …… 15 | 2.2 趋于极限的各种类型 …… 16 | 2.3 常量的极限 …… 19 | 2.4 无穷小和无穷大 …… 19 | 2.5 柯西准则 …… 21 | 2.6 关于基本定理的注记 …… 22 | 2.7 部分极限、上极限和下极限 …… 23 | 2.8 多元函数的极限 …… 28"
   :line
 )

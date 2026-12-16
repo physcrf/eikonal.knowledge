@@ -3,20 +3,20 @@
 ;;; eikonal-title: 图论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "图论") :attributes (list :heading-level 1 :id "图论"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "图论") :attributes (list :heading-level 1 :id "图论"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Mathematical Analysis I（Zorich）.md; 泛函分析（Haim Brezis）.md"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "第1章 图论入门……3 1.3 边计数……19 1.4 可平面图……25 1.5 小结及参考文献……35 第2章 覆盖回路和图着色……40 2.1 欧拉圈……40 2.2 哈密顿回路……46 2.3 图着色……55 2.4 着色定理……62 2.5 小结及参考文献……69..."
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图论")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/图论")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "13-图论导引（Ping Zhang）" "wiki:books/math/图灵数学-统计学丛书/13-图论导引-ping-zhang")
   :line
-  (eikonal.hyperlink:hyperlink "32-应用组合数学（Tucker，第5版）" "wiki:books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版")
+  (link "32-应用组合数学（Tucker，第5版）" "wiki:books/math/图灵数学-统计学丛书/32-应用组合数学-tucker-第5版")
   :line
 )

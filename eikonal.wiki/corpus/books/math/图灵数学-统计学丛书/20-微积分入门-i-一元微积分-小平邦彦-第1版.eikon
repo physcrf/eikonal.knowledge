@@ -3,8 +3,8 @@
 ;;; eikonal-title: 20-微积分入门 I 一元微积分（小平邦彦，第1版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "20-微积分入门 I 一元微积分（小平邦彦，第1版）") :attributes (list :heading-level 1 :id "20-微积分入门-i-一元微积分-小平邦彦-第1版"))
+(document
+  (block :heading (list "20-微积分入门 I 一元微积分（小平邦彦，第1版）") :attributes (list :heading-level 1 :id "20-微积分入门-i-一元微积分-小平邦彦-第1版"))
   "Topic: 图灵数学·统计学丛书"
   "Language: CN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 512614 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/20-微积分入门-i-一元微积分-小平邦彦-第1版#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "小平邦彦" "wiki:authors/math/小平邦彦")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "小平邦彦" "wiki:authors/math/小平邦彦")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 实数.....1 | 1.1 序.....1 | 1.2 实数.....6 | 1.3 实数的加法与减法.....12 | 1.4 数列的极限,实数的乘法、除法.....16 | 1.5 实数的性质.....27 | 1.6 平面上点的集合.....43 | 习题.....60 | 第2章 函数.....61 | 2.1 函数.....61 | 2.2 连续函数.....65 | 2.3 指数函数和对数函数.....72 | 2.4 三角函数.....77 | 习题.....88"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "1.1 序.....1 1.2 实数.....6 1.3 实数的加法与减法.....12 1.4 数列的极限,实数的乘法、除法.....16 1.5 实数的性质.....27 1.6 平面上点的集合.....43 第2章 函数.....61 2.1 函数.....61 2.2 连续函数.....65 2.3 指数函数和对数函数.....72..."
   :line
 )

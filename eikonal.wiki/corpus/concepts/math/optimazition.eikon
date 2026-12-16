@@ -3,24 +3,24 @@
 ;;; eikonal-title: optimazition
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "optimazition") :attributes (list :heading-level 1 :id "optimazition"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "optimazition") :attributes (list :heading-level 1 :id "optimazition"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/optimazition")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/optimazition")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" "wiki:books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" "wiki:books/math/optimazition/linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228")
   :line
-  (eikonal.hyperlink:hyperlink "Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）" "wiki:books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al")
+  (link "Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）" "wiki:books/math/optimazition/nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）" "wiki:books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13")
+  (link "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）" "wiki:books/math/optimazition/padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13")
   :line
-  (eikonal.hyperlink:hyperlink "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）" "wiki:books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui")
+  (link "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）" "wiki:books/math/optimazition/robust-optimization-aharon-ben-tal-laurent-el-ghaoui")
   :line
 )

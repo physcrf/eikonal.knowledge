@@ -3,18 +3,18 @@
 ;;; eikonal-title: 张量分析（黄克智）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "张量分析（黄克智）") :attributes (list :heading-level 1 :id "张量分析-黄克智"))
+(document
+  (block :heading (list "张量分析（黄克智）") :attributes (list :heading-level 1 :id "张量分析-黄克智"))
   "Topic: mathematical-methods"
   "Pages: 300"
   "Size: 875512 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/mathematical-methods/张量分析-黄克智#p-1")
+  (link "Source" "wiki:sources/physics/mathematical-methods/张量分析-黄克智#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/mathematical-methods")
+  (link "Topic page" "wiki:topics/physics/mathematical-methods")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第 2 版 TENSOR ANALYSIS 黄克智 薛明德 陆明万 编著 清华大学出版社 北 京<｜end▁of▁sentence｜> <--- Page Split --->"
   :line
 )

@@ -3,20 +3,20 @@
 ;;; eikonal-title: 特征值
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "特征值") :attributes (list :heading-level 1 :id "特征值"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "特征值") :attributes (list :heading-level 1 :id "特征值"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Linear Differential Equations with ; 微分方程、动力系统与混沌导论（Dynamical Systems An"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "（待补充）"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/特征值")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/特征值")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
   :line
-  (eikonal.hyperlink:hyperlink "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
+  (link "19-微分方程、动力系统与混沌导论（Stephen Smale，第2版）" "wiki:books/math/图灵数学-统计学丛书/19-微分方程-动力系统与混沌导论-stephen-smale-第2版")
   :line
 )

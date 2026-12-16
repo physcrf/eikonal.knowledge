@@ -3,11 +3,11 @@
 ;;; eikonal-title: 弹性力学
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "弹性力学") :attributes (list :heading-level 1 :id "弹性力学"))
+(document
+  (block :heading (list "弹性力学") :attributes (list :heading-level 1 :id "弹性力学"))
   "Hilbert Transforms（Frederick W. Kin; 第一卷 第二分册（R.柯朗 F.约翰）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/弹性力学")
+  (link "Concept page" "wiki:concepts/math/弹性力学")
   :line
   "Books: 0"
   :line

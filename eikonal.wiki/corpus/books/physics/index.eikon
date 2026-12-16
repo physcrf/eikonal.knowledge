@@ -3,292 +3,292 @@
 ;;; eikonal-title: physics books
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "physics books") :attributes (list :heading-level 1 :id "index"))
+(document
+  (block :heading (list "physics books") :attributes (list :heading-level 1 :id "index"))
   "Total: 142"
   :line
-  (eikonal.hyperlink:hyperlink "分子模拟的理论与实践（陈正隆）" "wiki:books/physics/computation/分子模拟的理论与实践-陈正隆")
+  (link "分子模拟的理论与实践（陈正隆）" "wiki:books/physics/computation/分子模拟的理论与实践-陈正隆")
   :line
-  (eikonal.hyperlink:hyperlink "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）" "wiki:books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton")
+  (link "Extending and Modifying LAMMPS（Mubin, Li, Plimpton）" "wiki:books/physics/computation/extending-and-modifying-lammps-mubin-li-plimpton")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）" "wiki:books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul")
+  (link "Introduction to the Theory of Disordered Systems（Lifshits, Gredeskul）" "wiki:books/physics/disordered-systems/introduction-to-the-theory-of-disordered-systems-lifshits-gredeskul")
   :line
-  (eikonal.hyperlink:hyperlink "Electron Transport in Mesoscopic Systems（Datta）" "wiki:books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta")
+  (link "Electron Transport in Mesoscopic Systems（Datta）" "wiki:books/physics/dynamics/electron-transport-in-mesoscopic-systems-datta")
   :line
-  (eikonal.hyperlink:hyperlink "Semiclassical Dynamics and Relaxation（Crothers）" "wiki:books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers")
+  (link "Semiclassical Dynamics and Relaxation（Crothers）" "wiki:books/physics/dynamics/semiclassical-dynamics-and-relaxation-crothers")
   :line
-  (eikonal.hyperlink:hyperlink "Near-Equilibrium Transport（Jeong, Lundstrom）" "wiki:books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom")
+  (link "Near-Equilibrium Transport（Jeong, Lundstrom）" "wiki:books/physics/dynamics/near-equilibrium-transport-jeong-lundstrom")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Transport at Nanoscale（Ryndyk）" "wiki:books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk")
+  (link "Theory of Quantum Transport at Nanoscale（Ryndyk）" "wiki:books/physics/dynamics/theory-of-quantum-transport-at-nanoscale-ryndyk")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）" "wiki:books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng")
+  (link "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）" "wiki:books/physics/dynamics/introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
+  (link "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" "wiki:books/physics/dynamics/quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho")
   :line
-  (eikonal.hyperlink:hyperlink "Entropy in Dynamical Systems（Downarowicz）" "wiki:books/physics/dynamics/entropy-in-dynamical-systems-downarowicz")
+  (link "Entropy in Dynamical Systems（Downarowicz）" "wiki:books/physics/dynamics/entropy-in-dynamical-systems-downarowicz")
   :line
-  (eikonal.hyperlink:hyperlink "Transport in Multilayered Nanostructures（Freericks）" "wiki:books/physics/dynamics/transport-in-multilayered-nanostructures-freericks")
+  (link "Transport in Multilayered Nanostructures（Freericks）" "wiki:books/physics/dynamics/transport-in-multilayered-nanostructures-freericks")
   :line
-  (eikonal.hyperlink:hyperlink "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）" "wiki:books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn")
+  (link "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）" "wiki:books/physics/dynamics/charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn")
   :line
-  (eikonal.hyperlink:hyperlink "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
+  (link "Nonequilibrium Many-Body Theory of Quantum Systems（Stefanucci, van Leeuwen）" "wiki:books/physics/dynamics/nonequilibrium-many-body-theory-of-quantum-systems-stefanucci-van-leeuwen")
   :line
-  (eikonal.hyperlink:hyperlink "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）" "wiki:books/physics/dynamics/mesoscopic-quantum-physics-akkermans-montambaux-et-al")
+  (link "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）" "wiki:books/physics/dynamics/mesoscopic-quantum-physics-akkermans-montambaux-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/dynamics/spin-dynamics-levitt")
   :line
-  (eikonal.hyperlink:hyperlink "力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/力学-朗道-栗弗席兹")
+  (link "力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/力学-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
+  (link "Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Elasticity（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz")
+  (link "Theory of Elasticity（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/theory-of-elasticity-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "弹性理论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/弹性理论-朗道-栗弗席兹")
+  (link "弹性理论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/弹性理论-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "连续介质电动力学 下册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹")
+  (link "连续介质电动力学 下册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-下册-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "连续介质电动力学 上册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-上册-朗道-栗弗席兹")
+  (link "连续介质电动力学 上册（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/连续介质电动力学-上册-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "The Classical Theory of Fields（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz")
+  (link "The Classical Theory of Fields（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/the-classical-theory-of-fields-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基")
+  (link "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-栗弗席兹-皮塔耶夫斯基")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics Part 2（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-2-lifshitz-pitaevskii")
+  (link "Statistical Physics Part 2（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-2-lifshitz-pitaevskii")
   :line
-  (eikonal.hyperlink:hyperlink "量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基")
+  (link "量子电动力学（别列斯捷茨基，栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子电动力学-别列斯捷茨基-栗弗席兹-皮塔耶夫斯基")
   :line
-  (eikonal.hyperlink:hyperlink "物理动理学（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/物理动理学-栗弗席兹-皮塔耶夫斯基")
+  (link "物理动理学（栗弗席兹，皮塔耶夫斯基）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/物理动理学-栗弗席兹-皮塔耶夫斯基")
   :line
-  (eikonal.hyperlink:hyperlink "Physical Kinetics（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/physical-kinetics-lifshitz-pitaevskii")
+  (link "Physical Kinetics（Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/physical-kinetics-lifshitz-pitaevskii")
   :line
-  (eikonal.hyperlink:hyperlink "场论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/场论-朗道-栗弗席兹")
+  (link "场论（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/场论-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
+  (link "Electrodynamics of Continuous Media（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/electrodynamics-of-continuous-media-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "统计物理学Ⅰ（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/统计物理学-朗道-栗弗席兹")
+  (link "统计物理学Ⅰ（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/统计物理学-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "统计物理学Ⅰ（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-朗道-栗弗席兹")
+  (link "统计物理学Ⅰ（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/统计物理学-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "Fluid Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz")
+  (link "Fluid Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/fluid-mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics Part 1（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-1-landau-lifshitz")
+  (link "Statistical Physics Part 1（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/statistical-physics-part-1-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子力学-朗道-栗弗席兹")
+  (link "量子力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/量子力学-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "流体动力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/流体动力学-朗道-栗弗席兹")
+  (link "流体动力学（朗道，栗弗席兹）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/流体动力学-朗道-栗弗席兹")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/quantum-electrodynamics-berestetskii-lifshitz-pitaevskii")
+  (link "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）" "wiki:books/physics/landau-lifshitz/quantum-electrodynamics-berestetskii-lifshitz-pitaevskii")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz")
+  (link "Quantum Mechanics（Landau, Lifshitz）" "wiki:books/physics/landau-lifshitz/quantum-mechanics-landau-lifshitz")
   :line
-  (eikonal.hyperlink:hyperlink "朗道理论物理学教程 十卷本全集（英文版）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/朗道理论物理学教程-十卷本全集-英文版")
+  (link "朗道理论物理学教程 十卷本全集（英文版）" "wiki:books/physics/landau-lifshitz/朗道物理十卷-全-12册/朗道理论物理学教程-十卷本全集-英文版")
   :line
-  (eikonal.hyperlink:hyperlink "Potential Scattering in Atomic Physics（Burke）" "wiki:books/physics/many-body/potential-scattering-in-atomic-physics-burke")
+  (link "Potential Scattering in Atomic Physics（Burke）" "wiki:books/physics/many-body/potential-scattering-in-atomic-physics-burke")
   :line
-  (eikonal.hyperlink:hyperlink "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
+  (link "Fermi Surface Effects（Kondo, Springford）" "wiki:books/physics/many-body/fermi-surface-effects-kondo-springford")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Liquids Vol II（Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres")
+  (link "Theory of Quantum Liquids Vol II（Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-ii-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
+  (link "Advanced Statistical Mechanics（Wang）" "wiki:books/physics/many-body/advanced-statistical-mechanics-wang")
   :line
-  (eikonal.hyperlink:hyperlink "The Method of Second Quantization（Berezin）" "wiki:books/physics/many-body/the-method-of-second-quantization-berezin")
+  (link "The Method of Second Quantization（Berezin）" "wiki:books/physics/many-body/the-method-of-second-quantization-berezin")
   :line
-  (eikonal.hyperlink:hyperlink "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
+  (link "Mathematical Statistical Mechanics（Thompson）" "wiki:books/physics/many-body/mathematical-statistical-mechanics-thompson")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
+  (link "Statistical Physics II（Kubo, Toda, Hashitsume）" "wiki:books/physics/many-body/statistical-physics-ii-kubo-toda-hashitsume")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
+  (link "Quantum Thermodynamics（Gemmer, Michel, Mahler）" "wiki:books/physics/many-body/quantum-thermodynamics-gemmer-michel-mahler")
   :line
-  (eikonal.hyperlink:hyperlink "A Course in Quantum Many-Body Theory（Fabrizio）" "wiki:books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio")
+  (link "A Course in Quantum Many-Body Theory（Fabrizio）" "wiki:books/physics/many-body/a-course-in-quantum-many-body-theory-fabrizio")
   :line
-  (eikonal.hyperlink:hyperlink "Symmetry of Many-Electron Systems（Kaplan）" "wiki:books/physics/many-body/symmetry-of-many-electron-systems-kaplan")
+  (link "Symmetry of Many-Electron Systems（Kaplan）" "wiki:books/physics/many-body/symmetry-of-many-electron-systems-kaplan")
   :line
-  (eikonal.hyperlink:hyperlink "Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）" "wiki:books/physics/many-body/methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski")
+  (link "Methods of Quantum Field Theory in Statistical Physics（Abrikosov, Gorkov, Dzyaloshinski）" "wiki:books/physics/many-body/methods-of-quantum-field-theory-in-statistical-physics-abrikosov-gorkov-dzyaloshinski")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Quantum Liquids Vol I（Pines, Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-i-pines-nozieres")
+  (link "Theory of Quantum Liquids Vol I（Pines, Nozieres）" "wiki:books/physics/many-body/theory-of-quantum-liquids-vol-i-pines-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Theory of Interacting Fermi Systems（Nozieres）" "wiki:books/physics/many-body/theory-of-interacting-fermi-systems-nozieres")
+  (link "Theory of Interacting Fermi Systems（Nozieres）" "wiki:books/physics/many-body/theory-of-interacting-fermi-systems-nozieres")
   :line
-  (eikonal.hyperlink:hyperlink "Condensed Matter Theories Vol 3（Parisi, Tosi）" "wiki:books/physics/many-body/condensed-matter-theories-vol-3-parisi-tosi")
+  (link "Condensed Matter Theories Vol 3（Parisi, Tosi）" "wiki:books/physics/many-body/condensed-matter-theories-vol-3-parisi-tosi")
   :line
-  (eikonal.hyperlink:hyperlink "Strongly Correlated Systems（Avella, Mancini）" "wiki:books/physics/many-body/strongly-correlated-systems-avella-mancini")
+  (link "Strongly Correlated Systems（Avella, Mancini）" "wiki:books/physics/many-body/strongly-correlated-systems-avella-mancini")
   :line
-  (eikonal.hyperlink:hyperlink "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）" "wiki:books/physics/many-body/many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg")
+  (link "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）" "wiki:books/physics/many-body/many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg")
   :line
-  (eikonal.hyperlink:hyperlink "Principles of the Theory of Solids（Ziman）" "wiki:books/physics/many-body/principles-of-the-theory-of-solids-ziman")
+  (link "Principles of the Theory of Solids（Ziman）" "wiki:books/physics/many-body/principles-of-the-theory-of-solids-ziman")
   :line
-  (eikonal.hyperlink:hyperlink "Fractional Statistics and Anyon Superconductivity（Wilczek）" "wiki:books/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek")
+  (link "Fractional Statistics and Anyon Superconductivity（Wilczek）" "wiki:books/physics/many-body/fractional-statistics-and-anyon-superconductivity-wilczek")
   :line
-  (eikonal.hyperlink:hyperlink "Qualitative Methods in Quantum Theory（Migdal, Leggett）" "wiki:books/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett")
+  (link "Qualitative Methods in Quantum Theory（Migdal, Leggett）" "wiki:books/physics/many-body/qualitative-methods-in-quantum-theory-migdal-leggett")
   :line
-  (eikonal.hyperlink:hyperlink "The Kondo Problem to Heavy Fermions（Hewson）" "wiki:books/physics/many-body/the-kondo-problem-to-heavy-fermions-hewson")
+  (link "The Kondo Problem to Heavy Fermions（Hewson）" "wiki:books/physics/many-body/the-kondo-problem-to-heavy-fermions-hewson")
   :line
-  (eikonal.hyperlink:hyperlink "固体物理导论（Kittel）" "wiki:books/physics/many-body/固体物理导论-kittel")
+  (link "固体物理导论（Kittel）" "wiki:books/physics/many-body/固体物理导论-kittel")
   :line
-  (eikonal.hyperlink:hyperlink "Green Functions in Quantum Physics（Economou）" "wiki:books/physics/many-body/green-functions-in-quantum-physics-economou")
+  (link "Green Functions in Quantum Physics（Economou）" "wiki:books/physics/many-body/green-functions-in-quantum-physics-economou")
   :line
-  (eikonal.hyperlink:hyperlink "Strongly Correlated Systems（Fazekas）" "wiki:books/physics/many-body/strongly-correlated-systems-fazekas")
+  (link "Strongly Correlated Systems（Fazekas）" "wiki:books/physics/many-body/strongly-correlated-systems-fazekas")
   :line
-  (eikonal.hyperlink:hyperlink "Thermodynamics and an Introduction to Thermostatistics（Callen）" "wiki:books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen")
+  (link "Thermodynamics and an Introduction to Thermostatistics（Callen）" "wiki:books/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen")
   :line
-  (eikonal.hyperlink:hyperlink "The Theory of Quantum Liquids（Pines）" "wiki:books/physics/many-body/the-theory-of-quantum-liquids-pines")
+  (link "The Theory of Quantum Liquids（Pines）" "wiki:books/physics/many-body/the-theory-of-quantum-liquids-pines")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）" "wiki:books/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello")
+  (link "Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）" "wiki:books/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello")
   :line
-  (eikonal.hyperlink:hyperlink "固体理论（李正中）" "wiki:books/physics/many-body/固体理论-李正中")
+  (link "固体理论（李正中）" "wiki:books/physics/many-body/固体理论-李正中")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Theory of Many-Particle Systems（Fetter, Walecka）" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka")
+  (link "Quantum Theory of Many-Particle Systems（Fetter, Walecka）" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Theory of Many-Particle Systems（Fetter, Walecka）2" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2")
+  (link "Quantum Theory of Many-Particle Systems（Fetter, Walecka）2" "wiki:books/physics/many-body/quantum-theory-of-many-particle-systems-fetter-walecka-2")
   :line
-  (eikonal.hyperlink:hyperlink "Equilibrium Statistical Physics（Plischke, Bergersen）" "wiki:books/physics/many-body/equilibrium-statistical-physics-plischke-bergersen")
+  (link "Equilibrium Statistical Physics（Plischke, Bergersen）" "wiki:books/physics/many-body/equilibrium-statistical-physics-plischke-bergersen")
   :line
-  (eikonal.hyperlink:hyperlink "量子系统格林函数法的理论与应用（王怀玉）" "wiki:books/physics/many-body/量子系统格林函数法的理论与应用-王怀玉")
+  (link "量子系统格林函数法的理论与应用（王怀玉）" "wiki:books/physics/many-body/量子系统格林函数法的理论与应用-王怀玉")
   :line
-  (eikonal.hyperlink:hyperlink "Polarons in Advanced Materials（Alexandrov）" "wiki:books/physics/many-body/polarons-in-advanced-materials-alexandrov")
+  (link "Polarons in Advanced Materials（Alexandrov）" "wiki:books/physics/many-body/polarons-in-advanced-materials-alexandrov")
   :line
-  (eikonal.hyperlink:hyperlink "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/many-body/understanding-quantum-phase-transitions-carr")
+  (link "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/many-body/understanding-quantum-phase-transitions-carr")
   :line
-  (eikonal.hyperlink:hyperlink "Many-Particle Physics（Mahan）" "wiki:books/physics/many-body/many-particle-physics-mahan")
+  (link "Many-Particle Physics（Mahan）" "wiki:books/physics/many-body/many-particle-physics-mahan")
   :line
-  (eikonal.hyperlink:hyperlink "Solid State Physics（Ashcroft, Mermin）" "wiki:books/physics/many-body/solid-state-physics-ashcroft-mermin")
+  (link "Solid State Physics（Ashcroft, Mermin）" "wiki:books/physics/many-body/solid-state-physics-ashcroft-mermin")
   :line
-  (eikonal.hyperlink:hyperlink "张量分析（黄克智）" "wiki:books/physics/mathematical-methods/张量分析-黄克智")
+  (link "张量分析（黄克智）" "wiki:books/physics/mathematical-methods/张量分析-黄克智")
   :line
-  (eikonal.hyperlink:hyperlink "Digital Spectral Analysis（Marple）" "wiki:books/physics/mathematical-methods/digital-spectral-analysis-marple")
+  (link "Digital Spectral Analysis（Marple）" "wiki:books/physics/mathematical-methods/digital-spectral-analysis-marple")
   :line
-  (eikonal.hyperlink:hyperlink "力学（上下册）（强元棨，程稼夫）" "wiki:books/physics/mechanics/力学-上下册-强元棨-程稼夫")
+  (link "力学（上下册）（强元棨，程稼夫）" "wiki:books/physics/mechanics/力学-上下册-强元棨-程稼夫")
   :line
-  (eikonal.hyperlink:hyperlink "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）" "wiki:books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann")
+  (link "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）" "wiki:books/physics/monte-carlo/统计物理学中的蒙特卡罗模拟方法-binder-heermann")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Percolation Theory（Stauffer, Aharony）" "wiki:books/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony")
+  (link "Introduction to Percolation Theory（Stauffer, Aharony）" "wiki:books/physics/monte-carlo/introduction-to-percolation-theory-stauffer-aharony")
   :line
-  (eikonal.hyperlink:hyperlink "蒙特卡罗方法（徐钟济）" "wiki:books/physics/monte-carlo/蒙特卡罗方法-徐钟济")
+  (link "蒙特卡罗方法（徐钟济）" "wiki:books/physics/monte-carlo/蒙特卡罗方法-徐钟济")
   :line
-  (eikonal.hyperlink:hyperlink "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）" "wiki:books/physics/monte-carlo/a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder")
+  (link "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）" "wiki:books/physics/monte-carlo/a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）" "wiki:books/physics/monte-carlo/quantum-monte-carlo-methods-gubernatis-kawashima-werner")
+  (link "Quantum Monte Carlo Methods（Gubernatis, Kawashima, Werner）" "wiki:books/physics/monte-carlo/quantum-monte-carlo-methods-gubernatis-kawashima-werner")
   :line
-  (eikonal.hyperlink:hyperlink "States, Effects, and Operations（Kraus）" "wiki:books/physics/open-system/states-effects-and-operations-kraus")
+  (link "States, Effects, and Operations（Kraus）" "wiki:books/physics/open-system/states-effects-and-operations-kraus")
   :line
-  (eikonal.hyperlink:hyperlink "Nonequilibrium Statistical Mechanics（Zwanzig）" "wiki:books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig")
+  (link "Nonequilibrium Statistical Mechanics（Zwanzig）" "wiki:books/physics/open-system/nonequilibrium-statistical-mechanics-zwanzig")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
+  (link "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/open-system/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Methods in Quantum Optics 1（Carmichael）" "wiki:books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael")
+  (link "Statistical Methods in Quantum Optics 1（Carmichael）" "wiki:books/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael")
   :line
-  (eikonal.hyperlink:hyperlink "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）" "wiki:books/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer")
+  (link "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）" "wiki:books/physics/open-system/decoherence-and-the-quantum-to-classical-transition-schlosshauer")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Noise（Gardiner, Zoller）" "wiki:books/physics/open-system/quantum-noise-gardiner-zoller")
+  (link "Quantum Noise（Gardiner, Zoller）" "wiki:books/physics/open-system/quantum-noise-gardiner-zoller")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Dissipative Systems（Weiss）" "wiki:books/physics/open-system/quantum-dissipative-systems-weiss")
+  (link "Quantum Dissipative Systems（Weiss）" "wiki:books/physics/open-system/quantum-dissipative-systems-weiss")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Noise in Mesoscopic Physics（Nazarov）" "wiki:books/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov")
+  (link "Quantum Noise in Mesoscopic Physics（Nazarov）" "wiki:books/physics/open-system/quantum-noise-in-mesoscopic-physics-nazarov")
   :line
-  (eikonal.hyperlink:hyperlink "The Theory of Open Quantum Systems（Breuer, Petruccione）" "wiki:books/physics/open-system/the-theory-of-open-quantum-systems-breuer-petruccione")
+  (link "The Theory of Open Quantum Systems（Breuer, Petruccione）" "wiki:books/physics/open-system/the-theory-of-open-quantum-systems-breuer-petruccione")
   :line
-  (eikonal.hyperlink:hyperlink "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/open-system/understanding-quantum-phase-transitions-carr")
+  (link "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/open-system/understanding-quantum-phase-transitions-carr")
   :line
-  (eikonal.hyperlink:hyperlink "Elements of Quantum Optics（Meystre, Sargent）" "wiki:books/physics/optics/elements-of-quantum-optics-meystre-sargent")
+  (link "Elements of Quantum Optics（Meystre, Sargent）" "wiki:books/physics/optics/elements-of-quantum-optics-meystre-sargent")
   :line
-  (eikonal.hyperlink:hyperlink "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）" "wiki:books/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg")
+  (link "Atom-Photon Interactions（Cohen-Tannoudji, Dupont-Roc, Grynberg）" "wiki:books/physics/optics/atom-photon-interactions-cohen-tannoudji-dupont-roc-grynberg")
   :line
-  (eikonal.hyperlink:hyperlink "Path Integral Approach to Quantum Physics（Roepstorff）" "wiki:books/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff")
+  (link "Path Integral Approach to Quantum Physics（Roepstorff）" "wiki:books/physics/path-integral/path-integral-approach-to-quantum-physics-roepstorff")
   :line
-  (eikonal.hyperlink:hyperlink "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）" "wiki:books/physics/path-integral/modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn")
+  (link "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）" "wiki:books/physics/path-integral/modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn")
   :line
-  (eikonal.hyperlink:hyperlink "The Method of Second Quantization（Berezin）" "wiki:books/physics/path-integral/the-method-of-second-quantization-berezin")
+  (link "The Method of Second Quantization（Berezin）" "wiki:books/physics/path-integral/the-method-of-second-quantization-berezin")
   :line
-  (eikonal.hyperlink:hyperlink "Path Integrals in Physics Vol 2（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-2-chaichian-demichev")
+  (link "Path Integrals in Physics Vol 2（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-2-chaichian-demichev")
   :line
-  (eikonal.hyperlink:hyperlink "Path Integrals in Physics Vol 1（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev")
+  (link "Path Integrals in Physics Vol 1（Chaichian, Demichev）" "wiki:books/physics/path-integral/path-integrals-in-physics-vol-1-chaichian-demichev")
   :line
-  (eikonal.hyperlink:hyperlink "Open Quantum Systems and Feynman Integrals（Exner）" "wiki:books/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner")
+  (link "Open Quantum Systems and Feynman Integrals（Exner）" "wiki:books/physics/path-integral/open-quantum-systems-and-feynman-integrals-exner")
   :line
-  (eikonal.hyperlink:hyperlink "Techniques and Applications of Path Integration（Schulman）" "wiki:books/physics/path-integral/techniques-and-applications-of-path-integration-schulman")
+  (link "Techniques and Applications of Path Integration（Schulman）" "wiki:books/physics/path-integral/techniques-and-applications-of-path-integration-schulman")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Mechanics and Path Integrals（Feynman, Hibbs）" "wiki:books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs")
+  (link "Quantum Mechanics and Path Integrals（Feynman, Hibbs）" "wiki:books/physics/path-integral/quantum-mechanics-and-path-integrals-feynman-hibbs")
   :line
-  (eikonal.hyperlink:hyperlink "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）" "wiki:books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai")
+  (link "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）" "wiki:books/physics/path-integral/feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai")
   :line
-  (eikonal.hyperlink:hyperlink "Handbook of Feynman Path Integrals（Grosche, Steiner）" "wiki:books/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner")
+  (link "Handbook of Feynman Path Integrals（Grosche, Steiner）" "wiki:books/physics/path-integral/handbook-of-feynman-path-integrals-grosche-steiner")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Dissipative Systems（Weiss）" "wiki:books/physics/path-integral/quantum-dissipative-systems-weiss")
+  (link "Quantum Dissipative Systems（Weiss）" "wiki:books/physics/path-integral/quantum-dissipative-systems-weiss")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Many-Particle Systems（Negele, Orland）" "wiki:books/physics/path-integral/quantum-many-particle-systems-negele-orland")
+  (link "Quantum Many-Particle Systems（Negele, Orland）" "wiki:books/physics/path-integral/quantum-many-particle-systems-negele-orland")
   :line
-  (eikonal.hyperlink:hyperlink "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）" "wiki:books/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert")
+  (link "Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets（Kleinert）" "wiki:books/physics/path-integral/path-integrals-in-quantum-mechanics-statistics-polymer-physics-and-financial-markets-kleinert")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Field Theory in a Nutshell（Zee）" "wiki:books/physics/qft/quantum-field-theory-in-a-nutshell-zee")
+  (link "Quantum Field Theory in a Nutshell（Zee）" "wiki:books/physics/qft/quantum-field-theory-in-a-nutshell-zee")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Field Theory and Critical Phenomena（Zinn-Justin）" "wiki:books/physics/qft/quantum-field-theory-and-critical-phenomena-zinn-justin")
+  (link "Quantum Field Theory and Critical Phenomena（Zinn-Justin）" "wiki:books/physics/qft/quantum-field-theory-and-critical-phenomena-zinn-justin")
   :line
-  (eikonal.hyperlink:hyperlink "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
+  (link "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" "wiki:books/physics/quantum-information/an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Signatures of Chaos（Haake）" "wiki:books/physics/quantum-information/quantum-signatures-of-chaos-haake")
+  (link "Quantum Signatures of Chaos（Haake）" "wiki:books/physics/quantum-information/quantum-signatures-of-chaos-haake")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
+  (link "Quantum Computation and Quantum Information（Nielsen, Chuang）" "wiki:books/physics/quantum-information/quantum-computation-and-quantum-information-nielsen-chuang")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 卷II（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷ii-曾谨言")
+  (link "量子力学 卷II（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷ii-曾谨言")
   :line
-  (eikonal.hyperlink:hyperlink "高等量子力学（喀兴林）" "wiki:books/physics/quantum-mechanics/高等量子力学-喀兴林")
+  (link "高等量子力学（喀兴林）" "wiki:books/physics/quantum-mechanics/高等量子力学-喀兴林")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 卷I（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷i-曾谨言")
+  (link "量子力学 卷I（曾谨言）" "wiki:books/physics/quantum-mechanics/量子力学-卷i-曾谨言")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 第二卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第二卷-cohen-tannoudji")
+  (link "量子力学 第二卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第二卷-cohen-tannoudji")
   :line
-  (eikonal.hyperlink:hyperlink "量子力学 第一卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第一卷-cohen-tannoudji")
+  (link "量子力学 第一卷（Cohen-Tannoudji）" "wiki:books/physics/quantum-mechanics/量子力学-第一卷-cohen-tannoudji")
   :line
-  (eikonal.hyperlink:hyperlink "The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）" "wiki:books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky")
+  (link "The Renormalization-Group Method in the Theory of Phase Transitions（Patashinsky, Pokrovsky）" "wiki:books/physics/renormalization/the-renormalization-group-method-in-the-theory-of-phase-transitions-patashinsky-pokrovsky")
   :line
-  (eikonal.hyperlink:hyperlink "Renormalization Group（Benfatto, Gallavotti）" "wiki:books/physics/renormalization/renormalization-group-benfatto-gallavotti")
+  (link "Renormalization Group（Benfatto, Gallavotti）" "wiki:books/physics/renormalization/renormalization-group-benfatto-gallavotti")
   :line
-  (eikonal.hyperlink:hyperlink "The Nature of Critical Points（Fisher）" "wiki:books/physics/renormalization/the-nature-of-critical-points-fisher")
+  (link "The Nature of Critical Points（Fisher）" "wiki:books/physics/renormalization/the-nature-of-critical-points-fisher")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Tensor Network Methods（Montangero）" "wiki:books/physics/renormalization/introduction-to-tensor-network-methods-montangero")
+  (link "Introduction to Tensor Network Methods（Montangero）" "wiki:books/physics/renormalization/introduction-to-tensor-network-methods-montangero")
   :line
-  (eikonal.hyperlink:hyperlink "Флуктуационная теория фазовых переходов（Паташинский, Покровский）" "wiki:books/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский")
+  (link "Флуктуационная теория фазовых переходов（Паташинский, Покровский）" "wiki:books/physics/renormalization/флуктуационная-теория-фазовых-переходов-паташинский-покровский")
   :line
-  (eikonal.hyperlink:hyperlink "相变和临界现象（于渌，郝柏林）" "wiki:books/physics/renormalization/相变和临界现象-于渌-郝柏林")
+  (link "相变和临界现象（于渌，郝柏林）" "wiki:books/physics/renormalization/相变和临界现象-于渌-郝柏林")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Renormalization Group（Creswick, Farach, Poole）" "wiki:books/physics/renormalization/introduction-to-renormalization-group-creswick-farach-poole")
+  (link "Introduction to Renormalization Group（Creswick, Farach, Poole）" "wiki:books/physics/renormalization/introduction-to-renormalization-group-creswick-farach-poole")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
+  (link "Quantum Quenching, Annealing and Computation（Das, Suzuki, Chandra）" "wiki:books/physics/renormalization/quantum-quenching-annealing-and-computation-das-suzuki-chandra")
   :line
-  (eikonal.hyperlink:hyperlink "Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）" "wiki:books/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky")
+  (link "Fluctuation Theory of Phase Transitions（Patashinsky, Pokrovsky）" "wiki:books/physics/renormalization/fluctuation-theory-of-phase-transitions-patashinsky-pokrovsky")
   :line
-  (eikonal.hyperlink:hyperlink "Renormalization（Collins）" "wiki:books/physics/renormalization/renormalization-collins")
+  (link "Renormalization（Collins）" "wiki:books/physics/renormalization/renormalization-collins")
   :line
-  (eikonal.hyperlink:hyperlink "Density Matrix and Tensor Network Renormalization（Xiang）" "wiki:books/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang")
+  (link "Density Matrix and Tensor Network Renormalization（Xiang）" "wiki:books/physics/renormalization/density-matrix-and-tensor-network-renormalization-xiang")
   :line
-  (eikonal.hyperlink:hyperlink "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/renormalization/understanding-quantum-phase-transitions-carr")
+  (link "Understanding Quantum Phase Transitions（Carr）" "wiki:books/physics/renormalization/understanding-quantum-phase-transitions-carr")
   :line
-  (eikonal.hyperlink:hyperlink "Semiconductor Physics（Seeger）" "wiki:books/physics/semiconductor/semiconductor-physics-seeger")
+  (link "Semiconductor Physics（Seeger）" "wiki:books/physics/semiconductor/semiconductor-physics-seeger")
   :line
-  (eikonal.hyperlink:hyperlink "Electron Spectrum in Gapless Semiconductors（Tsidilkovski）" "wiki:books/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski")
+  (link "Electron Spectrum in Gapless Semiconductors（Tsidilkovski）" "wiki:books/physics/semiconductor/electron-spectrum-in-gapless-semiconductors-tsidilkovski")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Processes in Semiconductors（Ridley）" "wiki:books/physics/semiconductor/quantum-processes-in-semiconductors-ridley")
+  (link "Quantum Processes in Semiconductors（Ridley）" "wiki:books/physics/semiconductor/quantum-processes-in-semiconductors-ridley")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
+  (link "Spin Glasses and Complexity（Stein, Newman）" "wiki:books/physics/spin/spin-glasses-and-complexity-stein-newman")
   :line
-  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
+  (link "The Two-Dimensional Ising Model（McCoy, Wu）2" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu-2")
   :line
-  (eikonal.hyperlink:hyperlink "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
+  (link "The Two-Dimensional Ising Model（McCoy, Wu）" "wiki:books/physics/spin/the-two-dimensional-ising-model-mccoy-wu")
   :line
-  (eikonal.hyperlink:hyperlink "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
+  (link "Angular Momentum in Quantum Physics（Biedenharn, Louck）" "wiki:books/physics/spin/angular-momentum-in-quantum-physics-biedenharn-louck")
   :line
-  (eikonal.hyperlink:hyperlink "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
+  (link "Spin Dynamics（Levitt）" "wiki:books/physics/spin/spin-dynamics-levitt")
   :line
-  (eikonal.hyperlink:hyperlink "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）" "wiki:books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines")
+  (link "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）" "wiki:books/physics/statistical-physics/quantum-statistical-mechanics-kadanoff-baym-pines")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Statistical Physics（Huang）" "wiki:books/physics/statistical-physics/introduction-to-statistical-physics-huang")
+  (link "Introduction to Statistical Physics（Huang）" "wiki:books/physics/statistical-physics/introduction-to-statistical-physics-huang")
   :line
-  (eikonal.hyperlink:hyperlink "Statistical Physics（Kadanoff）" "wiki:books/physics/statistical-physics/statistical-physics-kadanoff")
+  (link "Statistical Physics（Kadanoff）" "wiki:books/physics/statistical-physics/statistical-physics-kadanoff")
   :line
-  (eikonal.hyperlink:hyperlink "统计力学（黄克孙）" "wiki:books/physics/statistical-physics/统计力学-黄克孙")
+  (link "统计力学（黄克孙）" "wiki:books/physics/statistical-physics/统计力学-黄克孙")
   :line
-  (eikonal.hyperlink:hyperlink "Exactly Solved Models in Statistical Mechanics（Baxter）" "wiki:books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter")
+  (link "Exactly Solved Models in Statistical Mechanics（Baxter）" "wiki:books/physics/statistical-physics/exactly-solved-models-in-statistical-mechanics-baxter")
   :line
-  (eikonal.hyperlink:hyperlink "Introduction to Topological Quantum Numbers（Thouless）" "wiki:books/physics/topology/introduction-to-topological-quantum-numbers-thouless")
+  (link "Introduction to Topological Quantum Numbers（Thouless）" "wiki:books/physics/topology/introduction-to-topological-quantum-numbers-thouless")
   :line
 )

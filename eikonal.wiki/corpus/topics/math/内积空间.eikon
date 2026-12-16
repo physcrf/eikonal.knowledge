@@ -3,14 +3,14 @@
 ;;; eikonal-title: 内积空间
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "内积空间") :attributes (list :heading-level 1 :id "内积空间"))
+(document
+  (block :heading (list "内积空间") :attributes (list :heading-level 1 :id "内积空间"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 最优化导论（Chong & Zak，第4版）.md"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/内积空间")
+  (link "Concept page" "wiki:concepts/math/内积空间")
   :line
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
+  (link "矩阵计算讲义（潘建瑜）" "wiki:books/math/algebra/matrix/矩阵计算讲义-潘建瑜")
   :line
 )

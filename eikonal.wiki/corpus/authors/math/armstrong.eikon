@@ -3,10 +3,10 @@
 ;;; eikonal-title: Armstrong
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Armstrong") :attributes (list :heading-level 1 :id "armstrong"))
+(document
+  (block :heading (list "Armstrong") :attributes (list :heading-level 1 :id "armstrong"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
+  (link "43-基础拓扑学（Armstrong）" "wiki:books/math/图灵数学-统计学丛书/43-基础拓扑学-armstrong")
   :line
 )

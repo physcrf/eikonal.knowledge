@@ -3,8 +3,8 @@
 ;;; eikonal-title: 51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）") :attributes (list :heading-level 1 :id "51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed"))
+(document
+  (block :heading (list "51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）") :attributes (list :heading-level 1 :id "51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed"))
   "Topic: 图灵数学·统计学丛书"
   "Language: EN"
   "Level: 入门"
@@ -13,17 +13,17 @@
   "Size: 1952256 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed#p-1")
+  (link "Source" "wiki:sources/math/图灵数学-统计学丛书/51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "SAMUEL S. WILKS" "wiki:authors/math/samuel-s-wilks")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
+  (link "Topic page" "wiki:topics/math/图灵数学-统计学丛书")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Preface to the Third Edition xv | Preface to the Second Edition xvii | Preface to the First Edition xix | 1 Introduction 1 | 1.1 Multivariate Statistical Analysis, 1 | 1.2 The Multivariate Normal Distribution, 3 | 2 The Multivariate Normal Distribution 6 | 2.1 Introduction, 6 | 2.2 Notions of Multivariate Distributions, 7 | 2.3 The Multivariate Normal Distribution, 13 | 2.4 The Distribution of Lin..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "QA278.A516 2003 519.5'35--dc21 Printed in the United States of America 10 9 8 7 6 5 4 3 2 1<｜end▁of▁sentence｜> ## Contents Preface to the Third Edition xv Preface to the Second Edition xvii Preface to the First Edition xix 1 Introduction 1 1.1 Multivariate Statistical Analysis, 1..."
   :line
 )

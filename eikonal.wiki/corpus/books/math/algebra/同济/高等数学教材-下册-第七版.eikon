@@ -3,8 +3,8 @@
 ;;; eikonal-title: 高等数学教材 下册（第七版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "高等数学教材 下册（第七版）") :attributes (list :heading-level 1 :id "高等数学教材-下册-第七版"))
+(document
+  (block :heading (list "高等数学教材 下册（第七版）") :attributes (list :heading-level 1 :id "高等数学教材-下册-第七版"))
   "Topic: 同济/"
   "Language: CN"
   "Level: 入门"
@@ -13,14 +13,14 @@
   "Size: 767078 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/同济/高等数学教材-下册-第七版#p-1")
+  (link "Source" "wiki:sources/math/algebra/同济/高等数学教材-下册-第七版#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/同济")
+  (link "Topic page" "wiki:topics/math/同济")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第八章 向量代数与空间解析几何 ..... 1 | 第一节 向量及其线性运算 ..... 1 | 一、向量的概念(1) 二、向量的线性运算(2) 三、空间直角坐标系(6) 四、利用坐标作向量的线性运算(8) 五、向量的模、方向角、投影(9) 习题 8-1(13) | 第二节 数量积 向量积 混合积 ..... 14 | 一、两向量的数量积(14) 二、两向量的向量积(17) 三、向量的混合积(20) 习题 8-2(23) | 第三节 平面及其方程 ..... 23 | 一、曲面方程与空间曲线方程的概念(23) 二、平面的点法式方程(24) 三、平面的一般方程(26) 四、两平面的夹角(27) 习题 8-3(29) | 第四节 空间直线及其方程 ..... 30 | 一、空间直线的一般方程(30) 二、空间直线的对称式方程与参数方程(30) 三、两直线的夹角(32) 四、直线与平面的夹角(3..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "第一节 向量及其线性运算 ..... 1 一、向量的概念(1) 二、向量的线性运算(2) 三、空间直角坐标系(6) 四、利用坐标作向量的线性运算(8) 五、向量的模、方向角、投影(9) 习题 8-1(13) 第二节 数量积 向量积 混合积 ..... 14 一、两向量的数量积(14) 二、两向量的向量积(17) 三、向量的混合积(20) 习题 8-2(23) 第三节 平面及其方程 ..... 23 一、曲面方程与空间曲线方程的概念(23) 二、平面的点法式方程(24) 三、平面的一般方程(26) 四、两平面的夹角(27) 习题 8-3(29) 第四节 空间直线及其方程 ..... 30 一、空..."
   :line
 )

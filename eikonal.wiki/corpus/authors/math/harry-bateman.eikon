@@ -3,12 +3,12 @@
 ;;; eikonal-title: Harry Bateman
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Harry Bateman") :attributes (list :heading-level 1 :id "harry-bateman"))
+(document
+  (block :heading (list "Harry Bateman") :attributes (list :heading-level 1 :id "harry-bateman"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "Volume 1（Harry Bateman Lale Professor of Mathematics）" "wiki:books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics")
+  (link "Volume 1（Harry Bateman Lale Professor of Mathematics）" "wiki:books/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics")
   :line
-  (eikonal.hyperlink:hyperlink "Volume 2（Harry Bateman Late Professor of Mathematics）" "wiki:books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics")
+  (link "Volume 2（Harry Bateman Late Professor of Mathematics）" "wiki:books/math/handbook/volume-2-harry-bateman-late-professor-of-mathematics")
   :line
 )

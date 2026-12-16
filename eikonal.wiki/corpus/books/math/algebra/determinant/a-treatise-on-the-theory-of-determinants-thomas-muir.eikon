@@ -3,8 +3,8 @@
 ;;; eikonal-title: A Treatise on the Theory of Determinants（Thomas Muir）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "A Treatise on the Theory of Determinants（Thomas Muir）") :attributes (list :heading-level 1 :id "a-treatise-on-the-theory-of-determinants-thomas-muir"))
+(document
+  (block :heading (list "A Treatise on the Theory of Determinants（Thomas Muir）") :attributes (list :heading-level 1 :id "a-treatise-on-the-theory-of-determinants-thomas-muir"))
   "Topic: determinant/"
   "Language: EN"
   "Level: 中级"
@@ -13,17 +13,17 @@
   "Size: 2303078 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir#p-1")
+  (link "Source" "wiki:sources/math/algebra/determinant/a-treatise-on-the-theory-of-determinants-thomas-muir#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Thomas Muir" "wiki:authors/math/thomas-muir")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Thomas Muir" "wiki:authors/math/thomas-muir")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/determinant")
+  (link "Topic page" "wiki:topics/math/determinant")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "Chapter I. Section I. Permutations.....1 | Section II. Combinations.....7 | Chapter II. Definitions and Notations.....13 | Chapter III. General Properties.....23 | Chapter IV. Minors and Expansions.....53 | Chapter V. Multiplication.....138 | Chapter VI. Compound Determinants.....165 | Chapter VII. Rectangular Arrays.....213 | Chapter VIII. Elimination.....258 | Chapter IX. Bipartites.....295 | Ch..."
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Section II. Combinations.....7 Chapter II. Definitions and Notations.....13 Chapter III. General Properties.....23 Chapter IV. Minors and Expansions.....53 Chapter V. Multiplication.....138 Chapter VI. Compound Determinants.....165 Chapter VII. Rectangular Arrays.....213 Chapter VIII. Elimination......"
   :line
 )

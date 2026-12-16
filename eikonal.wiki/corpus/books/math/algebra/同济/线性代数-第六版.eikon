@@ -3,8 +3,8 @@
 ;;; eikonal-title: 线性代数（第六版）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "线性代数（第六版）") :attributes (list :heading-level 1 :id "线性代数-第六版"))
+(document
+  (block :heading (list "线性代数（第六版）") :attributes (list :heading-level 1 :id "线性代数-第六版"))
   "Topic: 同济/"
   "Language: CN"
   "Level: 入门"
@@ -13,14 +13,14 @@
   "Size: 439296 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/同济/线性代数-第六版#p-1")
+  (link "Source" "wiki:sources/math/algebra/同济/线性代数-第六版#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/同济")
+  (link "Topic page" "wiki:topics/math/同济")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 行列式 ..... 1 | §1 二阶与三阶行列式 ..... 1 | §2 全排列和对换 ..... 4 | §3 n阶行列式的定义 ..... 5 | §4 行列式的性质 ..... 7 | §5 行列式按行(列)展开 ..... 15 | 习题一 ..... 21 | 第2章 矩阵及其运算 ..... 24 | §1 线性方程组和矩阵 ..... 24 | §2 矩阵的运算 ..... 29 | §3 逆矩阵 ..... 39 | §4 克拉默法则 ..... 44 | §5 矩阵分块法 ..... 46 | 习题二 ..... 52"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "§1 二阶与三阶行列式 ..... 1 §2 全排列和对换 ..... 4 §3 n阶行列式的定义 ..... 5 §4 行列式的性质 ..... 7 §5 行列式按行(列)展开 ..... 15 习题一 ..... 21 第2章 矩阵及其运算 ..... 24 §1 线性方程组和矩阵 ..... 24 §2 矩阵的运算 ..... 29 §3 逆矩阵 ..... 39..."
   :line
 )

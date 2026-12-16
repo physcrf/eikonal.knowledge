@@ -3,18 +3,18 @@
 ;;; eikonal-title: Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）") :attributes (list :heading-level 1 :id "quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello"))
+(document
+  (block :heading (list "Quantum Field Theory and its Macroscopic Manifestations（Blasone, Jizba, Vitiello）") :attributes (list :heading-level 1 :id "quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello"))
   "Topic: many-body"
   "Pages: 545"
   "Size: 1312504 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello#p-1")
+  (link "Source" "wiki:sources/physics/many-body/quantum-field-theory-and-its-macroscopic-manifestations-blasone-jizba-vitiello#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "Boson Condensation, Ordered Patterns and Topological Defects Massimo Blasone, Petr Jizba & Giuseppe Vitiello Imperial College Press<｜end▁of▁sentence｜> <--- Page Split ---> Boson Condensation, Ordered Patterns and Topological Defects<｜end▁of▁sentence｜>"
   :line
 )

@@ -3,11 +3,11 @@
 ;;; eikonal-title: Jordan标准型
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Jordan标准型") :attributes (list :heading-level 1 :id "jordan标准型"))
+(document
+  (block :heading (list "Jordan标准型") :attributes (list :heading-level 1 :id "jordan标准型"))
   "矩阵计算讲义（潘建瑜）.md; Linear Differential Equations with"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/jordan标准型")
+  (link "Concept page" "wiki:concepts/math/jordan标准型")
   :line
   "Books: 0"
   :line

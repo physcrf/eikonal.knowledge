@@ -3,10 +3,10 @@
 ;;; eikonal-title: Christos H. Papadimitriou
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Christos H. Papadimitriou") :attributes (list :heading-level 1 :id "christos-h-papadimitriou"))
+(document
+  (block :heading (list "Christos H. Papadimitriou") :attributes (list :heading-level 1 :id "christos-h-papadimitriou"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Combinatorial Optimization（Christos H. Papadimitriou）" "wiki:books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou")
+  (link "Combinatorial Optimization（Christos H. Papadimitriou）" "wiki:books/math/optimazition/combinatorial-optimization/combinatorial-optimization-christos-h-papadimitriou")
   :line
 )

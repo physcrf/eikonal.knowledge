@@ -3,11 +3,11 @@
 ;;; eikonal-title: 振动理论
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "振动理论") :attributes (list :heading-level 1 :id "振动理论"))
+(document
+  (block :heading (list "振动理论") :attributes (list :heading-level 1 :id "振动理论"))
   "Linear Differential Equations with ; Oscillation Matrices and Kernels an"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/振动理论")
+  (link "Concept page" "wiki:concepts/math/振动理论")
   :line
   "Books: 0"
   :line

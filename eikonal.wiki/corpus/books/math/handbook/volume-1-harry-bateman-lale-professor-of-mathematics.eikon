@@ -3,8 +3,8 @@
 ;;; eikonal-title: Volume 1（Harry Bateman Lale Professor of Mathematics）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Volume 1（Harry Bateman Lale Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-1-harry-bateman-lale-professor-of-mathematics"))
+(document
+  (block :heading (list "Volume 1（Harry Bateman Lale Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-1-harry-bateman-lale-professor-of-mathematics"))
   "Topic: handbook"
   "Language: EN"
   "Level: 中级"
@@ -14,11 +14,11 @@
   "Publisher: Harry Bateman"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics#p-1")
+  (link "Source" "wiki:sources/math/handbook/volume-1-harry-bateman-lale-professor-of-mathematics#p-1")
   :line
-  (eikonal.base:block-page :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
-  (eikonal.hyperlink:hyperlink "Harry Bateman" "wiki:authors/math/harry-bateman")
+  (block :heading (list "Authors") :attributes (list :heading-level 2 :id "authors"))
+  (link "Harry Bateman" "wiki:authors/math/harry-bateman")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/handbook")
+  (link "Topic page" "wiki:topics/math/handbook")
   :line
 )

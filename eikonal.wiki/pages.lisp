@@ -16,7 +16,7 @@
   (%form (or string "")))
 
 (defun %heading (title level id)
-  (format nil "(eikonal.base:block-page :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
+  (format nil "(block :heading (list ~s) :attributes (list :heading-level ~d :id ~s))"
           (or title "") level id))
 
 (defun %link (label target)
@@ -25,7 +25,7 @@
 The page stores the link as an inline object; `eikonal.hyperlink` renders the
 label and owns the target.  The scanner reads the object back through
 `%walk-form`, so the link graph no longer depends on rendering syntax."
-  (format nil "(eikonal.hyperlink:hyperlink ~s ~s)" label target))
+  (format nil "(link ~s ~s)" label target))
 
 (defun %truncate (string limit)
   (cond ((null string) "")
@@ -42,7 +42,7 @@ label and owns the target.  The scanner reads the object back through
     (format out ";;; eikonal-title: ~a~%" title)
     (format out ";;; eikonal-style: generic~%")
     (format out ";;; eikonal-wiki-generated: navigation~%")
-    (format out "(eikonal.base:document~%")
+    (format out "(document~%")
     (dolist (element elements)
       (format out "  ~a~%" element))
     (format out ")~%"))

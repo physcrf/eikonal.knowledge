@@ -3,36 +3,36 @@
 ;;; eikonal-title: 行列式
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "行列式") :attributes (list :heading-level 1 :id "行列式"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "行列式") :attributes (list :heading-level 1 :id "行列式"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "Algebra A Text-Book of Determinants; Mathematical Methods for Physicists"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "0.0 导引 ..... 1 0.1 向量空间 ..... 1 0.2 矩阵 ..... 3 0.3 行列式 ..... 5 0.4 秩 ..... 8 0.5 非奇异性 ..... 9 0.6 普通内积 ..... 10 0.7 分块矩阵 ..... 11 0.8 行列式(续) ..... 13 0.9 矩阵的特殊形式 ..... 16..."
   :line
   "§1 线性方程组 ..... 1 §2 n 阶行列式 ..... 2 §3 n 阶行列式的性质 ..... 5 §4 行列式按行或列的展开. 余因子 ..... 8 §5 子式. 用子式表示余因子 ..... 9 §6 行列式的实际计算 ..... 10 §7 克拉默法则 ..... 13 §8 任意阶的子式. 拉普拉斯定理 ..... 15 §9 关于行列式的列与列之间的线性关系 ..... 1…"
   :line
   "§ 2 长方矩阵的加法与乘法 //3 § 3 方阵 //12 § 4 相伴矩阵.逆矩阵的子式 //19 § 5 长方矩阵的求逆. 伪逆矩阵 //22 ## 第 2 章 高斯算法及其一些应用 //32 § 1 高斯消去法 //32 § 2 高斯算法的力学解释 //37 § 3 行列式的西尔维斯特恒等式 //39 § 4 方阵化为三角形因子的分解式 //41 § 5 矩阵的分块. 分块矩阵的运算方法.…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/行列式")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/行列式")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "矩阵分析（Roger A. Horn）" "wiki:books/math/algebra/linear/矩阵分析-roger-a-horn")
   :line
-  (eikonal.hyperlink:hyperlink "线性空间引论（T.E. 希洛夫，第1版）" "wiki:books/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版")
+  (link "线性空间引论（T.E. 希洛夫，第1版）" "wiki:books/math/algebra/linear/线性空间引论-t-e-希洛夫-第1版")
   :line
-  (eikonal.hyperlink:hyperlink "矩阵论（上卷）（甘特马赫尔）" "wiki:books/math/algebra/matrix/矩阵论-上卷-甘特马赫尔")
+  (link "矩阵论（上卷）（甘特马赫尔）" "wiki:books/math/algebra/matrix/矩阵论-上卷-甘特马赫尔")
   :line
-  (eikonal.hyperlink:hyperlink "线性代数学习辅导与习题全解（同济六版，第6版）" "wiki:books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版")
+  (link "线性代数学习辅导与习题全解（同济六版，第6版）" "wiki:books/math/algebra/同济/线性代数学习辅导与习题全解-同济六版-第6版")
   :line
-  (eikonal.hyperlink:hyperlink "线性代数（第六版）" "wiki:books/math/algebra/同济/线性代数-第六版")
+  (link "线性代数（第六版）" "wiki:books/math/algebra/同济/线性代数-第六版")
   :line
-  (eikonal.hyperlink:hyperlink "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
+  (link "高等数学引论（第4册）（华罗庚）" "wiki:books/math/calculus/数分教材推荐/高等数学引论/高等数学引论-第4册-华罗庚")
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第三卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第三卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "29-线性代数及其应用（Lax，第2版）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版")
+  (link "29-线性代数及其应用（Lax，第2版）" "wiki:books/math/图灵数学-统计学丛书/29-线性代数及其应用-lax-第2版")
   :line
 )

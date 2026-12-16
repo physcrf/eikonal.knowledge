@@ -3,8 +3,8 @@
 ;;; eikonal-title: 代数学引论（第2卷）（柯斯特利金）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "代数学引论（第2卷）（柯斯特利金）") :attributes (list :heading-level 1 :id "代数学引论-第2卷-柯斯特利金"))
+(document
+  (block :heading (list "代数学引论（第2卷）（柯斯特利金）") :attributes (list :heading-level 1 :id "代数学引论-第2卷-柯斯特利金"))
   "Topic: algebra"
   "Language: CN"
   "Level: 中级"
@@ -13,14 +13,14 @@
   "Size: 894976 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/math/algebra/代数学引论-第2卷-柯斯特利金#p-1")
+  (link "Source" "wiki:sources/math/algebra/代数学引论-第2卷-柯斯特利金#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/algebra")
+  (link "Topic page" "wiki:topics/math/algebra")
   :line
-  (eikonal.base:block-page :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
+  (block :heading (list "TOC") :attributes (list :heading-level 2 :id "toc"))
   "第1章 空间与形式 | §1 抽象向量空间 | 1. 论据与公理系统 | 2. 线性包络. 子空间 | 3. 关于几何解释的说明 | 习题 | §2 维数与基底 | 1. 线性相关性 | 2. 向量空间的维数与它的基底 | 3. 坐标. 空间的同构 | 4. 子空间的交集与和 | 5. 直和 | 6. 商空间 | 习题 | §3 对偶空间"
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "2. 线性包络. 子空间 3. 关于几何解释的说明 2. 向量空间的维数与它的基底 3. 坐标. 空间的同构 4. 子空间的交集与和 2. 对偶空间与对偶基底 4. 线性无关性的判别法 5. 齐次线性方程组解的几何解释 §4 双线性型和二次型..."
   :line
 )

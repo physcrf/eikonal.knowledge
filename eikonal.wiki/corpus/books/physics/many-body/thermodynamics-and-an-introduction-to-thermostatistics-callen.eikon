@@ -3,18 +3,18 @@
 ;;; eikonal-title: Thermodynamics and an Introduction to Thermostatistics（Callen）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Thermodynamics and an Introduction to Thermostatistics（Callen）") :attributes (list :heading-level 1 :id "thermodynamics-and-an-introduction-to-thermostatistics-callen"))
+(document
+  (block :heading (list "Thermodynamics and an Introduction to Thermostatistics（Callen）") :attributes (list :heading-level 1 :id "thermodynamics-and-an-introduction-to-thermostatistics-callen"))
   "Topic: many-body"
   "Pages: 511"
   "Size: 1087197 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen#p-1")
+  (link "Source" "wiki:sources/physics/many-body/thermodynamics-and-an-introduction-to-thermostatistics-callen#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/many-body")
+  (link "Topic page" "wiki:topics/physics/many-body")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "AND AN INTRODUCTION TO THERMOSTATISTICS SECOND EDITION HERBERT B. CALLEN<｜end▁of▁sentence｜> <--- Page Split ---> <｜end▁of▁sentence｜> <--- Page Split ---> AND AN INTRODUCTION TO THERMOSTATISTICS"
   :line
 )

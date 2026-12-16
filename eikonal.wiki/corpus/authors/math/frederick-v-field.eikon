@@ -3,10 +3,10 @@
 ;;; eikonal-title: Frederick V. Field
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Frederick V. Field") :attributes (list :heading-level 1 :id "frederick-v-field"))
+(document
+  (block :heading (list "Frederick V. Field") :attributes (list :heading-level 1 :id "frederick-v-field"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Numerical Optimization（Frederick V. Field）" "wiki:books/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field")
+  (link "Numerical Optimization（Frederick V. Field）" "wiki:books/math/optimazition/numerical-optimization/numerical-optimization-frederick-v-field")
   :line
 )

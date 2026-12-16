@@ -3,18 +3,18 @@
 ;;; eikonal-title: 插值
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "插值") :attributes (list :heading-level 1 :id "插值"))
-  (eikonal.base:block-page :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
+(document
+  (block :heading (list "插值") :attributes (list :heading-level 1 :id "插值"))
+  (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
   "线性与非线性泛函分析及其应用 下册（Ciarlet）.md; Floquet Theory for Partial Differen"
   :line
-  (eikonal.base:block-page :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
+  (block :heading (list "性质") :attributes (list :heading-level 2 :id "properties"))
   "§1 群、环、整区和域 ..... 1 §2 幂级数与多项式 ..... 14 §3 中国剩余定理和插值 ..... 31 §4 多元多项式 ..... 39 练习一 ..... 47 第二章 多项式矩阵的计值、插值和求逆 ..... 49 §1 矩阵理论概述 ..... 50 §2 矩阵方法——一元多项式的计值和插值 ..... 60 §3 张量积方法——多元多项式的计值和插值 ..... 67…"
   :line
-  (eikonal.base:block-page :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/math/插值")
+  (block :heading (list "相关") :attributes (list :heading-level 2 :id "related"))
+  (link "Topic page" "wiki:topics/math/插值")
   :line
-  (eikonal.base:block-page :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
-  (eikonal.hyperlink:hyperlink "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
+  (block :heading (list "出处") :attributes (list :heading-level 2 :id "sources"))
+  (link "无误差多项式矩阵计算（蒋昌俊, 阎春纲）" "wiki:books/math/algebra/polynomial/无误差多项式矩阵计算-蒋昌俊-阎春纲")
   :line
 )

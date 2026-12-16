@@ -3,18 +3,18 @@
 ;;; eikonal-title: Entropy in Dynamical Systems（Downarowicz）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Entropy in Dynamical Systems（Downarowicz）") :attributes (list :heading-level 1 :id "entropy-in-dynamical-systems-downarowicz"))
+(document
+  (block :heading (list "Entropy in Dynamical Systems（Downarowicz）") :attributes (list :heading-level 1 :id "entropy-in-dynamical-systems-downarowicz"))
   "Topic: dynamics"
   "Pages: 404"
   "Size: 1081883 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/dynamics/entropy-in-dynamical-systems-downarowicz#p-1")
+  (link "Source" "wiki:sources/physics/dynamics/entropy-in-dynamical-systems-downarowicz#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/dynamics")
+  (link "Topic page" "wiki:topics/physics/dynamics")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "new mathematical monographs: 18 Tomasz Downarowicz CAMBRIDGE more information - www.cambridge.org/9780521888851<｜end▁of▁sentence｜> <--- Page Split ---> This comprehensive text on entropy covers three major types of dynamics: measure-preserving transformations; continuous maps on compact spaces; and"
   :line
 )

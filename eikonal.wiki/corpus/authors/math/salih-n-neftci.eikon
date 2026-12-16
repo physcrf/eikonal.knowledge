@@ -3,10 +3,10 @@
 ;;; eikonal-title: Salih N. Neftci
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Salih N. Neftci") :attributes (list :heading-level 1 :id "salih-n-neftci"))
+(document
+  (block :heading (list "Salih N. Neftci") :attributes (list :heading-level 1 :id "salih-n-neftci"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "38-金融工程原理（Salih N. Neftci，第1版）" "wiki:books/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版")
+  (link "38-金融工程原理（Salih N. Neftci，第1版）" "wiki:books/math/图灵数学-统计学丛书/38-金融工程原理-salih-n-neftci-第1版")
   :line
 )

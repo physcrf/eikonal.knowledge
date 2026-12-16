@@ -3,10 +3,10 @@
 ;;; eikonal-title: Handscomb
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Handscomb") :attributes (list :heading-level 1 :id "handscomb"))
+(document
+  (block :heading (list "Handscomb") :attributes (list :heading-level 1 :id "handscomb"))
   "Books: 1"
   :line
-  (eikonal.hyperlink:hyperlink "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
+  (link "Chebyshev Polynomials（Mason & Handscomb）" "wiki:books/math/physics/chebyshev-polynomials-mason-handscomb")
   :line
 )

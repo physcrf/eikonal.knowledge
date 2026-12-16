@@ -3,16 +3,16 @@
 ;;; eikonal-title: 积分方程
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
+(document
+  (block :heading (list "积分方程") :attributes (list :heading-level 1 :id "积分方程"))
   "非线性泛函分析及其应用 第1卷 不动点定理（宰德勒，Vol. 1）.m; The Numerical Solution of Volterra"
   :line
-  (eikonal.hyperlink:hyperlink "Concept page" "wiki:concepts/math/积分方程")
+  (link "Concept page" "wiki:concepts/math/积分方程")
   :line
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
+  (link "斯米尔诺夫高等数学 第四卷 第一分册（B. И. Смирнов）" "wiki:books/math/calculus/斯米尔诺夫高等数学/斯米尔诺夫高等数学-第四卷-第一分册-b-и-смирнов")
   :line
-  (eikonal.hyperlink:hyperlink "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
+  (link "奇异积分方程（穆斯海里什维里，第1版）" "wiki:books/math/physics/奇异积分方程-穆斯海里什维里-第1版")
   :line
 )

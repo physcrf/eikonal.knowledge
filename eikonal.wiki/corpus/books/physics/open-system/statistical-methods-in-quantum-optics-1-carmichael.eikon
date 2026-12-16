@@ -3,18 +3,18 @@
 ;;; eikonal-title: Statistical Methods in Quantum Optics 1（Carmichael）
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Statistical Methods in Quantum Optics 1（Carmichael）") :attributes (list :heading-level 1 :id "statistical-methods-in-quantum-optics-1-carmichael"))
+(document
+  (block :heading (list "Statistical Methods in Quantum Optics 1（Carmichael）") :attributes (list :heading-level 1 :id "statistical-methods-in-quantum-optics-1-carmichael"))
   "Topic: open system"
   "Pages: 383"
   "Size: 1013138 bytes"
   :line
   "Source"
-  (eikonal.hyperlink:hyperlink "Source" "wiki:sources/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael#p-1")
+  (link "Source" "wiki:sources/physics/open-system/statistical-methods-in-quantum-optics-1-carmichael#p-1")
   :line
-  (eikonal.hyperlink:hyperlink "Topic page" "wiki:topics/physics/open-system")
+  (link "Topic page" "wiki:topics/physics/open-system")
   :line
-  (eikonal.base:block-page :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
+  (block :heading (list "Preview") :attributes (list :heading-level 2 :id "preview"))
   "H.J. Carmichael in Quantum Optics 1 Master Equations and Fokker–Planck Equations<｜end▁of▁sentence｜> <--- Page Split ---> Series Editors: R. Balian W. Beiglböck H. Grosse E. H. Lieb N. Reshetikhin H. Spohn W. Thirring Springer"
   :line
 )

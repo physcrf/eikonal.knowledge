@@ -3,12 +3,12 @@
 ;;; eikonal-title: Gohberg
 ;;; eikonal-style: generic
 ;;; eikonal-wiki-generated: navigation
-(eikonal.base:document
-  (eikonal.base:block-page :heading (list "Gohberg") :attributes (list :heading-level 1 :id "gohberg"))
+(document
+  (block :heading (list "Gohberg") :attributes (list :heading-level 1 :id "gohberg"))
   "Books: 2"
   :line
-  (eikonal.hyperlink:hyperlink "Matrices and Indefinite Scalar Products（Gohberg, Lancaster）" "wiki:books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster")
+  (link "Matrices and Indefinite Scalar Products（Gohberg, Lancaster）" "wiki:books/math/algebra/matrix/matrices-and-indefinite-scalar-products-gohberg-lancaster")
   :line
-  (eikonal.hyperlink:hyperlink "Matrix Polynomials（Gohberg, Lancaster, Rodman）" "wiki:books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman")
+  (link "Matrix Polynomials（Gohberg, Lancaster, Rodman）" "wiki:books/math/algebra/polynomial/matrix-polynomials-gohberg-lancaster-rodman")
   :line
 )
