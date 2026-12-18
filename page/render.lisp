@@ -10,11 +10,13 @@
 ;;; ---------------------------------------------------------------------------
 
 (defvar *citation-text-provider* nil
-  "Optional (OBJECT DOCUMENT) -> string/NIL installed by eikon (XR1 X4).
+  "Optional (OBJECT DOCUMENT) -> body/NIL [, NUMERIC-P] installed by eikon (XR1 X4).
 
-The provider returns the citation *body* (numeric `[1, 3]` or author-year); NIL
-means fall back to the ebib author-year labels.  ebib stays independent of
-eikon: only this hook is shared.")
+The provider returns the citation *body* (numeric `[1, 3]` or author-year).
+NIL means fall back to the ebib author-year labels.  An optional second value
+NUMERIC-P defaults to `(not (null body))`; providers returning `(values BODY NIL)`
+use the author-year prefix/parentheses/item path with a custom body.  ebib stays
+independent of eikon: only this hook is shared.")
 
 (defvar *citation-database* nil
   "显示/解析时绑定的书级数据库；NIL 时用 ebib 的 *DEFAULT-DATABASE*。")
@@ -229,6 +231,26 @@ separators, pre/post) has no single item."
   (setf (citation-display-body object) nil
         (citation-display-numeric-p object) nil)
   object)
+
+(defun citation-apply-provider (object document)
+  "Install the eikon provider's body for OBJECT and return it.
+
+The provider may return a second value NUMERIC-P; when omitted it defaults to
+whether BODY is non-NIL, preserving numeric providers.  A non-numeric body is
+rendered through the author-year prefix/parentheses path."
+  (when (and *citation-text-provider* document)
+    (let* ((values (multiple-value-list
+                    (ignore-errors
+                      (funcall *citation-text-provider* object document))))
+           (body (first values))
+           (numeric-p (if (rest values)
+                          (second values)
+                          (not (null body)))))
+      (setf (citation-display-body object) body
+            (citation-display-numeric-p object)
+            (and numeric-p (not (null body))))))
+  (values (citation-display-body object)
+          (citation-display-numeric-p object)))
 
 (defun citation-plain-text (object)
   "纯文本投影：与显示文字一致（复制/搜索/聊天可见）。"
@@ -496,11 +518,8 @@ DOCUMENT is the typeset context's document; the eikon provider decides the body
 from the style index.  The cached body is what DRAW-INLINE-OBJECT uses, so the
 box and the painted text agree even when no document is available at draw time."
   (declare (ignore width numbering))
-  (when (and *citation-text-provider* document)
-    (let ((body (ignore-errors (funcall *citation-text-provider* object document))))
-      ;; Set NIL too: switching numeric -> author-year must drop the old [1].
-      (setf (citation-display-body object) body
-            (citation-display-numeric-p object) (not (null body)))))
+  ;; Keep NIL too: switching numeric -> author-year must drop the old [1].
+  (citation-apply-provider object document)
   (let* ((text (citation-display-text object))
          (size (or (ignore-errors
                      (clim:text-style-size (clim:medium-text-style stream)))

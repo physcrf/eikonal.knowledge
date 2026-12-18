@@ -25,7 +25,8 @@
 (handler-bind ((warning #'muffle-warning))
   (ql:quickload "eikonal.editor" :silent t)
   (asdf:load-system "eikonal.ebib.page")
-  (asdf:load-system "eikonal.eikon"))
+  (asdf:load-system "eikonal.eikon")
+  (ql:quickload "eikonal.eikon.generic" :silent t))
 
 ;; GT1（2026-11-30）把 dev/audits/audit-support.lisp 下沉成 dev/checks/support.lisp；
 ;; 先找新路径，旧 checkout 才退回老路径。
@@ -176,6 +177,47 @@
            (and (search "15" info)
                 (search "knuth1984" info)
                 (search "Literate Programming" info)))))
+
+(let* ((object (cite '("knuth1984")))
+       (original eikonal.ebib.page:*citation-text-provider*))
+  (unwind-protect
+       (progn
+         (setf eikonal.ebib.page:*citation-text-provider*
+               (lambda (citation document)
+                 (declare (ignore citation document))
+                 "CUSTOM AY"))
+         (multiple-value-bind (body numeric)
+             (eikonal.ebib.page::citation-apply-provider object :document)
+           (check "provider 单值正文默认 numeric"
+                  (and (equal body "CUSTOM AY") (eq numeric t))))
+         (setf eikonal.ebib.page:*citation-text-provider*
+               (lambda (citation document)
+                 (declare (ignore citation document))
+                 (values "CUSTOM AY" nil)))
+         (eikonal.ebib.page::citation-apply-provider object :document)
+         (check "provider 第二值 NIL 走 author-year 正文"
+                (and (string= (eikonal.ebib.page:citation-display-text object)
+                              "(CUSTOM AY)")
+                     (null (eikonal.ebib.page::citation-display-numeric-p
+                            object)))))
+    (setf eikonal.ebib.page:*citation-text-provider* original)))
+
+(let* ((object (cite '("knuth1984")))
+       (document
+         (eikonal.eikon:make-eikon-document
+          :nodes (list (eikonal.document:make-inline-object object))
+          :fields (list (cons "functions"
+                              '((:citation-label
+                                 (lambda (ctx) "CUSTOM AY")))))
+          :style (eikonal.eikon:find-eikon-style "generic")
+          :style-name "generic")))
+  (eikonal.editor.api:inline-object-typeset-box
+   object :document document
+          :metrics (eikonal.typesetting:make-fixed-metrics))
+  (check "eikonal 作者年 citation-label 经 ebib provider 生效"
+         (and (string= (eikonal.ebib.page:citation-display-text object)
+                       "(CUSTOM AY)")
+              (null (eikonal.ebib.page::citation-display-numeric-p object)))))
 
 (check "对象 kind 是 :citation"
        (eq (eikonal.editor.api:document-object-kind (cite '("knuth1984")))
