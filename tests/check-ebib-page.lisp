@@ -219,6 +219,42 @@
                        "(CUSTOM AY)")
               (null (eikonal.ebib.page::citation-display-numeric-p object)))))
 
+(let ((object (cite '("knuth1984"))))
+  (setf (eikonal.ebib.page::citation-provider-runs object)
+        (list (list "C" '(:bold t)) (list "1" nil)))
+  (setf (eikonal.ebib.page::citation-display-body object) "C1"
+        (eikonal.ebib.page::citation-display-numeric-p object) t)
+  (eikonal.editor.api:inline-object-typeset-box
+   object :document nil :metrics (eikonal.typesetting:make-fixed-metrics))
+  (let ((runs (eikonal.ebib.page::citation-display-runs object)))
+    (check "provider runs 进入 citation 绘制缓存"
+           (and runs
+                (equal (apply #'concatenate 'string (mapcar #'first runs))
+                       "C1")
+                (eq t (getf (second (first runs)) :bold))))))
+
+(let* ((object (cite '("knuth1984")))
+       (document
+         (eikonal.eikon:make-eikon-document
+          :nodes (list (eikonal.document:make-inline-object object))
+          :fields (list (cons "functions"
+                              '((:citation-label
+                                 (lambda (ctx)
+                                   (list (make-text-run
+                                          "C" :attributes '(:bold t))
+                                         (make-text-run "1")))))))
+          :style (eikonal.eikon:find-eikon-style "numeric")
+          :style-name "numeric")))
+  (eikonal.editor.api:inline-object-typeset-box
+   object :document document
+          :metrics (eikonal.typesetting:make-fixed-metrics))
+  (let ((runs (eikonal.ebib.page::citation-display-runs object)))
+    (check "eikonal 数字 citation label inline 样式进入 runs"
+           (and runs
+                (equal (apply #'concatenate 'string (mapcar #'first runs))
+                       "C1")
+                (eq t (getf (second (first runs)) :bold))))))
+
 (check "对象 kind 是 :citation"
        (eq (eikonal.editor.api:document-object-kind (cite '("knuth1984")))
            :citation))

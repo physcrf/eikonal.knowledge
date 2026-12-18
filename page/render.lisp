@@ -10,12 +10,14 @@
 ;;; ---------------------------------------------------------------------------
 
 (defvar *citation-text-provider* nil
-  "Optional (OBJECT DOCUMENT) -> body/NIL [, NUMERIC-P] installed by eikon (XR1 X4).
+  "Optional (OBJECT DOCUMENT) -> body/NIL [, NUMERIC-P [, STYLED-RUNS]] installed by eikon (XR1 X4).
 
 The provider returns the citation *body* (numeric `[1, 3]` or author-year).
 NIL means fall back to the ebib author-year labels.  An optional second value
 NUMERIC-P defaults to `(not (null body))`; providers returning `(values BODY NIL)`
-use the author-year prefix/parentheses/item path with a custom body.  ebib stays
+use the author-year prefix/parentheses/item path with a custom body.  STYLED-RUNS,
+when present, is a list of (TEXT ATTRIBUTES) pieces for BODY and lets drawing
+preserve inline styles; the caret/plain display still uses BODY.  ebib stays
 independent of eikon: only this hook is shared.")
 
 (defvar *citation-database* nil
@@ -229,7 +231,9 @@ separators, pre/post) has no single item."
 (defun citation-reset-display-body (object)
   "Drop the cached derived body (e.g. after a style switch)."
   (setf (citation-display-body object) nil
-        (citation-display-numeric-p object) nil)
+        (citation-display-numeric-p object) nil
+        (citation-provider-runs object) nil
+        (citation-display-runs object) nil)
   object)
 
 (defun citation-apply-provider (object document)
@@ -245,12 +249,52 @@ rendered through the author-year prefix/parentheses path."
            (body (first values))
            (numeric-p (if (rest values)
                           (second values)
-                          (not (null body)))))
+                          (not (null body))))
+           (runs (and (not (null body)) (third values))))
       (setf (citation-display-body object) body
             (citation-display-numeric-p object)
-            (and numeric-p (not (null body))))))
+            (and numeric-p (not (null body)))
+            (citation-provider-runs object) runs
+            (citation-display-runs object) nil)))
   (values (citation-display-body object)
           (citation-display-numeric-p object)))
+
+(defun %citation-run-style (base attributes)
+  (let* ((base-family (clim:text-style-family base))
+         (family (if (getf attributes :code) :fix base-family))
+         (bold (getf attributes :bold))
+         (italic (getf attributes :italic))
+         (face (cond
+                 ((and bold italic) :bold-italic)
+                 (bold :bold)
+                 (italic :italic)
+                 (t (clim:text-style-face base))))
+         (base-size (or (ignore-errors (clim:text-style-size base)) 10))
+         (script (getf attributes :script))
+         (size (if (member script '(:super :sub))
+                   (max 6 (round (* base-size 0.7)))
+                   base-size)))
+    (or (ignore-errors (clim:make-text-style family face size)) base)))
+
+(defun %citation-display-run-segments (object)
+  "Return full display (text attributes) segments when provider runs match body."
+  (let ((runs (citation-provider-runs object)))
+    (when (and (listp runs)
+               (every (lambda (run)
+                        (and (consp run) (stringp (first run))))
+                      runs))
+      (multiple-value-bind (prefix body suffix)
+          (%citation-display-parts object)
+        (let ((joined (with-output-to-string (out)
+                        (dolist (run runs)
+                          (write-string (first run) out)))))
+          (when (string= joined body)
+            (append
+             (when (plusp (length prefix))
+               (list (list prefix nil)))
+             runs
+             (when (plusp (length suffix))
+               (list (list suffix nil))))))))))
 
 (defun citation-plain-text (object)
   "纯文本投影：与显示文字一致（复制/搜索/聊天可见）。"
@@ -521,9 +565,33 @@ box and the painted text agree even when no document is available at draw time."
   ;; Keep NIL too: switching numeric -> author-year must drop the old [1].
   (citation-apply-provider object document)
   (let* ((text (citation-display-text object))
-         (size (or (ignore-errors
-                     (clim:text-style-size (clim:medium-text-style stream)))
-                   10)))
+         (style (and stream (ignore-errors (clim:medium-text-style stream))))
+         (segments (%citation-display-run-segments object))
+         (runs
+           (when segments
+             (loop for (run-text attributes) in segments
+                   when (and run-text (plusp (length run-text)))
+                     collect (let* ((run-style
+                                      (and style
+                                           (ignore-errors
+                                             (%citation-run-style
+                                              style attributes))))
+                                    (width
+                                      (or (and metrics
+                                               (nth-value
+                                                0
+                                                (eikonal.typesetting:measure-run
+                                                 metrics run-style run-text)))
+                                          (and stream
+                                               (ignore-errors
+                                                 (clim:stream-string-width
+                                                  stream run-text
+                                                  :text-style
+                                                  (or run-style style))))
+                                          (length run-text))))
+                             (list run-text attributes width)))))
+         (size (or (ignore-errors (clim:text-style-size style)) 10)))
+    (setf (citation-display-runs object) runs)
     (multiple-value-bind (text-width ascent descent)
         (if metrics
             (eikonal.typesetting:measure-run metrics nil text)
@@ -532,7 +600,9 @@ box and the painted text agree even when no document is available at draw time."
                     (* size 0.75)
                     (* size 0.25)))
       (eikonal.typesetting:make-hbox
-       :width (max 0.0 text-width)
+       :width (max 0.0 (if runs
+                           (reduce #'+ runs :key #'third :initial-value 0.0)
+                           text-width))
        :height ascent
        :depth descent))))
 
@@ -540,8 +610,33 @@ box and the painted text agree even when no document is available at draw time."
   (let* ((text (citation-display-text object))
          (style (clim:medium-text-style stream))
          (ink (%citation-ink object))
-         (width (clim:stream-string-width stream text :text-style style)))
-    (clim:draw-text* stream text x y :ink ink :text-style style)
+         (runs (citation-display-runs object))
+         (width (if runs
+                    (reduce #'+ runs :key #'third :initial-value 0.0)
+                    (clim:stream-string-width stream text :text-style style))))
+    (if runs
+        (let ((cursor x)
+              (base-size (or (ignore-errors (clim:text-style-size style)) 10)))
+          (dolist (run runs)
+            (destructuring-bind (run-text attributes run-width) run
+              (when (plusp (length run-text))
+                (let* ((run-style (%citation-run-style style attributes))
+                       (script (getf attributes :script))
+                       (run-y (cond
+                                ((eq script :super)
+                                 (- y (* 0.35 base-size)))
+                                ((eq script :sub)
+                                 (+ y (* 0.15 base-size)))
+                                (t y))))
+                  (clim:draw-text* stream run-text cursor run-y
+                                   :ink ink :text-style run-style)
+                  (when (getf attributes :strikethrough)
+                    (let ((strike-y (- run-y (* base-size 0.3))))
+                      (clim:draw-line* stream cursor strike-y
+                                       (+ cursor run-width) strike-y
+                                       :ink ink)))
+                  (incf cursor run-width))))))
+        (clim:draw-text* stream text x y :ink ink :text-style style))
     ;; 解析成功才画下划线：缺 key 的警示文字不该看起来像可点的正常引用。
     (when (citation-resolved-p object)
       (clim:draw-line* stream x (+ y 3) (+ x width) (+ y 3) :ink ink))

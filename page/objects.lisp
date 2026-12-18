@@ -91,7 +91,11 @@
    (%display-body :initform nil :accessor citation-display-body
                   :documentation "最近一次由文档 style 算出的显示正文（numeric/author-year）；绘制复用。")
    (%display-numeric-p :initform nil :accessor citation-display-numeric-p
-                       :documentation "DISPLAY-BODY 是否是 numeric 投影；numeric 不再套圆括号。"))
+                       :documentation "DISPLAY-BODY 是否是 numeric 投影；numeric 不再套圆括号。")
+   (%provider-runs :initform nil :accessor citation-provider-runs
+                   :documentation "provider 返回的带样式正文片段（不含括号/pre/post）。")
+   (%display-runs :initform nil :accessor citation-display-runs
+                  :documentation "最近一次排版算出的带宽度绘制片段。"))
   (:documentation
    "A citation as a document object: keys plus pre/post/form, nothing resolved.
 
