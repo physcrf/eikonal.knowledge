@@ -16,9 +16,10 @@ drift (a probe, not a gate). Roadmap:
 [`docs/knowledge-base-roadmap.md`](docs/knowledge-base-roadmap.md).
 
 Systems: `eikonal.wiki` (corpus/navigation), `eikonal.wiki/tests`, the optional
-`rag` bridge to `eikonal.rag`, and the optional `ui` commands `M-x rag-ask-page`
-and `M-x wiki-show-backlinks` (read-only virtual pages). The core depends on
-`eikonal.markdown` and `eikonal.math`; tests run through the eikonal bootstrap.
+`eikonal.wiki/rag` bridge to `eikonal.rag`, and the optional `eikonal.wiki/ui`
+system with `M-x rag-ask-page` and `M-x wiki-show-backlinks` (read-only virtual
+pages). The core depends on `eikonal.markdown` and `eikonal.math`; tests run
+through the eikonal bootstrap.
 
 ## Core API
 

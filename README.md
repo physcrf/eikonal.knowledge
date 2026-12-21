@@ -10,10 +10,12 @@ Dependencies are optional both ways: RAG depends only on UIOP and can index any
 `.eikon` directory; wiki depends on `eikonal.markdown` and `eikonal.math`, not
 RAG. The wiki's `rag` system bridges pages to chunks.
 
-Each subproject has its own README, Makefile, `.asd` and tests. The generated
-`corpus/sources/` directory under `eikonal.wiki/` (~500 MB from OCR trees) is
-gitignored; without it the committed corpus expects **396 unresolved links** to
-evidence pages (baseline `eikonal.wiki/tools/corpus-baseline.sexp`).
+`eikonal.wiki` and `eikonal.rag` each have their own README, Makefile, `.asd` and
+tests; `eikonal.ingest` has only its `.asd` and sources under `ingest/`, and its
+checks run through `eikonal.wiki/tests`. The generated `corpus/sources/` directory under
+`eikonal.wiki/` (~500 MB from OCR trees) is gitignored; without it the committed
+corpus expects **396 unresolved links** to evidence pages (baseline
+`eikonal.wiki/tools/corpus-baseline.sexp`).
 `corpus-check` reports that number rather than hiding it behind a fuzzy match.
 
 ## Quick start

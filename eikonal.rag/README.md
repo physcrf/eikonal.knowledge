@@ -45,7 +45,7 @@ file for sources) to avoid overwriting `rag-index.sexp`.
 
 ## TEI and commands
 
-Optional `tei` system: `make-tei-embedder` wraps `/v1/embeddings`,
+Optional `eikonal.rag/tei` system: `make-tei-embedder` wraps `/v1/embeddings`,
 `tei-rerank`/`make-tei-reranker` wrap `/rerank`, and `rag-rerank-hits` reorders
 BM25 hits. Transport is injectable and JSON self-contained, so `make tei-test`
 needs no GPU/network; real bge-m3/reranker runs need the host GPU stack.
@@ -57,4 +57,5 @@ make tei-test   # mock-transport TEI checks
 
 No model is required for BM25; the embedder is a function-backed seam and
 TEI/HTTP clients are optional systems. Snapshots are caches (chunks are the
-truth); the core does no answer generation (`rag-ask` belongs to the harness/UI).
+truth); the core does no model answer generation (`rag-ask` only assembles hits,
+context and citations; the harness/UI supplies the model).

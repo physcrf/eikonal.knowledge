@@ -15,16 +15,17 @@
 - OCR：Math 298 个 `.md`、Physics 143 个 `.md`；README 共收录 **408 本**
   （Math 266 + Physics 142），其余是关联组/重复/README 自身；约 183,762 页。
 - 快照：`eikonal.wiki/documentation/catalog-index.sexp`（408 条书目）。
-- 导航：`eikonal.wiki/corpus/` 共 **888** 个 `.eikon` 页面（408 张书卡去重后
-  396 个主版本）、**3,434** link occurrences。当前 checkout 没有 `corpus/sources/`，
+- 导航：`eikonal.wiki/corpus/` 共 **888** 个 `.eikon` 页面（408 条书目去重后
+  396 张书卡）、**3,434** link occurrences。当前 checkout 没有 `corpus/sources/`，
   396 条证据链接为预期 **unresolved**；
   `eikonal.wiki/tools/corpus-baseline.sexp` 记录基线，`make corpus-check`
   报告漂移，不是门禁。
 - 证据层：`corpus/sources/`（408 本，约 500MB，gitignore）由
   `EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki` 生成；有证据层时全量约 1,296 页、
   0 断链；证据页只作出链目标。
-- 信任分级：`verified / single-source / suspect / broken`；当前 400 / 8 / 0，
-  `verified` 需要第二个独立来源，当前没有。
+- 信任分级：`verified / single-source / suspect / broken`；当前 `single-source`
+  400 / `suspect` 8 / `broken` 0、`verified` 0——`verified` 需要第二个独立来源，
+  当前没有。
 
 ## 2. 分层
 
