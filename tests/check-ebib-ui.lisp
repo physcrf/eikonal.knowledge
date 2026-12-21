@@ -1,6 +1,6 @@
 ;;;; Optional offscreen UI check for eikonal.ebib.ui.
 ;;;;
-;;;; Requires the sibling ../eikonal checkout and SDL2:
+;;;; Requires the sibling ../eikonal checkout and SDL3:
 ;;;;   SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
 ;;;;     sbcl --non-interactive --load tests/check-ebib-ui.lisp
 (cl:in-package #:cl-user)

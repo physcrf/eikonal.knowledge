@@ -1,6 +1,6 @@
 ;;;; CB1 — citation objects: data, display, page round-trip, placeholders.
 ;;;;
-;;;; Needs the sibling ../eikonal checkout and SDL2 (CLIM is loaded for the
+;;;; Needs the sibling ../eikonal checkout and SDL3 (CLIM is loaded for the
 ;;;; inline-object protocol); headless otherwise:
 ;;;;   SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
 ;;;;     sbcl --non-interactive --load tests/check-ebib-page.lisp
