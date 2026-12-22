@@ -1,0 +1,16 @@
+(ebib-library
+ :format 1
+ :id "01JC3ZK8V7Q9M2T4R6X8B0N1PG"
+ :name "Dup id"
+ :created "2026-12-08T10:00:00+08:00"
+ :modified "2026-12-08T10:00:00+08:00"
+ :revision 0
+ :entries
+ ((:id "01JC3ZK8V7Q9M2T4R6X8B0N1PH"
+   :key "a" :type "misc"
+   :added "2026-12-08T10:00:00+08:00"
+   :modified "2026-12-08T10:00:00+08:00")
+  (:id "01JC3ZK8V7Q9M2T4R6X8B0N1PH"
+   :key "b" :type "misc"
+   :added "2026-12-08T10:00:00+08:00"
+   :modified "2026-12-08T10:00:00+08:00")))

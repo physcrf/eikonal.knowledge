@@ -1,0 +1,81 @@
+;;; -*- mode: lisp; coding: utf-8; -*-
+(ebib-library
+ :format 1
+ :id "01JC3ZK8V7Q9M2T4R6X8B0N1P5"
+ :name "Test Library"
+ :created "2026-12-08T10:00:00+08:00"
+ :modified "2026-12-08T10:12:31+08:00"
+ :revision 7
+ :settings
+ (:default-type "article"
+  :key-template "<author><year><title>"
+  :sort ("author" "year" "title")
+  :columns ("mark" "key" "type" "year" "author" "title" "status"))
+ :strings
+ (("jcp" . "Journal of Chemical Physics"))
+ :preamble nil
+ :collections
+ ((:id "01JC3ZK8V7Q9M2T4R6X8B0N1P6"
+   :name "Reading"
+   :parent nil
+   :order 0)
+  (:id "01JC3ZK8V7Q9M2T4R6X8B0N1P7"
+   :name "NLP"
+   :parent "01JC3ZK8V7Q9M2T4R6X8B0N1P6"
+   :order 0))
+ :saved-searches
+ ((:name "Unread NLP"
+   :query "tag:nlp -status:read"
+   :sort ("year" "author")))
+ :entries
+ ((:id "01JC3ZK8V7Q9M2T4R6X8B0N1P8"
+   :key "knuth1984"
+   :type "article"
+   :fields
+   (("author" . "Knuth, Donald E.")
+    ("title" . "Literate Programming")
+    ("journal" . "The Computer Journal")
+    ("year" . "1984")
+    ("volume" . "27")
+    ("number" . "2")
+    ("pages" . "97--111"))
+   :tags ("programming" "classic")
+   :collections ("01JC3ZK8V7Q9M2T4R6X8B0N1P6")
+   :status "read"
+   :rating 5
+   :added "2026-12-08T10:00:00+08:00"
+   :modified "2026-12-08T10:00:00+08:00"
+   :read-at "2026-12-07T22:10:00+08:00"
+   :attachments
+   ((:id "01JC3ZK8V7Q9M2T4R6X8B0N1P9"
+     :kind "pdf"
+     :path "files/knuth1984.pdf"
+     :label "paper"
+     :sha256 "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     :added "2026-12-08T10:00:00+08:00"))
+   :notes "重读第 3 章；key 生成规则可再简化。"
+   :relations ()
+   :aliases ("knuth84")
+   :provenance
+   (:source "refs.bib"
+    :source-key "knuth1984"
+    :imported "2026-12-08T10:00:00+08:00"
+    :batch "migrate-2026-12-08")
+   :extra (("x-custom" . "keep-me")))
+  (:id "01JC3ZK8V7Q9M2T4R6X8B0N1PA"
+   :key "vaswani2017"
+   :type "inproceedings"
+   :fields
+   (("author" . "Vaswani, Ashish and Shazeer, Noam")
+    ("title" . "Attention Is All You Need")
+    ("booktitle" . "Neural Information Processing Systems")
+    ("year" . "2017"))
+   :tags ("nlp" "transformer")
+   :collections ("01JC3ZK8V7Q9M2T4R6X8B0N1P7")
+   :status "reading"
+   :rating 4
+   :added "2026-12-08T10:05:00+08:00"
+   :modified "2026-12-08T10:12:31+08:00"
+   :relations
+   ((:type "related" :target "01JC3ZK8V7Q9M2T4R6X8B0N1P8"))))
+ :extra (("x-library" . "keep")))
