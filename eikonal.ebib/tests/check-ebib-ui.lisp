@@ -1,6 +1,6 @@
 ;;;; Optional offscreen UI check for eikonal.ebib.ui.
 ;;;;
-;;;; Requires the sibling ../eikonal checkout and SDL3:
+;;;; Requires the ../../eikonal checkout and SDL3:
 ;;;;   SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
 ;;;;     sbcl --non-interactive --load tests/check-ebib-ui.lisp
 (cl:in-package #:cl-user)
@@ -10,7 +10,7 @@
 (defparameter *eikonal-root*
   (or (let ((from-env (uiop:getenv "EIKONAL_CHECKOUT")))
         (and from-env (uiop:ensure-directory-pathname from-env)))
-      (merge-pathnames "../eikonal/" *ebib-root*)))
+      (merge-pathnames "../../eikonal/" *ebib-root*)))
 
 (unless (probe-file (merge-pathnames "dev/bootstrap.lisp" *eikonal-root*))
   (format t "~&skip: no eikonal checkout at ~a~%" *eikonal-root*)

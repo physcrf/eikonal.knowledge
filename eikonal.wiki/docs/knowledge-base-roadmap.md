@@ -2,7 +2,8 @@
 
 > 状态：current。范围：monorepo `eikonal.knowledge` 中的 `eikonal.wiki`（语料/导航）、
 > `eikonal.rag`（检索/上下文）与 `eikonal.ingest`（OCR 解析/转换）。能力事实以本文和
-> 两个系统的 `make test` 为准；OCR 原始 README 是索引真源。
+> 两个系统的 `make test` 为准；OCR 原始 README 是索引真源。同仓的 `eikonal.ebib`
+> （文献库）保持独立系统与依赖方向，不在本路线图范围内。
 
 ## 0. 一句话
 

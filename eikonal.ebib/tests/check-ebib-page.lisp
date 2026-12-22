@@ -1,6 +1,6 @@
 ;;;; CB1 — citation objects: data, display, page round-trip, placeholders.
 ;;;;
-;;;; Needs the sibling ../eikonal checkout and SDL3 (CLIM is loaded for the
+;;;; Needs the ../../eikonal checkout and SDL3 (CLIM is loaded for the
 ;;;; inline-object protocol); headless otherwise:
 ;;;;   SDL_VIDEODRIVER=offscreen EIKONAL_CHAT=0 \
 ;;;;     sbcl --non-interactive --load tests/check-ebib-page.lisp
@@ -13,7 +13,7 @@
 (defparameter *eikonal-root*
   (or (let ((from-env (uiop:getenv "EIKONAL_CHECKOUT")))
         (and from-env (uiop:ensure-directory-pathname from-env)))
-      (merge-pathnames "../eikonal/" *root*)))
+      (merge-pathnames "../../eikonal/" *root*)))
 
 (unless (probe-file (merge-pathnames "dev/bootstrap.lisp" *eikonal-root*))
   (format t "~&skip: no eikonal checkout at ~a~%" *eikonal-root*)

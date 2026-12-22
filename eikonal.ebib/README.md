@@ -3,6 +3,9 @@
 BibTeX/BibLaTeX 文献数据库管理包，提供原生 `.ebib` 库、UI、导入器与 v1 `.bib` 桥。
 版本 2.0.0 / API 14。
 
+源码随 `eikonal.knowledge` 仓分发（`eikonal.ebib/`），ASDF 系统名与包名保持不变，
+仍可独立加载；两个仓库合并前它是独立的 `eikonal.ebib` 仓库。
+
 ## 系统
 
 - `eikonal.ebib` — 数据层：`.ebib` 模型/查询/存储、v1 `.bib` 桥与 citation 后端
@@ -11,7 +14,13 @@ BibTeX/BibLaTeX 文献数据库管理包，提供原生 `.ebib` 库、UI、导�
 - `eikonal.ebib.ui` — 数据库列表/编辑模式（`ebib-mode`、`ebib-entry-mode`、`bibtex-mode`）与命令
 
 依赖：`eikonal.latex` → `eikonal.ebib`；page→数据层+editor runtime；ui→page/core；
-数据层不依赖 editor/CLIM。
+数据层不依赖 editor/CLIM，也不依赖 wiki/rag。
+
+## 依赖边界
+
+knowledge 仓内的 wiki/RAG/ingest 不依赖 ebib；ebib 的 core 也不依赖它们。需要
+editor 的 `page`/`ui` 系统与 knowledge 的 `eikonal.wiki/ui` 一样是可选的，
+不进 headless 闭包。
 
 ## 常用命令
 
@@ -23,4 +32,6 @@ BibTeX/BibLaTeX 文献数据库管理包，提供原生 `.ebib` 库、UI、导�
 
 ## 测试
 
-仓库根 `make test`；离屏 UI 检查 `make test-ui`。
+在 `eikonal.ebib/` 下 `make test`（headless）；离屏 UI 检查 `make test-ui`，
+需要编辑器 checkout（默认 `../../eikonal`，可用 `EIKONAL_CHECKOUT` 覆盖）。
+monorepo 根也可用 `make test-ebib` 转发。
