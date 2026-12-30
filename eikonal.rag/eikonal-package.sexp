@@ -1,5 +1,5 @@
 (:name "rag"
- :version "0.1.0"
+ :version "1.0.0"
  :api-version 15
  :kind :runtime
  :summary "Retrieval and context layer for the eikonal corpus"

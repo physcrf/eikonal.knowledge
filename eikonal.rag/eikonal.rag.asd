@@ -4,7 +4,7 @@
 ;;;; context assembly.  No dependency on the editor, CLIM, or the wiki.
 (defsystem "eikonal.rag"
   :license "BSD"
-  :version "0.1.0"
+  :version "1.0.0"
   :description "Retrieval, ranking, and context assembly for the eikonal corpus"
   :depends-on ("uiop")
   :serial t

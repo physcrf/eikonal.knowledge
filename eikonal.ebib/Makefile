@@ -6,13 +6,13 @@
 # ../../eikonal），放在单独的 test-ui 目标里，不拖累默认测试。
 SBCL ?= sbcl
 NAME := ebib
-VERSION := 2.0.0
+VERSION := 1.0.0
 SDL_VIDEODRIVER ?= offscreen
 EIKONAL_CHAT ?= 0
 export SDL_VIDEODRIVER EIKONAL_CHAT
 UI_TESTS := $(sort $(wildcard tests/check-ebib-page.lisp tests/check-ebib-ui.lisp))
 
-.PHONY: test test-ui clean
+.PHONY: test test-ui clean dist
 
 test:
 	../../eikonal/dev/run-package-tests.sh --repo . --sbcl "$(SBCL)" \
@@ -34,3 +34,4 @@ dist:
 	rm -rf dist/$(NAME)-$(VERSION)
 	mkdir -p dist/$(NAME)-$(VERSION)
 	cp -R eikonal-package.sexp *.asd *.lisp README.md tests page ui bib dist/$(NAME)-$(VERSION)/
+	cp ../LICENSE dist/$(NAME)-$(VERSION)/LICENSE

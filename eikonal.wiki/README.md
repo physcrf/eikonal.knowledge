@@ -64,6 +64,9 @@ OCR roots default to the Nutstore Math and Physics OCR READMEs; override with
 ## Boundaries
 
 No new page format, second ASDF tree or vector store. The OCR Markdown remains
-the evidence; `.eikon` pages are a projection. Formulas stay as LaTeX text in
-the evidence layer; concept pages may use real formula objects later. UI
-commands and link rendering live in the optional `ui` system, outside the core.
+the evidence; `.eikon` pages are a projection. The OCR Markdown keeps its
+LaTeX source; generated evidence `.eikon` pages already contain formula
+objects (conversion passes `:math-formatter #'eikonal.math:latex-string->node`,
+and a parse failure falls back to the original text with a diagnostic).
+Concept pages may use real formula objects later. UI commands and link
+rendering live in the optional `ui` system, outside the core.

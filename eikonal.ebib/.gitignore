@@ -3,3 +3,4 @@ _test-tmp/
 _test-state/
 *.fasl
 tests/asdf.out
+dist/

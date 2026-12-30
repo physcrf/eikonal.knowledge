@@ -4,7 +4,7 @@
 ;;;; Markdown→.eikon conversion (and formula objects); it is no longer UIOP-only.
 (defsystem "eikonal.wiki"
   :license "BSD"
-  :version "0.1.0"
+  :version "1.0.0"
   :description "Corpus, page identity, and link graph for the eikonal wiki"
   :depends-on ("uiop" "eikonal.markdown" "eikonal.math")
   :serial t

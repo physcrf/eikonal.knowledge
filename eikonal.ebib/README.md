@@ -1,7 +1,7 @@
 # eikonal.ebib
 
 BibTeX/BibLaTeX 文献数据库管理包，提供原生 `.ebib` 库、UI、导入器与 v1 `.bib` 桥。
-版本 2.0.0 / API 14。
+版本 1.0.0 / API 14。
 
 源码随 `eikonal.knowledge` 仓分发（`eikonal.ebib/`），ASDF 系统名与包名保持不变，
 仍可独立加载；两个仓库合并前它是独立的 `eikonal.ebib` 仓库。

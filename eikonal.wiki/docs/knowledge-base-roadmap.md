@@ -39,9 +39,11 @@
 
 - **P0 盘点与索引** ✅：解析两种 OCR README，生成 `catalog-index.sexp` 与导航页。
 - **P1 md → `.eikon`** ✅：408 本证据页；按 `<--- Page Split --->` 切页并生成锚点/
-  标题/元数据；公式保留 LaTeX。
-- **P2 质量门禁** 🟡：结构检查（页数/字符分布/重复行/LaTeX 与括号平衡/TOC）已完成；
-  覆盖率 OCR、文本层比对、本地 14B 分诊待做（无配套 PDF）。
+  标题/元数据；公式转为 formula 对象（解析失败回退原文并记 diagnostic；OCR
+  Markdown 层保留 LaTeX）。
+- **P2 质量门禁** 🟡：结构检查（页数/字符分布/重复行/LaTeX 与括号平衡）已完成；
+  覆盖率 OCR、文本层比对、本地 14B 分诊待做（无配套 PDF）。TOC 只在 OCR 书目解析
+  时采集并渲染到导航页，没有质量校验。
 - **P3 去重** ✅：10 个关联组映射在 `catalog-dedup.sexp`；导航只生成主版本；
   alias 证据页保留但不进导航/索引。
 - **P4 RAG 索引** 🟡：导航层 flat 索引 910 chunks / ~0.9MB；全量 BM25/倒排约
@@ -85,7 +87,8 @@ cd eikonal.wiki && make rag-index
 - 导航页链接是 `eikonal.hyperlink` 对象（target 为 `wiki:Page#anchor`）；`ui` 系统
   注册 `wiki:` scheme handler。Markdown/旧页面的 `[[...]]` / `wiki:` 文本仍由扫描器
   读取。
-- 证据页公式是 LaTeX 文本；变成 formula 对象是后续工作。
+- 证据页公式已转为 `eikonal.math` formula 对象；解析失败时保留 LaTeX 原文并记
+  diagnostic（OCR Markdown 源文件始终保留 LaTeX）。
 - backlinks 从正向 hyperlink 派生、不写回目标页：`wiki-backlinks` 按 source 去重，
   `wiki-backlink-entries` 保留每次 occurrence，`wiki-backlinks-at` 给 anchor 级，
   `wiki-broken-links` 报缺失页/anchor，`wiki-fuzzy-links` 只做诊断；

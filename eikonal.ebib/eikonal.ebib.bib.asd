@@ -6,7 +6,7 @@
 (defsystem "eikonal.ebib.bib"
   :license "BSD"
   :description "BibTeX import/export and migration for eikonal.ebib (optional)"
-  :version "2.0.0"
+  :version "1.0.0"
   :depends-on ("eikonal.ebib")
   :serial t
   :components ((:file "bib/packages")
