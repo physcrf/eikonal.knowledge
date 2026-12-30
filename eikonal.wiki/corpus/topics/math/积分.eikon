@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 积分
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "积分" :wiki-generated "navigation")
 (document
   (block :heading (list "积分") :attributes (list :heading-level 1 :id "积分"))
   "Mathematical Methods for Physicists; Volume 2（Harry Bateman Late Profess"

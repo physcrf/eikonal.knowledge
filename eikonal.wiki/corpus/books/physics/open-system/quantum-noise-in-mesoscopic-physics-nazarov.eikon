@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Noise in Mesoscopic Physics（Nazarov）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Noise in Mesoscopic Physics（Nazarov）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Noise in Mesoscopic Physics（Nazarov）") :attributes (list :heading-level 1 :id "quantum-noise-in-mesoscopic-physics-nazarov"))
   "Topic: open system"

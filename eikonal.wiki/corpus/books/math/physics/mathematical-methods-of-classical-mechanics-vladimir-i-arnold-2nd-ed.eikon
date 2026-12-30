@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "Mathematical Methods of Classical Mechanics（Vladimir I. Arnold，2nd ed）") :attributes (list :heading-level 1 :id "mathematical-methods-of-classical-mechanics-vladimir-i-arnold-2nd-ed"))
   "Topic: physics"

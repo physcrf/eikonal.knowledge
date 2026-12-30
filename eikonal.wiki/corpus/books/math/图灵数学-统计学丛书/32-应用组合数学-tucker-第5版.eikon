@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 32-应用组合数学（Tucker，第5版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "32-应用组合数学（Tucker，第5版）" :wiki-generated "navigation")
 (document
   (block :heading (list "32-应用组合数学（Tucker，第5版）") :attributes (list :heading-level 1 :id "32-应用组合数学-tucker-第5版"))
   "Topic: 图灵数学·统计学丛书"

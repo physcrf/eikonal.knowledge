@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Owen Burkinshaw
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Owen Burkinshaw" :wiki-generated "navigation")
 (document
   (block :heading (list "Owen Burkinshaw") :attributes (list :heading-level 1 :id "owen-burkinshaw"))
   "Books: 1"

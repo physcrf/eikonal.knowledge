@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 51-多元统计分析导论（Anderson，第3版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "51-多元统计分析导论（Anderson，第3版）" :wiki-generated "navigation")
 (document
   (block :heading (list "51-多元统计分析导论（Anderson，第3版）") :attributes (list :heading-level 1 :id "51-多元统计分析导论-anderson-第3版"))
   "Topic: 图灵数学·统计学丛书"

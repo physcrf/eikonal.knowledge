@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Jean-Philippe Bouchaud
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Jean-Philippe Bouchaud" :wiki-generated "navigation")
 (document
   (block :heading (list "Jean-Philippe Bouchaud") :attributes (list :heading-level 1 :id "jean-philippe-bouchaud"))
   "Books: 1"

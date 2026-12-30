@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "Modern Geometry Methods and Applications Part I（Robert G. Burns With，2nd ed）") :attributes (list :heading-level 1 :id "modern-geometry-methods-and-applications-part-i-robert-g-burns-with-2nd-ed"))
   "Topic: calculus"

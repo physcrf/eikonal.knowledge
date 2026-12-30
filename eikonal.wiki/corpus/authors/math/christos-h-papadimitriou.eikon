@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Christos H. Papadimitriou
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Christos H. Papadimitriou" :wiki-generated "navigation")
 (document
   (block :heading (list "Christos H. Papadimitriou") :attributes (list :heading-level 1 :id "christos-h-papadimitriou"))
   "Books: 1"

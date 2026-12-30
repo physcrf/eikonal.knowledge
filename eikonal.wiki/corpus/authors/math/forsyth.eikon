@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Forsyth
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Forsyth" :wiki-generated "navigation")
 (document
   (block :heading (list "Forsyth") :attributes (list :heading-level 1 :id "forsyth"))
   "Books: 1"

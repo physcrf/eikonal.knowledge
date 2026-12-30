@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Sheldon Axler
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Sheldon Axler" :wiki-generated "navigation")
 (document
   (block :heading (list "Sheldon Axler") :attributes (list :heading-level 1 :id "sheldon-axler"))
   "Books: 4"

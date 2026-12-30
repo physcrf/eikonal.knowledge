@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 格论
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "格论" :wiki-generated "navigation")
 (document
   (block :heading (list "格论") :attributes (list :heading-level 1 :id "格论"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

@@ -305,7 +305,7 @@ page is never modified."
 (defun current-wiki-page (index)
   "The indexed page for the editor's current tree document, or NIL.
 
-Matches by relative path first (explicit `eikonal-id` pages have a non-path id),
+Matches by relative path first (explicit `:id` pages have a non-path id),
 then by path-derived id."
   (let* ((session (ignore-errors (eikonal.editor.api:current-document-session)))
          (document (and session (eikonal.editor.api:session-document session)))

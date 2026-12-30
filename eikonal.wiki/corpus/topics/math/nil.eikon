@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: NIL
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "NIL" :wiki-generated "navigation")
 (document
   (block :heading (list "NIL") :attributes (list :heading-level 1 :id "nil"))
   (link "Concept page" "wiki:concepts/math/nil")

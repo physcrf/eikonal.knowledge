@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Marc Potters
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Marc Potters" :wiki-generated "navigation")
 (document
   (block :heading (list "Marc Potters") :attributes (list :heading-level 1 :id "marc-potters"))
   "Books: 1"

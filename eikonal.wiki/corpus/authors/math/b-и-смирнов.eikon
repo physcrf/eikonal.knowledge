@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: B. И. Смирнов
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "B. И. Смирнов" :wiki-generated "navigation")
 (document
   (block :heading (list "B. И. Смирнов") :attributes (list :heading-level 1 :id "b-и-смирнов"))
   "Books: 10"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）" :wiki-generated "navigation")
 (document
   (block :heading (list "图灵数学经典 05 复分析 可视化方法（特里斯坦·尼达姆）") :attributes (list :heading-level 1 :id "图灵数学经典-05-复分析-可视化方法-特里斯坦-尼达姆"))
   "Topic: 图灵数学·统计学丛书"

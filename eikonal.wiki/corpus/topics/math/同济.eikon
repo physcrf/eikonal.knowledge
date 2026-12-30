@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 同济/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "同济/" :wiki-generated "navigation")
 (document
   (block :heading (list "同济/") :attributes (list :heading-level 1 :id "同济"))
   (link "Concept page" "wiki:concepts/math/同济")

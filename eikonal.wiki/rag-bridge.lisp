@@ -172,11 +172,13 @@ prose, so it can be shown before/without a model answer."
 (defun rag-answer-eikon-string (answer)
   "Render ANSWER as a complete v1 `.eikon` page string."
   (with-output-to-string (out)
-    (format out ";;; eikonal-version: 1~%")
-    (format out ";;; eikonal-requires: eikonal.hyperlink~%")
-    (format out ";;; eikonal-title: RAG: ~a~%" (getf answer :query))
-    (format out ";;; eikonal-style: generic~%")
-    (format out ";;; eikonal-read-only: t~%")
+    (let ((*print-case* :downcase))
+      (eikonal.page:write-page-preamble
+       out
+       :requires '("eikonal.hyperlink")
+       :fields (list :style :generic
+                     :title (format nil "RAG: ~a" (getf answer :query)))
+       :read-only-p t))
     (format out "(document~%")
     (dolist (element (rag-answer-elements answer))
       (format out "  ~a~%" element))

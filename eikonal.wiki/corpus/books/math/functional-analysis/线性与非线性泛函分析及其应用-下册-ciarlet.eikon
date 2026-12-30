@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 线性与非线性泛函分析及其应用 下册（Ciarlet）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "线性与非线性泛函分析及其应用 下册（Ciarlet）" :wiki-generated "navigation")
 (document
   (block :heading (list "线性与非线性泛函分析及其应用 下册（Ciarlet）") :attributes (list :heading-level 1 :id "线性与非线性泛函分析及其应用-下册-ciarlet"))
   "Topic: functional"

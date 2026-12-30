@@ -34,11 +34,37 @@
                (uiop:split-string value
                                   :separator '(#\, #\; #\Space #\Tab)))))
 
-(defun read-page-header (text)
+(defun %normalize-header-key (key)
+  "Normalize an old `eikonal-*` or new preamble field name to the common key.
+
+The reader accepts both the old `;;;` page header and the v1 `(preamble …)`
+form while the corpus is in transition.  Callers should see one spelling.
+"
+  (let ((key (string-downcase key)))
+    (if (and (>= (length key) 8) (string= "eikonal-" key :end2 8))
+        (subseq key 8)
+        key)))
+
+(defun %field-value-string (value)
+  "Represent one header/preamble field VALUE as the string the page API stores."
+  (cond ((stringp value) value)
+        ((null value) "")
+        ((symbolp value) (string-downcase (symbol-name value)))
+        ((integerp value) (princ-to-string value))
+        ((listp value)
+         (format nil "~{~a~^ ~}" (mapcar #'%field-value-string value)))
+        (t (princ-to-string value))))
+
+(defun %legacy-header-p (text)
+  "True when TEXT starts with a `;;;` page header line."
+  (let ((newline (position #\Newline text)))
+    (%header-line-p (if newline (subseq text 0 newline) text))))
+
+(defun %read-legacy-header (text)
   "Read the leading `;;;` header from TEXT.
 
-Returns (values FIELDS BODY).  FIELDS is an alist of lower-case string keys to
-string values, in file order.  BODY is TEXT after the header."
+Returns (values FIELDS BODY); field keys are normalized by
+`%normalize-header-key`."
   (let ((lines (uiop:split-string text :separator '(#\Newline)))
         (fields '())
         (body-lines '())
@@ -47,12 +73,113 @@ string values, in file order.  BODY is TEXT after the header."
       (cond ((and in-header (%header-line-p line))
              (multiple-value-bind (key value) (%parse-header-line line)
                (when key
-                 (push (cons key value) fields))))
+                 (push (cons (%normalize-header-key key) value) fields))))
             (t
              (setf in-header nil)
              (push line body-lines))))
     (values (nreverse fields)
             (format nil "~{~a~^~%~}" (nreverse body-lines)))))
+
+(defun %reader-package ()
+  "The scratch package the tolerant page reader interns body symbols in."
+  (or (find-package "EIKONAL.WIKI.READER")
+      (make-package "EIKONAL.WIKI.READER" :use '("CL"))))
+
+(defun %preamble-form-p (form)
+  "True when FORM is the page preamble form."
+  (and (consp form)
+       (symbolp (first form))
+       (string-equal "PREAMBLE" (symbol-name (first form)))))
+
+(defun %skip-page-whitespace (text index)
+  "Move INDEX past whitespace and comments in TEXT."
+  (let ((length (length text)))
+    (loop
+      (when (>= index length) (return index))
+      (let ((char (char text index)))
+        (cond ((member char '(#\Space #\Tab #\Newline #\Return #\Page))
+               (incf index))
+              ((char= char #\;)
+               (let ((newline (position #\Newline text :start index)))
+                 (setf index (if newline (1+ newline) length))))
+              ((and (char= char #\#)
+                    (< (1+ index) length)
+                    (char= (char text (1+ index)) #\|))
+               (let ((close (search "|#" text :start2 (+ index 2))))
+                 (setf index (if close (+ close 2) length))))
+              (t (return index)))))))
+
+(defun %leading-preamble-p (text)
+  "True when the first top-level form in TEXT is `(preamble …)`."
+  (let ((index (%skip-page-whitespace text 0)))
+    (when (and (< index (length text))
+               (char= (char text index) #\())
+      (let* ((start (1+ index))
+             (end (loop for i from start
+                        while (and (< i (length text))
+                                   (not (member (char text i)
+                                                '(#\Space #\Tab #\Newline #\Return
+                                                  #\Page #\( #\)))))
+                        finally (return i)))
+             (token (subseq text start end))
+             (colon (position #\: token :from-end t)))
+        (string-equal (if colon (subseq token (1+ colon)) token)
+                      "preamble")))))
+
+(defun %read-preamble-form (text)
+  "Return (values FORM END) for a leading v1 preamble, or NIL."
+  (when (%leading-preamble-p text)
+    (with-input-from-string (in text)
+      (let ((*read-eval* nil)
+            ;; EIKONAL.PAGE:READ-PAGE-PREAMBLE matches the preamble symbol by
+            ;; package identity, so read the first form in that package.
+            (*package* (or (find-package "EIKONAL.PAGE") (%reader-package))))
+        (handler-case
+            (let ((form (read in nil :eof)))
+              (when (and (consp form) (%preamble-form-p form))
+                (values form (file-position in))))
+          (error () (values nil nil)))))))
+
+(defun %body-after-form (text end)
+  "Return TEXT after END, dropping one line break between preamble and body."
+  (let ((length (length text)))
+    (cond ((>= end length) "")
+          ((char= (char text end) #\Newline) (subseq text (1+ end)))
+          ((and (char= (char text end) #\Return)
+                (< (1+ end) length)
+                (char= (char text (1+ end)) #\Newline))
+           (subseq text (+ end 2)))
+          (t (subseq text end)))))
+
+(defun %preamble-field-alist (form)
+  "Read FORM through EIKONAL.PAGE and return its fields as an alist.
+
+Values are normalized to strings so callers that predate the preamble keep the
+same field view.
+"
+  (let ((preamble (handler-case (eikonal.page:read-page-preamble form)
+                    (error () nil))))
+    (when preamble
+      (loop for (key . value) in (eikonal.page:page-preamble-fields preamble)
+            collect (cons key (%field-value-string value))))))
+
+(defun read-page-header (text)
+  "Read the leading page preamble or legacy `;;;` header from TEXT.
+
+Returns (values FIELDS BODY).  FIELDS is an alist of normalized lower-case
+string keys to string values, in file order.  BODY is TEXT after the preamble
+or header.  A `(preamble …)` is read and validated through EIKONAL.PAGE; the
+old `;;;` form stays readable while knowledge pages are migrated.
+"
+  (cond
+    ((%legacy-header-p text)
+     (%read-legacy-header text))
+    (t
+     (multiple-value-bind (form end) (%read-preamble-form text)
+       (if form
+           (values (%preamble-field-alist form)
+                   (%body-after-form text end))
+           (values nil text))))))
 
 ;;; ---------------------------------------------------------------------------
 ;;; Text builder
@@ -442,7 +569,7 @@ ATTRS like `(list :heading-level 1 :id \"x\")` are read as data, never eval'd."
       (add (wiki-slug title))
       (add (wiki-path-title relative-path))
       (add (wiki-slug (wiki-path-title relative-path)))
-      (dolist (field '("eikonal-alias" "eikonal-aliases" "aliases"))
+      (dolist (field '("alias" "aliases"))
         (dolist (alias (%split-aliases (%field-value fields field)))
           (add alias))))
     (nreverse aliases)))
@@ -461,10 +588,9 @@ make a full scan need several gigabytes of heap for no navigation benefit.")
       text))
 
 (defun %make-page (relative-path fields title anchors links text format)
-  (let* ((explicit-id (%field-value fields "eikonal-id"))
+  (let* ((explicit-id (%field-value fields "id"))
          (id (or explicit-id (wiki-path-id relative-path)))
          (page-title (or title
-                         (%field-value fields "eikonal-title")
                          (%field-value fields "title")
                          (wiki-path-title relative-path))))
     (let* ((limited (%limit-text text))
@@ -494,9 +620,7 @@ directory is used.  Returns a WIKI-PAGE.  Page code is read, never evaluated."
             (state (%make-state)))
         (handler-case
             (let ((*read-eval* nil)
-                  (*package* (or (find-package "EIKONAL.WIKI.READER")
-                                 (make-package "EIKONAL.WIKI.READER"
-                                               :use '("CL")))))
+                  (*package* (%reader-package)))
               (dolist (form (%read-forms body))
                 (%walk-form form builder state)))
           (error ()
@@ -505,8 +629,8 @@ directory is used.  Returns a WIKI-PAGE.  Page code is read, never evaluated."
             (setf state (%make-state)
                   builder (%make-builder))
             (%emit builder body)))
-        (when (and (%field-value fields "eikonal-wiki-links")
-                   (string-equal (%field-value fields "eikonal-wiki-links")
+        (when (and (%field-value fields "wiki-links")
+                   (string-equal (%field-value fields "wiki-links")
                                  "none"))
           ;; Converted evidence pages keep LaTeX; `[[...]]` there is math, not
           ;; a wiki link.  The header opts out of link extraction.

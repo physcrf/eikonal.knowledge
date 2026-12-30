@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Harry H. Panjer
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Harry H. Panjer" :wiki-generated "navigation")
 (document
   (block :heading (list "Harry H. Panjer") :attributes (list :heading-level 1 :id "harry-h-panjer"))
   "Books: 1"

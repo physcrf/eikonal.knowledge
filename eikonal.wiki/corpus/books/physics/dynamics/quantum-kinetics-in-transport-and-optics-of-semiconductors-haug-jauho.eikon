@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Kinetics in Transport and Optics of Semiconductors（Haug, Jauho）") :attributes (list :heading-level 1 :id "quantum-kinetics-in-transport-and-optics-of-semiconductors-haug-jauho"))
   "Topic: dynamics"

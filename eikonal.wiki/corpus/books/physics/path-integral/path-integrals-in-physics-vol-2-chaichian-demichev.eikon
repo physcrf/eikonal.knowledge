@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Path Integrals in Physics Vol 2（Chaichian, Demichev）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Path Integrals in Physics Vol 2（Chaichian, Demichev）" :wiki-generated "navigation")
 (document
   (block :heading (list "Path Integrals in Physics Vol 2（Chaichian, Demichev）") :attributes (list :heading-level 1 :id "path-integrals-in-physics-vol-2-chaichian-demichev"))
   "Topic: path integral"

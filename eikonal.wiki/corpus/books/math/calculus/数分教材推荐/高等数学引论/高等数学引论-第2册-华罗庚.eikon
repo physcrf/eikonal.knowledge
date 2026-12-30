@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 高等数学引论（第2册）（华罗庚）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "高等数学引论（第2册）（华罗庚）" :wiki-generated "navigation")
 (document
   (block :heading (list "高等数学引论（第2册）（华罗庚）") :attributes (list :heading-level 1 :id "高等数学引论-第2册-华罗庚"))
   "Topic: 卓里奇/"

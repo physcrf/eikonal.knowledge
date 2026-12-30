@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 金融数学
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "金融数学" :wiki-generated "navigation")
 (document
   (block :heading (list "金融数学") :attributes (list :heading-level 1 :id "金融数学"))
   "38-金融工程原理（Salih N. Neftci，第1版）.md; 33-金融时间序列分析（Tsay，第2版）.md"

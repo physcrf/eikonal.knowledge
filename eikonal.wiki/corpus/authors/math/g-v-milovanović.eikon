@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: G. V. Milovanović
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "G. V. Milovanović" :wiki-generated "navigation")
 (document
   (block :heading (list "G. V. Milovanović") :attributes (list :heading-level 1 :id "g-v-milovanović"))
   "Books: 2"

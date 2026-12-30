@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Angular Momentum in Quantum Physics（Biedenharn, Louck）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Angular Momentum in Quantum Physics（Biedenharn, Louck）" :wiki-generated "navigation")
 (document
   (block :heading (list "Angular Momentum in Quantum Physics（Biedenharn, Louck）") :attributes (list :heading-level 1 :id "angular-momentum-in-quantum-physics-biedenharn-louck"))
   "Topic: spin"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: V. M. Starzhinskii
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "V. M. Starzhinskii" :wiki-generated "navigation")
 (document
   (block :heading (list "V. M. Starzhinskii") :attributes (list :heading-level 1 :id "v-m-starzhinskii"))
   "Books: 0"

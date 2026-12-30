@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Algebra（A.I. Kostrikin）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Algebra（A.I. Kostrikin）" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Algebra（A.I. Kostrikin）") :attributes (list :heading-level 1 :id "introduction-to-algebra-a-i-kostrikin"))
   "Topic: algebra"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: spin
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "spin" :wiki-generated "navigation")
 (document
   (block :heading (list "spin") :attributes (list :heading-level 1 :id "spin"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

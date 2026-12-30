@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: The Theory of Quantum Liquids（Pines）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "The Theory of Quantum Liquids（Pines）" :wiki-generated "navigation")
 (document
   (block :heading (list "The Theory of Quantum Liquids（Pines）") :attributes (list :heading-level 1 :id "the-theory-of-quantum-liquids-pines"))
   "Topic: many-body"

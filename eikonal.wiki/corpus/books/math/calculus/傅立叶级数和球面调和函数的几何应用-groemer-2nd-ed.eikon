@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "傅立叶级数和球面调和函数的几何应用（Groemer，2nd ed）") :attributes (list :heading-level 1 :id "傅立叶级数和球面调和函数的几何应用-groemer-2nd-ed"))
   "Topic: calculus"

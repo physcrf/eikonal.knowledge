@@ -254,15 +254,15 @@
 
 (let ((directory (temporary-directory)))
   (write-file (merge-pathnames "stable.eikon" directory)
-              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-id: stable-node~%(document~%  ~a~%  ~s)~%"
+              (format nil "(preamble :version 1 :requires () :style :generic :title \"Stable\" :id \"stable-node\")~%(document~%  ~a~%  ~s)~%"
                       (heading-form "Stable") "Body."))
   (write-eikon directory "linker.eikon" "Linker"
                (format nil "(document~%  ~a~%  ~s)"
                        (heading-form "Linker") "See [[stable-node]]."))
   (let* ((index (backlink-index directory))
          (stable (wiki-index-page index "stable-node")))
-    (with-test ("explicit eikonal-id is the stable page key")
-      (check-true (not (null stable)) "page is indexed by eikonal-id")
+    (with-test ("explicit preamble :id is the stable page key")
+      (check-true (not (null stable)) "page is indexed by :id")
       (check-equal "stable-node" (wiki-page-id stable))
       (check-equal 1 (length (wiki-backlink-entries index stable))))
     (with-test ("rename keeps an explicit id-based backlink")

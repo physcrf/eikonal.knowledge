@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "Topics in Polynomials Extremal Problems, Inequalities, Zeros（G. V. Milovanović et al.）") :attributes (list :heading-level 1 :id "topics-in-polynomials-extremal-problems-inequalities-zeros-g-v-milovanović-et-al"))
   "Topic: polynomial/"

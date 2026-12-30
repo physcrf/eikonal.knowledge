@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "Ordinary Differential Equations（Vladimir I. Arnold，3rd ed）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-vladimir-i-arnold-3rd-ed"))
   "Topic: calculus"

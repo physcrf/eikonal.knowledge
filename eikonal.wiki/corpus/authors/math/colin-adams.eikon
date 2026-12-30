@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Colin Adams
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Colin Adams" :wiki-generated "navigation")
 (document
   (block :heading (list "Colin Adams") :attributes (list :heading-level 1 :id "colin-adams"))
   "Books: 1"

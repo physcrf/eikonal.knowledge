@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Fluid Mechanics（Landau, Lifshitz）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Fluid Mechanics（Landau, Lifshitz）" :wiki-generated "navigation")
 (document
   (block :heading (list "Fluid Mechanics（Landau, Lifshitz）") :attributes (list :heading-level 1 :id "fluid-mechanics-landau-lifshitz"))
   "Topic: landau-lifshitz"

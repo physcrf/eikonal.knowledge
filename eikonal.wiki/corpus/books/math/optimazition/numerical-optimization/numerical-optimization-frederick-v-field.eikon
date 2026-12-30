@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Numerical Optimization（Frederick V. Field）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Numerical Optimization（Frederick V. Field）" :wiki-generated "navigation")
 (document
   (block :heading (list "Numerical Optimization（Frederick V. Field）") :attributes (list :heading-level 1 :id "numerical-optimization-frederick-v-field"))
   "Topic: Numerical Optimization/"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Renormalization Group（Benfatto, Gallavotti）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Renormalization Group（Benfatto, Gallavotti）" :wiki-generated "navigation")
 (document
   (block :heading (list "Renormalization Group（Benfatto, Gallavotti）") :attributes (list :heading-level 1 :id "renormalization-group-benfatto-gallavotti"))
   "Topic: renormalization"

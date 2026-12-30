@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 假设检验
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "假设检验" :wiki-generated "navigation")
 (document
   (block :heading (list "假设检验") :attributes (list :heading-level 1 :id "假设检验"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

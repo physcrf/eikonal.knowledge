@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Pade逼近
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Pade逼近" :wiki-generated "navigation")
 (document
   (block :heading (list "Pade逼近") :attributes (list :heading-level 1 :id "pade逼近"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

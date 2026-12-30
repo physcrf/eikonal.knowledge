@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: George Leitmann
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "George Leitmann" :wiki-generated "navigation")
 (document
   (block :heading (list "George Leitmann") :attributes (list :heading-level 1 :id "george-leitmann"))
   "Books: 1"

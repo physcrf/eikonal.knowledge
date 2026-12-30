@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Volume 1（Harry Bateman Lale Professor of Mathematics）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Volume 1（Harry Bateman Lale Professor of Mathematics）" :wiki-generated "navigation")
 (document
   (block :heading (list "Volume 1（Harry Bateman Lale Professor of Mathematics）") :attributes (list :heading-level 1 :id "volume-1-harry-bateman-lale-professor-of-mathematics"))
   "Topic: handbook"

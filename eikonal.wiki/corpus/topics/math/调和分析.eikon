@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 调和分析
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "调和分析" :wiki-generated "navigation")
 (document
   (block :heading (list "调和分析") :attributes (list :heading-level 1 :id "调和分析"))
   "Group Theory in a Nutshell for Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"

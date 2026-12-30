@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 特征值
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "特征值" :wiki-generated "navigation")
 (document
   (block :heading (list "特征值") :attributes (list :heading-level 1 :id "特征值"))
   "Linear Differential Equations with ; 微分方程、动力系统与混沌导论（Dynamical Systems An"

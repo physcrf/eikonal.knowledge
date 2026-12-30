@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）" :wiki-generated "navigation")
 (document
   (block :heading (list "Error-Free Polynomial Matrix Computations（E.V. Krishnamurthy）") :attributes (list :heading-level 1 :id "error-free-polynomial-matrix-computations-e-v-krishnamurthy"))
   "Topic: polynomial/"

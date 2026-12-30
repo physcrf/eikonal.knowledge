@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 47-泛函分析 英文版（Lax）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "47-泛函分析 英文版（Lax）" :wiki-generated "navigation")
 (document
   (block :heading (list "47-泛函分析 英文版（Lax）") :attributes (list :heading-level 1 :id "47-泛函分析-英文版-lax"))
   "Topic: 图灵数学·统计学丛书"

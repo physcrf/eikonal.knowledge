@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Advanced Statistical Mechanics（Wang）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Advanced Statistical Mechanics（Wang）" :wiki-generated "navigation")
 (document
   (block :heading (list "Advanced Statistical Mechanics（Wang）") :attributes (list :heading-level 1 :id "advanced-statistical-mechanics-wang"))
   "Topic: many-body"

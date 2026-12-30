@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 统计学
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "统计学" :wiki-generated "navigation")
 (document
   (block :heading (list "统计学") :attributes (list :heading-level 1 :id "统计学"))
   "Online Convex Optimization（CNPq）.md; 31-实验设计与分析（Douglas C. Montgomery，第6"

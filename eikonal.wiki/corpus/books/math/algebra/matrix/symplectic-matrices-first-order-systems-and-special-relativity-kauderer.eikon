@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Symplectic Matrices First Order Systems and Special Relativity（Kauderer）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）" :wiki-generated "navigation")
 (document
   (block :heading (list "Symplectic Matrices First Order Systems and Special Relativity（Kauderer）") :attributes (list :heading-level 1 :id "symplectic-matrices-first-order-systems-and-special-relativity-kauderer"))
   "Topic: matrix/"

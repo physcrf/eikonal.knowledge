@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 量子力学 第二卷（Cohen-Tannoudji）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "量子力学 第二卷（Cohen-Tannoudji）" :wiki-generated "navigation")
 (document
   (block :heading (list "量子力学 第二卷（Cohen-Tannoudji）") :attributes (list :heading-level 1 :id "量子力学-第二卷-cohen-tannoudji"))
   "Topic: quantum-mechanics"

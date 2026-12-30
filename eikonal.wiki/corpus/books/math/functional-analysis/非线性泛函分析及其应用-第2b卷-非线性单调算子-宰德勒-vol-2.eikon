@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 非线性泛函分析及其应用 第2B卷 非线性单调算子（宰德勒，Vol.2）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "非线性泛函分析及其应用 第2B卷 非线性单调算子（宰德勒，Vol.2）" :wiki-generated "navigation")
 (document
   (block :heading (list "非线性泛函分析及其应用 第2B卷 非线性单调算子（宰德勒，Vol.2）") :attributes (list :heading-level 1 :id "非线性泛函分析及其应用-第2b卷-非线性单调算子-宰德勒-vol-2"))
   "Topic: functional"

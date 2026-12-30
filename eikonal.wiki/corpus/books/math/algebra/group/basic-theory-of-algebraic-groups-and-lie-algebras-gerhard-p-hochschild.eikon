@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）" :wiki-generated "navigation")
 (document
   (block :heading (list "Basic Theory of Algebraic Groups and Lie Algebras（Gerhard P. Hochschild）") :attributes (list :heading-level 1 :id "basic-theory-of-algebraic-groups-and-lie-algebras-gerhard-p-hochschild"))
   "Topic: group/"

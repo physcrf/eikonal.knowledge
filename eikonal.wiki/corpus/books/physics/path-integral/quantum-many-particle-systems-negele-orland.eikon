@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Many-Particle Systems（Negele, Orland）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Many-Particle Systems（Negele, Orland）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Many-Particle Systems（Negele, Orland）") :attributes (list :heading-level 1 :id "quantum-many-particle-systems-negele-orland"))
   "Topic: path integral"

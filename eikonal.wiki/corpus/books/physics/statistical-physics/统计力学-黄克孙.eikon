@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 统计力学（黄克孙）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "统计力学（黄克孙）" :wiki-generated "navigation")
 (document
   (block :heading (list "统计力学（黄克孙）") :attributes (list :heading-level 1 :id "统计力学-黄克孙"))
   "Topic: statistical-physics"

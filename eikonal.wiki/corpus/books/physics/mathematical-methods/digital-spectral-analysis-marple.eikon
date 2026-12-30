@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Digital Spectral Analysis（Marple）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Digital Spectral Analysis（Marple）" :wiki-generated "navigation")
 (document
   (block :heading (list "Digital Spectral Analysis（Marple）") :attributes (list :heading-level 1 :id "digital-spectral-analysis-marple"))
   "Topic: mathematical-methods"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Path Integral Approach to Quantum Physics（Roepstorff）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Path Integral Approach to Quantum Physics（Roepstorff）" :wiki-generated "navigation")
 (document
   (block :heading (list "Path Integral Approach to Quantum Physics（Roepstorff）") :attributes (list :heading-level 1 :id "path-integral-approach-to-quantum-physics-roepstorff"))
   "Topic: path integral"

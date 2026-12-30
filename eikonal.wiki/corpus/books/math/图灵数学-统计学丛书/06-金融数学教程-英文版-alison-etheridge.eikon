@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 06-金融数学教程 英文版（Alison Etheridge）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "06-金融数学教程 英文版（Alison Etheridge）" :wiki-generated "navigation")
 (document
   (block :heading (list "06-金融数学教程 英文版（Alison Etheridge）") :attributes (list :heading-level 1 :id "06-金融数学教程-英文版-alison-etheridge"))
   "Topic: 图灵数学·统计学丛书"

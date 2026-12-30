@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 38-金融工程原理（Salih N. Neftci，第1版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "38-金融工程原理（Salih N. Neftci，第1版）" :wiki-generated "navigation")
 (document
   (block :heading (list "38-金融工程原理（Salih N. Neftci，第1版）") :attributes (list :heading-level 1 :id "38-金融工程原理-salih-n-neftci-第1版"))
   "Topic: 图灵数学·统计学丛书"

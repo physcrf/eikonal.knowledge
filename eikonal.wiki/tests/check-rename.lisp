@@ -28,7 +28,8 @@
     (check-true (member "c" (getf result :aliases) :test #'string=)
                 "new path slug is an alias")
     (let ((text (uiop:read-file-string (merge-pathnames "c.eikon" directory))))
-      (check-true (search ";;; eikonal-id: b" text) "header keeps eikonal-id")))
+      (check-true (search "(preamble " text) "rename keeps a preamble")
+      (check-true (search ":id \"b\"" text) "preamble keeps :id")))
 
   (with-test ("old links still resolve after rename")
     (let* ((corpus (scan-corpus directory))
@@ -92,3 +93,24 @@
       (declare (ignore page))
       (check-equal :ambiguous status)
       (check-equal 2 (length candidates) "both pages are offered"))))
+
+;;; ---------------------------------------------------------------------------
+;;; a legacy ;;; header is converted when the page is renamed
+;;; ---------------------------------------------------------------------------
+
+(let* ((directory (temporary-directory))
+       (path (write-file
+              (merge-pathnames "legacy.eikon" directory)
+              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-id: legacy~%;;; eikonal-title: Legacy~%(document~%  ~s)~%"
+                      "Legacy body.")))
+       (result (wiki-rename-page path
+                                 (merge-pathnames "legacy-moved.eikon" directory)
+                                 :root directory)))
+  (with-test ("legacy ;;; header is converted on rename")
+    (check-equal "legacy" (getf result :id) "old id is kept")
+    (let ((text (uiop:read-file-string
+                 (merge-pathnames "legacy-moved.eikon" directory))))
+      (check-true (search "(preamble " text)
+                  "legacy header becomes a preamble")
+      (check-true (search ":id \"legacy\"" text)
+                  "id is written into the preamble"))))

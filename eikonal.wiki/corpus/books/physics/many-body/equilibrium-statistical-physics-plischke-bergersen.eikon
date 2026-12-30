@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Equilibrium Statistical Physics（Plischke, Bergersen）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Equilibrium Statistical Physics（Plischke, Bergersen）" :wiki-generated "navigation")
 (document
   (block :heading (list "Equilibrium Statistical Physics（Plischke, Bergersen）") :attributes (list :heading-level 1 :id "equilibrium-statistical-physics-plischke-bergersen"))
   "Topic: many-body"

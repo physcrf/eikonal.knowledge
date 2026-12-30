@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Field Theory in a Nutshell（Zee）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Field Theory in a Nutshell（Zee）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Field Theory in a Nutshell（Zee）") :attributes (list :heading-level 1 :id "quantum-field-theory-in-a-nutshell-zee"))
   "Topic: qft"

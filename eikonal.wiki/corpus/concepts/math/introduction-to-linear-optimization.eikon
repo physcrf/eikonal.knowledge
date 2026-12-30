@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Linear Optimization/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Linear Optimization/" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Linear Optimization/") :attributes (list :heading-level 1 :id "introduction-to-linear-optimization"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

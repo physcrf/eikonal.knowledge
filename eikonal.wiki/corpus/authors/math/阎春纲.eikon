@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 阎春纲
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "阎春纲" :wiki-generated "navigation")
 (document
   (block :heading (list "阎春纲") :attributes (list :heading-level 1 :id "阎春纲"))
   "Books: 1"

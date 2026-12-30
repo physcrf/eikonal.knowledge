@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 常微分方程（ODE）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "常微分方程（ODE）" :wiki-generated "navigation")
 (document
   (block :heading (list "常微分方程（ODE）") :attributes (list :heading-level 1 :id "常微分方程-ode"))
   "Topic: calculus"

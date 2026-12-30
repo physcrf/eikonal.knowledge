@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Hilbert Transforms（Frederick W. King，Volume 1）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Hilbert Transforms（Frederick W. King，Volume 1）" :wiki-generated "navigation")
 (document
   (block :heading (list "Hilbert Transforms（Frederick W. King，Volume 1）") :attributes (list :heading-level 1 :id "hilbert-transforms-frederick-w-king-volume-1"))
   "Topic: physics"

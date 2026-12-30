@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: path integral
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "path integral" :wiki-generated "navigation")
 (document
   (block :heading (list "path integral") :attributes (list :heading-level 1 :id "path-integral"))
   "Path integrals, Feynman integrals, quantum mechanics"

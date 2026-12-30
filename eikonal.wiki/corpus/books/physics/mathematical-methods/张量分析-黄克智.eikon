@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 张量分析（黄克智）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "张量分析（黄克智）" :wiki-generated "navigation")
 (document
   (block :heading (list "张量分析（黄克智）") :attributes (list :heading-level 1 :id "张量分析-黄克智"))
   "Topic: mathematical-methods"

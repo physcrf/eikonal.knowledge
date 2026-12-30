@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Robust optimization/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Robust optimization/" :wiki-generated "navigation")
 (document
   (block :heading (list "Robust optimization/") :attributes (list :heading-level 1 :id "robust-optimization"))
   (link "Concept page" "wiki:concepts/math/robust-optimization")

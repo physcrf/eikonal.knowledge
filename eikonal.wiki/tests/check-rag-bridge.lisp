@@ -4,7 +4,7 @@
 (let* ((directory (temporary-directory))
        (path (write-file
               (merge-pathnames "bridge.eikon" directory)
-              (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-title: Bridge~%(document~%  ~a~%  ~s~%  ~a~%  ~s~%)~%"
+              (format nil "(preamble :version 1 :requires () :style :generic :title \"Bridge\")~%(document~%  ~a~%  ~s~%  ~a~%  ~s~%)~%"
                       "(block :heading (list \"p. 1\") :attributes (list :heading-level 6 :id \"p-1\"))"
                       "Alpha text."
                       "(block :heading (list \"p. 2\") :attributes (list :heading-level 6 :id \"p-2\"))"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Rajendra Bhatia
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Rajendra Bhatia" :wiki-generated "navigation")
 (document
   (block :heading (list "Rajendra Bhatia") :attributes (list :heading-level 1 :id "rajendra-bhatia"))
   "Books: 1"

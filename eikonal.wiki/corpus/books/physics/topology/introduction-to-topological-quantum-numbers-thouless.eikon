@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Topological Quantum Numbers（Thouless）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Topological Quantum Numbers（Thouless）" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Topological Quantum Numbers（Thouless）") :attributes (list :heading-level 1 :id "introduction-to-topological-quantum-numbers-thouless"))
   "Topic: topology"

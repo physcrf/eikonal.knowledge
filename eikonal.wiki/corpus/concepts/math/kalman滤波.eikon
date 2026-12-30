@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Kalman滤波
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Kalman滤波" :wiki-generated "navigation")
 (document
   (block :heading (list "Kalman滤波") :attributes (list :heading-level 1 :id "kalman滤波"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

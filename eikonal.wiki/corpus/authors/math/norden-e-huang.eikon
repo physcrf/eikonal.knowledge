@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Norden E. Huang
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Norden E. Huang" :wiki-generated "navigation")
 (document
   (block :heading (list "Norden E. Huang") :attributes (list :heading-level 1 :id "norden-e-huang"))
   "Books: 1"

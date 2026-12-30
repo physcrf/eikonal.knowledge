@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）" :wiki-generated "navigation")
 (document
   (block :heading (list "统计物理学中的蒙特卡罗模拟方法（Binder, Heermann）") :attributes (list :heading-level 1 :id "统计物理学中的蒙特卡罗模拟方法-binder-heermann"))
   "Topic: monte carlo"

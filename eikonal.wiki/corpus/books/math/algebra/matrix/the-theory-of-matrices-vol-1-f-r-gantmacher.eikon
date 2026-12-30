@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: The Theory of Matrices, Vol. 1（F. R. Gantmacher）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "The Theory of Matrices, Vol. 1（F. R. Gantmacher）" :wiki-generated "navigation")
 (document
   (block :heading (list "The Theory of Matrices, Vol. 1（F. R. Gantmacher）") :attributes (list :heading-level 1 :id "the-theory-of-matrices-vol-1-f-r-gantmacher"))
   "Topic: matrix/"

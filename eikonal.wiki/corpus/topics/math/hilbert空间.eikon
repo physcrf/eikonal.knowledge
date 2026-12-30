@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Hilbert空间
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Hilbert空间" :wiki-generated "navigation")
 (document
   (block :heading (list "Hilbert空间") :attributes (list :heading-level 1 :id "hilbert空间"))
   "随机过程论（布林斯基, 施利亚耶夫）.md; Singular Integral Equations（Muskhel"

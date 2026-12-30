@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Chebyshev and Fourier Spectral Methods（John P. Boyd）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Chebyshev and Fourier Spectral Methods（John P. Boyd）" :wiki-generated "navigation")
 (document
   (block :heading (list "Chebyshev and Fourier Spectral Methods（John P. Boyd）") :attributes (list :heading-level 1 :id "chebyshev-and-fourier-spectral-methods-john-p-boyd"))
   "Topic: physics"

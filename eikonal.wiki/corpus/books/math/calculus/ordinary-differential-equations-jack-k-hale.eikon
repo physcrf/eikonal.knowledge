@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Ordinary Differential Equations（Jack K. Hale）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Ordinary Differential Equations（Jack K. Hale）" :wiki-generated "navigation")
 (document
   (block :heading (list "Ordinary Differential Equations（Jack K. Hale）") :attributes (list :heading-level 1 :id "ordinary-differential-equations-jack-k-hale"))
   "Topic: calculus"

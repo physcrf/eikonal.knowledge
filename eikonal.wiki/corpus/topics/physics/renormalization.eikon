@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: renormalization
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "renormalization" :wiki-generated "navigation")
 (document
   (block :heading (list "renormalization") :attributes (list :heading-level 1 :id "renormalization"))
   "Renormalization group, phase transitions, tensor networks"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 34-线性代数应该这样学 课后答案（Sheldon Axler）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "34-线性代数应该这样学 课后答案（Sheldon Axler）" :wiki-generated "navigation")
 (document
   (block :heading (list "34-线性代数应该这样学 课后答案（Sheldon Axler）") :attributes (list :heading-level 1 :id "34-线性代数应该这样学-课后答案-sheldon-axler"))
   "Topic: 图灵数学·统计学丛书"

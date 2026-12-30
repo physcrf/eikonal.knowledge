@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Applied Multidimensional Systems Theory（Nirmal K. Bose）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Applied Multidimensional Systems Theory（Nirmal K. Bose）" :wiki-generated "navigation")
 (document
   (block :heading (list "Applied Multidimensional Systems Theory（Nirmal K. Bose）") :attributes (list :heading-level 1 :id "applied-multidimensional-systems-theory-nirmal-k-bose"))
   "Topic: polynomial/"

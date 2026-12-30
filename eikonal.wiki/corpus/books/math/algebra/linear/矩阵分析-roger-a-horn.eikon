@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 矩阵分析（Roger A. Horn）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "矩阵分析（Roger A. Horn）" :wiki-generated "navigation")
 (document
   (block :heading (list "矩阵分析（Roger A. Horn）") :attributes (list :heading-level 1 :id "矩阵分析-roger-a-horn"))
   "Topic: linear/"

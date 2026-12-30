@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: linear/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "linear/" :wiki-generated "navigation")
 (document
   (block :heading (list "linear/") :attributes (list :heading-level 1 :id "linear"))
   (link "Concept page" "wiki:concepts/math/linear")

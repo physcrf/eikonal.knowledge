@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: John N. Tsitsiklis
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "John N. Tsitsiklis" :wiki-generated "navigation")
 (document
   (block :heading (list "John N. Tsitsiklis") :attributes (list :heading-level 1 :id "john-n-tsitsiklis"))
   "Books: 1"

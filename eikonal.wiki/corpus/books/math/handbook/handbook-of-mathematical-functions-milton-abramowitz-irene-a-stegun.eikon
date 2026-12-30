@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）" :wiki-generated "navigation")
 (document
   (block :heading (list "Handbook of Mathematical Functions（Milton Abramowitz, Irene A. Stegun）") :attributes (list :heading-level 1 :id "handbook-of-mathematical-functions-milton-abramowitz-irene-a-stegun"))
   "Topic: handbook"

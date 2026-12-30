@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Polarons in Advanced Materials（Alexandrov）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Polarons in Advanced Materials（Alexandrov）" :wiki-generated "navigation")
 (document
   (block :heading (list "Polarons in Advanced Materials（Alexandrov）") :attributes (list :heading-level 1 :id "polarons-in-advanced-materials-alexandrov"))
   "Topic: many-body"

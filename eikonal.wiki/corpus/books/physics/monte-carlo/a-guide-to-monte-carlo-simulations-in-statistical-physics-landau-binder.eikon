@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）" :wiki-generated "navigation")
 (document
   (block :heading (list "A Guide to Monte Carlo Simulations in Statistical Physics（Landau, Binder）") :attributes (list :heading-level 1 :id "a-guide-to-monte-carlo-simulations-in-statistical-physics-landau-binder"))
   "Topic: monte carlo"

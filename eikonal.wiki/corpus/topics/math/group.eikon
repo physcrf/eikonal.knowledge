@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: group/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "group/" :wiki-generated "navigation")
 (document
   (block :heading (list "group/") :attributes (list :heading-level 1 :id "group"))
   (link "Concept page" "wiki:concepts/math/group")

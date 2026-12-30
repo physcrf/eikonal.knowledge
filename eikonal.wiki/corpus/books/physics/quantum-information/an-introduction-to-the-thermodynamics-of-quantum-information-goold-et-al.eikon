@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: An Introduction to the Thermodynamics of Quantum Information（Goold et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "An Introduction to the Thermodynamics of Quantum Information（Goold et al.）") :attributes (list :heading-level 1 :id "an-introduction-to-the-thermodynamics-of-quantum-information-goold-et-al"))
   "Topic: quantum information"

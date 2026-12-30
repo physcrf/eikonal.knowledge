@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: David G. Luenberger
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "David G. Luenberger" :wiki-generated "navigation")
 (document
   (block :heading (list "David G. Luenberger") :attributes (list :heading-level 1 :id "david-g-luenberger"))
   "Books: 1"

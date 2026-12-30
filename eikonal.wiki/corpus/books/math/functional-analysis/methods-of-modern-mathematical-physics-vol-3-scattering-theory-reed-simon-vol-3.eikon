@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）" :wiki-generated "navigation")
 (document
   (block :heading (list "Methods of Modern Mathematical Physics Vol.3 Scattering Theory（Reed & Simon，Vol. 3）") :attributes (list :heading-level 1 :id "methods-of-modern-mathematical-physics-vol-3-scattering-theory-reed-simon-vol-3"))
   "Topic: functional"

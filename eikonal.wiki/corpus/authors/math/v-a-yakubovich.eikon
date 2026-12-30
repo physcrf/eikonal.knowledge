@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: V. A. Yakubovich
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "V. A. Yakubovich" :wiki-generated "navigation")
 (document
   (block :heading (list "V. A. Yakubovich") :attributes (list :heading-level 1 :id "v-a-yakubovich"))
   "Books: 0"

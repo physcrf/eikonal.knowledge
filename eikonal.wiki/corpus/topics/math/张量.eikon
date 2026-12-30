@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 张量
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "张量" :wiki-generated "navigation")
 (document
   (block :heading (list "张量") :attributes (list :heading-level 1 :id "张量"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 无误差多项式矩阵计算（蒋昌俊, 阎春纲）.md"

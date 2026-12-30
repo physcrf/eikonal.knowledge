@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Statistical Methods in Quantum Optics 1（Carmichael）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Statistical Methods in Quantum Optics 1（Carmichael）" :wiki-generated "navigation")
 (document
   (block :heading (list "Statistical Methods in Quantum Optics 1（Carmichael）") :attributes (list :heading-level 1 :id "statistical-methods-in-quantum-optics-1-carmichael"))
   "Topic: open system"

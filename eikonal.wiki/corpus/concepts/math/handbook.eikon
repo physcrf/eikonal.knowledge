@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: handbook
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "handbook" :wiki-generated "navigation")
 (document
   (block :heading (list "handbook") :attributes (list :heading-level 1 :id "handbook"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

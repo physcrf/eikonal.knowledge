@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 03-流形上的微积分（双语版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "03-流形上的微积分（双语版）" :wiki-generated "navigation")
 (document
   (block :heading (list "03-流形上的微积分（双语版）") :attributes (list :heading-level 1 :id "03-流形上的微积分-双语版"))
   "Topic: 图灵数学·统计学丛书"

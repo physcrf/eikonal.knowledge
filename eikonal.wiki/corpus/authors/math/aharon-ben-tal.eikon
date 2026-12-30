@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Aharon Ben-Tal
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Aharon Ben-Tal" :wiki-generated "navigation")
 (document
   (block :heading (list "Aharon Ben-Tal") :attributes (list :heading-level 1 :id "aharon-ben-tal"))
   "Books: 1"

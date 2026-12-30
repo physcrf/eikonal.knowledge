@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Yisong Yang
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Yisong Yang" :wiki-generated "navigation")
 (document
   (block :heading (list "Yisong Yang") :attributes (list :heading-level 1 :id "yisong-yang"))
   "Books: 1"

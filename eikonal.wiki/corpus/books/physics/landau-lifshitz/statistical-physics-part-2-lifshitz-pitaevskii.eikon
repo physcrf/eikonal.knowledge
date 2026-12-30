@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Statistical Physics Part 2（Lifshitz, Pitaevskii）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Statistical Physics Part 2（Lifshitz, Pitaevskii）" :wiki-generated "navigation")
 (document
   (block :heading (list "Statistical Physics Part 2（Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "statistical-physics-part-2-lifshitz-pitaevskii"))
   "Topic: landau-lifshitz"

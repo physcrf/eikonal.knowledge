@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Peter A. Carruthers
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Peter A. Carruthers" :wiki-generated "navigation")
 (document
   (block :heading (list "Peter A. Carruthers") :attributes (list :heading-level 1 :id "peter-a-carruthers"))
   "Books: 1"

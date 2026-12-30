@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: mathematical-methods
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "mathematical-methods" :wiki-generated "navigation")
 (document
   (block :heading (list "mathematical-methods") :attributes (list :heading-level 1 :id "mathematical-methods"))
   "Mathematical methods: spectral analysis, tensor analysis"

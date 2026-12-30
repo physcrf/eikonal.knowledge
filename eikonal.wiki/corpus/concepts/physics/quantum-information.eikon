@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: quantum information
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "quantum information" :wiki-generated "navigation")
 (document
   (block :heading (list "quantum information") :attributes (list :heading-level 1 :id "quantum-information"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

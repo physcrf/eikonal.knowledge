@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: John P. Boyd
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "John P. Boyd" :wiki-generated "navigation")
 (document
   (block :heading (list "John P. Boyd") :attributes (list :heading-level 1 :id "john-p-boyd"))
   "Books: 2"

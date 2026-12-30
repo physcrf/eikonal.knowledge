@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Jean Walrand
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Jean Walrand" :wiki-generated "navigation")
 (document
   (block :heading (list "Jean Walrand") :attributes (list :heading-level 1 :id "jean-walrand"))
   "Books: 1"

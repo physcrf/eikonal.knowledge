@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Decoherence and the Quantum-to-Classical Transition（Schlosshauer）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）" :wiki-generated "navigation")
 (document
   (block :heading (list "Decoherence and the Quantum-to-Classical Transition（Schlosshauer）") :attributes (list :heading-level 1 :id "decoherence-and-the-quantum-to-classical-transition-schlosshauer"))
   "Topic: open system"

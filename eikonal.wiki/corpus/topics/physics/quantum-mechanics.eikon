@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: quantum-mechanics
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "quantum-mechanics" :wiki-generated "navigation")
 (document
   (block :heading (list "quantum-mechanics") :attributes (list :heading-level 1 :id "quantum-mechanics"))
   "Quantum mechanics textbooks (Chinese: Zeng, Cohen-Tannoudji, Ka)"

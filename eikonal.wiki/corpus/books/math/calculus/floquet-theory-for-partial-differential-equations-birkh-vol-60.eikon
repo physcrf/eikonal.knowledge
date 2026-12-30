@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）" :wiki-generated "navigation")
 (document
   (block :heading (list "Floquet Theory for Partial Differential Equations（Birkh，Vol. 60）") :attributes (list :heading-level 1 :id "floquet-theory-for-partial-differential-equations-birkh-vol-60"))
   "Topic: calculus"

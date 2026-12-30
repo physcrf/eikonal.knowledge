@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 有限元
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "有限元" :wiki-generated "navigation")
 (document
   (block :heading (list "有限元") :attributes (list :heading-level 1 :id "有限元"))
   "Chebyshev and Fourier Spectral Meth"

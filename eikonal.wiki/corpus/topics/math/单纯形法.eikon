@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 单纯形法
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "单纯形法" :wiki-generated "navigation")
 (document
   (block :heading (list "单纯形法") :attributes (list :heading-level 1 :id "单纯形法"))
   "Linear and Nonlinear Programming（Da; Nonlinear Programming Theory and Al"

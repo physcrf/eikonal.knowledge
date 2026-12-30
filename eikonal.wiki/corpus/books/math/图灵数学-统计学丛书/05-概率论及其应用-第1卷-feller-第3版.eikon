@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 05-概率论及其应用 第1卷（Feller，第3版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "05-概率论及其应用 第1卷（Feller，第3版）" :wiki-generated "navigation")
 (document
   (block :heading (list "05-概率论及其应用 第1卷（Feller，第3版）") :attributes (list :heading-level 1 :id "05-概率论及其应用-第1卷-feller-第3版"))
   "Topic: 图灵数学·统计学丛书"

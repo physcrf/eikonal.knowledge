@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Strongly Correlated Systems（Avella, Mancini）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Strongly Correlated Systems（Avella, Mancini）" :wiki-generated "navigation")
 (document
   (block :heading (list "Strongly Correlated Systems（Avella, Mancini）") :attributes (list :heading-level 1 :id "strongly-correlated-systems-avella-mancini"))
   "Topic: many-body"

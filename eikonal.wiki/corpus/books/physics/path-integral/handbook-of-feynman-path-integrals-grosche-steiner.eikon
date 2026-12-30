@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Handbook of Feynman Path Integrals（Grosche, Steiner）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Handbook of Feynman Path Integrals（Grosche, Steiner）" :wiki-generated "navigation")
 (document
   (block :heading (list "Handbook of Feynman Path Integrals（Grosche, Steiner）") :attributes (list :heading-level 1 :id "handbook-of-feynman-path-integrals-grosche-steiner"))
   "Topic: path integral"

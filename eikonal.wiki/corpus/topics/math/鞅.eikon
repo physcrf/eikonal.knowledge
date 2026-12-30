@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 鞅
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "鞅" :wiki-generated "navigation")
 (document
   (block :heading (list "鞅") :attributes (list :heading-level 1 :id "鞅"))
   "随机过程高级教程（Karlin & Taylor）.md; 概率习题（施利亚耶夫）.md"

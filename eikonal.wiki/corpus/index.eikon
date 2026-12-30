@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Eikonal knowledge base
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Eikonal knowledge base" :wiki-generated "navigation")
 (document
   (block :heading (list "Eikonal knowledge base") :attributes (list :heading-level 1 :id "index"))
   (block :heading (list "math") :attributes (list :heading-level 2 :id "math"))

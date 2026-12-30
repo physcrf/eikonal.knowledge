@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Topics in Matrix Analysis（Horn & Johnson）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Topics in Matrix Analysis（Horn & Johnson）" :wiki-generated "navigation")
 (document
   (block :heading (list "Topics in Matrix Analysis（Horn & Johnson）") :attributes (list :heading-level 1 :id "topics-in-matrix-analysis-horn-johnson"))
   "Topic: matrix/"

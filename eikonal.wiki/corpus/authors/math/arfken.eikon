@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Arfken
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Arfken" :wiki-generated "navigation")
 (document
   (block :heading (list "Arfken") :attributes (list :heading-level 1 :id "arfken"))
   "Books: 2"

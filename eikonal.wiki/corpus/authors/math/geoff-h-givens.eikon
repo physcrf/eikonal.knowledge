@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Geoff H. Givens
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Geoff H. Givens" :wiki-generated "navigation")
 (document
   (block :heading (list "Geoff H. Givens") :attributes (list :heading-level 1 :id "geoff-h-givens"))
   "Books: 1"

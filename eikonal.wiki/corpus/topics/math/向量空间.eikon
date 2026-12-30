@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 向量空间
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "向量空间" :wiki-generated "navigation")
 (document
   (block :heading (list "向量空间") :attributes (list :heading-level 1 :id "向量空间"))
   "Matrix Analysis（Rajendra Bhatia, 2n; 线性代数应该这样学（Sheldon Axler，第2版）.md"

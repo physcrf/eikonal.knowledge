@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）" :wiki-generated "navigation")
 (document
   (block :heading (list "Feynman Path Integrals in Quantum Mechanics and Statistical Physics（Fai）") :attributes (list :heading-level 1 :id "feynman-path-integrals-in-quantum-mechanics-and-statistical-physics-fai"))
   "Topic: path integral"

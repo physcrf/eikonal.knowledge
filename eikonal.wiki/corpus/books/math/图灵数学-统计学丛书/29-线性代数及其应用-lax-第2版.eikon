@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 29-线性代数及其应用（Lax，第2版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "29-线性代数及其应用（Lax，第2版）" :wiki-generated "navigation")
 (document
   (block :heading (list "29-线性代数及其应用（Lax，第2版）") :attributes (list :heading-level 1 :id "29-线性代数及其应用-lax-第2版"))
   "Topic: 图灵数学·统计学丛书"

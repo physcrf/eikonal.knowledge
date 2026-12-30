@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 波利亚
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "波利亚" :wiki-generated "navigation")
 (document
   (block :heading (list "波利亚") :attributes (list :heading-level 1 :id "波利亚"))
   "Books: 1"

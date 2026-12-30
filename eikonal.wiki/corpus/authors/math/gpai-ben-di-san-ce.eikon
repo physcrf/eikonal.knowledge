@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: GPAI BEN)(DI-SAN CE)
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "GPAI BEN)(DI-SAN CE)" :wiki-generated "navigation")
 (document
   (block :heading (list "GPAI BEN)(DI-SAN CE)") :attributes (list :heading-level 1 :id "gpai-ben-di-san-ce"))
   "Books: 1"

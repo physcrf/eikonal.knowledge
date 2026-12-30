@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 01-金融数学 衍生产品定价引论
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "01-金融数学 衍生产品定价引论" :wiki-generated "navigation")
 (document
   (block :heading (list "01-金融数学 衍生产品定价引论") :attributes (list :heading-level 1 :id "01-金融数学-衍生产品定价引论"))
   "Topic: 图灵数学·统计学丛书"

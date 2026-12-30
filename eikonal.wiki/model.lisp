@@ -2,7 +2,7 @@
 ;;;;
 ;;;; Records stay `defstruct`s: the wiki is a navigation projection over pages,
 ;;;; not a CLOS hierarchy.  Identifiers are stable because they are derived from
-;;;; the relative path (or an explicit `eikonal-id` header), never from an
+;;;; the relative path (or an explicit preamble `:id`), never from an
 ;;;; absolute path.
 (cl:in-package #:eikonal.wiki)
 

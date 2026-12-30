@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）" :wiki-generated "navigation")
 (document
   (block :heading (list "Lie Groups, Lie Algebras, and Representations An Elementary Introduction（Hans Freudenthal and H. de Vries）") :attributes (list :heading-level 1 :id "lie-groups-lie-algebras-and-representations-an-elementary-introduction-hans-freudenthal-and-h-de-vries"))
   "Topic: group/"

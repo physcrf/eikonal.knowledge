@@ -37,11 +37,13 @@ label and owns the target.  The scanner reads the object back through
   (with-open-file (out path :direction :output :if-exists :supersede
                             :if-does-not-exist :create
                             :external-format :utf-8)
-    (format out ";;; eikonal-version: 1~%")
-    (format out ";;; eikonal-requires: eikonal.hyperlink~%")
-    (format out ";;; eikonal-title: ~a~%" title)
-    (format out ";;; eikonal-style: generic~%")
-    (format out ";;; eikonal-wiki-generated: navigation~%")
+    (let ((*print-case* :downcase))
+      (eikonal.page:write-page-preamble
+       out
+       :requires '("eikonal.hyperlink")
+       :fields (list :style :generic
+                     :title title
+                     :wiki-generated "navigation")))
     (format out "(document~%")
     (dolist (element elements)
       (format out "  ~a~%" element))

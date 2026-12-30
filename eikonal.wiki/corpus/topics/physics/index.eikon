@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: physics topics
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "physics topics" :wiki-generated "navigation")
 (document
   (block :heading (list "physics topics") :attributes (list :heading-level 1 :id "index"))
   (link "computation" "wiki:topics/physics/computation")

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Matrix Cookbook（The Matrix Cookbook）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Matrix Cookbook（The Matrix Cookbook）" :wiki-generated "navigation")
 (document
   (block :heading (list "Matrix Cookbook（The Matrix Cookbook）") :attributes (list :heading-level 1 :id "matrix-cookbook-the-matrix-cookbook"))
   "Topic: handbook"

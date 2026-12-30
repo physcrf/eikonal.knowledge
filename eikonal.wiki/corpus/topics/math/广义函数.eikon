@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 广义函数
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "广义函数" :wiki-generated "navigation")
 (document
   (block :heading (list "广义函数") :attributes (list :heading-level 1 :id "广义函数"))
   "偏微分方程讲义（奥列尼克，第3版）.md; Methods of Modern Mathematical Phys"

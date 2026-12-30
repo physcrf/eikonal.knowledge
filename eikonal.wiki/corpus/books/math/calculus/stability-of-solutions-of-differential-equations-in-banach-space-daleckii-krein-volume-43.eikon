@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）" :wiki-generated "navigation")
 (document
   (block :heading (list "Stability of Solutions of Differential Equations in Banach Space（Daleckii & Krein，Volume 43）") :attributes (list :heading-level 1 :id "stability-of-solutions-of-differential-equations-in-banach-space-daleckii-krein-volume-43"))
   "Topic: calculus"

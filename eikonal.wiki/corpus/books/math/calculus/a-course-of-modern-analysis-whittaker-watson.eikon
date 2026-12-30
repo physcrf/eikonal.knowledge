@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: A Course of Modern Analysis（Whittaker & Watson）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "A Course of Modern Analysis（Whittaker & Watson）" :wiki-generated "navigation")
 (document
   (block :heading (list "A Course of Modern Analysis（Whittaker & Watson）") :attributes (list :heading-level 1 :id "a-course-of-modern-analysis-whittaker-watson"))
   "Topic: calculus"

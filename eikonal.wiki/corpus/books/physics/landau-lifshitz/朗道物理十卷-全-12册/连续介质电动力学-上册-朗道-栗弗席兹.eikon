@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 连续介质电动力学 上册（朗道，栗弗席兹）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "连续介质电动力学 上册（朗道，栗弗席兹）" :wiki-generated "navigation")
 (document
   (block :heading (list "连续介质电动力学 上册（朗道，栗弗席兹）") :attributes (list :heading-level 1 :id "连续介质电动力学-上册-朗道-栗弗席兹"))
   "Topic: landau-lifshitz"

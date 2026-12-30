@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Thomas Muir
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Thomas Muir" :wiki-generated "navigation")
 (document
   (block :heading (list "Thomas Muir") :attributes (list :heading-level 1 :id "thomas-muir"))
   "Books: 1"

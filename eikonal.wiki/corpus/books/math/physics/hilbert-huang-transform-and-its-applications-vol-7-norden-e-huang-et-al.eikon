@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "Hilbert-Huang Transform and Its Applications（Vol. 7）（Norden E. Huang et al.）") :attributes (list :heading-level 1 :id "hilbert-huang-transform-and-its-applications-vol-7-norden-e-huang-et-al"))
   "Topic: physics"

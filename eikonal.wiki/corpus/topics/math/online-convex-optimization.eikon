@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Online Convex Optimization/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Online Convex Optimization/" :wiki-generated "navigation")
 (document
   (block :heading (list "Online Convex Optimization/") :attributes (list :heading-level 1 :id "online-convex-optimization"))
   (link "Concept page" "wiki:concepts/math/online-convex-optimization")

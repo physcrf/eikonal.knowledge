@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）" :wiki-generated "navigation")
 (document
   (block :heading (list "Linear Differential Equations with Periodic Coefficients（Yakubovich & Starzhinskii）") :attributes (list :heading-level 1 :id "linear-differential-equations-with-periodic-coefficients-yakubovich-starzhinskii"))
   "Topic: calculus"

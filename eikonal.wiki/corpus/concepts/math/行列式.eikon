@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 行列式
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "行列式" :wiki-generated "navigation")
 (document
   (block :heading (list "行列式") :attributes (list :heading-level 1 :id "行列式"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

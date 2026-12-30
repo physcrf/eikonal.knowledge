@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 蒙特卡罗方法（徐钟济）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "蒙特卡罗方法（徐钟济）" :wiki-generated "navigation")
 (document
   (block :heading (list "蒙特卡罗方法（徐钟济）") :attributes (list :heading-level 1 :id "蒙特卡罗方法-徐钟济"))
   "Topic: monte carlo"

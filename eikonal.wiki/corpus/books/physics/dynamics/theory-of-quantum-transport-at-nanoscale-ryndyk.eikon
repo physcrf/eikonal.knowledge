@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Theory of Quantum Transport at Nanoscale（Ryndyk）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Theory of Quantum Transport at Nanoscale（Ryndyk）" :wiki-generated "navigation")
 (document
   (block :heading (list "Theory of Quantum Transport at Nanoscale（Ryndyk）") :attributes (list :heading-level 1 :id "theory-of-quantum-transport-at-nanoscale-ryndyk"))
   "Topic: dynamics"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）" :wiki-generated "navigation")
 (document
   (block :heading (list "图灵数学经典 11 泛函分析导论及应用（Kreyszig，第1版）") :attributes (list :heading-level 1 :id "图灵数学经典-11-泛函分析导论及应用-kreyszig-第1版"))
   "Topic: 图灵数学·统计学丛书"

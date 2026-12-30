@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 分子模拟的理论与实践（陈正隆）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "分子模拟的理论与实践（陈正隆）" :wiki-generated "navigation")
 (document
   (block :heading (list "分子模拟的理论与实践（陈正隆）") :attributes (list :heading-level 1 :id "分子模拟的理论与实践-陈正隆"))
   "Topic: computation"

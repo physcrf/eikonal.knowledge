@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 概率论与数理统计基础（严士健，第1版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "概率论与数理统计基础（严士健，第1版）" :wiki-generated "navigation")
 (document
   (block :heading (list "概率论与数理统计基础（严士健，第1版）") :attributes (list :heading-level 1 :id "概率论与数理统计基础-严士健-第1版"))
   "Topic: 卓里奇/"

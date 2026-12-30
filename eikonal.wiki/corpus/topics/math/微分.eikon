@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 微分
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "微分" :wiki-generated "navigation")
 (document
   (block :heading (list "微分") :attributes (list :heading-level 1 :id "微分"))
   "Mathematical Methods for Physicists; 50-线性代数及其应用导论（Apostol，第1版）.md"

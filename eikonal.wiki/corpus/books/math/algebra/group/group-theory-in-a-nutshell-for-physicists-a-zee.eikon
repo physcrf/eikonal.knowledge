@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Group Theory in a Nutshell for Physicists（A. Zee）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Group Theory in a Nutshell for Physicists（A. Zee）" :wiki-generated "navigation")
 (document
   (block :heading (list "Group Theory in a Nutshell for Physicists（A. Zee）") :attributes (list :heading-level 1 :id "group-theory-in-a-nutshell-for-physicists-a-zee"))
   "Topic: group/"

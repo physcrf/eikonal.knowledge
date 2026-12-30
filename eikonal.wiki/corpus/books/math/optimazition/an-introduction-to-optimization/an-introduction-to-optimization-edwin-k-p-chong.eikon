@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: An Introduction to Optimization（Edwin K. P. Chong）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "An Introduction to Optimization（Edwin K. P. Chong）" :wiki-generated "navigation")
 (document
   (block :heading (list "An Introduction to Optimization（Edwin K. P. Chong）") :attributes (list :heading-level 1 :id "an-introduction-to-optimization-edwin-k-p-chong"))
   "Topic: An Introduction to Optimization/"

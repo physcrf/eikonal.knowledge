@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Boyd
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Boyd" :wiki-generated "navigation")
 (document
   (block :heading (list "Boyd") :attributes (list :heading-level 1 :id "boyd"))
   "Books: 4"

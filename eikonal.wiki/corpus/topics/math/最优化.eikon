@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 最优化
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "最优化" :wiki-generated "navigation")
 (document
   (block :heading (list "最优化") :attributes (list :heading-level 1 :id "最优化"))
   "Applied Functional Analysis（Eberhar; Online Convex Optimization（CNPq）.md"

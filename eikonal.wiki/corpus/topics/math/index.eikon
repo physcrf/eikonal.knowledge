@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: math topics
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "math topics" :wiki-generated "navigation")
 (document
   (block :heading (list "math topics") :attributes (list :heading-level 1 :id "index"))
   (link "积分" "wiki:topics/math/积分")

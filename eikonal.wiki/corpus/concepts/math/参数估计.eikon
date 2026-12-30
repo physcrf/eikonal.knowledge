@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 参数估计
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "参数估计" :wiki-generated "navigation")
 (document
   (block :heading (list "参数估计") :attributes (list :heading-level 1 :id "参数估计"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

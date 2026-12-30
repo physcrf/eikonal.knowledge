@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Ju. L. Daleckii
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Ju. L. Daleckii" :wiki-generated "navigation")
 (document
   (block :heading (list "Ju. L. Daleckii") :attributes (list :heading-level 1 :id "ju-l-daleckii"))
   "Books: 0"

@@ -20,17 +20,17 @@
           title level id))
 
 (defun %write-eikon-header (out title source pages trust &optional id)
-  (format out ";;; eikonal-version: 1~%")
-  (format out ";;; eikonal-requires: ~%")
-  ;; N3：生成页写稳定 `eikonal-id`；文件改名/移动后 id 不变，反链不断。
-  (when id
-    (format out ";;; eikonal-id: ~a~%" id))
-  (format out ";;; eikonal-title: ~a~%" title)
-  (format out ";;; eikonal-style: generic~%")
-  (format out ";;; eikonal-wiki-source: ~a~%" source)
-  (format out ";;; eikonal-wiki-pages: ~d~%" pages)
-  (format out ";;; eikonal-wiki-trust: ~a~%" trust)
-  (format out ";;; eikonal-wiki-links: none~%"))
+  ;; N3：生成页写稳定 `:id`；文件改名/移动后 id 不变，反链不断。
+  (let ((*print-case* :downcase))
+    (eikonal.page:write-page-preamble
+     out
+     :requires '()
+     :fields (append (list :style :generic :title title)
+                     (when id (list :id id))
+                     (list :wiki-links "none"
+                           :wiki-pages (princ-to-string pages)
+                           :wiki-source source
+                           :wiki-trust (format nil "~a" trust))))))
 
 (defun %clean-line (line)
   (string-replace-all *catalog-sentence-artifact* "" line))
@@ -57,8 +57,8 @@
 
 Returns a CONVERSION-RESULT.  The source file is read as UTF-8; the destination
 is written atomically through a temporary file in the same directory.  ID, when
-given, is written as the stable `eikonal-id` header (N3), so moving the file
-later does not change page identity."
+given, is written as the stable preamble `:id` (N3), so moving the file later
+does not change page identity."
   (let* ((text (uiop:read-file-string source :external-format :utf-8))
          (page-count (%count-pages text))
          (title (or title (file-namestring source)))

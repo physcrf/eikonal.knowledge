@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）" :wiki-generated "navigation")
 (document
   (block :heading (list "49-普林斯顿微积分读本 英文版（Colin Adams, Jon Rogawski）") :attributes (list :heading-level 1 :id "49-普林斯顿微积分读本-英文版-colin-adams-jon-rogawski"))
   "Topic: 图灵数学·统计学丛书"

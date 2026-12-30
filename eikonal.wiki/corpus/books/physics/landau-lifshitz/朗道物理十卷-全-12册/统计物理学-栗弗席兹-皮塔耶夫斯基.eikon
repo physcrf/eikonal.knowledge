@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）" :wiki-generated "navigation")
 (document
   (block :heading (list "统计物理学Ⅱ（栗弗席兹，皮塔耶夫斯基）") :attributes (list :heading-level 1 :id "统计物理学-栗弗席兹-皮塔耶夫斯基"))
   "Topic: landau-lifshitz"

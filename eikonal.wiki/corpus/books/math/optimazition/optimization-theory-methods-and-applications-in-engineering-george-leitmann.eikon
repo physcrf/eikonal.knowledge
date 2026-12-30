@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Optimization Theory, Methods, and Applications in Engineering（George Leitmann）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）" :wiki-generated "navigation")
 (document
   (block :heading (list "Optimization Theory, Methods, and Applications in Engineering（George Leitmann）") :attributes (list :heading-level 1 :id "optimization-theory-methods-and-applications-in-engineering-george-leitmann"))
   "Topic: Online Convex Optimization/"

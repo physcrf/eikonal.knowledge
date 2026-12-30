@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 30-损失模型 从数据到决策（Harry H. Panjer，第2版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "30-损失模型 从数据到决策（Harry H. Panjer，第2版）" :wiki-generated "navigation")
 (document
   (block :heading (list "30-损失模型 从数据到决策（Harry H. Panjer，第2版）") :attributes (list :heading-level 1 :id "30-损失模型-从数据到决策-harry-h-panjer-第2版"))
   "Topic: 图灵数学·统计学丛书"

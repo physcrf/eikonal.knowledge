@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）" :wiki-generated "navigation")
 (document
   (block :heading (list "Charge and Energy Transfer Dynamics in Molecular Systems（May, Kühn）") :attributes (list :heading-level 1 :id "charge-and-energy-transfer-dynamics-in-molecular-systems-may-kühn"))
   "Topic: dynamics"

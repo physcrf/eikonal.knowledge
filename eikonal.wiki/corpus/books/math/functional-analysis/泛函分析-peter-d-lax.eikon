@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 泛函分析（Peter D. Lax）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "泛函分析（Peter D. Lax）" :wiki-generated "navigation")
 (document
   (block :heading (list "泛函分析（Peter D. Lax）") :attributes (list :heading-level 1 :id "泛函分析-peter-d-lax"))
   "Topic: functional"

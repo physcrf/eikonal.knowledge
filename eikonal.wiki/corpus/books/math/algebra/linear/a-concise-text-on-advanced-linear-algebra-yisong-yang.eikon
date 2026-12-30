@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: A Concise Text on Advanced Linear Algebra（Yisong Yang）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "A Concise Text on Advanced Linear Algebra（Yisong Yang）" :wiki-generated "navigation")
 (document
   (block :heading (list "A Concise Text on Advanced Linear Algebra（Yisong Yang）") :attributes (list :heading-level 1 :id "a-concise-text-on-advanced-linear-algebra-yisong-yang"))
   "Topic: linear/"

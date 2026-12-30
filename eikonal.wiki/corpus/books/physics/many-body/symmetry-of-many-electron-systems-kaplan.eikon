@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Symmetry of Many-Electron Systems（Kaplan）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Symmetry of Many-Electron Systems（Kaplan）" :wiki-generated "navigation")
 (document
   (block :heading (list "Symmetry of Many-Electron Systems（Kaplan）") :attributes (list :heading-level 1 :id "symmetry-of-many-electron-systems-kaplan"))
   "Topic: many-body"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Linear Algebra Done Right - Solutions Manual（Sheldon Axler）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）" :wiki-generated "navigation")
 (document
   (block :heading (list "Linear Algebra Done Right - Solutions Manual（Sheldon Axler）") :attributes (list :heading-level 1 :id "linear-algebra-done-right-solutions-manual-sheldon-axler"))
   "Topic: linear/"

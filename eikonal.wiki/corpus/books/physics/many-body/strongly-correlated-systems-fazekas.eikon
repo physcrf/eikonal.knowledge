@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Strongly Correlated Systems（Fazekas）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Strongly Correlated Systems（Fazekas）" :wiki-generated "navigation")
 (document
   (block :heading (list "Strongly Correlated Systems（Fazekas）") :attributes (list :heading-level 1 :id "strongly-correlated-systems-fazekas"))
   "Topic: many-body"

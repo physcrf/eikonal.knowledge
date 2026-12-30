@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）" :wiki-generated "navigation")
 (document
   (block :heading (list "Chebyshev Polynomials（Theodore J. Rivlin，Vol. 1）") :attributes (list :heading-level 1 :id "chebyshev-polynomials-theodore-j-rivlin-vol-1"))
   "Topic: physics"

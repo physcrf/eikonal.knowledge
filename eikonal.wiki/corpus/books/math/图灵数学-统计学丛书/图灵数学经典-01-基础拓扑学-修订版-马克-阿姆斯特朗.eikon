@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）" :wiki-generated "navigation")
 (document
   (block :heading (list "图灵数学经典 01 基础拓扑学 修订版（马克·阿姆斯特朗）") :attributes (list :heading-level 1 :id "图灵数学经典-01-基础拓扑学-修订版-马克-阿姆斯特朗"))
   "Topic: 图灵数学·统计学丛书"

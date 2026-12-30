@@ -4,7 +4,7 @@
 ;;;;   * a committed 7-page sample of the `sources/` evidence shape (`.eikon`
 ;;;;     page-split headings + LaTeX + `[[...]]`, one Markdown OCR page with a
 ;;;;     `<--- Page Split --->` marker and the sentence artifact, an explicit
-;;;;     `eikonal-id` page and an `eikonal-wiki-links: none` page);
+;;;;     `:id` page and a `:wiki-links "none"` page);
 ;;;;   * the committed 888-page navigation corpus, compared to
 ;;;;     `tools/corpus-baseline.sexp` (the same numbers `make corpus-check`
 ;;;;     prints) so a missing evidence layer or a parser regression cannot pass
@@ -90,9 +90,9 @@
     (check-true (search "\\sum_{n=1}" (wiki-page-text gamma))
                 "display formula kept"))
 
-  (with-test ("[[...]] and wiki: links extract; links:none opts out")
+  (with-test ("[[...]] and wiki: links extract; :wiki-links none opts out")
     (check-equal 0 (length (wiki-page-links gamma))
-                 "eikonal-wiki-links: none suppresses extraction")
+                 ":wiki-links none suppresses extraction")
     (check-true (>= (length (wiki-page-links alpha)) 2)
                 "alpha has the nav link and the missing evidence link")
     (check-true (>= (length (wiki-page-links delta)) 1)
@@ -104,7 +104,7 @@
     (check-equal 2 (length (wiki-broken-links index))
                  "one unresolved page + one missing anchor"))
 
-  (with-test ("explicit eikonal-id and alias survive scanning")
+  (with-test ("explicit preamble :id and :alias survive scanning")
     (check-true epsilon "page indexed by its stable id")
     (check-equal :ok (nth-value 1 (wiki-resolve-reference index "epsilon")))
     (check-equal (wiki-page-id epsilon)

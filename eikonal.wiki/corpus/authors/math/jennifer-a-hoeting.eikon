@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Jennifer A. Hoeting
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Jennifer A. Hoeting" :wiki-generated "navigation")
 (document
   (block :heading (list "Jennifer A. Hoeting") :attributes (list :heading-level 1 :id "jennifer-a-hoeting"))
   "Books: 1"

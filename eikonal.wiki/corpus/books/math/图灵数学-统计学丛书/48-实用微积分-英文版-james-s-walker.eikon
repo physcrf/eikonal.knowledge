@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 48-实用微积分 英文版（James S. Walker）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "48-实用微积分 英文版（James S. Walker）" :wiki-generated "navigation")
 (document
   (block :heading (list "48-实用微积分 英文版（James S. Walker）") :attributes (list :heading-level 1 :id "48-实用微积分-英文版-james-s-walker"))
   "Topic: 图灵数学·统计学丛书"

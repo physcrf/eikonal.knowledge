@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mathematical Statistical Mechanics（Thompson）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mathematical Statistical Mechanics（Thompson）" :wiki-generated "navigation")
 (document
   (block :heading (list "Mathematical Statistical Mechanics（Thompson）") :attributes (list :heading-level 1 :id "mathematical-statistical-mechanics-thompson"))
   "Topic: many-body"

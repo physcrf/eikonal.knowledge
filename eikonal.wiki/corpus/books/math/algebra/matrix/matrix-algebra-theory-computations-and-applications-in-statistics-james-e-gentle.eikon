@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）" :wiki-generated "navigation")
 (document
   (block :heading (list "Matrix Algebra Theory, Computations, and Applications in Statistics（James E. Gentle）") :attributes (list :heading-level 1 :id "matrix-algebra-theory-computations-and-applications-in-statistics-james-e-gentle"))
   "Topic: matrix/"

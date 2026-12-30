@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）" :wiki-generated "navigation")
 (document
   (block :heading (list "Advanced Combinatorics The Art of Finite and Infinite Expansions（Louis Comtet）") :attributes (list :heading-level 1 :id "advanced-combinatorics-the-art-of-finite-and-infinite-expansions-louis-comtet"))
   "Topic: determinant/"

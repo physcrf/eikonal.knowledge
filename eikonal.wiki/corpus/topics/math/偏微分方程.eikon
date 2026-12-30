@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 偏微分方程
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "偏微分方程" :wiki-generated "navigation")
 (document
   (block :heading (list "偏微分方程") :attributes (list :heading-level 1 :id "偏微分方程"))
   "Methods of Modern Mathematical Phys; Methods of Mathematical Physics（Vol"

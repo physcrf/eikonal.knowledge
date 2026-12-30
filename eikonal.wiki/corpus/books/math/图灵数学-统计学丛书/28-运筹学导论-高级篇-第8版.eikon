@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 28-运筹学导论 高级篇（第8版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "28-运筹学导论 高级篇（第8版）" :wiki-generated "navigation")
 (document
   (block :heading (list "28-运筹学导论 高级篇（第8版）") :attributes (list :heading-level 1 :id "28-运筹学导论-高级篇-第8版"))
   "Topic: 图灵数学·统计学丛书"

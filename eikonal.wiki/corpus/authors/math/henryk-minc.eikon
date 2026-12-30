@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Henryk Minc
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Henryk Minc" :wiki-generated "navigation")
 (document
   (block :heading (list "Henryk Minc") :attributes (list :heading-level 1 :id "henryk-minc"))
   "Books: 1"

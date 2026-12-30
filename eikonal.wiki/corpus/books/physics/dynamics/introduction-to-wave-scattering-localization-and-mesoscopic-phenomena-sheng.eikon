@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Wave Scattering, Localization and Mesoscopic Phenomena（Sheng）") :attributes (list :heading-level 1 :id "introduction-to-wave-scattering-localization-and-mesoscopic-phenomena-sheng"))
   "Topic: dynamics"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: math authors
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "math authors" :wiki-generated "navigation")
 (document
   (block :heading (list "math authors") :attributes (list :heading-level 1 :id "index"))
   (link "V. I. Smirnov" "wiki:authors/math/v-i-smirnov")

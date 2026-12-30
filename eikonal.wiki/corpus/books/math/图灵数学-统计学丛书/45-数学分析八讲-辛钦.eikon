@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 45-数学分析八讲（辛钦）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "45-数学分析八讲（辛钦）" :wiki-generated "navigation")
 (document
   (block :heading (list "45-数学分析八讲（辛钦）") :attributes (list :heading-level 1 :id "45-数学分析八讲-辛钦"))
   "Topic: 图灵数学·统计学丛书"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）" :wiki-generated "navigation")
 (document
   (block :heading (list "Algebra A Text-Book of Determinants, Matrices, and Algebraic Forms（W.L. Ferrar）") :attributes (list :heading-level 1 :id "algebra-a-text-book-of-determinants-matrices-and-algebraic-forms-w-l-ferrar"))
   "Topic: determinant/"

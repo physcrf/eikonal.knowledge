@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 连续性
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "连续性" :wiki-generated "navigation")
 (document
   (block :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
   "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 04-实用非参数统计（第3版）.md"

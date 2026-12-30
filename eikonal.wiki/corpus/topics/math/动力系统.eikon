@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 动力系统
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "动力系统" :wiki-generated "navigation")
 (document
   (block :heading (list "动力系统") :attributes (list :heading-level 1 :id "动力系统"))
   "非线性动力学定性理论方法 第二卷（施尔尼科夫）.md; 非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md"

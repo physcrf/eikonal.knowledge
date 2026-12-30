@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mark J. Schervish
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mark J. Schervish" :wiki-generated "navigation")
 (document
   (block :heading (list "Mark J. Schervish") :attributes (list :heading-level 1 :id "mark-j-schervish"))
   "Books: 1"

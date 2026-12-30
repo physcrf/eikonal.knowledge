@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Green Functions in Quantum Physics（Economou）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Green Functions in Quantum Physics（Economou）" :wiki-generated "navigation")
 (document
   (block :heading (list "Green Functions in Quantum Physics（Economou）") :attributes (list :heading-level 1 :id "green-functions-in-quantum-physics-economou"))
   "Topic: many-body"

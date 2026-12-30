@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Harmonic Analysis on Semigroups（Christian Berg et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Harmonic Analysis on Semigroups（Christian Berg et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "Harmonic Analysis on Semigroups（Christian Berg et al.）") :attributes (list :heading-level 1 :id "harmonic-analysis-on-semigroups-christian-berg-et-al"))
   "Topic: calculus"

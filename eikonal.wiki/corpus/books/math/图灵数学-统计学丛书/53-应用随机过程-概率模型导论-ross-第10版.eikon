@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 53-应用随机过程 概率模型导论（Ross，第10版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "53-应用随机过程 概率模型导论（Ross，第10版）" :wiki-generated "navigation")
 (document
   (block :heading (list "53-应用随机过程 概率模型导论（Ross，第10版）") :attributes (list :heading-level 1 :id "53-应用随机过程-概率模型导论-ross-第10版"))
   "Topic: 图灵数学·统计学丛书"

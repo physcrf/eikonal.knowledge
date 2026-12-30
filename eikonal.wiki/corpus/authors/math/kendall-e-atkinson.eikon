@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Kendall E. Atkinson
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Kendall E. Atkinson" :wiki-generated "navigation")
 (document
   (block :heading (list "Kendall E. Atkinson") :attributes (list :heading-level 1 :id "kendall-e-atkinson"))
   "Books: 1"

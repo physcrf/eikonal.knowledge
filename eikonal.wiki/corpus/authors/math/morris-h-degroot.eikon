@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Morris H. DeGroot
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Morris H. DeGroot" :wiki-generated "navigation")
 (document
   (block :heading (list "Morris H. DeGroot") :attributes (list :heading-level 1 :id "morris-h-degroot"))
   "Books: 1"

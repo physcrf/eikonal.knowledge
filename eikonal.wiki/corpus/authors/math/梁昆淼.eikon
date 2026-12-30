@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 梁昆淼
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "梁昆淼" :wiki-generated "navigation")
 (document
   (block :heading (list "梁昆淼") :attributes (list :heading-level 1 :id "梁昆淼"))
   "Books: 2"

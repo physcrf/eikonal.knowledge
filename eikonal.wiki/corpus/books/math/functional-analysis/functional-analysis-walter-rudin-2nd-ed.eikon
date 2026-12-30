@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Functional Analysis（Walter Rudin，2nd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Functional Analysis（Walter Rudin，2nd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "Functional Analysis（Walter Rudin，2nd ed）") :attributes (list :heading-level 1 :id "functional-analysis-walter-rudin-2nd-ed"))
   "Topic: functional"

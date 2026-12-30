@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: H. Brunner
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "H. Brunner" :wiki-generated "navigation")
 (document
   (block :heading (list "H. Brunner") :attributes (list :heading-level 1 :id "h-brunner"))
   "Books: 0"

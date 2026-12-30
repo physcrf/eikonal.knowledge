@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Mechanics and Path Integrals（Feynman, Hibbs）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Mechanics and Path Integrals（Feynman, Hibbs）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Mechanics and Path Integrals（Feynman, Hibbs）") :attributes (list :heading-level 1 :id "quantum-mechanics-and-path-integrals-feynman-hibbs"))
   "Topic: path integral"

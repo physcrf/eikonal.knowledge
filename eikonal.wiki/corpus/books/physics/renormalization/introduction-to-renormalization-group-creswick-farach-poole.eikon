@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Renormalization Group（Creswick, Farach, Poole）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Renormalization Group（Creswick, Farach, Poole）" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Renormalization Group（Creswick, Farach, Poole）") :attributes (list :heading-level 1 :id "introduction-to-renormalization-group-creswick-farach-poole"))
   "Topic: renormalization"

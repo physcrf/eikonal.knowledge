@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Convex Optimization（Boyd & Vandenberghe）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Convex Optimization（Boyd & Vandenberghe）" :wiki-generated "navigation")
 (document
   (block :heading (list "Convex Optimization（Boyd & Vandenberghe）") :attributes (list :heading-level 1 :id "convex-optimization-boyd-vandenberghe"))
   "Topic: Convex Optimization/"

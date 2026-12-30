@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 18-概率论及其应用 第2卷（Feller，第2版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "18-概率论及其应用 第2卷（Feller，第2版）" :wiki-generated "navigation")
 (document
   (block :heading (list "18-概率论及其应用 第2卷（Feller，第2版）") :attributes (list :heading-level 1 :id "18-概率论及其应用-第2卷-feller-第2版"))
   "Topic: 图灵数学·统计学丛书"

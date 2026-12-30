@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: States, Effects, and Operations（Kraus）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "States, Effects, and Operations（Kraus）" :wiki-generated "navigation")
 (document
   (block :heading (list "States, Effects, and Operations（Kraus）") :attributes (list :heading-level 1 :id "states-effects-and-operations-kraus"))
   "Topic: open system"

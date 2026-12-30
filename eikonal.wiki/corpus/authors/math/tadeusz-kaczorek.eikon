@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Tadeusz Kaczorek
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Tadeusz Kaczorek" :wiki-generated "navigation")
 (document
   (block :heading (list "Tadeusz Kaczorek") :attributes (list :heading-level 1 :id "tadeusz-kaczorek"))
   "Books: 1"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Matrix Polynomials（Gohberg, Lancaster, Rodman）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Matrix Polynomials（Gohberg, Lancaster, Rodman）" :wiki-generated "navigation")
 (document
   (block :heading (list "Matrix Polynomials（Gohberg, Lancaster, Rodman）") :attributes (list :heading-level 1 :id "matrix-polynomials-gohberg-lancaster-rodman"))
   "Topic: polynomial/"

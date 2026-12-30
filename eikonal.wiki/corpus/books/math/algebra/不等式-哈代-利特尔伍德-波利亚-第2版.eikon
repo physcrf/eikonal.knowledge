@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 不等式（哈代, 利特尔伍德, 波利亚，第2版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "不等式（哈代, 利特尔伍德, 波利亚，第2版）" :wiki-generated "navigation")
 (document
   (block :heading (list "不等式（哈代, 利特尔伍德, 波利亚，第2版）") :attributes (list :heading-level 1 :id "不等式-哈代-利特尔伍德-波利亚-第2版"))
   "Topic: algebra"

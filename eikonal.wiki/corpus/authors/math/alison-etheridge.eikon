@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Alison Etheridge
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Alison Etheridge" :wiki-generated "navigation")
 (document
   (block :heading (list "Alison Etheridge") :attributes (list :heading-level 1 :id "alison-etheridge"))
   "Books: 2"

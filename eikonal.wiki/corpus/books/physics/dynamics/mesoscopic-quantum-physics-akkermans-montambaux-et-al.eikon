@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "Mesoscopic Quantum Physics（Akkermans, Montambaux et al.）") :attributes (list :heading-level 1 :id "mesoscopic-quantum-physics-akkermans-montambaux-et-al"))
   "Topic: dynamics"

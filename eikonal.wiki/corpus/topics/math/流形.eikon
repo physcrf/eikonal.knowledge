@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 流形
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "流形" :wiki-generated "navigation")
 (document
   (block :heading (list "流形") :attributes (list :heading-level 1 :id "流形"))
   "Methods of Modern Mathematical Phys; 复分析导论 第2卷 多复变函数（B. B. 沙巴特，第4版）.md"

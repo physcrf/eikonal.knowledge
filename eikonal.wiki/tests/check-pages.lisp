@@ -32,6 +32,10 @@
                   "topic page links to the book card as a link object")
       (let ((source (uiop:read-file-string
                      (merge-pathnames "topics/math/algebra.eikon" output))))
+        (check-true (search "(preamble :version 1" source)
+                    "generated page has a v1 preamble")
+        (check-true (not (search ";;; eikonal-version" source))
+                    "generated page has no legacy ;;; header")
         (check-true (search "(link " source)
                     "generated page stores a hyperlink object")
         (check-true (not (search "[[" source))

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "30-损失模型 英文版（WALTER A. SHEWHART and SAMUEL S. WILKS Editors，2nd ed）") :attributes (list :heading-level 1 :id "30-损失模型-英文版-walter-a-shewhart-and-samuel-s-wilks-editors-2nd-ed"))
   "Topic: 图灵数学·统计学丛书"

@@ -18,8 +18,9 @@ drift (a probe, not a gate). Roadmap:
 Systems: `eikonal.wiki` (corpus/navigation), `eikonal.wiki/tests`, the optional
 `eikonal.wiki/rag` bridge to `eikonal.rag`, and the optional `eikonal.wiki/ui`
 system with `M-x rag-ask-page` and `M-x wiki-show-backlinks` (read-only virtual
-pages). The core depends on `eikonal.markdown` and `eikonal.math`; tests run
-through the eikonal bootstrap.
+pages). The core depends on `eikonal.markdown`, `eikonal.math` and
+`eikonal.page`; pages carry an eikonal v1 `(preamble …)` and tests run through
+the eikonal bootstrap.
 
 ## Core API
 
@@ -47,8 +48,8 @@ Corpus layout: `index.eikon`; `books/<library>/<id>.eikon` (one card per book)
 and `books/<library>/index.eikon`; `topics/<library>/*.eikon`;
 `authors/<library>/*.eikon`; gitignored `sources/<library>/...` evidence pages.
 Regenerate evidence with `EIKONAL_WIKI_CONVERT_SOURCES=1 make wiki`; the
-generator writes a stable `eikonal-id` (`sources/<library>/<path-slug>`) so file
-moves keep IDs and old links resolve.
+generator writes a stable preamble `:id`
+(`sources/<library>/<path-slug>`) so file moves keep IDs and old links resolve.
 
 Targets: `make test` (incl. real corpus + sources fixture), `make corpus-check`
 (compare `tools/corpus-baseline.sexp`), `make corpus-baseline` (rewrite after a

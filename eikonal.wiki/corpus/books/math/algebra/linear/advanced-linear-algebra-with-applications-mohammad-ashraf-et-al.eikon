@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "Advanced Linear Algebra with Applications（Mohammad Ashraf et al.）") :attributes (list :heading-level 1 :id "advanced-linear-algebra-with-applications-mohammad-ashraf-et-al"))
   "Topic: linear/"

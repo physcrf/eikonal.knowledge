@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 最小二乘
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "最小二乘" :wiki-generated "navigation")
 (document
   (block :heading (list "最小二乘") :attributes (list :heading-level 1 :id "最小二乘"))
   "Chebyshev Polynomials（Theodore J. R; 07-数值线性代数（第1版）.md"

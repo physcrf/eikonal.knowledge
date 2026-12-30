@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Solid State Physics（Ashcroft, Mermin）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Solid State Physics（Ashcroft, Mermin）" :wiki-generated "navigation")
 (document
   (block :heading (list "Solid State Physics（Ashcroft, Mermin）") :attributes (list :heading-level 1 :id "solid-state-physics-ashcroft-mermin"))
   "Topic: many-body"

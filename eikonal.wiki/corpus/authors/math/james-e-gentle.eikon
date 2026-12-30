@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: James E. Gentle
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "James E. Gentle" :wiki-generated "navigation")
 (document
   (block :heading (list "James E. Gentle") :attributes (list :heading-level 1 :id "james-e-gentle"))
   "Books: 1"

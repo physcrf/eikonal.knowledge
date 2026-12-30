@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: B. B. 沙巴特
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "B. B. 沙巴特" :wiki-generated "navigation")
 (document
   (block :heading (list "B. B. 沙巴特") :attributes (list :heading-level 1 :id "b-b-沙巴特"))
   "Books: 2"

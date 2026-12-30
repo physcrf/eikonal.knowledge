@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Chong
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Chong" :wiki-generated "navigation")
 (document
   (block :heading (list "Chong") :attributes (list :heading-level 1 :id "chong"))
   "Books: 2"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 第二卷 第一分册（R. 柯朗 F. 约翰）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "第二卷 第一分册（R. 柯朗 F. 约翰）" :wiki-generated "navigation")
 (document
   (block :heading (list "第二卷 第一分册（R. 柯朗 F. 约翰）") :attributes (list :heading-level 1 :id "第二卷-第一分册-r-柯朗-f-约翰"))
   "Topic: 卓里奇/"

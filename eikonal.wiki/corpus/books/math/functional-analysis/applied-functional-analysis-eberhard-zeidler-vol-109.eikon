@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Applied Functional Analysis（Eberhard Zeidler，vol. 109）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Applied Functional Analysis（Eberhard Zeidler，vol. 109）" :wiki-generated "navigation")
 (document
   (block :heading (list "Applied Functional Analysis（Eberhard Zeidler，vol. 109）") :attributes (list :heading-level 1 :id "applied-functional-analysis-eberhard-zeidler-vol-109"))
   "Topic: functional"

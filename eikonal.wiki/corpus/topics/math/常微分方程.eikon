@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 常微分方程
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "常微分方程" :wiki-generated "navigation")
 (document
   (block :heading (list "常微分方程") :attributes (list :heading-level 1 :id "常微分方程"))
   "非线性动力学定性理论方法 第一卷（施尔尼科夫，第1版）.md; Nonlinear Programming Theory and Al"

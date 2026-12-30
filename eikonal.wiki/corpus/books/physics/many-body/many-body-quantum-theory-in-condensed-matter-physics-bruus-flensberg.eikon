@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）" :wiki-generated "navigation")
 (document
   (block :heading (list "Many-Body Quantum Theory in Condensed Matter Physics（Bruus, Flensberg）") :attributes (list :heading-level 1 :id "many-body-quantum-theory-in-condensed-matter-physics-bruus-flensberg"))
   "Topic: many-body"

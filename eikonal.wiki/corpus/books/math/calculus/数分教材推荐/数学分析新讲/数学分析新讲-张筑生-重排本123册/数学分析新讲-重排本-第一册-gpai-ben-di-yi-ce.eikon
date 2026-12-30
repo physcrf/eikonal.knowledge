@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）" :wiki-generated "navigation")
 (document
   (block :heading (list "数学分析新讲 重排本 第一册（GPAI BEN)( DI-YI CE)）") :attributes (list :heading-level 1 :id "数学分析新讲-重排本-第一册-gpai-ben-di-yi-ce"))
   "Topic: 卓里奇/"

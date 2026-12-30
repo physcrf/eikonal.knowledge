@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 一元函数积分学（丛书编委会）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "一元函数积分学（丛书编委会）" :wiki-generated "navigation")
 (document
   (block :heading (list "一元函数积分学（丛书编委会）") :attributes (list :heading-level 1 :id "一元函数积分学-丛书编委会"))
   "Topic: 卓里奇/"

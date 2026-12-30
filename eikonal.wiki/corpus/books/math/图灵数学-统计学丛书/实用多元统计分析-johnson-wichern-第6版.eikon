@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 实用多元统计分析（Johnson & Wichern，第6版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "实用多元统计分析（Johnson & Wichern，第6版）" :wiki-generated "navigation")
 (document
   (block :heading (list "实用多元统计分析（Johnson & Wichern，第6版）") :attributes (list :heading-level 1 :id "实用多元统计分析-johnson-wichern-第6版"))
   "Topic: 图灵数学·统计学丛书"

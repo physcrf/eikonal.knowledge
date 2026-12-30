@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Electron Transport in Mesoscopic Systems（Datta）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Electron Transport in Mesoscopic Systems（Datta）" :wiki-generated "navigation")
 (document
   (block :heading (list "Electron Transport in Mesoscopic Systems（Datta）") :attributes (list :heading-level 1 :id "electron-transport-in-mesoscopic-systems-datta"))
   "Topic: dynamics"

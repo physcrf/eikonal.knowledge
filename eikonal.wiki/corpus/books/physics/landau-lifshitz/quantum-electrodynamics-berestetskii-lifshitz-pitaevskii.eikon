@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Electrodynamics（Berestetskii, Lifshitz, Pitaevskii）") :attributes (list :heading-level 1 :id "quantum-electrodynamics-berestetskii-lifshitz-pitaevskii"))
   "Topic: landau-lifshitz"

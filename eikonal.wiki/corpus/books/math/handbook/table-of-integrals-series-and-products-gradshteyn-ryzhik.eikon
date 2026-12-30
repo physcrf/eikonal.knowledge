@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）" :wiki-generated "navigation")
 (document
   (block :heading (list "Table of Integrals, Series, and Products（Gradshteyn & Ryzhik）") :attributes (list :heading-level 1 :id "table-of-integrals-series-and-products-gradshteyn-ryzhik"))
   "Topic: handbook"

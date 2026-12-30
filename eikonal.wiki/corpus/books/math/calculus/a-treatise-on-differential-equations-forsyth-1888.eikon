@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: A Treatise on Differential Equations（Forsyth, 1888）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "A Treatise on Differential Equations（Forsyth, 1888）" :wiki-generated "navigation")
 (document
   (block :heading (list "A Treatise on Differential Equations（Forsyth, 1888）") :attributes (list :heading-level 1 :id "a-treatise-on-differential-equations-forsyth-1888"))
   "Topic: calculus"

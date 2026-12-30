@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Statistical Mechanics（Kadanoff, Baym, Pines）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Statistical Mechanics（Kadanoff, Baym, Pines）") :attributes (list :heading-level 1 :id "quantum-statistical-mechanics-kadanoff-baym-pines"))
   "Topic: statistical-physics"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Percolation Theory（Stauffer, Aharony）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Percolation Theory（Stauffer, Aharony）" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Percolation Theory（Stauffer, Aharony）") :attributes (list :heading-level 1 :id "introduction-to-percolation-theory-stauffer-aharony"))
   "Topic: monte carlo"

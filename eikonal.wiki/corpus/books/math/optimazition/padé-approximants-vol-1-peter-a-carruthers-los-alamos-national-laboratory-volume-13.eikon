@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）" :wiki-generated "navigation")
 (document
   (block :heading (list "Padé Approximants Vol. 1（Peter A. Carruthers Los Alamos National Laboratory，Volume 13）") :attributes (list :heading-level 1 :id "padé-approximants-vol-1-peter-a-carruthers-los-alamos-national-laboratory-volume-13"))
   "Topic: optimazition"

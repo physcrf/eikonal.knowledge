@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Hilbert变换
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Hilbert变换" :wiki-generated "navigation")
 (document
   (block :heading (list "Hilbert变换") :attributes (list :heading-level 1 :id "hilbert变换"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

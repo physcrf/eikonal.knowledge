@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 紧性
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "紧性" :wiki-generated "navigation")
 (document
   (block :heading (list "紧性") :attributes (list :heading-level 1 :id "紧性"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

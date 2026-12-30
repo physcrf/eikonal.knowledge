@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: algebra
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "algebra" :wiki-generated "navigation")
 (document
   (block :heading (list "algebra") :attributes (list :heading-level 1 :id "algebra"))
   (link "Concept page" "wiki:concepts/math/algebra")

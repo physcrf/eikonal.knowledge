@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）" :wiki-generated "navigation")
 (document
   (block :heading (list "Linear and Nonlinear Programming（David G. Luenberger Yinyu Ye，Volume 228）") :attributes (list :heading-level 1 :id "linear-and-nonlinear-programming-david-g-luenberger-yinyu-ye-volume-228"))
   "Topic: optimazition"

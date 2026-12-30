@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 21-微积分入门 II 多元微积分（小平邦彦）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "21-微积分入门 II 多元微积分（小平邦彦）" :wiki-generated "navigation")
 (document
   (block :heading (list "21-微积分入门 II 多元微积分（小平邦彦）") :attributes (list :heading-level 1 :id "21-微积分入门-ii-多元微积分-小平邦彦"))
   "Topic: 图灵数学·统计学丛书"

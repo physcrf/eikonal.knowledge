@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: W. L. Ferrar
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "W. L. Ferrar" :wiki-generated "navigation")
 (document
   (block :heading (list "W. L. Ferrar") :attributes (list :heading-level 1 :id "w-l-ferrar"))
   "Books: 0"

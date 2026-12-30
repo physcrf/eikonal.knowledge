@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 斯米尔诺夫高等数学 第一卷（B. И. Смирнов）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "斯米尔诺夫高等数学 第一卷（B. И. Смирнов）" :wiki-generated "navigation")
 (document
   (block :heading (list "斯米尔诺夫高等数学 第一卷（B. И. Смирнов）") :attributes (list :heading-level 1 :id "斯米尔诺夫高等数学-第一卷-b-и-смирнов"))
   "Topic: 斯米尔诺夫高等数学/"

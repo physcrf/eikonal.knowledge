@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Entropy in Dynamical Systems（Downarowicz）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Entropy in Dynamical Systems（Downarowicz）" :wiki-generated "navigation")
 (document
   (block :heading (list "Entropy in Dynamical Systems（Downarowicz）") :attributes (list :heading-level 1 :id "entropy-in-dynamical-systems-downarowicz"))
   "Topic: dynamics"

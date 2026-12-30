@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: A Treatise on the Theory of Determinants（Thomas Muir）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "A Treatise on the Theory of Determinants（Thomas Muir）" :wiki-generated "navigation")
 (document
   (block :heading (list "A Treatise on the Theory of Determinants（Thomas Muir）") :attributes (list :heading-level 1 :id "a-treatise-on-the-theory-of-determinants-thomas-muir"))
   "Topic: determinant/"

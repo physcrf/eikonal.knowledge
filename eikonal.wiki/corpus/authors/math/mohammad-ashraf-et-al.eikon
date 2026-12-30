@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mohammad Ashraf et al.
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mohammad Ashraf et al." :wiki-generated "navigation")
 (document
   (block :heading (list "Mohammad Ashraf et al.") :attributes (list :heading-level 1 :id "mohammad-ashraf-et-al"))
   "Books: 1"

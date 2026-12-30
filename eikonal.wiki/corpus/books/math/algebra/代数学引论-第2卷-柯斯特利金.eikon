@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 代数学引论（第2卷）（柯斯特利金）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "代数学引论（第2卷）（柯斯特利金）" :wiki-generated "navigation")
 (document
   (block :heading (list "代数学引论（第2卷）（柯斯特利金）") :attributes (list :heading-level 1 :id "代数学引论-第2卷-柯斯特利金"))
   "Topic: algebra"

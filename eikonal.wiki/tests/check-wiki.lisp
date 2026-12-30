@@ -62,8 +62,13 @@
 (defun write-eikon (directory name title body)
   (write-file
    (merge-pathnames name directory)
-   (format nil ";;; eikonal-version: 1~%;;; eikonal-requires: ~%;;; eikonal-title: ~a~%~a~%"
-           title body)))
+   (with-output-to-string (out)
+     (let ((*print-case* :downcase))
+       (eikonal.page:write-page-preamble
+        out
+        :requires '()
+        :fields (list :style :generic :title title)))
+     (format out "~a~%" body))))
 
 (defun heading-form (title &key (level 1) id)
   (format nil "(block :heading (list ~s) :attributes (list :heading-level ~d~@[ :id ~s~]))"

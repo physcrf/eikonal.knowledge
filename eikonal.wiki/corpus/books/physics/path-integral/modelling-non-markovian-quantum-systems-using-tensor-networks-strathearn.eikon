@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）" :wiki-generated "navigation")
 (document
   (block :heading (list "Modelling Non-Markovian Quantum Systems Using Tensor Networks（Strathearn）") :attributes (list :heading-level 1 :id "modelling-non-markovian-quantum-systems-using-tensor-networks-strathearn"))
   "Topic: path integral"

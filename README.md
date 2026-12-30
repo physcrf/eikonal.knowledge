@@ -26,8 +26,8 @@ The components are independent in both directions:
 
 - `eikonal.rag` depends only on UIOP and can index any `.eikon` directory. Its
   TEI embedder/reranker system is optional and its transport is injectable.
-- `eikonal.wiki` depends on `eikonal.markdown` and `eikonal.math`, not on RAG.
-  `eikonal.ingest` builds on wiki, Markdown and math.
+- `eikonal.wiki` depends on `eikonal.markdown`, `eikonal.math` and
+  `eikonal.page`, not on RAG. `eikonal.ingest` builds on wiki, Markdown and math.
 - `eikonal.wiki/rag` bridges wiki pages to RAG chunks.
 - `eikonal.ebib` has a UIOP-only core and does not depend on wiki or RAG. Its
   `page`/`ui` systems, like `eikonal.wiki/ui`, need the editor checkout.

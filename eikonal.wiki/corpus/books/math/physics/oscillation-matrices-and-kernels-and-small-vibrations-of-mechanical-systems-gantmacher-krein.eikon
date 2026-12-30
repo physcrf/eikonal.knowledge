@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）" :wiki-generated "navigation")
 (document
   (block :heading (list "Oscillation Matrices and Kernels and Small Vibrations of Mechanical Systems（Gantmacher & Krein）") :attributes (list :heading-level 1 :id "oscillation-matrices-and-kernels-and-small-vibrations-of-mechanical-systems-gantmacher-krein"))
   "Topic: physics"

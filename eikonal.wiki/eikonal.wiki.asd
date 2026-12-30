@@ -6,7 +6,7 @@
   :license "BSD"
   :version "1.0.0"
   :description "Corpus, page identity, and link graph for the eikonal wiki"
-  :depends-on ("uiop" "eikonal.markdown" "eikonal.math")
+  :depends-on ("uiop" "eikonal.markdown" "eikonal.math" "eikonal.page")
   :serial t
   :components ((:file "packages")
                (:file "model")

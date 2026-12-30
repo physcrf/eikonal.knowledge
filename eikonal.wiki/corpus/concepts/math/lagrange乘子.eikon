@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Lagrange乘子
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Lagrange乘子" :wiki-generated "navigation")
 (document
   (block :heading (list "Lagrange乘子") :attributes (list :heading-level 1 :id "lagrange乘子"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

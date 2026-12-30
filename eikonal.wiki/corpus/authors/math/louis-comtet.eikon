@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Louis Comtet
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Louis Comtet" :wiki-generated "navigation")
 (document
   (block :heading (list "Louis Comtet") :attributes (list :heading-level 1 :id "louis-comtet"))
   "Books: 1"

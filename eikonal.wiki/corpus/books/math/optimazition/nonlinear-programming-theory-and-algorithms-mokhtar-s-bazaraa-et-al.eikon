@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）" :wiki-generated "navigation")
 (document
   (block :heading (list "Nonlinear Programming Theory and Algorithms（Mokhtar S. Bazaraa et al.）") :attributes (list :heading-level 1 :id "nonlinear-programming-theory-and-algorithms-mokhtar-s-bazaraa-et-al"))
   "Topic: optimazition"

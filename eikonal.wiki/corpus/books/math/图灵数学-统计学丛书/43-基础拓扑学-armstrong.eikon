@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 43-基础拓扑学（Armstrong）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "43-基础拓扑学（Armstrong）" :wiki-generated "navigation")
 (document
   (block :heading (list "43-基础拓扑学（Armstrong）") :attributes (list :heading-level 1 :id "43-基础拓扑学-armstrong"))
   "Topic: 图灵数学·统计学丛书"

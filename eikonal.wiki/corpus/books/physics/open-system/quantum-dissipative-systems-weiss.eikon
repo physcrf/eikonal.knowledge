@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Quantum Dissipative Systems（Weiss）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Quantum Dissipative Systems（Weiss）" :wiki-generated "navigation")
 (document
   (block :heading (list "Quantum Dissipative Systems（Weiss）") :attributes (list :heading-level 1 :id "quantum-dissipative-systems-weiss"))
   "Topic: open system"

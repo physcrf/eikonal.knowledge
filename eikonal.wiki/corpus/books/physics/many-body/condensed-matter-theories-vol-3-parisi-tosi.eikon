@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Condensed Matter Theories Vol 3（Parisi, Tosi）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Condensed Matter Theories Vol 3（Parisi, Tosi）" :wiki-generated "navigation")
 (document
   (block :heading (list "Condensed Matter Theories Vol 3（Parisi, Tosi）") :attributes (list :heading-level 1 :id "condensed-matter-theories-vol-3-parisi-tosi"))
   "Topic: many-body"

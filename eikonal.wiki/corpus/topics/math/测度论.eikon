@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 测度论
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "测度论" :wiki-generated "navigation")
 (document
   (block :heading (list "测度论") :attributes (list :heading-level 1 :id "测度论"))
   "随机过程论（布林斯基, 施利亚耶夫）.md; 06-金融数学教程（Alison Etheridge，第1版）.md"

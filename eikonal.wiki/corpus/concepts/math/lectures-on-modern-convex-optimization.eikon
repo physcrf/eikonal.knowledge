@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Lectures on Modern Convex Optimization/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Lectures on Modern Convex Optimization/" :wiki-generated "navigation")
 (document
   (block :heading (list "Lectures on Modern Convex Optimization/") :attributes (list :heading-level 1 :id "lectures-on-modern-convex-optimization"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))

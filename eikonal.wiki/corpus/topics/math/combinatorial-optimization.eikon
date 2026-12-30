@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Combinatorial Optimization/
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Combinatorial Optimization/" :wiki-generated "navigation")
 (document
   (block :heading (list "Combinatorial Optimization/") :attributes (list :heading-level 1 :id "combinatorial-optimization"))
   (link "Concept page" "wiki:concepts/math/combinatorial-optimization")

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 多项式
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "多项式" :wiki-generated "navigation")
 (document
   (block :heading (list "多项式") :attributes (list :heading-level 1 :id "多项式"))
   "42-概率论基础教程（Ross，第8版）.md; Volume 2（Harry Bateman Late Profess"

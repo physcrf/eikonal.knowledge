@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）" :wiki-generated "navigation")
 (document
   (block :heading (list "51-多元统计分析导论 英文版（WALTER A. SHEWART and SAMUEL S. WILKS Editors，3rd ed）") :attributes (list :heading-level 1 :id "51-多元统计分析导论-英文版-walter-a-shewart-and-samuel-s-wilks-editors-3rd-ed"))
   "Topic: 图灵数学·统计学丛书"

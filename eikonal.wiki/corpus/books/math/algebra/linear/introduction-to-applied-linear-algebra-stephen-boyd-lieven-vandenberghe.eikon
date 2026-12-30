@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）" :wiki-generated "navigation")
 (document
   (block :heading (list "Introduction to Applied Linear Algebra（Stephen Boyd, Lieven Vandenberghe）") :attributes (list :heading-level 1 :id "introduction-to-applied-linear-algebra-stephen-boyd-lieven-vandenberghe"))
   "Topic: linear/"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 数学分析解题指南（林源渠, 方企勤）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "数学分析解题指南（林源渠, 方企勤）" :wiki-generated "navigation")
 (document
   (block :heading (list "数学分析解题指南（林源渠, 方企勤）") :attributes (list :heading-level 1 :id "数学分析解题指南-林源渠-方企勤"))
   "Topic: 卓里奇/"

@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）" :wiki-generated "navigation")
 (document
   (block :heading (list "Robust Optimization（Aharon Ben-Tal, Laurent El Ghaoui）") :attributes (list :heading-level 1 :id "robust-optimization-aharon-ben-tal-laurent-el-ghaoui"))
   "Topic: optimazition"

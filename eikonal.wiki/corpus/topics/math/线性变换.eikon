@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 线性变换
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "线性变换" :wiki-generated "navigation")
 (document
   (block :heading (list "线性变换") :attributes (list :heading-level 1 :id "线性变换"))
   "Applied Mathematics Data Compressio; Algebra A Text-Book of Determinants"

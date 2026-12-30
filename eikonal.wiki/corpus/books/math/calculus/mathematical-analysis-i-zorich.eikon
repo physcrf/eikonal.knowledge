@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mathematical Analysis I（Zorich）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mathematical Analysis I（Zorich）" :wiki-generated "navigation")
 (document
   (block :heading (list "Mathematical Analysis I（Zorich）") :attributes (list :heading-level 1 :id "mathematical-analysis-i-zorich"))
   "Topic: calculus"

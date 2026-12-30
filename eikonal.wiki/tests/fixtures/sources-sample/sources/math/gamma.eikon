@@ -1,11 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: 
-;;; eikonal-title: Gamma
-;;; eikonal-style: generic
-;;; eikonal-wiki-source: math/gamma.md
-;;; eikonal-wiki-pages: 1
-;;; eikonal-wiki-trust: single-source
-;;; eikonal-wiki-links: none
+(preamble :version 1 :requires () :style :generic :title "Gamma" :wiki-links "none" :wiki-pages "1" :wiki-source "math/gamma.md" :wiki-trust "single-source")
 (document
   (block :heading (list "p. 1") :attributes (list :heading-level 6 :id "p-1"))
   "Gamma opts out of link extraction: [[not/a/link]] is evidence text."

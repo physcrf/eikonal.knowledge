@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Douglas C. Montgomery
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Douglas C. Montgomery" :wiki-generated "navigation")
 (document
   (block :heading (list "Douglas C. Montgomery") :attributes (list :heading-level 1 :id "douglas-c-montgomery"))
   "Books: 1"

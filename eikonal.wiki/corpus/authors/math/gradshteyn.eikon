@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Gradshteyn
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Gradshteyn" :wiki-generated "navigation")
 (document
   (block :heading (list "Gradshteyn") :attributes (list :heading-level 1 :id "gradshteyn"))
   "Books: 1"

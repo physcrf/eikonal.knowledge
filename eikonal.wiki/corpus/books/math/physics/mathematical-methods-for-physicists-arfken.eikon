@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Mathematical Methods for Physicists（Arfken）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Mathematical Methods for Physicists（Arfken）" :wiki-generated "navigation")
 (document
   (block :heading (list "Mathematical Methods for Physicists（Arfken）") :attributes (list :heading-level 1 :id "mathematical-methods-for-physicists-arfken"))
   "Topic: physics"

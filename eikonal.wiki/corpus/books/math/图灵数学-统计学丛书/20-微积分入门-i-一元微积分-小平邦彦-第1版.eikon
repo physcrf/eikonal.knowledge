@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 20-微积分入门 I 一元微积分（小平邦彦，第1版）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "20-微积分入门 I 一元微积分（小平邦彦，第1版）" :wiki-generated "navigation")
 (document
   (block :heading (list "20-微积分入门 I 一元微积分（小平邦彦，第1版）") :attributes (list :heading-level 1 :id "20-微积分入门-i-一元微积分-小平邦彦-第1版"))
   "Topic: 图灵数学·统计学丛书"

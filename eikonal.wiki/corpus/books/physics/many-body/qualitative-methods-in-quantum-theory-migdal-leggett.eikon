@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Qualitative Methods in Quantum Theory（Migdal, Leggett）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Qualitative Methods in Quantum Theory（Migdal, Leggett）" :wiki-generated "navigation")
 (document
   (block :heading (list "Qualitative Methods in Quantum Theory（Migdal, Leggett）") :attributes (list :heading-level 1 :id "qualitative-methods-in-quantum-theory-migdal-leggett"))
   "Topic: many-body"

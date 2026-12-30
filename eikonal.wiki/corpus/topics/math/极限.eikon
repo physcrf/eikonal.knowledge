@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 极限
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "极限" :wiki-generated "navigation")
 (document
   (block :heading (list "极限") :attributes (list :heading-level 1 :id "极限"))
   "20-微积分入门 I 一元微积分（小平邦彦，第1版）.md; 15-分形几何（第2版）.md"

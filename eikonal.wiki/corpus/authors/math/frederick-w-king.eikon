@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Frederick W. King
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Frederick W. King" :wiki-generated "navigation")
 (document
   (block :heading (list "Frederick W. King") :attributes (list :heading-level 1 :id "frederick-w-king"))
   "Books: 1"

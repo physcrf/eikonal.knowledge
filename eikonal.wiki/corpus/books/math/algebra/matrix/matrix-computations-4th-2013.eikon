@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Matrix Computations 4th（2013）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Matrix Computations 4th（2013）" :wiki-generated "navigation")
 (document
   (block :heading (list "Matrix Computations 4th（2013）") :attributes (list :heading-level 1 :id "matrix-computations-4th-2013"))
   "Topic: matrix/"

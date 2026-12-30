@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Open Quantum Systems and Feynman Integrals（Exner）
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Open Quantum Systems and Feynman Integrals（Exner）" :wiki-generated "navigation")
 (document
   (block :heading (list "Open Quantum Systems and Feynman Integrals（Exner）") :attributes (list :heading-level 1 :id "open-quantum-systems-and-feynman-integrals-exner"))
   "Topic: path integral"

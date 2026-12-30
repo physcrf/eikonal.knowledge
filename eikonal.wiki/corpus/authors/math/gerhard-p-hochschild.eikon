@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: Gerhard P. Hochschild
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "Gerhard P. Hochschild" :wiki-generated "navigation")
 (document
   (block :heading (list "Gerhard P. Hochschild") :attributes (list :heading-level 1 :id "gerhard-p-hochschild"))
   "Books: 1"

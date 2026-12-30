@@ -1,8 +1,4 @@
-;;; eikonal-version: 1
-;;; eikonal-requires: eikonal.hyperlink
-;;; eikonal-title: 连续性
-;;; eikonal-style: generic
-;;; eikonal-wiki-generated: navigation
+(preamble :version 1 :requires ("eikonal.hyperlink") :style :generic :title "连续性" :wiki-generated "navigation")
 (document
   (block :heading (list "连续性") :attributes (list :heading-level 1 :id "连续性"))
   (block :heading (list "定义") :attributes (list :heading-level 2 :id "definition"))
